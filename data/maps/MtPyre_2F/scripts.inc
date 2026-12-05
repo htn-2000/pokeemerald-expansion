@@ -43,8 +43,11 @@ MtPyre_2F_EventScript_Zander::
 	end
 
 MtPyre_2F_Text_MemoriesOfSkitty:
-	.string "Memories of my darling SKITTY…\n"
-	.string "My eyes overflow thinking about it.$"
+	.string "Memories of my darling SKITTY… My\n"
+	.string "eyes overflow thinking about it.\p"
+	.string "Feeling unwanted is the worst kind\n"
+	.string "of poverty. My SKITTY never once\l"
+	.string "let me feel that way.$"
 
 MtPyre_2F_Text_TumbledFromFloorAbove:
 	.string "Ooch, ouch… There are holes in the\n"

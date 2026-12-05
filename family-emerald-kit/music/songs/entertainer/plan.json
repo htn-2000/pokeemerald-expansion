@@ -1,0 +1,13 @@
+{
+  "title": "Joplin, The Entertainer (Mauville City)",
+  "source": "entertainer-source.mid",
+  "tempo_bpm": 144, "beats_per_bar": 4,
+  "start_beat": 0, "end_beat": 352, "loop_start_beat": 16,
+  "tracks": [
+    {"name": "melody", "from": [1], "program": 3,  "pick": "top", "max_poly": 1, "volume": 104, "pan": 6},
+    {"name": "rh2",    "from": [1], "program": 1,  "pick": "below_top", "max_poly": 1, "volume": 64, "pan": 10},
+    {"name": "mel_chip","from": [1], "program": 80, "pick": "top", "max_poly": 1, "volume": 12, "pan": -12},
+    {"name": "lh",     "from": [2], "program": 1,  "pick": "top", "max_poly": 2, "volume": 70, "pan": -10},
+    {"name": "bass",   "from": [2], "program": 87, "pick": "bottom", "max_poly": 1, "volume": 56}
+  ]
+}

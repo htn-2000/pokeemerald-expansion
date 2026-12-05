@@ -1,0 +1,152 @@
+{
+  "title": "Nimrod (Elgar, Enigma Variations Op. 36 No. 9) for the Champion's Room",
+  "source": "nimrod-source.mid",
+  "tempo_bpm": 38,
+  "beats_per_bar": 3,
+  "start_beat": 0,
+  "end_beat": 129,
+  "loop_start_beat": 0,
+  "transpose": 3,
+  "tempo_map": [
+    [
+      108,
+      36
+    ],
+    [
+      111,
+      34
+    ],
+    [
+      114,
+      32
+    ],
+    [
+      117,
+      30
+    ],
+    [
+      120,
+      34
+    ],
+    [
+      124,
+      32
+    ],
+    [
+      126,
+      28
+    ]
+  ],
+  "dynamics": [
+    [
+      0,
+      55
+    ],
+    [
+      24,
+      62
+    ],
+    [
+      45,
+      72
+    ],
+    [
+      66,
+      86
+    ],
+    [
+      78,
+      100
+    ],
+    [
+      96,
+      106
+    ],
+    [
+      103,
+      116
+    ],
+    [
+      114,
+      124
+    ],
+    [
+      120,
+      127
+    ],
+    [
+      123,
+      92
+    ],
+    [
+      126,
+      52
+    ]
+  ],
+  "tracks": [
+    {
+      "name": "melody",
+      "from": [
+        1
+      ],
+      "program": 48,
+      "max_poly": 1,
+      "volume": 118,
+      "pan": 6
+    },
+    {
+      "name": "horn",
+      "from": [
+        2
+      ],
+      "program": 60,
+      "max_poly": 1,
+      "volume": 72,
+      "pan": -10
+    },
+    {
+      "name": "viola",
+      "from": [
+        3
+      ],
+      "program": 48,
+      "max_poly": 1,
+      "volume": 80,
+      "pan": -6
+    },
+    {
+      "name": "cello",
+      "from": [
+        4
+      ],
+      "program": 48,
+      "max_poly": 2,
+      "volume": 92,
+      "pan": 0
+    },
+    {
+      "name": "pad",
+      "from": [
+        2
+      ],
+      "program": 89,
+      "max_poly": 1,
+      "volume": 38,
+      "octave": 0
+    },
+    {
+      "name": "flute",
+      "from": [
+        1
+      ],
+      "program": 73,
+      "max_poly": 1,
+      "volume": 40,
+      "octave": 1,
+      "note_range": [
+        72,
+        84
+      ]
+    }
+  ]
+}

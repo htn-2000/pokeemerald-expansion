@@ -47,7 +47,12 @@ Route134_EventScript_Marley::
 	end
 
 Route134_EventScript_Kelvin::
-	trainerbattle_single TRAINER_KELVIN, Route134_Text_KelvinIntro, Route134_Text_KelvinDefeat
+	trainerbattle_single TRAINER_KELVIN, Route134_Text_KelvinIntro, Route134_Text_KelvinDefeat, Route134_EventScript_KelvinReward
 	msgbox Route134_Text_KelvinPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+
+Route134_EventScript_KelvinReward::
+	giveitem ITEM_PP_MAX
+	release
+	end

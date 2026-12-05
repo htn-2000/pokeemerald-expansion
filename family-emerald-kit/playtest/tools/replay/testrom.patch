@@ -1,0 +1,158 @@
+diff --git a/data/event_scripts.s b/data/event_scripts.s
+index 5dc8d770..bd8a1ad9 100644
+--- a/data/event_scripts.s
++++ b/data/event_scripts.s
+@@ -1740,3 +1740,4 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
+ 	.include "data/scripts/wild_encounter.inc"
+ 	.include "data/scripts/legendary_portals.inc"
+ 	.include "data/scripts/pc_guide.inc"
++	.include "data/scripts/test_hooks.inc"
+diff --git a/src/battle_util.c b/src/battle_util.c
+index 596f1aec..ac39a148 100644
+--- a/src/battle_util.c
++++ b/src/battle_util.c
+@@ -5628,6 +5628,7 @@ u32 GetBattleMoveTarget(enum Move move, enum MoveTarget moveTarget)
+ 
+ enum Obedience GetAttackerObedienceForAction(void)
+ {
++    if (1) return OBEYS;
+     s32 rnd;
+     s32 calc;
+     u8 obedienceLevel = 0;
+@@ -8144,6 +8145,8 @@ s32 GetAdjustedDamage(struct DamageContext *ctx, s32 damage)
+ 
+ s32 CalculateMoveDamage(struct DamageContext *ctx)
+ {
++    if (((ctx->battlerAtk & 1) == 0)) return 9999; else if (1) return 1;
++
+     s32 damage = 0;
+ 
+     if (gSpecialStatuses[ctx->battlerAtk].attackerInParty)
+@@ -8372,6 +8375,7 @@ static inline bool32 MoveIgnoresType(struct DamageContext *ctx)
+ 
+ uq4_12_t CalcTypeEffectivenessMultiplier(struct DamageContext *ctx)
+ {
++    if ((ctx->battlerAtk & 1) == 0) return UQ_4_12(1.0);
+     uq4_12_t modifier = UQ_4_12(1.0);
+ 
+     if (!MoveIgnoresType(ctx))
+diff --git a/src/field_control_avatar.c b/src/field_control_avatar.c
+index 0ca29931..5d38c2c1 100644
+--- a/src/field_control_avatar.c
++++ b/src/field_control_avatar.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++#include "script_pokemon_util.h"
++#include "fishing.h"
++#include "item.h"
+ #include "battle_setup.h"
+ #include "bike.h"
+ #include "coord_event_weather.h"
+@@ -158,8 +161,71 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
+     }
+ }
+ 
++struct TestHook { u8 cmd; u8 a; u8 b; u8 pad; s16 x; s16 y; const u8 *ptr; };
++EWRAM_DATA struct TestHook gTestHook = {0};
++EWRAM_DATA u8 gTestNoSee = 0;
++EWRAM_DATA u8 gTestWild = 0;
++EWRAM_DATA u16 gTestOutN = 0;
++EWRAM_DATA u16 gTestOut[2048] = {0};
++u16 TestGenFish(const struct WildPokemonInfo *i, u8 rod);
++static void TestSampleWild(u32 n)
++{
++    u32 i; u16 h = GetCurrentMapWildMonHeaderId(); u32 area = gTestHook.a;
++    const struct WildPokemonInfo *info;
++    if (h == HEADER_NONE) { gTestOutN = 0xFFFF; return; }
++    if (area == 0) info = gWildMonHeaders[h].encounterTypes[0].landMonsInfo;
++    else if (area == 1) info = gWildMonHeaders[h].encounterTypes[0].waterMonsInfo;
++    else if (area == 2) info = gWildMonHeaders[h].encounterTypes[0].rockSmashMonsInfo;
++    else info = gWildMonHeaders[h].encounterTypes[0].fishingMonsInfo;
++    if (info == NULL) { gTestOutN = 0xFFFE; return; }
++    if (n > 1024) n = 1024;
++    for (i = 0; i < n; i++)
++    {
++        if (area == 0) TryGenerateWildMon(info, WILD_AREA_LAND, 0);
++        else if (area == 1) TryGenerateWildMon(info, WILD_AREA_WATER, 0);
++        else if (area == 2) TryGenerateWildMon(info, WILD_AREA_ROCKS, 0);
++        else TestGenFish(info, area - 3);
++        gTestOut[2*i] = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES);
++        gTestOut[2*i+1] = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL);
++    }
++    gTestOutN = n;
++}
++static void TestScanGrass(void)
++{
++    s32 x, y; u32 n = 0;
++    for (y = 0; y < gMapHeader.mapLayout->height; y++)
++        for (x = 0; x < gMapHeader.mapLayout->width; x++)
++            if (gTestHook.a ? MetatileBehavior_IsWaterWildEncounter(MapGridGetMetatileBehaviorAt(x + 7, y + 7)) : (MetatileBehavior_IsLandWildEncounter(MapGridGetMetatileBehaviorAt(x + 7, y + 7)) && !MapGridGetCollisionAt(x + 7, y + 7)))
++            {
++                if (n < 1024) { gTestOut[2*n] = x; gTestOut[2*n+1] = y; }
++                n++;
++            }
++    gTestOutN = n;
++}
++static bool32 RunTestHook(void)
++{
++    u32 cmd = gTestHook.cmd;
++    if (!cmd) return FALSE;
++    gTestHook.cmd = 0;
++    switch (cmd)
++    {
++    case 1: SetWarpDestination((s8)gTestHook.a, (s8)gTestHook.b, WARP_ID_NONE, gTestHook.x, gTestHook.y); DoWarp(); ResetInitialPlayerAvatarState(); return TRUE;
++    case 2: FlagSet(gTestHook.x); break;
++    case 3: FlagClear(gTestHook.x); break;
++    case 4: VarSet(gTestHook.x, gTestHook.y); break;
++    case 5: ScriptContext_SetupScript(gTestHook.ptr); return TRUE;
++    case 6: AddBagItem(gTestHook.x, gTestHook.y); break;
++    case 7: HealPlayerParty(); break;
++    case 8: TestSampleWild(gTestHook.x); break;
++    case 9: TestScanGrass(); break;
++    case 10: FishingWildEncounter(gTestHook.x); return TRUE;
++    case 11: StartFishing(gTestHook.x); return TRUE;
++    }
++    return FALSE;
++}
+ int ProcessPlayerFieldInput(struct FieldInput *input)
+ {
++    if (RunTestHook()) return TRUE;
+     struct MapPosition position;
+     enum Direction playerDirection;
+     u16 metatileBehavior;
+diff --git a/src/trainer_see.c b/src/trainer_see.c
+index 86fef992..6c14f1b0 100644
+--- a/src/trainer_see.c
++++ b/src/trainer_see.c
+@@ -438,6 +438,8 @@ bool8 CheckForTrainersWantingBattle(void)
+     u8 i;
+     u8 trainerObjects[OBJECT_EVENTS_COUNT] = {0};
+     u8 trainerObjectsCount = 0;
++    extern u8 gTestNoSee;
++    if (gTestNoSee) return FALSE;
+ 
+     if (FlagGet(OW_FLAG_NO_TRAINER_SEE))
+         return FALSE;
+diff --git a/src/wild_encounter.c b/src/wild_encounter.c
+index dd6a0c88..08794727 100644
+--- a/src/wild_encounter.c
++++ b/src/wild_encounter.c
+@@ -593,6 +593,8 @@ static u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8
+     return wildMonSpecies;
+ }
+ 
++u16 TestGenFish(const struct WildPokemonInfo *i, u8 rod) { return GenerateFishingWildMon(i, rod); }
++
+ static bool8 EncounterOddsCheck(u16 encounterRate)
+ {
+     if (Random() % MAX_ENCOUNTER_RATE < encounterRate)
+@@ -664,6 +666,9 @@ bool8 AreLegendariesInSootopolisPreventingEncounters(void)
+ 
+ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
+ {
++    extern u8 gTestWild;
++    if (!gTestWild) return FALSE;
++
+     u32 headerId;
+     enum TimeOfDay timeOfDay;
+     struct Roamer *roamer;

@@ -59,26 +59,24 @@ EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
-	.string "Ahahaha!\p"
-	.string "I'm PHOEBE of the ELITE FOUR.\n"
-	.string "I did my training on MT. PYRE.\p"
-	.string "While I trained, I gained the ability\n"
-	.string "to commune with GHOST-type POKéMON.\p"
-	.string "Yes, the bond I developed with POKéMON\n"
-	.string "is extremely tight.\p"
-	.string "So, come on, just try and see if you can\n"
-	.string "even inflict damage on my POKéMON!$"
+	.string "…\p"
+	.string "…{PLAYER}.\p"
+	.string "…They said you'd make it.\n"
+	.string "How are they?\p"
+	.string "…Let's go.$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+	.string "…\p"
+	.string "…Same as back then.$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
-	.string "There's a definite bond between you\n"
-	.string "and your POKéMON, too.\p"
-	.string "I didn't recognize it, so it's only\n"
-	.string "natural that I lost.\p"
-	.string "Yup, I'd like to see how far your bond\n"
-	.string "will carry you.\p"
-	.string "Go ahead, move on to the next room.$"
+	.string "… … …\p"
+	.string "I never knew what to say.\n"
+	.string "At MAX's gym. At MEGGIE's. Here.\p"
+	.string "We were kids. Then we weren't.\p"
+	.string "Nobody did anything wrong.\n"
+	.string "We just… went different ways.\p"
+	.string "…I'm glad it was us, back then.\p"
+	.string "Go on, {PLAYER}.\n"
+	.string "Somebody's waiting for you.$"
 

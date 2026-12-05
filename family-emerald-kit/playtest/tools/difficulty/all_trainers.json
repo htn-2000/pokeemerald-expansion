@@ -1,0 +1,14003 @@
+[
+{
+"map": "AbandonedShip_Corridors_1F",
+"script": "Charlie",
+"tid": "CHARLIE",
+"x": 5,
+"y": 10,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_UP_LEFT_DOWN_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.53,
+"win": 100,
+"name": "CHARLIE",
+"klass": "Tuber M",
+"mons": [
+"AZUMARILL",
+"CLAWITZER",
+"SHIINOTIC"
+]
+},
+{
+"map": "AbandonedShip_Corridors_B1F",
+"script": "Duncan",
+"tid": "DUNCAN",
+"x": 9,
+"y": 6,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.92,
+"win": 100,
+"name": "DUNCAN",
+"klass": "Sailor",
+"mons": [
+"WALREIN",
+"MACHAMP",
+"HARIYAMA"
+]
+},
+{
+"map": "AbandonedShip_Rooms2_1F",
+"script": "Dan",
+"tid": "KIRA_AND_DAN_1",
+"x": 7,
+"y": 13,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.17,
+"win": 100,
+"name": "KIRA & DAN",
+"klass": "Young Couple",
+"mons": [
+"VOLBEAT",
+"ILLUMISE",
+"CENTISKORCH"
+]
+},
+{
+"map": "AbandonedShip_Rooms2_1F",
+"script": "Garrison",
+"tid": "GARRISON",
+"x": 3,
+"y": 2,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.93,
+"win": 98,
+"name": "GARRISON",
+"klass": "Ruin Maniac",
+"mons": [
+"SANDSLASH",
+"GLISCOR",
+"GARCHOMP"
+]
+},
+{
+"map": "AbandonedShip_Rooms2_1F",
+"script": "Jani",
+"tid": "JANI",
+"x": 7,
+"y": 2,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.55,
+"win": 100,
+"name": "JANI",
+"klass": "Tuber F",
+"mons": [
+"AZUMARILL",
+"WIGGLYTUFF",
+"GOLDUCK"
+]
+},
+{
+"map": "AbandonedShip_Rooms_1F",
+"script": "Thalia",
+"tid": "THALIA_1",
+"x": 10,
+"y": 11,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.6,
+"win": 100,
+"name": "THALIA",
+"klass": "Beauty",
+"mons": [
+"WAILORD",
+"KINGDRA",
+"CLAWITZER"
+]
+},
+{
+"map": "AbandonedShip_Rooms_1F",
+"script": "Demetrius",
+"tid": "DEMETRIUS",
+"x": 10,
+"y": 16,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.9,
+"win": 100,
+"name": "DEMETRIUS",
+"klass": "Youngster",
+"mons": [
+"LINOONE",
+"MANECTRIC",
+"UNFEZANT"
+]
+},
+{
+"map": "AquaHideout_1F",
+"script": "Grunt1",
+"tid": "GRUNT_AQUA_HIDEOUT_1",
+"x": 24,
+"y": 2,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+56,
+58
+],
+"items": 1,
+"lost": 0.22,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"SHARPEDO",
+"MUK",
+"CROBAT"
+]
+},
+{
+"map": "AquaHideout_B1F",
+"script": "Grunt2",
+"tid": "GRUNT_AQUA_HIDEOUT_2",
+"x": 28,
+"y": 16,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+57,
+58
+],
+"items": 1,
+"lost": 0.18,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"CROBAT",
+"MUK",
+"CRAWDAUNT"
+]
+},
+{
+"map": "AquaHideout_B1F",
+"script": "Grunt3",
+"tid": "GRUNT_AQUA_HIDEOUT_3",
+"x": 6,
+"y": 5,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+54,
+58
+],
+"items": 1,
+"lost": 0.02,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MUK",
+"MIGHTYENA",
+"TOXICROAK"
+]
+},
+{
+"map": "AquaHideout_B1F",
+"script": "Grunt5",
+"tid": "GRUNT_AQUA_HIDEOUT_5",
+"x": 22,
+"y": 17,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 4,
+"lv": [
+55,
+56,
+58,
+58
+],
+"items": 1,
+"lost": 0.43,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"TOXICROAK",
+"TENTACRUEL",
+"MUK",
+"TOXAPEX"
+]
+},
+{
+"map": "AquaHideout_B1F",
+"script": "Grunt7",
+"tid": "GRUNT_AQUA_HIDEOUT_7",
+"x": 28,
+"y": 21,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+56,
+58
+],
+"items": 1,
+"lost": 0.05,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"CROBAT",
+"TOXAPEX",
+"PELIPPER"
+]
+},
+{
+"map": "AquaHideout_B2F",
+"script": "Grunt4",
+"tid": "GRUNT_AQUA_HIDEOUT_4",
+"x": 23,
+"y": 11,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+57,
+58
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MUK",
+"TOXICROAK",
+"TOXAPEX"
+]
+},
+{
+"map": "AquaHideout_B2F",
+"script": "Grunt6",
+"tid": "GRUNT_AQUA_HIDEOUT_6",
+"x": 7,
+"y": 5,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 4,
+"lv": [
+56,
+56,
+56,
+58
+],
+"items": 1,
+"lost": 0.07,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MUK",
+"TOXICROAK",
+"SHARPEDO",
+"CROBAT"
+]
+},
+{
+"map": "AquaHideout_B2F",
+"script": "Grunt8",
+"tid": "GRUNT_AQUA_HIDEOUT_8",
+"x": 13,
+"y": 5,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 4,
+"lv": [
+54,
+55,
+58,
+58
+],
+"items": 1,
+"lost": 0.18,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MUK",
+"WEAVILE",
+"PELIPPER",
+"CRAWDAUNT"
+]
+},
+{
+"map": "DewfordTown_Gym",
+"script": "Takao",
+"tid": "TAKAO",
+"x": 10,
+"y": 3,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+19,
+19,
+22
+],
+"items": 1,
+"lost": 0.05,
+"win": 100,
+"name": "TAKAO",
+"klass": "Black Belt",
+"mons": [
+"MONFERNO",
+"MACHOP",
+"HAWLUCHA"
+]
+},
+{
+"map": "DewfordTown_Gym",
+"script": "Jocelyn",
+"tid": "JOCELYN",
+"x": 15,
+"y": 6,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+20,
+22,
+23
+],
+"items": 1,
+"lost": 0.65,
+"win": 100,
+"name": "JOCELYN",
+"klass": "Battle Girl",
+"mons": [
+"MAKUHITA",
+"TAUROS_PALDEA_AQUA",
+"PASSIMIAN"
+]
+},
+{
+"map": "DewfordTown_Gym",
+"script": "Laura",
+"tid": "LAURA",
+"x": 12,
+"y": 25,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+20,
+20,
+22
+],
+"items": 1,
+"lost": 0.02,
+"win": 100,
+"name": "LAURA",
+"klass": "Battle Girl",
+"mons": [
+"SCRAGGY",
+"SNEASEL_HISUI",
+"PAWMO"
+]
+},
+{
+"map": "DewfordTown_Gym",
+"script": "Cristian",
+"tid": "CRISTIAN",
+"x": 7,
+"y": 8,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+20,
+22,
+23
+],
+"items": 1,
+"lost": 0.42,
+"win": 100,
+"name": "CRISTIAN",
+"klass": "Black Belt",
+"mons": [
+"RIOLU",
+"LILLIGANT_HISUI",
+"TYROGUE"
+]
+},
+{
+"map": "DewfordTown_Gym",
+"script": "Lilith",
+"tid": "LILITH",
+"x": 8,
+"y": 18,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+21,
+21,
+23
+],
+"items": 1,
+"lost": 0.25,
+"win": 100,
+"name": "LILITH",
+"klass": "Battle Girl",
+"mons": [
+"MIENFOO",
+"FARFETCHD_GALAR",
+"HITMONCHAN"
+]
+},
+{
+"map": "DewfordTown_Gym",
+"script": "Brenden",
+"tid": "BRENDEN",
+"x": 10,
+"y": 15,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+21,
+22,
+22
+],
+"items": 2,
+"lost": 0.03,
+"win": 100,
+"name": "BRENDEN",
+"klass": "Sailor",
+"mons": [
+"HERACROSS",
+"STUFFUL",
+"CROAGUNK"
+]
+},
+{
+"map": "FortreeCity_Gym",
+"script": "Jared",
+"tid": "JARED",
+"x": 4,
+"y": 14,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 5,
+"lv": [
+45,
+45,
+47,
+48,
+48
+],
+"items": 2,
+"lost": 1.27,
+"win": 100,
+"name": "JARED",
+"klass": "Bird Keeper",
+"mons": [
+"PELIPPER",
+"LEDIAN",
+"AERODACTYL",
+"NOCTOWL",
+"ORICORIO_BAILE"
+]
+},
+{
+"map": "FortreeCity_Gym",
+"script": "Flint",
+"tid": "FLINT",
+"x": 10,
+"y": 10,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 5,
+"lv": [
+46,
+46,
+47,
+48,
+49
+],
+"items": 2,
+"lost": 0.25,
+"win": 100,
+"name": "FLINT",
+"klass": "Camper",
+"mons": [
+"HAWLUCHA",
+"FLAMIGO",
+"DELIBIRD",
+"BEAUTIFLY",
+"FARFETCHD"
+]
+},
+{
+"map": "FortreeCity_Gym",
+"script": "Ashley",
+"tid": "ASHLEY",
+"x": 7,
+"y": 18,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 5,
+"lv": [
+45,
+45,
+45,
+48,
+48
+],
+"items": 2,
+"lost": 1.6,
+"win": 100,
+"name": "ASHLEY",
+"klass": "Picnicker",
+"mons": [
+"MANTINE",
+"GLIGAR",
+"PIDGEOT",
+"BUTTERFREE",
+"GYARADOS"
+]
+},
+{
+"map": "FortreeCity_Gym",
+"script": "Edwardo",
+"tid": "EDWARDO",
+"x": 9,
+"y": 8,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 5,
+"lv": [
+46,
+46,
+49,
+49,
+49
+],
+"items": 2,
+"lost": 0.82,
+"win": 100,
+"name": "EDWARDO",
+"klass": "Bird Keeper",
+"mons": [
+"CORVIKNIGHT",
+"XATU",
+"JUMPLUFF",
+"YANMEGA",
+"GLISCOR"
+]
+},
+{
+"map": "FortreeCity_Gym",
+"script": "Humberto",
+"tid": "HUMBERTO",
+"x": 8,
+"y": 21,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 5,
+"lv": [
+45,
+45,
+46,
+47,
+48
+],
+"items": 2,
+"lost": 0.77,
+"win": 100,
+"name": "HUMBERTO",
+"klass": "Bird Keeper",
+"mons": [
+"VULLABY",
+"CROBAT",
+"CRAMORANT",
+"RUFFLET",
+"TOUCANNON"
+]
+},
+{
+"map": "FortreeCity_Gym",
+"script": "Darius",
+"tid": "DARIUS",
+"x": 1,
+"y": 10,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 5,
+"lv": [
+46,
+46,
+49,
+49,
+49
+],
+"items": 2,
+"lost": 0.97,
+"win": 100,
+"name": "DARIUS",
+"klass": "Bird Keeper",
+"mons": [
+"BOMBIRDIER",
+"CHARIZARD",
+"UNFEZANT",
+"SWANNA",
+"FEAROW"
+]
+},
+{
+"map": "JaggedPass",
+"script": "Eric",
+"tid": "ERIC",
+"x": 10,
+"y": 8,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+36,
+35
+],
+"items": 3,
+"lost": 0.33,
+"win": 100,
+"name": "ERIC",
+"klass": "Hiker",
+"mons": [
+"GOLEM",
+"CLAYDOL",
+"LYCANROC_MIDNIGHT"
+]
+},
+{
+"map": "JaggedPass",
+"script": "Ethan",
+"tid": "ETHAN_1",
+"x": 16,
+"y": 35,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+36,
+35
+],
+"items": 1,
+"lost": 0.75,
+"win": 100,
+"name": "ETHAN",
+"klass": "Camper",
+"mons": [
+"LINOONE",
+"SWELLOW",
+"BOUFFALANT"
+]
+},
+{
+"map": "JaggedPass",
+"script": "Diana",
+"tid": "DIANA_1",
+"x": 9,
+"y": 21,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_RIGHT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+35,
+36
+],
+"items": 3,
+"lost": 0.62,
+"win": 100,
+"name": "DIANA",
+"klass": "Picnicker",
+"mons": [
+"BRELOOM",
+"VILEPLUME",
+"ALTARIA"
+]
+},
+{
+"map": "JaggedPass",
+"script": "MagmaHideoutGuard",
+"tid": "GRUNT_JAGGED_PASS",
+"x": 16,
+"y": 19,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NONE",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+34,
+34,
+34
+],
+"items": 1,
+"lost": 0.28,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"HIPPOPOTAS",
+"SANDILE",
+"NUMEL"
+]
+},
+{
+"map": "JaggedPass",
+"script": "Autumn",
+"tid": "AUTUMN",
+"x": 14,
+"y": 25,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 3,
+"lost": 0.42,
+"win": 100,
+"name": "AUTUMN",
+"klass": "Picnicker",
+"mons": [
+"BRELOOM",
+"SCOVILLAIN",
+"TOEDSCRUEL"
+]
+},
+{
+"map": "JaggedPass",
+"script": "Julio",
+"tid": "JULIO",
+"x": 18,
+"y": 25,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 3,
+"lost": 0.65,
+"win": 100,
+"name": "JULIO",
+"klass": "Triathlete",
+"mons": [
+"MAGNEZONE",
+"PAWMOT",
+"KILOWATTREL"
+]
+},
+{
+"map": "LavaridgeTown_Gym_1F",
+"script": "Cole",
+"tid": "COLE",
+"x": 9,
+"y": 13,
+"sight": "1",
+"ttype": "TRAINER_TYPE_BURIED",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+30,
+30,
+33,
+33
+],
+"items": 2,
+"lost": 1.1,
+"win": 100,
+"name": "COLE",
+"klass": "Kindler",
+"mons": [
+"KIRLIA",
+"SIGILYPH",
+"BRONZONG",
+"FLITTLE"
+]
+},
+{
+"map": "LavaridgeTown_Gym_1F",
+"script": "Gerald",
+"tid": "GERALD",
+"x": 1,
+"y": 13,
+"sight": "1",
+"ttype": "TRAINER_TYPE_BURIED",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+31,
+31,
+33,
+34
+],
+"items": 2,
+"lost": 0.92,
+"win": 100,
+"name": "GERALD",
+"klass": "Cooltrainer",
+"mons": [
+"SOLROCK",
+"GOTHITA",
+"SLOWKING",
+"SLOWPOKE_GALAR"
+]
+},
+{
+"map": "LavaridgeTown_Gym_1F",
+"script": "Axle",
+"tid": "AXLE",
+"x": 8,
+"y": 3,
+"sight": "1",
+"ttype": "TRAINER_TYPE_BURIED",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+30,
+31,
+33,
+33
+],
+"items": 2,
+"lost": 0.95,
+"win": 100,
+"name": "AXLE",
+"klass": "Kindler",
+"mons": [
+"DROWZEE",
+"ORANGURU",
+"RAICHU_ALOLA",
+"PONYTA_GALAR"
+]
+},
+{
+"map": "LavaridgeTown_Gym_1F",
+"script": "Danielle",
+"tid": "DANIELLE",
+"x": 11,
+"y": 12,
+"sight": "1",
+"ttype": "TRAINER_TYPE_BURIED",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+30,
+30,
+30,
+33
+],
+"items": 2,
+"lost": 0.77,
+"win": 100,
+"name": "DANIELLE",
+"klass": "Battle Girl",
+"mons": [
+"HYPNO",
+"GIRAFARIG",
+"SOLOSIS",
+"MEDITITE"
+]
+},
+{
+"map": "LavaridgeTown_Gym_1F",
+"script": "Keegan",
+"tid": "KEEGAN",
+"x": null,
+"y": null,
+"sight": null,
+"ttype": "SCRIPT",
+"move": "",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+30,
+30,
+32,
+33
+],
+"items": 2,
+"lost": 0.22,
+"win": 100,
+"name": "KEEGAN",
+"klass": "Kindler",
+"mons": [
+"MR_MIME_GALAR",
+"MUNNA",
+"BRONZOR",
+"HATENNA"
+]
+},
+{
+"map": "LavaridgeTown_Gym_1F",
+"script": "Jace",
+"tid": "JACE",
+"x": null,
+"y": null,
+"sight": null,
+"ttype": "SCRIPT",
+"move": "",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+31,
+31,
+32,
+34
+],
+"items": 2,
+"lost": 1.12,
+"win": 100,
+"name": "JACE",
+"klass": "Kindler",
+"mons": [
+"METANG",
+"SWOOBAT",
+"LUNATONE",
+"KADABRA"
+]
+},
+{
+"map": "LavaridgeTown_Gym_1F",
+"script": "Jeff",
+"tid": "JEFF",
+"x": null,
+"y": null,
+"sight": null,
+"ttype": "SCRIPT",
+"move": "",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+31,
+33,
+33,
+34
+],
+"items": 2,
+"lost": 0.92,
+"win": 100,
+"name": "JEFF",
+"klass": "Kindler",
+"mons": [
+"INKAY",
+"BALTOY",
+"SLOWKING_GALAR",
+"ELGYEM"
+]
+},
+{
+"map": "LavaridgeTown_Gym_1F",
+"script": "Eli",
+"tid": "ELI",
+"x": null,
+"y": null,
+"sight": null,
+"ttype": "SCRIPT",
+"move": "",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+31,
+32,
+34,
+34
+],
+"items": 2,
+"lost": 0.47,
+"win": 100,
+"name": "ELI",
+"klass": "Hiker",
+"mons": [
+"SPOINK",
+"MR_MIME",
+"HATTREM",
+"EXEGGCUTE"
+]
+},
+{
+"map": "MagmaHideout_1F",
+"script": "Grunt1",
+"tid": "GRUNT_MAGMA_HIDEOUT_1",
+"x": 4,
+"y": 5,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 4,
+"lv": [
+54,
+56,
+56,
+58
+],
+"items": 1,
+"lost": 0.17,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"WEEZING",
+"GOLEM",
+"MAGCARGO",
+"CROBAT"
+]
+},
+{
+"map": "MagmaHideout_1F",
+"script": "Grunt2",
+"tid": "GRUNT_MAGMA_HIDEOUT_2",
+"x": 30,
+"y": 20,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 4,
+"lv": [
+56,
+56,
+57,
+58
+],
+"items": 1,
+"lost": 0.43,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"CLAYDOL",
+"HOUNDOOM",
+"GOLEM",
+"MAGCARGO"
+]
+},
+{
+"map": "MagmaHideout_2F_1R",
+"script": "Grunt4",
+"tid": "GRUNT_MAGMA_HIDEOUT_4",
+"x": 18,
+"y": 20,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+54,
+58
+],
+"items": 1,
+"lost": 0.08,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"MAGCARGO",
+"CAMERUPT",
+"CLAYDOL"
+]
+},
+{
+"map": "MagmaHideout_2F_1R",
+"script": "Grunt5",
+"tid": "GRUNT_MAGMA_HIDEOUT_5",
+"x": 12,
+"y": 14,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+54,
+58
+],
+"items": 1,
+"lost": 0.07,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"HOUNDOOM",
+"GOLEM",
+"CAMERUPT"
+]
+},
+{
+"map": "MagmaHideout_2F_1R",
+"script": "Grunt14",
+"tid": "GRUNT_MAGMA_HIDEOUT_14",
+"x": 8,
+"y": 5,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 4,
+"lv": [
+54,
+55,
+58,
+58
+],
+"items": 1,
+"lost": 0.5,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"CAMERUPT",
+"CROBAT",
+"KROOKODILE",
+"HOUNDOOM"
+]
+},
+{
+"map": "MagmaHideout_2F_1R",
+"script": "Grunt3",
+"tid": "GRUNT_MAGMA_HIDEOUT_3",
+"x": 21,
+"y": 11,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+55,
+58
+],
+"items": 1,
+"lost": 0.02,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"SALAZZLE",
+"CAMERUPT",
+"CROBAT"
+]
+},
+{
+"map": "MagmaHideout_2F_2R",
+"script": "Grunt8",
+"tid": "GRUNT_MAGMA_HIDEOUT_8",
+"x": 29,
+"y": 8,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+55,
+57,
+58
+],
+"items": 1,
+"lost": 0.02,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"SALAZZLE",
+"MAGCARGO",
+"CLAYDOL"
+]
+},
+{
+"map": "MagmaHideout_2F_2R",
+"script": "Grunt7",
+"tid": "GRUNT_MAGMA_HIDEOUT_7",
+"x": 25,
+"y": 11,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+55,
+57,
+58
+],
+"items": 1,
+"lost": 0.12,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"HOUNDOOM",
+"GOLEM",
+"KROOKODILE"
+]
+},
+{
+"map": "MagmaHideout_2F_2R",
+"script": "Grunt6",
+"tid": "GRUNT_MAGMA_HIDEOUT_6",
+"x": 8,
+"y": 9,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+56,
+56,
+58
+],
+"items": 1,
+"lost": 0.17,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"CROBAT",
+"HOUNDOOM",
+"WEEZING"
+]
+},
+{
+"map": "MagmaHideout_2F_2R",
+"script": "Grunt15",
+"tid": "GRUNT_MAGMA_HIDEOUT_15",
+"x": 7,
+"y": 13,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+54,
+58
+],
+"items": 1,
+"lost": 0.07,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"MAGCARGO",
+"SALAZZLE",
+"CROBAT"
+]
+},
+{
+"map": "MagmaHideout_3F_1R",
+"script": "Grunt9",
+"tid": "GRUNT_MAGMA_HIDEOUT_9",
+"x": 2,
+"y": 7,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+55,
+56,
+58
+],
+"items": 1,
+"lost": 0.13,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"MAGCARGO",
+"CLAYDOL",
+"WEEZING"
+]
+},
+{
+"map": "MagmaHideout_3F_1R",
+"script": "Grunt16",
+"tid": "GRUNT_MAGMA_HIDEOUT_16",
+"x": 21,
+"y": 21,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 4,
+"lv": [
+54,
+56,
+57,
+58
+],
+"items": 1,
+"lost": 0.18,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"MAGCARGO",
+"HOUNDOOM",
+"WEEZING",
+"CLAYDOL"
+]
+},
+{
+"map": "MagmaHideout_3F_2R",
+"script": "Grunt10",
+"tid": "GRUNT_MAGMA_HIDEOUT_10",
+"x": 10,
+"y": 9,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+64,
+65
+],
+"items": 3,
+"lost": 0.22,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"MIGHTYENA",
+"MAGCARGO",
+"GOLEM"
+]
+},
+{
+"map": "MagmaHideout_4F",
+"script": "Grunt11",
+"tid": "GRUNT_MAGMA_HIDEOUT_11",
+"x": 31,
+"y": 22,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+55,
+57,
+58
+],
+"items": 1,
+"lost": 0.33,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"HOUNDOOM",
+"KROOKODILE",
+"CLAYDOL"
+]
+},
+{
+"map": "MagmaHideout_4F",
+"script": "Grunt12",
+"tid": "GRUNT_MAGMA_HIDEOUT_12",
+"x": 30,
+"y": 13,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 4,
+"lv": [
+56,
+57,
+57,
+58
+],
+"items": 1,
+"lost": 0.62,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"SALAZZLE",
+"MAGCARGO",
+"MIGHTYENA",
+"KROOKODILE"
+]
+},
+{
+"map": "MagmaHideout_4F",
+"script": "Grunt13",
+"tid": "GRUNT_MAGMA_HIDEOUT_13",
+"x": 26,
+"y": 13,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+54,
+56,
+58
+],
+"items": 1,
+"lost": 0.35,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"GOLEM",
+"CLAYDOL",
+"KROOKODILE"
+]
+},
+{
+"map": "MauvilleCity_Gym",
+"script": "Shawn",
+"tid": "SHAWN",
+"x": 6,
+"y": 5,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+28,
+28,
+29,
+31
+],
+"items": 2,
+"lost": 0.6,
+"win": 100,
+"name": "SHAWN",
+"klass": "Guitarist",
+"mons": [
+"ELECTRIKE",
+"TOGEDEMARU",
+"VOLTORB",
+"ELECTABUZZ"
+]
+},
+{
+"map": "MauvilleCity_Gym",
+"script": "Vivian",
+"tid": "VIVIAN",
+"x": 2,
+"y": 17,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+27,
+27,
+29,
+30
+],
+"items": 2,
+"lost": 0.17,
+"win": 100,
+"name": "VIVIAN",
+"klass": "Battle Girl",
+"mons": [
+"DEDENNE",
+"CHINCHOU",
+"CHARJABUG",
+"BLITZLE"
+]
+},
+{
+"map": "MauvilleCity_Gym",
+"script": "Ben",
+"tid": "BEN",
+"x": 2,
+"y": 9,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+27,
+30,
+30,
+30
+],
+"items": 2,
+"lost": 1.08,
+"win": 100,
+"name": "BEN",
+"klass": "Youngster",
+"mons": [
+"GRAVELER_ALOLA",
+"EMOLGA",
+"ZEBSTRIKA",
+"HELIOLISK"
+]
+},
+{
+"map": "MauvilleCity_Gym",
+"script": "Kirk",
+"tid": "KIRK",
+"x": 6,
+"y": 15,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+27,
+27,
+28,
+30
+],
+"items": 2,
+"lost": 0.12,
+"win": 100,
+"name": "KIRK",
+"klass": "Guitarist",
+"mons": [
+"MINUN",
+"MAGNEMITE",
+"ARCTOZOLT",
+"HELIOPTILE"
+]
+},
+{
+"map": "MauvilleCity_Gym",
+"script": "Angelo",
+"tid": "ANGELO",
+"x": 5,
+"y": 8,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+28,
+28,
+30,
+31
+],
+"items": 2,
+"lost": 0.13,
+"win": 100,
+"name": "ANGELO",
+"klass": "Bug Maniac",
+"mons": [
+"FLAAFFY",
+"PIKACHU",
+"PACHIRISU",
+"PAWMO"
+]
+},
+{
+"map": "MeteorFalls_1F_2R",
+"script": "Nicolas",
+"tid": "NICOLAS_1",
+"x": 13,
+"y": 2,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+75,
+76,
+74,
+75
+],
+"items": 4,
+"lost": 0.28,
+"win": 100,
+"name": "NICOLAS",
+"klass": "Dragon Tamer",
+"mons": [
+"ALTARIA",
+"ALTARIA",
+"GARCHOMP",
+"KILOWATTREL"
+]
+},
+{
+"map": "MeteorFalls_1F_2R",
+"script": "John",
+"tid": "JOHN_AND_JAY_1",
+"x": 6,
+"y": 12,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+78,
+79,
+77,
+78
+],
+"items": 4,
+"lost": 0.63,
+"win": 100,
+"name": "JOHN & JAY",
+"klass": "Old Couple",
+"mons": [
+"MEDICHAM",
+"HARIYAMA",
+"HAWLUCHA",
+"PASSIMIAN"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Preston",
+"tid": "PRESTON",
+"x": 1,
+"y": 30,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+61,
+62,
+62
+],
+"items": 5,
+"lost": 0.85,
+"win": 100,
+"name": "PRESTON",
+"klass": "Psychic",
+"mons": [
+"MIMIKYU_DISGUISED",
+"MAWILE",
+"AZUMARILL",
+"WHIMSICOTT",
+"SLURPUFF"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Blake",
+"tid": "BLAKE",
+"x": 5,
+"y": 20,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+61,
+62,
+62
+],
+"items": 5,
+"lost": 1.03,
+"win": 100,
+"name": "BLAKE",
+"klass": "Psychic",
+"mons": [
+"GRANBULL",
+"MR_MIME",
+"WIGGLYTUFF",
+"DACHSBUN",
+"AROMATISSE"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Maura",
+"tid": "MAURA",
+"x": 4,
+"y": 29,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+61,
+61,
+62
+],
+"items": 5,
+"lost": 0.87,
+"win": 100,
+"name": "MAURA",
+"klass": "Psychic",
+"mons": [
+"KLEFKI",
+"AROMATISSE",
+"NINETALES_ALOLA",
+"RAPIDASH_GALAR",
+"WHIMSICOTT"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Samantha",
+"tid": "SAMANTHA",
+"x": 4,
+"y": 23,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+61,
+62,
+62
+],
+"items": 5,
+"lost": 0.85,
+"win": 100,
+"name": "SAMANTHA",
+"klass": "Psychic",
+"mons": [
+"CLEFABLE",
+"RIBOMBEE",
+"WEEZING_GALAR",
+"DACHSBUN",
+"SLURPUFF"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Virgil",
+"tid": "VIRGIL",
+"x": 6,
+"y": 9,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+61,
+62,
+62
+],
+"items": 5,
+"lost": 0.73,
+"win": 100,
+"name": "VIRGIL",
+"klass": "Psychic",
+"mons": [
+"GARDEVOIR",
+"RAPIDASH_GALAR",
+"TINKATON",
+"SHIINOTIC",
+"KLEFKI"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Hannah",
+"tid": "HANNAH",
+"x": 6,
+"y": 3,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+61,
+62,
+62
+],
+"items": 5,
+"lost": 1.07,
+"win": 100,
+"name": "HANNAH",
+"klass": "Psychic",
+"mons": [
+"COMFEY",
+"NINETALES_ALOLA",
+"DEDENNE",
+"PRIMARINA",
+"CARBINK"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Nate",
+"tid": "NATE",
+"x": 9,
+"y": 8,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+62,
+63,
+63,
+63
+],
+"items": 5,
+"lost": 1.32,
+"win": 100,
+"name": "NATE",
+"klass": "Gentleman",
+"mons": [
+"WHIMSICOTT",
+"WIGGLYTUFF",
+"NINETALES_ALOLA",
+"AROMATISSE",
+"RAPIDASH_GALAR"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Sylvia",
+"tid": "SYLVIA",
+"x": 7,
+"y": 5,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+61,
+63,
+63
+],
+"items": 5,
+"lost": 1.22,
+"win": 100,
+"name": "SYLVIA",
+"klass": "Hex Maniac",
+"mons": [
+"KLEFKI",
+"GARDEVOIR",
+"AZUMARILL",
+"PRIMARINA",
+"CARBINK"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Clifford",
+"tid": "CLIFFORD",
+"x": 22,
+"y": 25,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+61,
+63,
+63
+],
+"items": 5,
+"lost": 1.18,
+"win": 100,
+"name": "CLIFFORD",
+"klass": "Gentleman",
+"mons": [
+"GARDEVOIR",
+"GRANBULL",
+"WEEZING_GALAR",
+"NINETALES_ALOLA",
+"MR_MIME"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Macey",
+"tid": "MACEY",
+"x": 25,
+"y": 25,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+62,
+62,
+62,
+63
+],
+"items": 5,
+"lost": 0.93,
+"win": 100,
+"name": "MACEY",
+"klass": "Psychic",
+"mons": [
+"MIMIKYU_DISGUISED",
+"SHIINOTIC",
+"CLEFABLE",
+"MR_MIME",
+"CARBINK"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Kathleen",
+"tid": "KATHLEEN",
+"x": 22,
+"y": 23,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+61,
+62,
+63
+],
+"items": 5,
+"lost": 0.93,
+"win": 100,
+"name": "KATHLEEN",
+"klass": "Hex Maniac",
+"mons": [
+"KLEFKI",
+"SHIINOTIC",
+"NINETALES_ALOLA",
+"AZUMARILL",
+"MAWILE"
+]
+},
+{
+"map": "MossdeepCity_Gym",
+"script": "Nicholas",
+"tid": "NICHOLAS",
+"x": 25,
+"y": 22,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+61,
+61,
+62,
+63,
+63
+],
+"items": 5,
+"lost": 0.85,
+"win": 100,
+"name": "NICHOLAS",
+"klass": "Psychic",
+"mons": [
+"WIGGLYTUFF",
+"TINKATON",
+"GRANBULL",
+"GARDEVOIR",
+"SHIINOTIC"
+]
+},
+{
+"map": "MossdeepCity_SpaceCenter_1F",
+"script": "Grunt3",
+"tid": "GRUNT_SPACE_CENTER_3",
+"x": 9,
+"y": 9,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+67,
+68,
+68,
+69
+],
+"items": 1,
+"lost": 0.32,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"CAMERUPT",
+"WEEZING",
+"GOLEM",
+"SALAZZLE"
+]
+},
+{
+"map": "MossdeepCity_SpaceCenter_1F",
+"script": "Grunt1",
+"tid": "GRUNT_SPACE_CENTER_1",
+"x": 9,
+"y": 2,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+67,
+67,
+68,
+69
+],
+"items": 1,
+"lost": 0.92,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"CLAYDOL",
+"HOUNDOOM",
+"KROOKODILE",
+"CAMERUPT"
+]
+},
+{
+"map": "MossdeepCity_SpaceCenter_1F",
+"script": "Grunt4",
+"tid": "GRUNT_SPACE_CENTER_4",
+"x": 15,
+"y": 3,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+68,
+68,
+68,
+69
+],
+"items": 1,
+"lost": 1.37,
+"win": 98,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"MIGHTYENA",
+"CROBAT",
+"SALAZZLE",
+"KROOKODILE"
+]
+},
+{
+"map": "MossdeepCity_SpaceCenter_1F",
+"script": "Grunt2",
+"tid": "GRUNT_SPACE_CENTER_2",
+"x": 13,
+"y": 2,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+67,
+67,
+68,
+69
+],
+"items": 1,
+"lost": 0.12,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"MAGCARGO",
+"GOLEM",
+"CAMERUPT",
+"SALAZZLE"
+]
+},
+{
+"map": "MossdeepCity_SpaceCenter_2F",
+"script": "BattleThreeMagmaGrunts",
+"tid": "GRUNT_SPACE_CENTER_5",
+"x": null,
+"y": null,
+"sight": null,
+"ttype": "SCRIPT",
+"move": "",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+67,
+68,
+69,
+69
+],
+"items": 1,
+"lost": 0.12,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"CAMERUPT",
+"CROBAT",
+"MAGCARGO",
+"GOLEM"
+]
+},
+{
+"map": "MtChimney",
+"script": "Grunt2",
+"tid": "GRUNT_MT_CHIMNEY_2",
+"x": 9,
+"y": 16,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+33,
+33,
+35
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"HOUNDOUR",
+"KOFFING",
+"SALANDIT"
+]
+},
+{
+"map": "MtChimney",
+"script": "Shelby",
+"tid": "SHELBY_1",
+"x": 16,
+"y": 18,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_UP",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+36,
+35
+],
+"items": 1,
+"lost": 0.75,
+"win": 100,
+"name": "SHELBY",
+"klass": "Expert",
+"mons": [
+"MEDITITE",
+"HARIYAMA",
+"WYRDEER"
+]
+},
+{
+"map": "MtChimney",
+"script": "Melissa",
+"tid": "MELISSA",
+"x": 14,
+"y": 7,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "JOG_IN_PLACE_LEFT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 1,
+"lost": 0.37,
+"win": 100,
+"name": "MELISSA",
+"klass": "Beauty",
+"mons": [
+"AZUMARILL",
+"MAWILE",
+"GASTRODON_EAST"
+]
+},
+{
+"map": "MtChimney",
+"script": "Sheila",
+"tid": "SHEILA",
+"x": 29,
+"y": 7,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 1,
+"lost": 0.17,
+"win": 100,
+"name": "SHEILA",
+"klass": "Beauty",
+"mons": [
+"BRELOOM",
+"PARASECT",
+"SHIFTRY"
+]
+},
+{
+"map": "MtChimney",
+"script": "Shirley",
+"tid": "SHIRLEY",
+"x": 27,
+"y": 17,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 1,
+"lost": 0.17,
+"win": 100,
+"name": "SHIRLEY",
+"klass": "Beauty",
+"mons": [
+"CAMERUPT",
+"VIBRAVA",
+"GLISCOR"
+]
+},
+{
+"map": "MtChimney",
+"script": "Grunt1",
+"tid": "GRUNT_MT_CHIMNEY_1",
+"x": 13,
+"y": 16,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+33,
+33,
+35
+],
+"items": 1,
+"lost": 0.05,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Magma",
+"mons": [
+"SLUGMA",
+"NUMEL",
+"KOFFING"
+]
+},
+{
+"map": "MtChimney",
+"script": "Sawyer",
+"tid": "SAWYER_1",
+"x": 7,
+"y": 7,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 1,
+"lost": 0.17,
+"win": 100,
+"name": "SAWYER",
+"klass": "Hiker",
+"mons": [
+"GOLEM",
+"GLISCOR",
+"KROKOROK"
+]
+},
+{
+"map": "MtPyre_2F",
+"script": "Mark",
+"tid": "MARK",
+"x": 3,
+"y": 6,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.37,
+"win": 100,
+"name": "MARK",
+"klass": "Pokemaniac",
+"mons": [
+"RHYPERIOR",
+"DREDNAW",
+"NINJASK"
+]
+},
+{
+"map": "MtPyre_2F",
+"script": "Dez",
+"tid": "DEZ_AND_LUKE",
+"x": 2,
+"y": 9,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.98,
+"win": 100,
+"name": "DEZ & LUKE",
+"klass": "Young Couple",
+"mons": [
+"DELCATTY",
+"MANECTRIC",
+"SNORLAX"
+]
+},
+{
+"map": "MtPyre_2F",
+"script": "Zander",
+"tid": "ZANDER",
+"x": 6,
+"y": 9,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.88,
+"win": 100,
+"name": "ZANDER",
+"klass": "Black Belt",
+"mons": [
+"HARIYAMA",
+"PASSIMIAN",
+"FALINKS"
+]
+},
+{
+"map": "MtPyre_2F",
+"script": "Leah",
+"tid": "LEAH",
+"x": 6,
+"y": 6,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.6,
+"win": 100,
+"name": "LEAH",
+"klass": "Hex Maniac",
+"mons": [
+"GRUMPIG",
+"ESPATHRA",
+"SOLROCK"
+]
+},
+{
+"map": "MtPyre_3F",
+"script": "William",
+"tid": "WILLIAM",
+"x": 1,
+"y": 4,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+64,
+65
+],
+"items": 3,
+"lost": 0.92,
+"win": 100,
+"name": "WILLIAM",
+"klass": "Psychic",
+"mons": [
+"GARDEVOIR",
+"GARDEVOIR",
+"GARDEVOIR"
+]
+},
+{
+"map": "MtPyre_3F",
+"script": "Kayla",
+"tid": "KAYLA",
+"x": 11,
+"y": 4,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+64,
+65
+],
+"items": 3,
+"lost": 0.63,
+"win": 100,
+"name": "KAYLA",
+"klass": "Psychic",
+"mons": [
+"WOBBUFFET",
+"XATU",
+"ALAKAZAM"
+]
+},
+{
+"map": "MtPyre_3F",
+"script": "Gabrielle",
+"tid": "GABRIELLE_1",
+"x": 6,
+"y": 4,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 6,
+"lv": [
+64,
+64,
+64,
+64,
+64,
+65
+],
+"items": 6,
+"lost": 1.83,
+"win": 100,
+"name": "GABRIELLE",
+"klass": "Pkmn Breeder",
+"mons": [
+"DELCATTY",
+"MIGHTYENA",
+"LINOONE",
+"LUDICOLO",
+"SHIFTRY",
+"SWELLOW"
+]
+},
+{
+"map": "MtPyre_4F",
+"script": "Atsushi",
+"tid": "ATSUSHI",
+"x": null,
+"y": null,
+"sight": null,
+"ttype": "SCRIPT",
+"move": "",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 1.48,
+"win": 100,
+"name": "ATSUSHI",
+"klass": "Black Belt",
+"mons": [
+"HARIYAMA",
+"ANNIHILAPE",
+"GRAPPLOCT"
+]
+},
+{
+"map": "MtPyre_5F",
+"script": "Tasha",
+"tid": "TASHA",
+"x": null,
+"y": null,
+"sight": null,
+"ttype": "SCRIPT",
+"move": "",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.43,
+"win": 100,
+"name": "TASHA",
+"klass": "Hex Maniac",
+"mons": [
+"BANETTE",
+"CERULEDGE",
+"GOURGEIST_AVERAGE"
+]
+},
+{
+"map": "MtPyre_6F",
+"script": "Valerie",
+"tid": "VALERIE_1",
+"x": 6,
+"y": 3,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_COUNTERCLOCKWISE",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.8,
+"win": 100,
+"name": "VALERIE",
+"klass": "Hex Maniac",
+"mons": [
+"SABLEYE",
+"DUSKNOIR",
+"CHANDELURE"
+]
+},
+{
+"map": "MtPyre_6F",
+"script": "Cedric",
+"tid": "CEDRIC",
+"x": 10,
+"y": 3,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_CLOCKWISE",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.22,
+"win": 100,
+"name": "CEDRIC",
+"klass": "Psychic",
+"mons": [
+"WOBBUFFET",
+"ALAKAZAM",
+"WOBBUFFET"
+]
+},
+{
+"map": "MtPyre_Summit",
+"script": "Grunt1",
+"tid": "GRUNT_MT_PYRE_1",
+"x": 21,
+"y": 15,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+56,
+58,
+58
+],
+"items": 1,
+"lost": 0.12,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"CROBAT",
+"MIGHTYENA",
+"TOXAPEX"
+]
+},
+{
+"map": "MtPyre_Summit",
+"script": "Grunt2",
+"tid": "GRUNT_MT_PYRE_2",
+"x": 25,
+"y": 18,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+57,
+57,
+58
+],
+"items": 1,
+"lost": 0.02,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"WEAVILE",
+"SHARPEDO",
+"TOXICROAK"
+]
+},
+{
+"map": "MtPyre_Summit",
+"script": "Grunt3",
+"tid": "GRUNT_MT_PYRE_3",
+"x": 21,
+"y": 11,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+56,
+56,
+58
+],
+"items": 1,
+"lost": 0.03,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MUK",
+"TOXICROAK",
+"SHARPEDO"
+]
+},
+{
+"map": "MtPyre_Summit",
+"script": "Grunt4",
+"tid": "GRUNT_MT_PYRE_4",
+"x": 25,
+"y": 11,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+57,
+58,
+58
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"CRAWDAUNT",
+"CROBAT",
+"SHARPEDO"
+]
+},
+{
+"map": "PetalburgCity_Gym",
+"script": "Mary",
+"tid": "MARY",
+"x": 4,
+"y": 94,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 4,
+"lv": [
+40,
+41,
+42,
+44
+],
+"items": 2,
+"lost": 0.28,
+"win": 100,
+"name": "MARY",
+"klass": "Cooltrainer",
+"mons": [
+"TOUCANNON",
+"NOCTOWL",
+"HELIOLISK",
+"PORYGON2"
+]
+},
+{
+"map": "PetalburgCity_Gym",
+"script": "Randall",
+"tid": "RANDALL",
+"x": 4,
+"y": 81,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 4,
+"lv": [
+40,
+41,
+42,
+43
+],
+"items": 2,
+"lost": 0.6,
+"win": 100,
+"name": "RANDALL",
+"klass": "Cooltrainer",
+"mons": [
+"BRAVIARY",
+"AMBIPOM",
+"CYCLIZAR",
+"CINCCINO"
+]
+},
+{
+"map": "PetalburgCity_Gym",
+"script": "Parker",
+"tid": "PARKER",
+"x": 4,
+"y": 42,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 4,
+"lv": [
+40,
+41,
+42,
+44
+],
+"items": 2,
+"lost": 0.57,
+"win": 100,
+"name": "PARKER",
+"klass": "Cooltrainer",
+"mons": [
+"SPINDA",
+"STANTLER",
+"EXPLOUD",
+"CHATOT"
+]
+},
+{
+"map": "PetalburgCity_Gym",
+"script": "Alexia",
+"tid": "ALEXIA",
+"x": 4,
+"y": 55,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 4,
+"lv": [
+40,
+41,
+42,
+44
+],
+"items": 2,
+"lost": 0.35,
+"win": 100,
+"name": "ALEXIA",
+"klass": "Cooltrainer",
+"mons": [
+"DUNSPARCE",
+"AUDINO",
+"CHANSEY",
+"MILTANK"
+]
+},
+{
+"map": "PetalburgCity_Gym",
+"script": "George",
+"tid": "GEORGE",
+"x": 4,
+"y": 68,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 4,
+"lv": [
+40,
+41,
+42,
+44
+],
+"items": 2,
+"lost": 0.2,
+"win": 100,
+"name": "GEORGE",
+"klass": "Cooltrainer",
+"mons": [
+"DELCATTY",
+"KECLEON",
+"VIGOROTH",
+"GREEDENT"
+]
+},
+{
+"map": "PetalburgCity_Gym",
+"script": "Jody",
+"tid": "JODY",
+"x": 4,
+"y": 16,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 4,
+"lv": [
+41,
+42,
+43,
+44
+],
+"items": 2,
+"lost": 0.3,
+"win": 100,
+"name": "JODY",
+"klass": "Cooltrainer",
+"mons": [
+"GLAMEOW",
+"PERSIAN",
+"FARFETCHD",
+"FEAROW"
+]
+},
+{
+"map": "PetalburgCity_Gym",
+"script": "Berke",
+"tid": "BERKE",
+"x": 4,
+"y": 29,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 4,
+"lv": [
+41,
+42,
+43,
+44
+],
+"items": 2,
+"lost": 0.68,
+"win": 100,
+"name": "BERKE",
+"klass": "Cooltrainer",
+"mons": [
+"LICKILICKY",
+"TAUROS",
+"LINOONE",
+"BOUFFALANT"
+]
+},
+{
+"map": "PetalburgWoods",
+"script": "Lyle",
+"tid": "LYLE",
+"x": 10,
+"y": 35,
+"sight": "9",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 4,
+"lv": [
+12,
+13,
+12,
+13
+],
+"items": 2,
+"lost": 0.0,
+"win": 100,
+"name": "LYLE",
+"klass": "Bug Catcher",
+"mons": [
+"WURMPLE",
+"WURMPLE",
+"WURMPLE",
+"WURMPLE"
+]
+},
+{
+"map": "PetalburgWoods",
+"script": "James",
+"tid": "JAMES_1",
+"x": 4,
+"y": 14,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 3,
+"lv": [
+12,
+12,
+13
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "JAMES",
+"klass": "Bug Catcher",
+"mons": [
+"BOUNSWEET",
+"NINCADA",
+"NINCADA"
+]
+},
+{
+"map": "PetalburgWoods",
+"script": "DevonResearcherLeft",
+"tid": "GRUNT_PETALBURG_WOODS",
+"x": null,
+"y": null,
+"sight": null,
+"ttype": "SCRIPT",
+"move": "",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 4,
+"lv": [
+14,
+14,
+14,
+14
+],
+"items": 4,
+"lost": 0.1,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"ZUBAT",
+"GRIMER",
+"KOFFING",
+"CARVANHA"
+]
+},
+{
+"map": "Route102",
+"script": "Calvin",
+"tid": "CALVIN_1",
+"x": 33,
+"y": 14,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 2,
+"lv": [
+10,
+10
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "CALVIN",
+"klass": "Youngster",
+"mons": [
+"POOCHYENA",
+"LOTAD"
+]
+},
+{
+"map": "Route102",
+"script": "Rick",
+"tid": "RICK",
+"x": 25,
+"y": 15,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 2,
+"lv": [
+10,
+10
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "RICK",
+"klass": "Bug Catcher",
+"mons": [
+"SILCOON",
+"SILCOON"
+]
+},
+{
+"map": "Route102",
+"script": "Tiana",
+"tid": "TIANA",
+"x": 1,
+"y": 6,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 2,
+"lv": [
+10,
+10
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "TIANA",
+"klass": "Lass",
+"mons": [
+"ZIGZAGOON",
+"SHROOMISH"
+]
+},
+{
+"map": "Route102",
+"script": "Allen",
+"tid": "ALLEN",
+"x": 16,
+"y": 2,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 2,
+"lv": [
+10,
+10
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "ALLEN",
+"klass": "Youngster",
+"mons": [
+"ZIGZAGOON",
+"TAILLOW"
+]
+},
+{
+"map": "Route103",
+"script": "Daisy",
+"tid": "DAISY",
+"x": 71,
+"y": 11,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+31,
+30
+],
+"items": 3,
+"lost": 0.37,
+"win": 100,
+"name": "DAISY",
+"klass": "Aroma Lady",
+"mons": [
+"BRELOOM",
+"ROSELIA",
+"LINOONE"
+]
+},
+{
+"map": "Route103",
+"script": "Liv",
+"tid": "AMY_AND_LIV_1",
+"x": 65,
+"y": 12,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+31,
+30
+],
+"items": 3,
+"lost": 0.12,
+"win": 100,
+"name": "AMY & LIV",
+"klass": "Twins",
+"mons": [
+"PLUSLE",
+"MINUN",
+"FLAAFFY"
+]
+},
+{
+"map": "Route103",
+"script": "Andrew",
+"tid": "ANDREW",
+"x": 50,
+"y": 8,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+30,
+31
+],
+"items": 3,
+"lost": 0.15,
+"win": 100,
+"name": "ANDREW",
+"klass": "Fisherman",
+"mons": [
+"GYARADOS",
+"TENTACOOL",
+"GYARADOS"
+]
+},
+{
+"map": "Route103",
+"script": "Miguel",
+"tid": "MIGUEL_1",
+"x": 56,
+"y": 13,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.38,
+"win": 100,
+"name": "MIGUEL",
+"klass": "Pokefan",
+"mons": [
+"SKITTY",
+"STARAVIA",
+"LINOONE"
+]
+},
+{
+"map": "Route103",
+"script": "Rhett",
+"tid": "RHETT",
+"x": 67,
+"y": 5,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.75,
+"win": 100,
+"name": "RHETT",
+"klass": "Black Belt",
+"mons": [
+"HARIYAMA",
+"STARAVIA",
+"LINOONE"
+]
+},
+{
+"map": "Route103",
+"script": "Marcos",
+"tid": "MARCOS",
+"x": 67,
+"y": 9,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.65,
+"win": 100,
+"name": "MARCOS",
+"klass": "Guitarist",
+"mons": [
+"ELECTRODE",
+"STARAVIA",
+"TOUCANNON"
+]
+},
+{
+"map": "Route103",
+"script": "Isabelle",
+"tid": "ISABELLE",
+"x": 36,
+"y": 6,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.57,
+"win": 100,
+"name": "ISABELLE",
+"klass": "Swimmer F",
+"mons": [
+"AZUMARILL",
+"FLAAFFY",
+"LINOONE"
+]
+},
+{
+"map": "Route103",
+"script": "Pete",
+"tid": "PETE",
+"x": 36,
+"y": 13,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_UP_AND_DOWN",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.55,
+"win": 100,
+"name": "PETE",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"PELIPPER",
+"FLAAFFY"
+]
+},
+{
+"map": "Route104",
+"script": "Haley",
+"tid": "HALEY_1",
+"x": 32,
+"y": 22,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 2,
+"lv": [
+11,
+12
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "HALEY",
+"klass": "Lass",
+"mons": [
+"LOTAD",
+"SHROOMISH"
+]
+},
+{
+"map": "Route104",
+"script": "Ivan",
+"tid": "IVAN",
+"x": 32,
+"y": 8,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 1,
+"cap": 18,
+"n": 3,
+"lv": [
+11,
+11,
+12
+],
+"items": 3,
+"lost": 0.02,
+"win": 100,
+"name": "IVAN",
+"klass": "Fisherman",
+"mons": [
+"MAGIKARP",
+"GOLDEEN",
+"TOTODILE"
+]
+},
+{
+"map": "Route104",
+"script": "Gina",
+"tid": "GINA_AND_MIA_1",
+"x": 27,
+"y": 15,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 2,
+"lv": [
+11,
+12
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "GINA & MIA",
+"klass": "Twins",
+"mons": [
+"SEEDOT",
+"LOTAD"
+]
+},
+{
+"map": "Route104",
+"script": "Winston",
+"tid": "WINSTON_1",
+"x": 21,
+"y": 26,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 2,
+"lv": [
+12,
+11
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "WINSTON",
+"klass": "Rich Boy",
+"mons": [
+"ZIGZAGOON",
+"ROWLET"
+]
+},
+{
+"map": "Route104",
+"script": "Cindy",
+"tid": "CINDY_1",
+"x": 13,
+"y": 41,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 1,
+"cap": 18,
+"n": 3,
+"lv": [
+11,
+11,
+12
+],
+"items": 3,
+"lost": 0.0,
+"win": 100,
+"name": "TIFF",
+"klass": "Cooltrainer",
+"mons": [
+"TANDEMAUS",
+"TOGEPI",
+"HATENNA"
+]
+},
+{
+"map": "Route104",
+"script": "Billy",
+"tid": "BILLY",
+"x": 27,
+"y": 71,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 1,
+"cap": 18,
+"n": 2,
+"lv": [
+11,
+11
+],
+"items": 2,
+"lost": 0.0,
+"win": 100,
+"name": "TOMMY",
+"klass": "Youngster",
+"mons": [
+"MAGIKARP",
+"MAGIKARP"
+]
+},
+{
+"map": "Route104",
+"script": "Darian",
+"tid": "DARIAN",
+"x": 15,
+"y": 59,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 1,
+"cap": 18,
+"n": 3,
+"lv": [
+11,
+11,
+12
+],
+"items": 3,
+"lost": 0.0,
+"win": 100,
+"name": "MYKO",
+"klass": "Fisherman",
+"mons": [
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP"
+]
+},
+{
+"map": "Route105",
+"script": "Luis",
+"tid": "LUIS",
+"x": 19,
+"y": 60,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.9,
+"win": 100,
+"name": "LUIS",
+"klass": "Swimmer M",
+"mons": [
+"SHARPEDO",
+"ZOROARK",
+"LAPRAS"
+]
+},
+{
+"map": "Route105",
+"script": "Dominik",
+"tid": "DOMINIK",
+"x": 27,
+"y": 36,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.83,
+"win": 100,
+"name": "DOMINIK",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"TOXTRICITY_AMPED",
+"LUDICOLO"
+]
+},
+{
+"map": "Route105",
+"script": "Beverly",
+"tid": "BEVERLY",
+"x": 8,
+"y": 45,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_UP_AND_DOWN",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.78,
+"win": 100,
+"name": "BEVERLY",
+"klass": "Swimmer F",
+"mons": [
+"PELIPPER",
+"WAILORD",
+"WALREIN"
+]
+},
+{
+"map": "Route105",
+"script": "Imani",
+"tid": "IMANI",
+"x": 19,
+"y": 9,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_CLOCKWISE",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.85,
+"win": 100,
+"name": "IMANI",
+"klass": "Swimmer F",
+"mons": [
+"AZUMARILL",
+"LAPRAS",
+"WALREIN"
+]
+},
+{
+"map": "Route105",
+"script": "Foster",
+"tid": "FOSTER",
+"x": 17,
+"y": 48,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.47,
+"win": 100,
+"name": "FOSTER",
+"klass": "Ruin Maniac",
+"mons": [
+"SANDSLASH",
+"SANDSLASH",
+"NINJASK"
+]
+},
+{
+"map": "Route105",
+"script": "Josue",
+"tid": "JOSUE",
+"x": 4,
+"y": 54,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.47,
+"win": 100,
+"name": "JOSUE",
+"klass": "Bird Keeper",
+"mons": [
+"SWELLOW",
+"PELIPPER",
+"SPINDA"
+]
+},
+{
+"map": "Route105",
+"script": "Andres",
+"tid": "ANDRES_1",
+"x": 4,
+"y": 58,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.57,
+"win": 100,
+"name": "ANDRES",
+"klass": "Ruin Maniac",
+"mons": [
+"SANDSLASH",
+"SANDSLASH",
+"KROOKODILE"
+]
+},
+{
+"map": "Route106",
+"script": "Douglas",
+"tid": "DOUGLAS",
+"x": 18,
+"y": 5,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.98,
+"win": 100,
+"name": "DOUGLAS",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"TENTACRUEL",
+"BARBARACLE"
+]
+},
+{
+"map": "Route106",
+"script": "Kyla",
+"tid": "KYLA",
+"x": 29,
+"y": 10,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "LOOK_AROUND",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.62,
+"win": 100,
+"name": "KYLA",
+"klass": "Swimmer F",
+"mons": [
+"WAILORD",
+"GOLDUCK",
+"CLAWITZER"
+]
+},
+{
+"map": "Route106",
+"script": "Elliot",
+"tid": "ELLIOT_1",
+"x": 49,
+"y": 17,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+19,
+19,
+20
+],
+"items": 1,
+"lost": 0.2,
+"win": 100,
+"name": "ELLIOT",
+"klass": "Fisherman",
+"mons": [
+"MAGIKARP",
+"TENTACOOL",
+"GYARADOS"
+]
+},
+{
+"map": "Route106",
+"script": "Ned",
+"tid": "NED",
+"x": 65,
+"y": 14,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+20,
+21,
+20
+],
+"items": 1,
+"lost": 0.12,
+"win": 100,
+"name": "NED",
+"klass": "Fisherman",
+"mons": [
+"CHINCHOU",
+"TENTACOOL",
+"TOXTRICITY_AMPED"
+]
+},
+{
+"map": "Route107",
+"script": "Darrin",
+"tid": "DARRIN",
+"x": 41,
+"y": 10,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_CLOCKWISE",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 3,
+"lost": 0.43,
+"win": 100,
+"name": "DARRIN",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"PELIPPER",
+"TENTACRUEL"
+]
+},
+{
+"map": "Route107",
+"script": "Tony",
+"tid": "TONY_1",
+"x": 23,
+"y": 11,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_RIGHT_DOWN_LEFT_UP",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.68,
+"win": 100,
+"name": "TONY",
+"klass": "Swimmer M",
+"mons": [
+"SHARPEDO",
+"BARBARACLE",
+"MIGHTYENA"
+]
+},
+{
+"map": "Route107",
+"script": "Denise",
+"tid": "DENISE",
+"x": 16,
+"y": 7,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_UP",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.58,
+"win": 100,
+"name": "DENISE",
+"klass": "Swimmer F",
+"mons": [
+"PELIPPER",
+"SEAKING",
+"STARAPTOR"
+]
+},
+{
+"map": "Route107",
+"script": "Beth",
+"tid": "BETH",
+"x": 50,
+"y": 11,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_UP",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.68,
+"win": 100,
+"name": "BETH",
+"klass": "Swimmer F",
+"mons": [
+"SEAKING",
+"CARRACOSTA",
+"LUDICOLO"
+]
+},
+{
+"map": "Route107",
+"script": "Lisa",
+"tid": "LISA_AND_RAY",
+"x": 33,
+"y": 4,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 1.05,
+"win": 100,
+"name": "LISA & RAY",
+"klass": "Sis And Bro",
+"mons": [
+"SEAKING",
+"TENTACRUEL",
+"SKUNTANK"
+]
+},
+{
+"map": "Route107",
+"script": "Camron",
+"tid": "CAMRON",
+"x": 50,
+"y": 5,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_DOWN",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.95,
+"win": 100,
+"name": "CAMRON",
+"klass": "Triathlete",
+"mons": [
+"STARMIE",
+"LAPRAS",
+"LUDICOLO"
+]
+},
+{
+"map": "Route108",
+"script": "Jerome",
+"tid": "JEROME",
+"x": 52,
+"y": 13,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_UP_LEFT_DOWN_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.55,
+"win": 100,
+"name": "JEROME",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"SEVIPER",
+"LAPRAS"
+]
+},
+{
+"map": "Route108",
+"script": "Tara",
+"tid": "TARA",
+"x": 35,
+"y": 12,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_UP",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.9,
+"win": 100,
+"name": "TARA",
+"klass": "Swimmer F",
+"mons": [
+"KINGDRA",
+"AZUMARILL",
+"CLAWITZER"
+]
+},
+{
+"map": "Route108",
+"script": "Matthew",
+"tid": "MATTHEW",
+"x": 13,
+"y": 13,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_CLOCKWISE",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.82,
+"win": 100,
+"name": "MATTHEW",
+"klass": "Swimmer M",
+"mons": [
+"SHARPEDO",
+"SPIRITOMB",
+"KINGAMBIT"
+]
+},
+{
+"map": "Route108",
+"script": "Missy",
+"tid": "MISSY",
+"x": 8,
+"y": 7,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_UP_AND_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.85,
+"win": 100,
+"name": "MISSY",
+"klass": "Swimmer F",
+"mons": [
+"SEAKING",
+"PRIMARINA",
+"BARBARACLE"
+]
+},
+{
+"map": "Route108",
+"script": "Carolina",
+"tid": "CAROLINA",
+"x": 41,
+"y": 5,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 3,
+"lost": 1.02,
+"win": 100,
+"name": "CAROLINA",
+"klass": "Cooltrainer",
+"mons": [
+"MANECTRIC",
+"SWELLOW",
+"MANECTRIC"
+]
+},
+{
+"map": "Route108",
+"script": "Cory",
+"tid": "CORY_1",
+"x": 43,
+"y": 5,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 3,
+"lost": 0.83,
+"win": 100,
+"name": "CORY",
+"klass": "Sailor",
+"mons": [
+"PELIPPER",
+"MACHAMP",
+"TENTACRUEL"
+]
+},
+{
+"map": "Route109",
+"script": "David",
+"tid": "DAVID",
+"x": 12,
+"y": 36,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.77,
+"win": 100,
+"name": "DAVID",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"SHARPEDO",
+"ABSOL"
+]
+},
+{
+"map": "Route109",
+"script": "Alice",
+"tid": "ALICE",
+"x": 25,
+"y": 39,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_LEFT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 3,
+"lost": 0.37,
+"win": 100,
+"name": "ALICE",
+"klass": "Swimmer F",
+"mons": [
+"SEAKING",
+"PELIPPER",
+"SEAKING"
+]
+},
+{
+"map": "Route109",
+"script": "Huey",
+"tid": "HUEY",
+"x": 15,
+"y": 17,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+31,
+30
+],
+"items": 3,
+"lost": 1.07,
+"win": 100,
+"name": "HUEY",
+"klass": "Sailor",
+"mons": [
+"PELIPPER",
+"MACHOKE",
+"THROH"
+]
+},
+{
+"map": "Route109",
+"script": "Edmond",
+"tid": "EDMOND",
+"x": 24,
+"y": 13,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.3,
+"win": 100,
+"name": "EDMOND",
+"klass": "Sailor",
+"mons": [
+"PELIPPER",
+"SCYTHER",
+"TRANQUILL"
+]
+},
+{
+"map": "Route109",
+"script": "Ricky",
+"tid": "RICKY_1",
+"x": 19,
+"y": 10,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 1.2,
+"win": 100,
+"name": "RICKY",
+"klass": "Tuber M",
+"mons": [
+"LINOONE",
+"WYRDEER",
+"DRAMPA"
+]
+},
+{
+"map": "Route109",
+"script": "Lola",
+"tid": "LOLA_1",
+"x": 22,
+"y": 7,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SLOWLY_IN_PLACE_RIGHT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+31,
+30
+],
+"items": 3,
+"lost": 0.27,
+"win": 100,
+"name": "LOLA",
+"klass": "Tuber F",
+"mons": [
+"AZUMARILL",
+"AZUMARILL",
+"LOUDRED"
+]
+},
+{
+"map": "Route109",
+"script": "Gwen",
+"tid": "GWEN",
+"x": 29,
+"y": 32,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_UP",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.7,
+"win": 100,
+"name": "GWEN",
+"klass": "Tuber F",
+"mons": [
+"AZUMARILL",
+"GASTRODON_EAST",
+"WIGGLYTUFF"
+]
+},
+{
+"map": "Route109",
+"script": "Austina",
+"tid": "AUSTINA",
+"x": 28,
+"y": 31,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.4,
+"win": 100,
+"name": "AUSTINA",
+"klass": "Tuber F",
+"mons": [
+"AZUMARILL",
+"SHIINOTIC",
+"MAWILE"
+]
+},
+{
+"map": "Route109",
+"script": "Carter",
+"tid": "CARTER",
+"x": 21,
+"y": 56,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.9,
+"win": 100,
+"name": "CARTER",
+"klass": "Fisherman",
+"mons": [
+"WAILORD",
+"TENTACRUEL",
+"SALAZZLE"
+]
+},
+{
+"map": "Route109",
+"script": "Mel",
+"tid": "MEL_AND_PAUL",
+"x": 8,
+"y": 41,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.07,
+"win": 100,
+"name": "MEL & PAUL",
+"klass": "Young Couple",
+"mons": [
+"DUSTOX",
+"BEAUTIFLY",
+"SEVIPER"
+]
+},
+{
+"map": "Route109",
+"script": "Hailey",
+"tid": "HAILEY",
+"x": 17,
+"y": 13,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SLOWLY_IN_PLACE_RIGHT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.97,
+"win": 100,
+"name": "HAILEY",
+"klass": "Tuber F",
+"mons": [
+"AZUMARILL",
+"HATTERENE",
+"LAPRAS"
+]
+},
+{
+"map": "Route109",
+"script": "Chandler",
+"tid": "CHANDLER",
+"x": 27,
+"y": 7,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SLOWLY_IN_PLACE_LEFT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+31,
+30
+],
+"items": 3,
+"lost": 0.22,
+"win": 100,
+"name": "CHANDLER",
+"klass": "Tuber M",
+"mons": [
+"TENTACOOL",
+"TENTACOOL",
+"PELIPPER"
+]
+},
+{
+"map": "Route109",
+"script": "Elijah",
+"tid": "ELIJAH",
+"x": 17,
+"y": 56,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SLOWLY_IN_PLACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.12,
+"win": 100,
+"name": "ELIJAH",
+"klass": "Bird Keeper",
+"mons": [
+"SKARMORY",
+"SKARMORY",
+"VESPIQUEN"
+]
+},
+{
+"map": "Route109_SeashoreHouse",
+"script": "Dwayne",
+"tid": "DWAYNE",
+"x": 2,
+"y": 3,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+30,
+31
+],
+"items": 3,
+"lost": 0.08,
+"win": 100,
+"name": "DWAYNE",
+"klass": "Sailor",
+"mons": [
+"PELIPPER",
+"MACHOP",
+"TENTACOOL"
+]
+},
+{
+"map": "Route109_SeashoreHouse",
+"script": "Simon",
+"tid": "SIMON",
+"x": 14,
+"y": 9,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+31,
+30
+],
+"items": 3,
+"lost": 0.42,
+"win": 100,
+"name": "SIMON",
+"klass": "Tuber M",
+"mons": [
+"AZUMARILL",
+"AZUMARILL",
+"WALREIN"
+]
+},
+{
+"map": "Route109_SeashoreHouse",
+"script": "Johanna",
+"tid": "JOHANNA",
+"x": 10,
+"y": 5,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.5,
+"win": 100,
+"name": "JOHANNA",
+"klass": "Beauty",
+"mons": [
+"GOLDEEN",
+"CLAWITZER",
+"SLOWBRO"
+]
+},
+{
+"map": "Route110",
+"script": "Jasmine",
+"tid": "JASMINE",
+"x": 16,
+"y": 73,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_UP_RIGHT_DOWN_LEFT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+28,
+29,
+28
+],
+"items": 1,
+"lost": 0.17,
+"win": 100,
+"name": "JASMINE",
+"klass": "Triathlete",
+"mons": [
+"MAGNEMITE",
+"MAGNEMITE",
+"VOLTORB"
+]
+},
+{
+"map": "Route110",
+"script": "Anthony",
+"tid": "ANTHONY",
+"x": 19,
+"y": 31,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_LEFT_UP_RIGHT_DOWN",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+31,
+30
+],
+"items": 3,
+"lost": 0.17,
+"win": 100,
+"name": "ANTHONY",
+"klass": "Triathlete",
+"mons": [
+"MAGNEMITE",
+"MAGNEMITE",
+"SWALOT"
+]
+},
+{
+"map": "Route110",
+"script": "Abigail",
+"tid": "ABIGAIL_1",
+"x": 30,
+"y": 31,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.77,
+"win": 100,
+"name": "ABIGAIL",
+"klass": "Triathlete",
+"mons": [
+"MAGNEZONE",
+"MINUN",
+"ZEBSTRIKA"
+]
+},
+{
+"map": "Route110",
+"script": "Benjamin",
+"tid": "BENJAMIN_1",
+"x": 16,
+"y": 55,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_UP_LEFT_DOWN_RIGHT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.55,
+"win": 100,
+"name": "BENJAMIN",
+"klass": "Triathlete",
+"mons": [
+"MAGNEZONE",
+"HELIOPTILE",
+"MANECTRIC"
+]
+},
+{
+"map": "Route110",
+"script": "Edward",
+"tid": "EDWARD",
+"x": 3,
+"y": 39,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+29,
+29
+],
+"items": 1,
+"lost": 0.43,
+"win": 100,
+"name": "EDWARD",
+"klass": "Psychic",
+"mons": [
+"KADABRA",
+"MANECTRIC",
+"ZEBSTRIKA"
+]
+},
+{
+"map": "Route110",
+"script": "Jaclyn",
+"tid": "JACLYN",
+"x": 33,
+"y": 15,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.6,
+"win": 100,
+"name": "JACLYN",
+"klass": "Psychic",
+"mons": [
+"KADABRA",
+"FLAAFFY",
+"MANECTRIC"
+]
+},
+{
+"map": "Route110",
+"script": "Edwin",
+"tid": "EDWIN_1",
+"x": 34,
+"y": 40,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_RIGHT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+28,
+29,
+28
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "EDWIN",
+"klass": "Collector",
+"mons": [
+"LOMBRE",
+"NUZLEAF",
+"FLAAFFY"
+]
+},
+{
+"map": "Route110",
+"script": "Dale",
+"tid": "DALE",
+"x": 10,
+"y": 19,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 4,
+"lv": [
+27,
+28,
+28,
+29
+],
+"items": 2,
+"lost": 0.03,
+"win": 100,
+"name": "DALE",
+"klass": "Fisherman",
+"mons": [
+"TENTACOOL",
+"WAILMER",
+"TENTACOOL",
+"WAILMER"
+]
+},
+{
+"map": "Route110",
+"script": "Jacob",
+"tid": "JACOB",
+"x": 21,
+"y": 78,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_LEFT_UP_RIGHT_DOWN",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+30,
+31
+],
+"items": 3,
+"lost": 0.08,
+"win": 100,
+"name": "JACOB",
+"klass": "Triathlete",
+"mons": [
+"VOLTORB",
+"VOLTORB",
+"MAGNEMITE"
+]
+},
+{
+"map": "Route110",
+"script": "Timmy",
+"tid": "TIMMY",
+"x": 33,
+"y": 69,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+29,
+29
+],
+"items": 1,
+"lost": 0.65,
+"win": 100,
+"name": "TIMMY",
+"klass": "Youngster",
+"mons": [
+"ARON",
+"MANECTRIC",
+"ZEBSTRIKA"
+]
+},
+{
+"map": "Route110",
+"script": "Isabel",
+"tid": "ISABEL_1",
+"x": 10,
+"y": 76,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+28,
+29,
+30
+],
+"items": 3,
+"lost": 0.05,
+"win": 100,
+"name": "MICHELLE",
+"klass": "Pokefan",
+"mons": [
+"CLEFAIRY",
+"MARILL",
+"SERVINE"
+]
+},
+{
+"map": "Route110",
+"script": "Kaleb",
+"tid": "KALEB",
+"x": 7,
+"y": 76,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+28,
+29,
+28
+],
+"items": 1,
+"lost": 0.03,
+"win": 100,
+"name": "KALEB",
+"klass": "Pokefan",
+"mons": [
+"MINUN",
+"PLUSLE",
+"SWALOT"
+]
+},
+{
+"map": "Route110",
+"script": "Alyssa",
+"tid": "ALYSSA",
+"x": 10,
+"y": 39,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+29,
+29
+],
+"items": 1,
+"lost": 0.48,
+"win": 100,
+"name": "ALYSSA",
+"klass": "Triathlete",
+"mons": [
+"MAGNEZONE",
+"FLAAFFY",
+"MANECTRIC"
+]
+},
+{
+"map": "Route110",
+"script": "Joseph",
+"tid": "JOSEPH",
+"x": 36,
+"y": 40,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_LEFT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+31,
+30
+],
+"items": 3,
+"lost": 0.35,
+"win": 100,
+"name": "JOSEPH",
+"klass": "Guitarist",
+"mons": [
+"MANECTRIC",
+"VOLTORB",
+"TOGEDEMARU"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle1",
+"script": "Sally",
+"tid": "SALLY",
+"x": 14,
+"y": 20,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+31,
+30,
+30
+],
+"items": 3,
+"lost": 0.3,
+"win": 100,
+"name": "SALLY",
+"klass": "Lass",
+"mons": [
+"GLOOM",
+"SKIDDO",
+"MEGANIUM"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle1",
+"script": "Eddie",
+"tid": "EDDIE",
+"x": 14,
+"y": 8,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+31,
+30
+],
+"items": 3,
+"lost": 0.4,
+"win": 100,
+"name": "EDDIE",
+"klass": "Youngster",
+"mons": [
+"LINOONE",
+"LINOONE",
+"PYROAR"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle1",
+"script": "Robin",
+"tid": "ROBIN",
+"x": 2,
+"y": 15,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+30,
+30,
+31
+],
+"items": 3,
+"lost": 0.6,
+"win": 100,
+"name": "ROBIN",
+"klass": "Lass",
+"mons": [
+"SKITTY",
+"BRELOOM",
+"AZUMARILL"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle2",
+"script": "Ted",
+"tid": "TED",
+"x": 13,
+"y": 10,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 3,
+"lost": 0.68,
+"win": 100,
+"name": "TED",
+"klass": "School Kid",
+"mons": [
+"GARDEVOIR",
+"FARIGIRAF",
+"WIGGLYTUFF"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle2",
+"script": "Paul",
+"tid": "PAUL",
+"x": 10,
+"y": 17,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+34,
+35
+],
+"items": 3,
+"lost": 0.92,
+"win": 100,
+"name": "PAUL",
+"klass": "School Kid",
+"mons": [
+"CAMERUPT",
+"VILEPLUME",
+"PELIPPER"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle2",
+"script": "Georgia",
+"tid": "GEORGIA",
+"x": 11,
+"y": 9,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.08,
+"win": 100,
+"name": "GEORGIA",
+"klass": "School Kid",
+"mons": [
+"BRELOOM",
+"BEAUTIFLY",
+"FROSMOTH"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle3",
+"script": "Justin",
+"tid": "JUSTIN",
+"x": 7,
+"y": 19,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+45,
+44,
+44
+],
+"items": 3,
+"lost": 0.88,
+"win": 100,
+"name": "JUSTIN",
+"klass": "Camper",
+"mons": [
+"KECLEON",
+"SQUAWKABILLY_GREEN",
+"FARIGIRAF"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle3",
+"script": "Martha",
+"tid": "MARTHA",
+"x": 4,
+"y": 4,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+44,
+45,
+44
+],
+"items": 3,
+"lost": 0.78,
+"win": 100,
+"name": "MARTHA",
+"klass": "Picnicker",
+"mons": [
+"DELCATTY",
+"ALTARIA",
+"SKARMORY"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle3",
+"script": "Alan",
+"tid": "ALAN",
+"x": 10,
+"y": 10,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+44,
+44,
+45
+],
+"items": 3,
+"lost": 0.25,
+"win": 100,
+"name": "ALAN",
+"klass": "Hiker",
+"mons": [
+"GOLEM",
+"PROBOPASS",
+"GOLEM"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle4",
+"script": "Cora",
+"tid": "CORA",
+"x": 2,
+"y": 2,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.85,
+"win": 100,
+"name": "CORA",
+"klass": "Battle Girl",
+"mons": [
+"MEDICHAM",
+"PAWMOT",
+"CHIMECHO"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle4",
+"script": "Paula",
+"tid": "PAULA",
+"x": 14,
+"y": 7,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.47,
+"win": 100,
+"name": "PAULA",
+"klass": "Battle Girl",
+"mons": [
+"BRELOOM",
+"LURANTIS",
+"MEOWSCARADA"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle4",
+"script": "Yuji",
+"tid": "YUJI",
+"x": 2,
+"y": 14,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.48,
+"win": 100,
+"name": "YUJI",
+"klass": "Black Belt",
+"mons": [
+"HARIYAMA",
+"MACHAMP",
+"BEWEAR"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle6",
+"script": "Sophia",
+"tid": "SOPHIA",
+"x": 7,
+"y": 9,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.75,
+"win": 100,
+"name": "SOPHIA",
+"klass": "Pkmn Ranger",
+"mons": [
+"ALTARIA",
+"ROSERADE",
+"SKUNTANK"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle6",
+"script": "Benny",
+"tid": "BENNY",
+"x": 11,
+"y": 10,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+64,
+65
+],
+"items": 3,
+"lost": 0.85,
+"win": 100,
+"name": "BENNY",
+"klass": "Bird Keeper",
+"mons": [
+"SWELLOW",
+"PELIPPER",
+"XATU"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle6",
+"script": "Sebastian",
+"tid": "SEBASTIAN",
+"x": 4,
+"y": 5,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.42,
+"win": 100,
+"name": "SEBASTIAN",
+"klass": "Pkmn Ranger",
+"mons": [
+"CACTURNE",
+"ABSOL",
+"BRELOOM"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle7",
+"script": "Joshua",
+"tid": "JOSHUA",
+"x": 9,
+"y": 20,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.57,
+"win": 100,
+"name": "JOSHUA",
+"klass": "Psychic",
+"mons": [
+"ALAKAZAM",
+"SOLROCK",
+"BARBARACLE",
+"FARIGIRAF"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle7",
+"script": "Alexis",
+"tid": "ALEXIS",
+"x": 10,
+"y": 2,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.62,
+"win": 100,
+"name": "ALEXIS",
+"klass": "Psychic",
+"mons": [
+"GARDEVOIR",
+"XATU",
+"TINKATON",
+"GRUMPIG"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle7",
+"script": "Patricia",
+"tid": "PATRICIA",
+"x": 8,
+"y": 17,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.02,
+"win": 100,
+"name": "PATRICIA",
+"klass": "Hex Maniac",
+"mons": [
+"BANETTE",
+"LUNATONE",
+"TREVENANT",
+"MR_MIME"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle7",
+"script": "Alvaro",
+"tid": "ALVARO",
+"x": 9,
+"y": 2,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.87,
+"win": 98,
+"name": "ALVARO",
+"klass": "Psychic",
+"mons": [
+"BANETTE",
+"ALAKAZAM",
+"CHIMECHO",
+"ANNIHILAPE"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle7",
+"script": "Mariela",
+"tid": "MARIELA",
+"x": 8,
+"y": 13,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.0,
+"win": 100,
+"name": "MARIELA",
+"klass": "Psychic",
+"mons": [
+"CHIMECHO",
+"GOTHITELLE",
+"FARIGIRAF",
+"LUNATONE"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle7",
+"script": "Everett",
+"tid": "EVERETT",
+"x": 9,
+"y": 12,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.3,
+"win": 100,
+"name": "EVERETT",
+"klass": "Gentleman",
+"mons": [
+"WOBBUFFET",
+"ESPATHRA",
+"LUNATONE",
+"SIGILYPH"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle8",
+"script": "Vincent",
+"tid": "VINCENT",
+"x": 1,
+"y": 10,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+86,
+86,
+87,
+85
+],
+"items": 4,
+"lost": 1.13,
+"win": 100,
+"name": "VINCENT",
+"klass": "Cooltrainer",
+"mons": [
+"SABLEYE",
+"MEDICHAM",
+"SHARPEDO",
+"HARIYAMA"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle8",
+"script": "Leroy",
+"tid": "LEROY",
+"x": 4,
+"y": 2,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+89,
+90,
+88,
+89
+],
+"items": 4,
+"lost": 0.95,
+"win": 100,
+"name": "LEROY",
+"klass": "Cooltrainer",
+"mons": [
+"MAWILE",
+"STARMIE",
+"WOBBUFFET",
+"DEDENNE"
+]
+},
+{
+"map": "Route110_TrickHousePuzzle8",
+"script": "Keira",
+"tid": "KEIRA",
+"x": 8,
+"y": 17,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+87,
+88,
+86,
+87
+],
+"items": 4,
+"lost": 0.58,
+"win": 100,
+"name": "KEIRA",
+"klass": "Cooltrainer",
+"mons": [
+"AGGRON",
+"MANECTRIC",
+"ORTHWORM",
+"KABUTOPS"
+]
+},
+{
+"map": "Route111",
+"script": "Heidi",
+"tid": "HEIDI",
+"x": 28,
+"y": 51,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+44,
+45,
+44
+],
+"items": 3,
+"lost": 0.35,
+"win": 100,
+"name": "HEIDI",
+"klass": "Picnicker",
+"mons": [
+"SANDSLASH",
+"CLAYDOL",
+"MARACTUS"
+]
+},
+{
+"map": "Route111",
+"script": "Drew",
+"tid": "DREW",
+"x": 29,
+"y": 37,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+45,
+44,
+44
+],
+"items": 3,
+"lost": 0.22,
+"win": 100,
+"name": "DREW",
+"klass": "Camper",
+"mons": [
+"SANDSLASH",
+"VIBRAVA",
+"PALOSSAND"
+]
+},
+{
+"map": "Route111",
+"script": "Dusty",
+"tid": "DUSTY_1",
+"x": 27,
+"y": 69,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_DOWN_LEFT_UP_RIGHT",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+45,
+44,
+44
+],
+"items": 3,
+"lost": 0.63,
+"win": 100,
+"name": "DUSTY",
+"klass": "Ruin Maniac",
+"mons": [
+"SANDSLASH",
+"MARACTUS",
+"KROOKODILE"
+]
+},
+{
+"map": "Route111",
+"script": "Beau",
+"tid": "BEAU",
+"x": 21,
+"y": 47,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+44,
+44,
+45
+],
+"items": 3,
+"lost": 0.47,
+"win": 100,
+"name": "BEAU",
+"klass": "Camper",
+"mons": [
+"CLAYDOL",
+"SANDSLASH",
+"CLAYDOL"
+]
+},
+{
+"map": "Route111",
+"script": "Becky",
+"tid": "BECKY",
+"x": 32,
+"y": 66,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_CLOCKWISE",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+44,
+45,
+44
+],
+"items": 3,
+"lost": 0.07,
+"win": 100,
+"name": "BECKY",
+"klass": "Picnicker",
+"mons": [
+"SANDSLASH",
+"AZUMARILL",
+"VIBRAVA"
+]
+},
+{
+"map": "Route111",
+"script": "Irene",
+"tid": "IRENE",
+"x": 10,
+"y": 82,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.7,
+"win": 100,
+"name": "IRENE",
+"klass": "Picnicker",
+"mons": [
+"BRELOOM",
+"AZUMARILL",
+"HIPPOWDON"
+]
+},
+{
+"map": "Route111",
+"script": "Travis",
+"tid": "TRAVIS",
+"x": 11,
+"y": 71,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_LEFT_AND_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 1,
+"lost": 0.03,
+"win": 100,
+"name": "TRAVIS",
+"klass": "Camper",
+"mons": [
+"SANDSLASH",
+"TRAPINCH",
+"SANDYGAST"
+]
+},
+{
+"map": "Route111",
+"script": "Daisuke",
+"tid": "DAISUKE",
+"x": 32,
+"y": 29,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 3,
+"lost": 0.48,
+"win": 100,
+"name": "DAISUKE",
+"klass": "Black Belt",
+"mons": [
+"MACHAMP",
+"SANDYGAST",
+"SILICOBRA"
+]
+},
+{
+"map": "Route111",
+"script": "Brooke",
+"tid": "BROOKE_1",
+"x": 11,
+"y": 11,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+34,
+35
+],
+"items": 1,
+"lost": 1.05,
+"win": 100,
+"name": "BROOKE",
+"klass": "Cooltrainer",
+"mons": [
+"PELIPPER",
+"CAMERUPT",
+"ROSERADE"
+]
+},
+{
+"map": "Route111",
+"script": "Wilton",
+"tid": "WILTON_1",
+"x": 9,
+"y": 27,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+34,
+35
+],
+"items": 1,
+"lost": 0.57,
+"win": 100,
+"name": "WILTON",
+"klass": "Cooltrainer",
+"mons": [
+"MANECTRIC",
+"WAILMER",
+"HARIYAMA"
+]
+},
+{
+"map": "Route111",
+"script": "Tyron",
+"tid": "TYRON",
+"x": 26,
+"y": 132,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 1,
+"lost": 0.33,
+"win": 100,
+"name": "TYRON",
+"klass": "Camper",
+"mons": [
+"SANDSLASH",
+"MARACTUS",
+"VIBRAVA"
+]
+},
+{
+"map": "Route111",
+"script": "Celina",
+"tid": "CELINA",
+"x": 20,
+"y": 132,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 1,
+"lost": 0.2,
+"win": 100,
+"name": "CELINA",
+"klass": "Aroma Lady",
+"mons": [
+"ROSERADE",
+"TRAPINCH",
+"SILICOBRA"
+]
+},
+{
+"map": "Route111",
+"script": "Bianca",
+"tid": "BIANCA",
+"x": 19,
+"y": 121,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 1,
+"lost": 0.03,
+"win": 100,
+"name": "BIANCA",
+"klass": "Picnicker",
+"mons": [
+"BRELOOM",
+"TRAPINCH",
+"SILICOBRA"
+]
+},
+{
+"map": "Route111",
+"script": "Hayden",
+"tid": "HAYDEN",
+"x": 16,
+"y": 119,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 1,
+"lost": 0.08,
+"win": 100,
+"name": "HAYDEN",
+"klass": "Kindler",
+"mons": [
+"CAMERUPT",
+"TRAPINCH",
+"CACTURNE"
+]
+},
+{
+"map": "Route111",
+"script": "Bryan",
+"tid": "BRYAN",
+"x": 29,
+"y": 77,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+44,
+45,
+44
+],
+"items": 3,
+"lost": 0.42,
+"win": 100,
+"name": "BRYAN",
+"klass": "Ruin Maniac",
+"mons": [
+"SANDSLASH",
+"SANDSLASH",
+"HIPPOWDON"
+]
+},
+{
+"map": "Route111",
+"script": "Celia",
+"tid": "CELIA",
+"x": 22,
+"y": 77,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+44,
+44,
+45
+],
+"items": 3,
+"lost": 0.98,
+"win": 100,
+"name": "THAO",
+"klass": "Aroma Lady",
+"mons": [
+"EEVEE",
+"LEAFEON",
+"SINISTCHA_UNREMARKABLE"
+]
+},
+{
+"map": "Route111",
+"script": "Branden",
+"tid": "BRANDEN",
+"x": 37,
+"y": 77,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+44,
+45,
+44
+],
+"items": 3,
+"lost": 0.68,
+"win": 100,
+"name": "BRANDEN",
+"klass": "Camper",
+"mons": [
+"SWELLOW",
+"SHIFTRY",
+"VIBRAVA"
+]
+},
+{
+"map": "Route111",
+"script": "BattleWinstrates",
+"tid": "VICTOR",
+"x": null,
+"y": null,
+"sight": null,
+"ttype": "SCRIPT",
+"move": "",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 1,
+"lv": [
+35
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "JACOB",
+"klass": "Winstrate",
+"mons": [
+"KROOKODILE"
+]
+},
+{
+"map": "Route112",
+"script": "Brice",
+"tid": "BRICE",
+"x": 24,
+"y": 34,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.72,
+"win": 100,
+"name": "BRICE",
+"klass": "Hiker",
+"mons": [
+"CAMERUPT",
+"MACHAMP",
+"ARMAROUGE"
+]
+},
+{
+"map": "Route112",
+"script": "Larry",
+"tid": "LARRY",
+"x": 29,
+"y": 49,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 4,
+"lv": [
+34,
+34,
+35,
+35
+],
+"items": 4,
+"lost": 1.45,
+"win": 100,
+"name": "JIMMY",
+"klass": "Camper",
+"mons": [
+"GENGAR",
+"BANETTE",
+"SHIFTRY",
+"GRENINJA"
+]
+},
+{
+"map": "Route112",
+"script": "Carol",
+"tid": "CAROL",
+"x": 22,
+"y": 46,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_COUNTERCLOCKWISE",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 4,
+"lv": [
+34,
+34,
+35,
+35
+],
+"items": 4,
+"lost": 1.63,
+"win": 100,
+"name": "IRENE",
+"klass": "Picnicker",
+"mons": [
+"NINETALES",
+"POLITOED",
+"NINETALES_ALOLA",
+"CASTFORM_NORMAL"
+]
+},
+{
+"map": "Route112",
+"script": "Trent",
+"tid": "TRENT_1",
+"x": 15,
+"y": 40,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.02,
+"win": 100,
+"name": "TRENT",
+"klass": "Hiker",
+"mons": [
+"GOLEM",
+"GOLEM",
+"GOLEM"
+]
+},
+{
+"map": "Route112",
+"script": "Bryant",
+"tid": "BRYANT",
+"x": 31,
+"y": 7,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "BRYANT",
+"klass": "Kindler",
+"mons": [
+"CAMERUPT",
+"SLUGMA",
+"LITWICK"
+]
+},
+{
+"map": "Route112",
+"script": "Shayla",
+"tid": "SHAYLA",
+"x": 31,
+"y": 11,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_LEFT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.37,
+"win": 100,
+"name": "SHAYLA",
+"klass": "Aroma Lady",
+"mons": [
+"BRELOOM",
+"ROSERADE",
+"HOUNDOOM"
+]
+},
+{
+"map": "Route113",
+"script": "Jaylen",
+"tid": "JAYLEN",
+"x": 62,
+"y": 8,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 1,
+"lost": 1.1,
+"win": 100,
+"name": "JAYLEN",
+"klass": "Youngster",
+"mons": [
+"VIBRAVA",
+"NINETALES_ALOLA",
+"SKARMORY"
+]
+},
+{
+"map": "Route113",
+"script": "Dillon",
+"tid": "DILLON",
+"x": 21,
+"y": 11,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 1,
+"lost": 0.07,
+"win": 100,
+"name": "DILLON",
+"klass": "Youngster",
+"mons": [
+"LAIRON",
+"FROSMOTH",
+"SANDSLASH_ALOLA"
+]
+},
+{
+"map": "Route113",
+"script": "Madeline",
+"tid": "MADELINE_1",
+"x": 51,
+"y": 11,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_COUNTERCLOCKWISE",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 1,
+"lost": 0.1,
+"win": 100,
+"name": "MADELINE",
+"klass": "Parasol Lady",
+"mons": [
+"CAMERUPT",
+"SPINDA",
+"SNOVER"
+]
+},
+{
+"map": "Route113",
+"script": "Lao",
+"tid": "LAO_1",
+"x": 29,
+"y": 6,
+"sight": "1",
+"ttype": "TRAINER_TYPE_BURIED",
+"move": "BURIED",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+34,
+35
+],
+"items": 3,
+"lost": 0.0,
+"win": 100,
+"name": "LAO",
+"klass": "Ninja Boy",
+"mons": [
+"KOFFING",
+"KOFFING",
+"WEEZING"
+]
+},
+{
+"map": "Route113",
+"script": "Lung",
+"tid": "LUNG",
+"x": 71,
+"y": 2,
+"sight": "1",
+"ttype": "TRAINER_TYPE_BURIED",
+"move": "BURIED",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.1,
+"win": 100,
+"name": "LUNG",
+"klass": "Ninja Boy",
+"mons": [
+"KOFFING",
+"NINJASK",
+"SLUGMA"
+]
+},
+{
+"map": "Route113",
+"script": "Tori",
+"tid": "TORI_AND_TIA",
+"x": 45,
+"y": 6,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+36,
+35
+],
+"items": 1,
+"lost": 0.05,
+"win": 100,
+"name": "TORI & TIA",
+"klass": "Twins",
+"mons": [
+"SPINDA",
+"SPINDA",
+"SANDSLASH_ALOLA"
+]
+},
+{
+"map": "Route113",
+"script": "Wyatt",
+"tid": "WYATT",
+"x": 75,
+"y": 3,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.65,
+"win": 100,
+"name": "WYATT",
+"klass": "Pokemaniac",
+"mons": [
+"LAIRON",
+"LAIRON",
+"NINETALES_ALOLA"
+]
+},
+{
+"map": "Route113",
+"script": "Lawrence",
+"tid": "LAWRENCE",
+"x": 71,
+"y": 4,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.35,
+"win": 100,
+"name": "LAWRENCE",
+"klass": "Camper",
+"mons": [
+"BALTOY",
+"SANDSLASH",
+"SKARMORY"
+]
+},
+{
+"map": "Route113",
+"script": "Sophie",
+"tid": "SOPHIE",
+"x": 7,
+"y": 6,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+36
+],
+"items": 3,
+"lost": 0.57,
+"win": 100,
+"name": "EVELYN",
+"klass": "Battle Girl",
+"mons": [
+"EEVEE",
+"SYLVEON",
+"CROCALOR"
+]
+},
+{
+"map": "Route113",
+"script": "Coby",
+"tid": "COBY",
+"x": 7,
+"y": 13,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_UP_AND_DOWN",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+36,
+35
+],
+"items": 1,
+"lost": 0.58,
+"win": 100,
+"name": "COBY",
+"klass": "Bird Keeper",
+"mons": [
+"SKARMORY",
+"SWELLOW",
+"BERGMITE"
+]
+},
+{
+"map": "Route114",
+"script": "Lenny",
+"tid": "LENNY",
+"x": 15,
+"y": 65,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.83,
+"win": 100,
+"name": "LENNY",
+"klass": "Hiker",
+"mons": [
+"GOLEM",
+"MACHAMP",
+"LUDICOLO"
+]
+},
+{
+"map": "Route114",
+"script": "Lucas",
+"tid": "LUCAS_1",
+"x": 30,
+"y": 72,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.38,
+"win": 100,
+"name": "LUCAS",
+"klass": "Hiker",
+"mons": [
+"GOLEM",
+"CAMERUPT",
+"CROAGUNK"
+]
+},
+{
+"map": "Route114",
+"script": "Shane",
+"tid": "SHANE",
+"x": 22,
+"y": 50,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.57,
+"win": 100,
+"name": "SHANE",
+"klass": "Camper",
+"mons": [
+"SANDSLASH",
+"SHIFTRY",
+"ZANGOOSE"
+]
+},
+{
+"map": "Route114",
+"script": "Nancy",
+"tid": "NANCY",
+"x": 19,
+"y": 35,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "LOOK_AROUND",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.47,
+"win": 100,
+"name": "NANCY",
+"klass": "Picnicker",
+"mons": [
+"AZUMARILL",
+"LUDICOLO",
+"TOEDSCRUEL"
+]
+},
+{
+"map": "Route114",
+"script": "Steve",
+"tid": "STEVE_1",
+"x": 20,
+"y": 56,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 3,
+"lost": 0.9,
+"win": 100,
+"name": "STEVE",
+"klass": "Pokemaniac",
+"mons": [
+"LAIRON",
+"SEVIPER",
+"LUDICOLO"
+]
+},
+{
+"map": "Route114",
+"script": "Nolan",
+"tid": "NOLAN",
+"x": 25,
+"y": 6,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 3,
+"lost": 0.27,
+"win": 100,
+"name": "NOLAN",
+"klass": "Fisherman",
+"mons": [
+"WHISCASH",
+"GOOMY",
+"LUDICOLO"
+]
+},
+{
+"map": "Route114",
+"script": "Claude",
+"tid": "CLAUDE",
+"x": 19,
+"y": 26,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+34,
+35
+],
+"items": 3,
+"lost": 0.5,
+"win": 100,
+"name": "CLAUDE",
+"klass": "Fisherman",
+"mons": [
+"GYARADOS",
+"SEAKING",
+"WHISCASH"
+]
+},
+{
+"map": "Route114",
+"script": "Bernie",
+"tid": "BERNIE_1",
+"x": 30,
+"y": 58,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_COUNTERCLOCKWISE",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.07,
+"win": 100,
+"name": "BERNIE",
+"klass": "Kindler",
+"mons": [
+"SLUGMA",
+"PELIPPER",
+"SWABLU"
+]
+},
+{
+"map": "Route114",
+"script": "Ivy",
+"tid": "TYRA_AND_IVY",
+"x": 24,
+"y": 44,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+36,
+35
+],
+"items": 3,
+"lost": 1.07,
+"win": 100,
+"name": "TYRA & IVY",
+"klass": "Sr And Jr",
+"mons": [
+"ROSERADE",
+"GOLEM",
+"SEVIPER"
+]
+},
+{
+"map": "Route114",
+"script": "Charlotte",
+"tid": "CHARLOTTE",
+"x": 28,
+"y": 20,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 3,
+"lost": 0.37,
+"win": 100,
+"name": "CHARLOTTE",
+"klass": "Picnicker",
+"mons": [
+"SHIFTRY",
+"CROAGUNK",
+"SEVIPER"
+]
+},
+{
+"map": "Route114",
+"script": "Angelina",
+"tid": "ANGELINA",
+"x": 26,
+"y": 72,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 1,
+"lost": 0.67,
+"win": 100,
+"name": "ANGELINA",
+"klass": "Picnicker",
+"mons": [
+"LUDICOLO",
+"AZUMARILL",
+"ZANGOOSE"
+]
+},
+{
+"map": "Route114",
+"script": "Kai",
+"tid": "KAI",
+"x": 28,
+"y": 16,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 3,
+"lost": 0.85,
+"win": 100,
+"name": "KAI",
+"klass": "Fisherman",
+"mons": [
+"WHISCASH",
+"LUDICOLO",
+"ALTARIA"
+]
+},
+{
+"map": "Route115",
+"script": "Timothy",
+"tid": "TIMOTHY_1",
+"x": 5,
+"y": 15,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.52,
+"win": 100,
+"name": "TIMOTHY",
+"klass": "Expert",
+"mons": [
+"HARIYAMA",
+"ALTARIA",
+"FARFETCHD"
+]
+},
+{
+"map": "Route115",
+"script": "Nob",
+"tid": "NOB_1",
+"x": 27,
+"y": 53,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+36,
+35,
+35
+],
+"items": 3,
+"lost": 1.02,
+"win": 100,
+"name": "NOB",
+"klass": "Black Belt",
+"mons": [
+"MACHAMP",
+"PRIMARINA",
+"ALTARIA"
+]
+},
+{
+"map": "Route115",
+"script": "Cyndy",
+"tid": "CYNDY_1",
+"x": 15,
+"y": 50,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_DOWN",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.3,
+"win": 100,
+"name": "CYNDY",
+"klass": "Battle Girl",
+"mons": [
+"MEDITITE",
+"HARIYAMA",
+"PRIMARINA"
+]
+},
+{
+"map": "Route115",
+"script": "Koichi",
+"tid": "KOICHI",
+"x": 19,
+"y": 15,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.55,
+"win": 100,
+"name": "KOICHI",
+"klass": "Black Belt",
+"mons": [
+"MACHAMP",
+"MACHAMP",
+"HAWLUCHA"
+]
+},
+{
+"map": "Route115",
+"script": "Hector",
+"tid": "HECTOR",
+"x": 24,
+"y": 62,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.4,
+"win": 100,
+"name": "HECTOR",
+"klass": "Collector",
+"mons": [
+"ZANGOOSE",
+"SEVIPER",
+"SNORLAX"
+]
+},
+{
+"map": "Route115",
+"script": "Kyra",
+"tid": "KYRA",
+"x": 10,
+"y": 15,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_DOWN_RIGHT_UP_LEFT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.85,
+"win": 100,
+"name": "KYRA",
+"klass": "Triathlete",
+"mons": [
+"DODRIO",
+"DODRIO",
+"HAWLUCHA"
+]
+},
+{
+"map": "Route115",
+"script": "Jaiden",
+"tid": "JAIDEN",
+"x": 11,
+"y": 12,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "TREE_DISGUISE",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.8,
+"win": 100,
+"name": "JAIDEN",
+"klass": "Ninja Boy",
+"mons": [
+"NINJASK",
+"SWALOT",
+"SWELLOW"
+]
+},
+{
+"map": "Route115",
+"script": "Helene",
+"tid": "HELENE",
+"x": 15,
+"y": 7,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.58,
+"win": 100,
+"name": "HELENE",
+"klass": "Battle Girl",
+"mons": [
+"MEDICHAM",
+"HARIYAMA",
+"SQUAWKABILLY_GREEN"
+]
+},
+{
+"map": "Route115",
+"script": "Alix",
+"tid": "ALIX",
+"x": 10,
+"y": 7,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.83,
+"win": 100,
+"name": "ALIX",
+"klass": "Psychic",
+"mons": [
+"ALAKAZAM",
+"GARDEVOIR",
+"WIGGLYTUFF"
+]
+},
+{
+"map": "Route115",
+"script": "Marlene",
+"tid": "MARLENE",
+"x": 28,
+"y": 62,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.1,
+"win": 100,
+"name": "MARLENE",
+"klass": "Psychic",
+"mons": [
+"MEDITITE",
+"GRUMPIG",
+"SWABLU"
+]
+},
+{
+"map": "Route116",
+"script": "Joey",
+"tid": "JOEY",
+"x": 9,
+"y": 4,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+19,
+20,
+19
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "JOEY",
+"klass": "Youngster",
+"mons": [
+"PANCHAM",
+"MACHOP",
+"TANDEMAUS"
+]
+},
+{
+"map": "Route116",
+"script": "Jose",
+"tid": "JOSE",
+"x": 14,
+"y": 16,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+19,
+19,
+20
+],
+"items": 1,
+"lost": 0.03,
+"win": 100,
+"name": "JOSE",
+"klass": "Bug Catcher",
+"mons": [
+"DUSTOX",
+"BEAUTIFLY",
+"NINJASK"
+]
+},
+{
+"map": "Route116",
+"script": "Clark",
+"tid": "CLARK",
+"x": 36,
+"y": 17,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+19,
+20,
+19
+],
+"items": 1,
+"lost": 0.13,
+"win": 100,
+"name": "CLARK",
+"klass": "Hiker",
+"mons": [
+"MACHOP",
+"GEODUDE",
+"HONEDGE"
+]
+},
+{
+"map": "Route116",
+"script": "Janice",
+"tid": "JANICE",
+"x": 26,
+"y": 6,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 2,
+"cap": 26,
+"n": 5,
+"lv": [
+22,
+22,
+22,
+22,
+23
+],
+"items": 5,
+"lost": 0.18,
+"win": 100,
+"name": "DESTINEE",
+"klass": "Battle Girl",
+"mons": [
+"PSYDUCK",
+"MEOWTH",
+"SQUIRTLE",
+"BULBASAUR",
+"CHARMANDER"
+]
+},
+{
+"map": "Route116",
+"script": "Karen",
+"tid": "KAREN_1",
+"x": 22,
+"y": 13,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+18,
+19,
+20
+],
+"items": 3,
+"lost": 0.03,
+"win": 100,
+"name": "KAREN",
+"klass": "Lady",
+"mons": [
+"CUTIEFLY",
+"CLEFAIRY",
+"MAUSHOLD_THREE"
+]
+},
+{
+"map": "Route116",
+"script": "Jerry",
+"tid": "JERRY_1",
+"x": 28,
+"y": 8,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+22,
+23,
+22
+],
+"items": 3,
+"lost": 0.0,
+"win": 100,
+"name": "JERRY",
+"klass": "School Kid",
+"mons": [
+"MEDITITE",
+"KIRLIA",
+"NINCADA"
+]
+},
+{
+"map": "Route116",
+"script": "Sarah",
+"tid": "SARAH",
+"x": 33,
+"y": 8,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+22,
+22,
+23
+],
+"items": 3,
+"lost": 0.33,
+"win": 100,
+"name": "SARAH",
+"klass": "Lady",
+"mons": [
+"LITLEO",
+"LOMBRE",
+"LINOONE"
+]
+},
+{
+"map": "Route116",
+"script": "Dawson",
+"tid": "DAWSON",
+"x": 33,
+"y": 5,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+22,
+22,
+23
+],
+"items": 3,
+"lost": 0.05,
+"win": 100,
+"name": "DAWSON",
+"klass": "Rich Boy",
+"mons": [
+"VULPIX",
+"ZIGZAGOON",
+"MIGHTYENA"
+]
+},
+{
+"map": "Route116",
+"script": "Johnson",
+"tid": "JOHNSON",
+"x": 36,
+"y": 13,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+19,
+19,
+20
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "JOHNSON",
+"klass": "Youngster",
+"mons": [
+"MANKEY",
+"SHROOMISH",
+"LOMBRE"
+]
+},
+{
+"map": "Route116",
+"script": "Devan",
+"tid": "DEVAN",
+"x": 42,
+"y": 13,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+19,
+19,
+20
+],
+"items": 1,
+"lost": 0.18,
+"win": 100,
+"name": "DEVAN",
+"klass": "Hiker",
+"mons": [
+"TYROGUE",
+"GEODUDE",
+"GEODUDE"
+]
+},
+{
+"map": "Route117",
+"script": "Dylan",
+"tid": "DYLAN_1",
+"x": 38,
+"y": 16,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 3,
+"lost": 0.63,
+"win": 100,
+"name": "DYLAN",
+"klass": "Triathlete",
+"mons": [
+"DODRIO",
+"AZUMARILL",
+"VOLBEAT"
+]
+},
+{
+"map": "Route117",
+"script": "Lydia",
+"tid": "LYDIA_1",
+"x": 8,
+"y": 10,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_COUNTERCLOCKWISE",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+36
+],
+"items": 3,
+"lost": 0.77,
+"win": 100,
+"name": "AUDREY",
+"klass": "Expert",
+"mons": [
+"EEVEE",
+"APPLETUN",
+"FLAREON"
+]
+},
+{
+"map": "Route117",
+"script": "Isaac",
+"tid": "ISAAC_1",
+"x": 33,
+"y": 11,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_RIGHT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 6,
+"lv": [
+34,
+34,
+34,
+35,
+35,
+36
+],
+"items": 6,
+"lost": 1.95,
+"win": 100,
+"name": "ISAAC",
+"klass": "Pkmn Breeder",
+"mons": [
+"LOUDRED",
+"LINOONE",
+"LAIRON",
+"MIGHTYENA",
+"SWELLOW",
+"HARIYAMA"
+]
+},
+{
+"map": "Route117",
+"script": "Maria",
+"tid": "MARIA_1",
+"x": 26,
+"y": 13,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_UP_LEFT_RIGHT_DOWN",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 3,
+"lost": 0.68,
+"win": 100,
+"name": "MARIA",
+"klass": "Triathlete",
+"mons": [
+"DODRIO",
+"TANGROWTH",
+"VOLBEAT"
+]
+},
+{
+"map": "Route117",
+"script": "Derek",
+"tid": "DEREK",
+"x": 17,
+"y": 12,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.08,
+"win": 100,
+"name": "DEREK",
+"klass": "Bug Maniac",
+"mons": [
+"DUSTOX",
+"BEAUTIFLY",
+"FLAPPLE"
+]
+},
+{
+"map": "Route117",
+"script": "Meg",
+"tid": "ANNA_AND_MEG_1",
+"x": 43,
+"y": 6,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+34
+],
+"items": 3,
+"lost": 0.75,
+"win": 100,
+"name": "ANNA & MEG",
+"klass": "Sr And Jr",
+"mons": [
+"LINOONE",
+"HARIYAMA",
+"AZUMARILL"
+]
+},
+{
+"map": "Route117",
+"script": "Brandi",
+"tid": "BRANDI",
+"x": 15,
+"y": 4,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 3,
+"lost": 0.53,
+"win": 100,
+"name": "BRANDI",
+"klass": "Psychic",
+"mons": [
+"GARDEVOIR",
+"ROSERADE",
+"ILLUMISE"
+]
+},
+{
+"map": "Route117",
+"script": "Aisha",
+"tid": "AISHA",
+"x": 21,
+"y": 4,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 3,
+"lost": 0.33,
+"win": 100,
+"name": "AISHA",
+"klass": "Battle Girl",
+"mons": [
+"MEDITITE",
+"FLAPPLE",
+"TANGROWTH"
+]
+},
+{
+"map": "Route117",
+"script": "Melina",
+"tid": "MELINA",
+"x": 16,
+"y": 4,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 3,
+"lost": 0.28,
+"win": 100,
+"name": "MELINA",
+"klass": "Triathlete",
+"mons": [
+"DODRIO",
+"FLORGES_RED",
+"ROSERADE"
+]
+},
+{
+"map": "Route118",
+"script": "Perry",
+"tid": "PERRY",
+"x": 64,
+"y": 10,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 3,
+"lost": 0.62,
+"win": 100,
+"name": "PERRY",
+"klass": "Bird Keeper",
+"mons": [
+"PELIPPER",
+"LINOONE",
+"FURRET"
+]
+},
+{
+"map": "Route118",
+"script": "Rose",
+"tid": "ROSE_1",
+"x": 7,
+"y": 12,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+48,
+49,
+50
+],
+"items": 3,
+"lost": 0.13,
+"win": 100,
+"name": "LINH",
+"klass": "Parasol Lady",
+"mons": [
+"JIGGLYPUFF",
+"KIRLIA",
+"CLEFABLE"
+]
+},
+{
+"map": "Route118",
+"script": "Wade",
+"tid": "WADE",
+"x": 14,
+"y": 14,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+35,
+34,
+34
+],
+"items": 3,
+"lost": 0.75,
+"win": 100,
+"name": "WADE",
+"klass": "Fisherman",
+"mons": [
+"TENTACRUEL",
+"LINOONE",
+"FURRET"
+]
+},
+{
+"map": "Route118",
+"script": "Chester",
+"tid": "CHESTER",
+"x": 56,
+"y": 7,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_RIGHT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+1,
+47,
+49
+],
+"items": 3,
+"lost": 0.68,
+"win": 100,
+"name": "PAOLO",
+"klass": "Pkmn Ranger",
+"mons": [
+"CYNDAQUIL",
+"CROCONAW",
+"BLAZIKEN"
+]
+},
+{
+"map": "Route118",
+"script": "Barny",
+"tid": "BARNY",
+"x": 39,
+"y": 15,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "LOOK_AROUND",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 1,
+"lost": 0.53,
+"win": 100,
+"name": "BARNY",
+"klass": "Fisherman",
+"mons": [
+"TENTACRUEL",
+"SHARPEDO",
+"TALONFLAME"
+]
+},
+{
+"map": "Route118",
+"script": "Dalton",
+"tid": "DALTON_1",
+"x": 17,
+"y": 11,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_LEFT",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+35,
+36
+],
+"items": 3,
+"lost": 0.8,
+"win": 100,
+"name": "BRETT",
+"klass": "Guitarist",
+"mons": [
+"TINKATUFF",
+"WARTORTLE",
+"BRAVIARY"
+]
+},
+{
+"map": "Route118",
+"script": "Deandre",
+"tid": "DEANDRE",
+"x": 7,
+"y": 7,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+34,
+35
+],
+"items": 1,
+"lost": 0.82,
+"win": 100,
+"name": "DEANDRE",
+"klass": "Youngster",
+"mons": [
+"LINOONE",
+"LAIRON",
+"MANECTRIC"
+]
+},
+{
+"map": "Route119",
+"script": "Greg",
+"tid": "GREG",
+"x": 12,
+"y": 123,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "COPY_PLAYER_IN_GRASS",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.28,
+"win": 100,
+"name": "GREG",
+"klass": "Bug Catcher",
+"mons": [
+"VOLBEAT",
+"ILLUMISE",
+"VIKAVOLT"
+]
+},
+{
+"map": "Route119",
+"script": "Taylor",
+"tid": "TAYLOR",
+"x": 26,
+"y": 123,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "COPY_PLAYER_OPPOSITE_IN_GRASS",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 1,
+"lost": 0.08,
+"win": 100,
+"name": "TAYLOR",
+"klass": "Bug Maniac",
+"mons": [
+"BEAUTIFLY",
+"DUSTOX",
+"DUSTOX"
+]
+},
+{
+"map": "Route119",
+"script": "Donald",
+"tid": "DONALD",
+"x": 5,
+"y": 125,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "COPY_PLAYER_CLOCKWISE_IN_GRASS",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 3,
+"lost": 0.0,
+"win": 100,
+"name": "DONALD",
+"klass": "Bug Maniac",
+"mons": [
+"BEAUTIFLY",
+"BEAUTIFLY",
+"BEAUTIFLY"
+]
+},
+{
+"map": "Route119",
+"script": "Jackson",
+"tid": "JACKSON_1",
+"x": 7,
+"y": 74,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.3,
+"win": 100,
+"name": "JACKSON",
+"klass": "Pkmn Ranger",
+"mons": [
+"BRELOOM",
+"GOGOAT",
+"LINOONE"
+]
+},
+{
+"map": "Route119",
+"script": "Brent",
+"tid": "BRENT",
+"x": 28,
+"y": 116,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "COPY_PLAYER_OPPOSITE_IN_GRASS",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.12,
+"win": 100,
+"name": "BRENT",
+"klass": "Bug Maniac",
+"mons": [
+"MASQUERAIN",
+"LURANTIS",
+"KECLEON"
+]
+},
+{
+"map": "Route119",
+"script": "Catherine",
+"tid": "CATHERINE_1",
+"x": 35,
+"y": 83,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 1,
+"lost": 0.22,
+"win": 100,
+"name": "CATHERINE",
+"klass": "Pkmn Ranger",
+"mons": [
+"VILEPLUME",
+"ROSERADE",
+"BRELOOM"
+]
+},
+{
+"map": "Route119",
+"script": "Doug",
+"tid": "DOUG",
+"x": 34,
+"y": 122,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "COPY_PLAYER_COUNTERCLOCKWISE_IN_GRASS",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 1,
+"lost": 0.18,
+"win": 100,
+"name": "DOUG",
+"klass": "Bug Catcher",
+"mons": [
+"NINJASK",
+"NINJASK",
+"LINOONE"
+]
+},
+{
+"map": "Route119",
+"script": "Kent",
+"tid": "KENT",
+"x": 17,
+"y": 128,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "COPY_PLAYER_COUNTERCLOCKWISE_IN_GRASS",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.48,
+"win": 100,
+"name": "KENT",
+"klass": "Bug Catcher",
+"mons": [
+"NINJASK",
+"BRELOOM",
+"LURANTIS"
+]
+},
+{
+"map": "Route119",
+"script": "Yasu",
+"tid": "YASU",
+"x": 28,
+"y": 14,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "TREE_DISGUISE",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.3,
+"win": 100,
+"name": "YASU",
+"klass": "Ninja Boy",
+"mons": [
+"NINJASK",
+"LURANTIS",
+"TROPIUS"
+]
+},
+{
+"map": "Route119",
+"script": "Takashi",
+"tid": "TAKASHI",
+"x": 19,
+"y": 49,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "MOUNTAIN_DISGUISE",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.58,
+"win": 100,
+"name": "TAKASHI",
+"klass": "Ninja Boy",
+"mons": [
+"NINJASK",
+"WEEZING",
+"LURANTIS"
+]
+},
+{
+"map": "Route119",
+"script": "Hugh",
+"tid": "HUGH",
+"x": 10,
+"y": 50,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 1,
+"lost": 0.03,
+"win": 100,
+"name": "HUGH",
+"klass": "Bird Keeper",
+"mons": [
+"PELIPPER",
+"TROPIUS",
+"VILEPLUME"
+]
+},
+{
+"map": "Route119",
+"script": "Phil",
+"tid": "PHIL",
+"x": 8,
+"y": 63,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.53,
+"win": 100,
+"name": "PHIL",
+"klass": "Bird Keeper",
+"mons": [
+"SWELLOW",
+"LURANTIS",
+"LINOONE"
+]
+},
+{
+"map": "Route119",
+"script": "Hideo",
+"tid": "HIDEO",
+"x": 29,
+"y": 6,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "TREE_DISGUISE",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 1,
+"lost": 0.2,
+"win": 100,
+"name": "HIDEO",
+"klass": "Ninja Boy",
+"mons": [
+"WEEZING",
+"WEEZING",
+"KECLEON"
+]
+},
+{
+"map": "Route119",
+"script": "Chris",
+"tid": "CHRIS",
+"x": 13,
+"y": 104,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 4,
+"lv": [
+50,
+49,
+49,
+49
+],
+"items": 4,
+"lost": 1.97,
+"win": 97,
+"name": "CHRIS",
+"klass": "Fisherman",
+"mons": [
+"GYARADOS",
+"TENTACRUEL",
+"MILOTIC",
+"SHARPEDO"
+]
+},
+{
+"map": "Route119",
+"script": "Rachel",
+"tid": "RACHEL",
+"x": 8,
+"y": 68,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.67,
+"win": 100,
+"name": "RACHEL",
+"klass": "Parasol Lady",
+"mons": [
+"SEAKING",
+"BRELOOM",
+"VILEPLUME"
+]
+},
+{
+"map": "Route119",
+"script": "Dayton",
+"tid": "DAYTON",
+"x": 16,
+"y": 52,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.63,
+"win": 100,
+"name": "DAYTON",
+"klass": "Kindler",
+"mons": [
+"MAGCARGO",
+"CAMERUPT",
+"GOGOAT"
+]
+},
+{
+"map": "Route119",
+"script": "Fabian",
+"tid": "FABIAN",
+"x": 32,
+"y": 15,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.72,
+"win": 100,
+"name": "FABIAN",
+"klass": "Guitarist",
+"mons": [
+"MANECTRIC",
+"AMOONGUSS",
+"GOGOAT"
+]
+},
+{
+"map": "Route119_WeatherInstitute_1F",
+"script": "Grunt1",
+"tid": "GRUNT_WEATHER_INST_1",
+"x": 18,
+"y": 2,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+46,
+46,
+48
+],
+"items": 1,
+"lost": 0.32,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"TOXAPEX",
+"MIGHTYENA",
+"CRAWDAUNT"
+]
+},
+{
+"map": "Route119_WeatherInstitute_1F",
+"script": "Grunt4",
+"tid": "GRUNT_WEATHER_INST_4",
+"x": 10,
+"y": 3,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+46,
+47,
+48
+],
+"items": 1,
+"lost": 0.8,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"CRAWDAUNT",
+"MUK",
+"TOXAPEX"
+]
+},
+{
+"map": "Route119_WeatherInstitute_2F",
+"script": "Grunt2",
+"tid": "GRUNT_WEATHER_INST_2",
+"x": 15,
+"y": 4,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+46,
+46,
+48
+],
+"items": 1,
+"lost": 0.58,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MIGHTYENA",
+"TOXICROAK",
+"GOLBAT"
+]
+},
+{
+"map": "Route119_WeatherInstitute_2F",
+"script": "Grunt3",
+"tid": "GRUNT_WEATHER_INST_3",
+"x": 10,
+"y": 10,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+46,
+46,
+48
+],
+"items": 1,
+"lost": 0.47,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MUK",
+"CRAWDAUNT",
+"TOXICROAK"
+]
+},
+{
+"map": "Route119_WeatherInstitute_2F",
+"script": "Grunt5",
+"tid": "GRUNT_WEATHER_INST_5",
+"x": 19,
+"y": 2,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 5,
+"cap": 48,
+"n": 3,
+"lv": [
+47,
+48,
+48
+],
+"items": 1,
+"lost": 0.22,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MUK",
+"TOXICROAK",
+"SHARPEDO"
+]
+},
+{
+"map": "Route120",
+"script": "Colin",
+"tid": "COLIN",
+"x": 5,
+"y": 22,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.95,
+"win": 100,
+"name": "COLIN",
+"klass": "Bird Keeper",
+"mons": [
+"PELIPPER",
+"XATU",
+"ZOROARK"
+]
+},
+{
+"map": "Route120",
+"script": "Robert",
+"tid": "ROBERT_1",
+"x": 32,
+"y": 14,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.57,
+"win": 100,
+"name": "ROBERT",
+"klass": "Bird Keeper",
+"mons": [
+"ALTARIA",
+"ZOROARK",
+"SKUNTANK"
+]
+},
+{
+"map": "Route120",
+"script": "Lorenzo",
+"tid": "LORENZO",
+"x": 27,
+"y": 51,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 1,
+"lost": 0.07,
+"win": 100,
+"name": "LORENZO",
+"klass": "Pkmn Ranger",
+"mons": [
+"SHIFTRY",
+"SHIFTRY",
+"LUDICOLO"
+]
+},
+{
+"map": "Route120",
+"script": "Jenna",
+"tid": "JENNA",
+"x": 36,
+"y": 45,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 1,
+"lost": 0.18,
+"win": 100,
+"name": "JENNA",
+"klass": "Pkmn Ranger",
+"mons": [
+"LUDICOLO",
+"LUDICOLO",
+"SHIFTRY"
+]
+},
+{
+"map": "Route120",
+"script": "Jeffrey",
+"tid": "JEFFREY_1",
+"x": 19,
+"y": 80,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_LEFT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 1,
+"lost": 0.35,
+"win": 100,
+"name": "JEFFREY",
+"klass": "Bug Maniac",
+"mons": [
+"MASQUERAIN",
+"MASQUERAIN",
+"MASQUERAIN"
+]
+},
+{
+"map": "Route120",
+"script": "Jennifer",
+"tid": "JENNIFER",
+"x": 31,
+"y": 37,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_LEFT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.92,
+"win": 100,
+"name": "JENNIFER",
+"klass": "Cooltrainer",
+"mons": [
+"SABLEYE",
+"HONCHKROW",
+"BOLTUND"
+]
+},
+{
+"map": "Route120",
+"script": "Chip",
+"tid": "CHIP",
+"x": 9,
+"y": 60,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+49,
+50
+],
+"items": 3,
+"lost": 0.32,
+"win": 100,
+"name": "CHIP",
+"klass": "Ruin Maniac",
+"mons": [
+"CLAYDOL",
+"SANDSLASH",
+"SANDSLASH"
+]
+},
+{
+"map": "Route120",
+"script": "Clarissa",
+"tid": "CLARISSA",
+"x": 16,
+"y": 6,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_COUNTERCLOCKWISE",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 1,
+"lost": 0.92,
+"win": 100,
+"name": "CLARISSA",
+"klass": "Parasol Lady",
+"mons": [
+"ROSERADE",
+"WAILORD",
+"HONCHKROW"
+]
+},
+{
+"map": "Route120",
+"script": "Angelica",
+"tid": "ANGELICA",
+"x": 18,
+"y": 34,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.45,
+"win": 100,
+"name": "ANGELICA",
+"klass": "Parasol Lady",
+"mons": [
+"CASTFORM_NORMAL",
+"HONCHKROW",
+"MIGHTYENA"
+]
+},
+{
+"map": "Route120",
+"script": "Keigo",
+"tid": "KEIGO",
+"x": 10,
+"y": 72,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "MOUNTAIN_DISGUISE",
+"cls": "optional",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 3,
+"lost": 0.6,
+"win": 100,
+"name": "KEIGO",
+"klass": "Ninja Boy",
+"mons": [
+"WEEZING",
+"NINJASK",
+"HONCHKROW"
+]
+},
+{
+"map": "Route120",
+"script": "Riley",
+"tid": "RILEY",
+"x": 19,
+"y": 28,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "TREE_DISGUISE",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 1,
+"lost": 0.67,
+"win": 100,
+"name": "RILEY",
+"klass": "Ninja Boy",
+"mons": [
+"NINJASK",
+"WEEZING",
+"SHIFTRY"
+]
+},
+{
+"map": "Route120",
+"script": "Callie",
+"tid": "CALLIE",
+"x": 19,
+"y": 32,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+49,
+50,
+49
+],
+"items": 1,
+"lost": 0.52,
+"win": 100,
+"name": "CALLIE",
+"klass": "Battle Girl",
+"mons": [
+"MEDICHAM",
+"HARIYAMA",
+"GRAFAIAI"
+]
+},
+{
+"map": "Route120",
+"script": "Leonel",
+"tid": "LEONEL",
+"x": 14,
+"y": 34,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 6,
+"cap": 53,
+"n": 3,
+"lv": [
+50,
+49,
+49
+],
+"items": 1,
+"lost": 0.98,
+"win": 100,
+"name": "LEONEL",
+"klass": "Cooltrainer",
+"mons": [
+"MANECTRIC",
+"MIGHTYENA",
+"SKUNTANK"
+]
+},
+{
+"map": "Route121",
+"script": "Kate",
+"tid": "KATE_AND_JOY",
+"x": 39,
+"y": 9,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+59,
+60,
+59
+],
+"items": 1,
+"lost": 0.7,
+"win": 100,
+"name": "KATE & JOY",
+"klass": "Sr And Jr",
+"mons": [
+"SPINDA",
+"SLAKING",
+"WYRDEER"
+]
+},
+{
+"map": "Route121",
+"script": "Vanessa",
+"tid": "VANESSA",
+"x": 63,
+"y": 5,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 4,
+"lv": [
+59,
+60,
+60,
+61
+],
+"items": 4,
+"lost": 0.47,
+"win": 100,
+"name": "HOLLY",
+"klass": "Psychic",
+"mons": [
+"EEVEE",
+"MISMAGIUS",
+"UMBREON",
+"BLISSEY"
+]
+},
+{
+"map": "Route121",
+"script": "Walter",
+"tid": "WALTER_1",
+"x": 55,
+"y": 8,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.9,
+"win": 100,
+"name": "WALTER",
+"klass": "Gentleman",
+"mons": [
+"MANECTRIC",
+"WYRDEER",
+"LINOONE"
+]
+},
+{
+"map": "Route121",
+"script": "Tammy",
+"tid": "TAMMY",
+"x": 11,
+"y": 11,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+57,
+58,
+57
+],
+"items": 1,
+"lost": 0.43,
+"win": 100,
+"name": "TAMMY",
+"klass": "Hex Maniac",
+"mons": [
+"DUSKNOIR",
+"BANETTE",
+"PASSIMIAN"
+]
+},
+{
+"map": "Route121",
+"script": "Jessica",
+"tid": "JESSICA_1",
+"x": 22,
+"y": 5,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+57,
+58,
+57
+],
+"items": 1,
+"lost": 0.1,
+"win": 100,
+"name": "JESSICA",
+"klass": "Beauty",
+"mons": [
+"KECLEON",
+"SEVIPER",
+"LINOONE"
+]
+},
+{
+"map": "Route121",
+"script": "Cale",
+"tid": "CALE",
+"x": 11,
+"y": 6,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+57,
+58,
+57
+],
+"items": 1,
+"lost": 0.05,
+"win": 100,
+"name": "CALE",
+"klass": "Bug Maniac",
+"mons": [
+"DUSTOX",
+"BEAUTIFLY",
+"KECLEON"
+]
+},
+{
+"map": "Route121",
+"script": "Myles",
+"tid": "MYLES",
+"x": 59,
+"y": 8,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 6,
+"lv": [
+53,
+53,
+53,
+54,
+54,
+55
+],
+"items": 3,
+"lost": 0.83,
+"win": 100,
+"name": "MYLES",
+"klass": "Pkmn Breeder",
+"mons": [
+"HARIYAMA",
+"PELIPPER",
+"TROPIUS",
+"LINOONE",
+"MANECTRIC",
+"CAMERUPT"
+]
+},
+{
+"map": "Route121",
+"script": "Pat",
+"tid": "PAT",
+"x": 59,
+"y": 13,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 6,
+"lv": [
+53,
+53,
+53,
+54,
+54,
+55
+],
+"items": 3,
+"lost": 0.73,
+"win": 100,
+"name": "PAT",
+"klass": "Pkmn Breeder",
+"mons": [
+"MIGHTYENA",
+"BRELOOM",
+"MANECTRIC",
+"AZUMARILL",
+"SANDSLASH",
+"SWALOT"
+]
+},
+{
+"map": "Route121",
+"script": "Marcel",
+"tid": "MARCEL",
+"x": 65,
+"y": 9,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+57,
+58,
+57
+],
+"items": 1,
+"lost": 0.28,
+"win": 100,
+"name": "MARCEL",
+"klass": "Cooltrainer",
+"mons": [
+"MANECTRIC",
+"SHIFTRY",
+"VILEPLUME"
+]
+},
+{
+"map": "Route121",
+"script": "Cristin",
+"tid": "CRISTIN_1",
+"x": 72,
+"y": 9,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+57,
+58,
+57
+],
+"items": 1,
+"lost": 0.52,
+"win": 100,
+"name": "CRISTIN",
+"klass": "Cooltrainer",
+"mons": [
+"EXPLOUD",
+"SLAKING",
+"VILEPLUME"
+]
+},
+{
+"map": "Route123",
+"script": "Wendy",
+"tid": "WENDY",
+"x": 70,
+"y": 12,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_CLOCKWISE",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+64,
+64,
+64,
+64,
+65
+],
+"items": 5,
+"lost": 2.78,
+"win": 97,
+"name": "BROOKLYNN",
+"klass": "Pokefan",
+"mons": [
+"ROTOM_WASH",
+"CORVIKNIGHT",
+"VOLCARONA",
+"KINGAMBIT",
+"GARCHOMP"
+]
+},
+{
+"map": "Route123",
+"script": "Braxton",
+"tid": "BRAXTON",
+"x": 58,
+"y": 7,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+64,
+64,
+64,
+64,
+65
+],
+"items": 5,
+"lost": 2.08,
+"win": 98,
+"name": "BRAXTON",
+"klass": "Cooltrainer",
+"mons": [
+"SWELLOW",
+"FLYGON",
+"WAILORD",
+"MAGNEZONE",
+"SHIFTRY"
+]
+},
+{
+"map": "Route123",
+"script": "Violet",
+"tid": "VIOLET",
+"x": 18,
+"y": 9,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_COUNTERCLOCKWISE",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.7,
+"win": 100,
+"name": "VIOLET",
+"klass": "Aroma Lady",
+"mons": [
+"ROSERADE",
+"VILEPLUME",
+"GUMSHOOS"
+]
+},
+{
+"map": "Route123",
+"script": "Yuki",
+"tid": "MIU_AND_YUKI",
+"x": 38,
+"y": 13,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.3,
+"win": 100,
+"name": "MIU & YUKI",
+"klass": "Twins",
+"mons": [
+"BEAUTIFLY",
+"DUSTOX",
+"VILEPLUME"
+]
+},
+{
+"map": "Route123",
+"script": "Cameron",
+"tid": "CAMERON_1",
+"x": 138,
+"y": 12,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 1.47,
+"win": 100,
+"name": "CAMERON",
+"klass": "Psychic",
+"mons": [
+"SOLROCK",
+"STARAPTOR",
+"MIGHTYENA"
+]
+},
+{
+"map": "Route123",
+"script": "Jacki",
+"tid": "JACKI_1",
+"x": 49,
+"y": 16,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.88,
+"win": 100,
+"name": "JACKI",
+"klass": "Psychic",
+"mons": [
+"ALAKAZAM",
+"LUNATONE",
+"VILEPLUME"
+]
+},
+{
+"map": "Route123",
+"script": "Kindra",
+"tid": "KINDRA",
+"x": 87,
+"y": 12,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.43,
+"win": 100,
+"name": "KINDRA",
+"klass": "Hex Maniac",
+"mons": [
+"DUSKNOIR",
+"BANETTE",
+"KECLEON"
+]
+},
+{
+"map": "Route123",
+"script": "Jonas",
+"tid": "JONAS",
+"x": 138,
+"y": 14,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "TREE_DISGUISE",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.68,
+"win": 100,
+"name": "JONAS",
+"klass": "Ninja Boy",
+"mons": [
+"WEEZING",
+"LOKIX",
+"KECLEON"
+]
+},
+{
+"map": "Route123",
+"script": "Kayley",
+"tid": "KAYLEY",
+"x": 138,
+"y": 16,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.55,
+"win": 100,
+"name": "KAYLEY",
+"klass": "Parasol Lady",
+"mons": [
+"CASTFORM_NORMAL",
+"GUMSHOOS",
+"MIGHTYENA"
+]
+},
+{
+"map": "Route123",
+"script": "Ed",
+"tid": "ED",
+"x": 87,
+"y": 17,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.57,
+"win": 100,
+"name": "ED",
+"klass": "Collector",
+"mons": [
+"ZANGOOSE",
+"SEVIPER",
+"MIGHTYENA"
+]
+},
+{
+"map": "Route123",
+"script": "Fernando",
+"tid": "FERNANDO_1",
+"x": 66,
+"y": 16,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.95,
+"win": 100,
+"name": "FERNANDO",
+"klass": "Guitarist",
+"mons": [
+"MANECTRIC",
+"EXPLOUD",
+"DUBWOOL"
+]
+},
+{
+"map": "Route123",
+"script": "Alberto",
+"tid": "ALBERTO",
+"x": 66,
+"y": 19,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.77,
+"win": 100,
+"name": "ALBERTO",
+"klass": "Bird Keeper",
+"mons": [
+"PELIPPER",
+"XATU",
+"GUMSHOOS"
+]
+},
+{
+"map": "Route123",
+"script": "Frederick",
+"tid": "FREDRICK",
+"x": 49,
+"y": 19,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.95,
+"win": 100,
+"name": "FREDRICK",
+"klass": "Expert",
+"mons": [
+"HARIYAMA",
+"MACHAMP",
+"LEAVANNY"
+]
+},
+{
+"map": "Route123",
+"script": "Jazmyn",
+"tid": "JAZMYN",
+"x": 14,
+"y": 16,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.3,
+"win": 100,
+"name": "JAZMYN",
+"klass": "Cooltrainer 2",
+"mons": [
+"ABSOL",
+"VILEPLUME",
+"KECLEON"
+]
+},
+{
+"map": "Route123",
+"script": "Davis",
+"tid": "DAVIS",
+"x": 14,
+"y": 12,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.38,
+"win": 100,
+"name": "DAVIS",
+"klass": "Bug Catcher",
+"mons": [
+"PINSIR",
+"KECLEON",
+"LEAVANNY"
+]
+},
+{
+"map": "Route124",
+"script": "Spencer",
+"tid": "SPENCER",
+"x": 34,
+"y": 25,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "LOOK_AROUND",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+59,
+60,
+59
+],
+"items": 1,
+"lost": 0.5,
+"win": 100,
+"name": "SPENCER",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"PELIPPER",
+"SQUAWKABILLY_GREEN"
+]
+},
+{
+"map": "Route124",
+"script": "Roland",
+"tid": "ROLAND",
+"x": 61,
+"y": 74,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.67,
+"win": 100,
+"name": "ROLAND",
+"klass": "Swimmer M",
+"mons": [
+"SHARPEDO",
+"SLOWBRO",
+"KROOKODILE"
+]
+},
+{
+"map": "Route124",
+"script": "Jenny",
+"tid": "JENNY_1",
+"x": 49,
+"y": 45,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_CLOCKWISE",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+61,
+60,
+60
+],
+"items": 1,
+"lost": 0.27,
+"win": 100,
+"name": "JENNY",
+"klass": "Swimmer F",
+"mons": [
+"WAILORD",
+"PELIPPER",
+"GASTRODON_EAST"
+]
+},
+{
+"map": "Route124",
+"script": "Grace",
+"tid": "GRACE",
+"x": 7,
+"y": 23,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+61,
+60,
+60
+],
+"items": 1,
+"lost": 0.03,
+"win": 100,
+"name": "GRACE",
+"klass": "Swimmer F",
+"mons": [
+"AZUMARILL",
+"SHIINOTIC",
+"FLORGES_RED"
+]
+},
+{
+"map": "Route124",
+"script": "Chad",
+"tid": "CHAD",
+"x": 58,
+"y": 58,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.87,
+"win": 100,
+"name": "CHAD",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"WAILORD",
+"GASTRODON_EAST"
+]
+},
+{
+"map": "Route124",
+"script": "Lila",
+"tid": "LILA_AND_ROY_1",
+"x": 18,
+"y": 44,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.43,
+"win": 100,
+"name": "LILA & ROY",
+"klass": "Sis And Bro",
+"mons": [
+"LANTURN",
+"SHARPEDO",
+"BARBARACLE"
+]
+},
+{
+"map": "Route124",
+"script": "Declan",
+"tid": "DECLAN",
+"x": 7,
+"y": 29,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+61,
+60,
+60
+],
+"items": 1,
+"lost": 0.43,
+"win": 100,
+"name": "DECLAN",
+"klass": "Swimmer M",
+"mons": [
+"GYARADOS",
+"ALTARIA",
+"DODRIO"
+]
+},
+{
+"map": "Route124",
+"script": "Isabella",
+"tid": "ISABELLA",
+"x": 69,
+"y": 74,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.78,
+"win": 100,
+"name": "ISABELLA",
+"klass": "Triathlete",
+"mons": [
+"STARMIE",
+"PELIPPER",
+"OMASTAR"
+]
+},
+{
+"map": "Route125",
+"script": "Nolen",
+"tid": "NOLEN",
+"x": 7,
+"y": 31,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 1.23,
+"win": 100,
+"name": "NOLEN",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"GLIMMORA",
+"LAPRAS"
+]
+},
+{
+"map": "Route125",
+"script": "Stan",
+"tid": "STAN",
+"x": 45,
+"y": 9,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.93,
+"win": 100,
+"name": "STAN",
+"klass": "Swimmer M",
+"mons": [
+"KINGDRA",
+"LUDICOLO",
+"CLAWITZER"
+]
+},
+{
+"map": "Route125",
+"script": "Tanya",
+"tid": "TANYA",
+"x": 38,
+"y": 24,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.85,
+"win": 100,
+"name": "TANYA",
+"klass": "Swimmer F",
+"mons": [
+"LUVDISC",
+"SLOWBRO",
+"GOLISOPOD"
+]
+},
+{
+"map": "Route125",
+"script": "Sharon",
+"tid": "SHARON",
+"x": 30,
+"y": 28,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_RIGHT_DOWN_LEFT_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.43,
+"win": 100,
+"name": "SHARON",
+"klass": "Swimmer F",
+"mons": [
+"SEAKING",
+"KABUTOPS",
+"PELIPPER"
+]
+},
+{
+"map": "Route125",
+"script": "Ernest",
+"tid": "ERNEST_1",
+"x": 21,
+"y": 30,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 1.15,
+"win": 100,
+"name": "ERNEST",
+"klass": "Sailor",
+"mons": [
+"PELIPPER",
+"MACHAMP",
+"HARIYAMA"
+]
+},
+{
+"map": "Route125",
+"script": "Kim",
+"tid": "KIM_AND_IRIS",
+"x": 17,
+"y": 19,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.5,
+"win": 100,
+"name": "KIM & IRIS",
+"klass": "Sr And Jr",
+"mons": [
+"ALTARIA",
+"CAMERUPT",
+"CHARIZARD"
+]
+},
+{
+"map": "Route125",
+"script": "Presley",
+"tid": "PRESLEY",
+"x": 43,
+"y": 19,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.87,
+"win": 100,
+"name": "PRESLEY",
+"klass": "Bird Keeper",
+"mons": [
+"TROPIUS",
+"XATU",
+"ESPATHRA"
+]
+},
+{
+"map": "Route125",
+"script": "Auron",
+"tid": "AURON",
+"x": 48,
+"y": 19,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.97,
+"win": 100,
+"name": "AURON",
+"klass": "Expert",
+"mons": [
+"MANECTRIC",
+"MACHAMP",
+"MANECTRIC"
+]
+},
+{
+"map": "Route126",
+"script": "Barry",
+"tid": "BARRY",
+"x": 51,
+"y": 65,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_LEFT_UP_RIGHT_DOWN",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 1.08,
+"win": 100,
+"name": "BARRY",
+"klass": "Swimmer M",
+"mons": [
+"GYARADOS",
+"FARFETCHD",
+"HAWLUCHA"
+]
+},
+{
+"map": "Route126",
+"script": "Dean",
+"tid": "DEAN",
+"x": 56,
+"y": 22,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+64,
+65
+],
+"items": 3,
+"lost": 0.3,
+"win": 100,
+"name": "DEAN",
+"klass": "Swimmer M",
+"mons": [
+"SHARPEDO",
+"PELIPPER",
+"SHARPEDO"
+]
+},
+{
+"map": "Route126",
+"script": "Nikki",
+"tid": "NIKKI",
+"x": 63,
+"y": 43,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_CLOCKWISE",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.85,
+"win": 100,
+"name": "NIKKI",
+"klass": "Swimmer F",
+"mons": [
+"AZUMARILL",
+"WALREIN",
+"SANDSLASH_ALOLA"
+]
+},
+{
+"map": "Route126",
+"script": "Brenda",
+"tid": "BRENDA",
+"x": 9,
+"y": 48,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.88,
+"win": 100,
+"name": "BRENDA",
+"klass": "Swimmer F",
+"mons": [
+"SEAKING",
+"CARRACOSTA",
+"LAPRAS"
+]
+},
+{
+"map": "Route126",
+"script": "Sienna",
+"tid": "SIENNA",
+"x": 15,
+"y": 66,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.27,
+"win": 100,
+"name": "SIENNA",
+"klass": "Swimmer F",
+"mons": [
+"LUVDISC",
+"LUVDISC",
+"FERALIGATR"
+]
+},
+{
+"map": "Route126",
+"script": "Pablo",
+"tid": "PABLO_1",
+"x": 7,
+"y": 66,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.58,
+"win": 98,
+"name": "PABLO",
+"klass": "Triathlete",
+"mons": [
+"STARMIE",
+"STARMIE",
+"CARRACOSTA"
+]
+},
+{
+"map": "Route126",
+"script": "Isobel",
+"tid": "ISOBEL",
+"x": 64,
+"y": 5,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 1.07,
+"win": 100,
+"name": "ISOBEL",
+"klass": "Triathlete",
+"mons": [
+"STARMIE",
+"GOLISOPOD",
+"PELIPPER"
+]
+},
+{
+"map": "Route126",
+"script": "Leonardo",
+"tid": "LEONARDO",
+"x": 56,
+"y": 5,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 1.05,
+"win": 100,
+"name": "LEONARDO",
+"klass": "Swimmer M",
+"mons": [
+"SHARPEDO",
+"MUK_ALOLA",
+"HONCHKROW"
+]
+},
+{
+"map": "Route127",
+"script": "Camden",
+"tid": "CAMDEN",
+"x": 45,
+"y": 42,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.52,
+"win": 98,
+"name": "CAMDEN",
+"klass": "Triathlete",
+"mons": [
+"STARMIE",
+"STARMIE",
+"AZUMARILL"
+]
+},
+{
+"map": "Route127",
+"script": "Donny",
+"tid": "DONNY",
+"x": 18,
+"y": 68,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_LEFT_AND_RIGHT",
+"cls": "mandatory",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+60,
+61,
+60
+],
+"items": 1,
+"lost": 0.65,
+"win": 100,
+"name": "DONNY",
+"klass": "Triathlete",
+"mons": [
+"PELIPPER",
+"STARMIE",
+"LAPRAS"
+]
+},
+{
+"map": "Route127",
+"script": "Jonah",
+"tid": "JONAH",
+"x": 42,
+"y": 21,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+64,
+65
+],
+"items": 3,
+"lost": 0.87,
+"win": 100,
+"name": "JONAH",
+"klass": "Fisherman",
+"mons": [
+"WAILORD",
+"TENTACRUEL",
+"SHARPEDO"
+]
+},
+{
+"map": "Route127",
+"script": "Roger",
+"tid": "ROGER",
+"x": 64,
+"y": 19,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+64,
+65
+],
+"items": 3,
+"lost": 1.3,
+"win": 98,
+"name": "ROGER",
+"klass": "Fisherman",
+"mons": [
+"GYARADOS",
+"GYARADOS",
+"GYARADOS"
+]
+},
+{
+"map": "Route127",
+"script": "Henry",
+"tid": "HENRY",
+"x": 54,
+"y": 14,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.93,
+"win": 100,
+"name": "HENRY",
+"klass": "Fisherman",
+"mons": [
+"SHARPEDO",
+"TENTACRUEL",
+"ZOROARK"
+]
+},
+{
+"map": "Route127",
+"script": "Aidan",
+"tid": "AIDAN",
+"x": 15,
+"y": 23,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.7,
+"win": 100,
+"name": "AIDAN",
+"klass": "Bird Keeper",
+"mons": [
+"SWELLOW",
+"SKARMORY",
+"KECLEON"
+]
+},
+{
+"map": "Route127",
+"script": "Koji",
+"tid": "KOJI_1",
+"x": 63,
+"y": 63,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "LOOK_AROUND",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+65,
+64,
+64
+],
+"items": 3,
+"lost": 0.98,
+"win": 98,
+"name": "KOJI",
+"klass": "Black Belt",
+"mons": [
+"MACHAMP",
+"FALINKS",
+"PASSIMIAN"
+]
+},
+{
+"map": "Route127",
+"script": "Athena",
+"tid": "ATHENA",
+"x": 12,
+"y": 23,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 3,
+"lv": [
+64,
+65,
+64
+],
+"items": 3,
+"lost": 0.88,
+"win": 100,
+"name": "ATHENA",
+"klass": "Cooltrainer",
+"mons": [
+"MANECTRIC",
+"LINOONE",
+"TOXTRICITY_AMPED"
+]
+},
+{
+"map": "Route128",
+"script": "Isaiah",
+"tid": "ISAIAH_1",
+"x": 35,
+"y": 33,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_RIGHT_UP_LEFT_DOWN",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+68,
+69,
+69
+],
+"items": 2,
+"lost": 1.2,
+"win": 100,
+"name": "ISAIAH",
+"klass": "Triathlete",
+"mons": [
+"STARMIE",
+"PELIPPER",
+"SLOWBRO",
+"DREDNAW"
+]
+},
+{
+"map": "Route128",
+"script": "Katelyn",
+"tid": "KATELYN_1",
+"x": 78,
+"y": 24,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 0.97,
+"win": 100,
+"name": "KATELYN",
+"klass": "Triathlete",
+"mons": [
+"STARMIE",
+"GOLDUCK",
+"OMASTAR",
+"AZUMARILL"
+]
+},
+{
+"map": "Route128",
+"script": "Wayne",
+"tid": "WAYNE",
+"x": 63,
+"y": 28,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 5,
+"lv": [
+70,
+70,
+70,
+70,
+71
+],
+"items": 5,
+"lost": 2.55,
+"win": 98,
+"name": "WYNN",
+"klass": "Fisherman",
+"mons": [
+"WHIMSICOTT",
+"SYLVEON",
+"ZOROARK_HISUI",
+"SNORLAX",
+"MEW"
+]
+},
+{
+"map": "Route128",
+"script": "Ruben",
+"tid": "RUBEN",
+"x": 47,
+"y": 9,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 5,
+"lv": [
+66,
+66,
+67,
+68,
+69
+],
+"items": 5,
+"lost": 2.97,
+"win": 92,
+"name": "TRISTAN",
+"klass": "Cooltrainer",
+"mons": [
+"CLAWITZER",
+"CHANDELURE",
+"MIMIKYU_DISGUISED",
+"ZERAORA",
+"GARCHOMP"
+]
+},
+{
+"map": "Route128",
+"script": "Alexa",
+"tid": "ALEXA",
+"x": 24,
+"y": 8,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.17,
+"win": 100,
+"name": "ALEXA",
+"klass": "Cooltrainer",
+"mons": [
+"VILEPLUME",
+"AZUMARILL",
+"LUDICOLO",
+"WIGGLYTUFF"
+]
+},
+{
+"map": "Route128",
+"script": "Carlee",
+"tid": "CARLEE",
+"x": 101,
+"y": 29,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_UP_AND_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 0.95,
+"win": 100,
+"name": "CARLEE",
+"klass": "Swimmer F",
+"mons": [
+"SEAKING",
+"DREDNAW",
+"CLAWITZER",
+"KABUTOPS"
+]
+},
+{
+"map": "Route128",
+"script": "Harrison",
+"tid": "HARRISON",
+"x": 101,
+"y": 22,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.53,
+"win": 100,
+"name": "HARRISON",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"REVAVROOM",
+"TOXICROAK",
+"NIDOQUEEN"
+]
+},
+{
+"map": "Route129",
+"script": "Chase",
+"tid": "CHASE",
+"x": 28,
+"y": 16,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_DOWN_LEFT_UP_RIGHT",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+69,
+70,
+68,
+69
+],
+"items": 2,
+"lost": 1.6,
+"win": 100,
+"name": "CHASE",
+"klass": "Triathlete",
+"mons": [
+"PELIPPER",
+"STARMIE",
+"TALONFLAME",
+"SALAMENCE"
+]
+},
+{
+"map": "Route129",
+"script": "Allison",
+"tid": "ALLISON",
+"x": 10,
+"y": 14,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_RIGHT_DOWN_LEFT_UP",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+69,
+70,
+68,
+69
+],
+"items": 2,
+"lost": 1.7,
+"win": 98,
+"name": "ALLISON",
+"klass": "Triathlete",
+"mons": [
+"PELIPPER",
+"STARMIE",
+"WALREIN",
+"DODRIO"
+]
+},
+{
+"map": "Route129",
+"script": "Tisha",
+"tid": "TISHA",
+"x": 13,
+"y": 22,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_DOWN",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+68,
+69,
+69
+],
+"items": 2,
+"lost": 1.27,
+"win": 100,
+"name": "TISHA",
+"klass": "Swimmer F",
+"mons": [
+"LANTURN",
+"PELIPPER",
+"GOLISOPOD",
+"MANECTRIC"
+]
+},
+{
+"map": "Route129",
+"script": "Reed",
+"tid": "REED",
+"x": 35,
+"y": 9,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "ROTATE_CLOCKWISE",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+69,
+70,
+68,
+69
+],
+"items": 2,
+"lost": 0.92,
+"win": 100,
+"name": "REED",
+"klass": "Swimmer M",
+"mons": [
+"WALREIN",
+"SHARPEDO",
+"BEARTIC",
+"PELIPPER"
+]
+},
+{
+"map": "Route129",
+"script": "Clarence",
+"tid": "CLARENCE",
+"x": 13,
+"y": 27,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_IN_PLACE_UP",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+68,
+69,
+69
+],
+"items": 2,
+"lost": 1.02,
+"win": 100,
+"name": "CLARENCE",
+"klass": "Swimmer M",
+"mons": [
+"SHARPEDO",
+"WALREIN",
+"MIGHTYENA",
+"HOUNDOOM"
+]
+},
+{
+"map": "Route130",
+"script": "Rodney",
+"tid": "RODNEY",
+"x": 70,
+"y": 21,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_LEFT_UP_RIGHT_DOWN",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+68,
+69,
+69
+],
+"items": 2,
+"lost": 0.78,
+"win": 100,
+"name": "RODNEY",
+"klass": "Swimmer M",
+"mons": [
+"GYARADOS",
+"WOBBUFFET",
+"INDEEDEE_M",
+"CHIMECHO"
+]
+},
+{
+"map": "Route130",
+"script": "Katie",
+"tid": "KATIE",
+"x": 7,
+"y": 21,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+69,
+70,
+68,
+69
+],
+"items": 2,
+"lost": 1.1,
+"win": 100,
+"name": "KATIE",
+"klass": "Swimmer F",
+"mons": [
+"SEAKING",
+"WALREIN",
+"WOBBUFFET",
+"HATTERENE"
+]
+},
+{
+"map": "Route130",
+"script": "Santiago",
+"tid": "SANTIAGO",
+"x": 7,
+"y": 30,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_UP_AND_DOWN",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+69,
+70,
+68,
+69
+],
+"items": 2,
+"lost": 0.33,
+"win": 100,
+"name": "SANTIAGO",
+"klass": "Swimmer M",
+"mons": [
+"TENTACRUEL",
+"WAILORD",
+"WOBBUFFET",
+"WOBBUFFET"
+]
+},
+{
+"map": "Route131",
+"script": "Richard",
+"tid": "RICHARD",
+"x": 41,
+"y": 32,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_UP_RIGHT_LEFT_DOWN",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+68,
+69,
+69
+],
+"items": 2,
+"lost": 1.32,
+"win": 100,
+"name": "RICHARD",
+"klass": "Swimmer M",
+"mons": [
+"PELIPPER",
+"KILOWATTREL",
+"DRIFBLIM",
+"UNFEZANT"
+]
+},
+{
+"map": "Route131",
+"script": "Herman",
+"tid": "HERMAN",
+"x": 18,
+"y": 19,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.38,
+"win": 100,
+"name": "HERMAN",
+"klass": "Swimmer M",
+"mons": [
+"PELIPPER",
+"TENTACRUEL",
+"HONCHKROW",
+"LUDICOLO"
+]
+},
+{
+"map": "Route131",
+"script": "Susie",
+"tid": "SUSIE",
+"x": 10,
+"y": 22,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_UP_AND_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 0.75,
+"win": 100,
+"name": "SUSIE",
+"klass": "Swimmer F",
+"mons": [
+"LUVDISC",
+"CARRACOSTA",
+"PELIPPER",
+"GOLDUCK"
+]
+},
+{
+"map": "Route131",
+"script": "Kara",
+"tid": "KARA",
+"x": 31,
+"y": 25,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_LEFT_DOWN_RIGHT_UP",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+68,
+69,
+69
+],
+"items": 2,
+"lost": 0.95,
+"win": 100,
+"name": "KARA",
+"klass": "Swimmer F",
+"mons": [
+"SEAKING",
+"LUDICOLO",
+"LUDICOLO",
+"WALREIN"
+]
+},
+{
+"map": "Route131",
+"script": "Reli",
+"tid": "RELI_AND_IAN",
+"x": 9,
+"y": 16,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.43,
+"win": 100,
+"name": "RELI & IAN",
+"klass": "Sis And Bro",
+"mons": [
+"AZUMARILL",
+"PELIPPER",
+"DODRIO",
+"XATU"
+]
+},
+{
+"map": "Route131",
+"script": "Kevin",
+"tid": "KEVIN",
+"x": 52,
+"y": 20,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+68,
+69,
+69
+],
+"items": 2,
+"lost": 1.12,
+"win": 100,
+"name": "KEVIN",
+"klass": "Swimmer M",
+"mons": [
+"WALREIN",
+"CARRACOSTA",
+"PELIPPER",
+"BEARTIC"
+]
+},
+{
+"map": "Route131",
+"script": "Talia",
+"tid": "TALIA",
+"x": 52,
+"y": 27,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_UP_AND_DOWN",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+68,
+69,
+69
+],
+"items": 2,
+"lost": 0.58,
+"win": 100,
+"name": "TALIA",
+"klass": "Triathlete",
+"mons": [
+"STARMIE",
+"CLAWITZER",
+"GASTRODON_EAST",
+"OMASTAR"
+]
+},
+{
+"map": "Route132",
+"script": "Gilbert",
+"tid": "GILBERT",
+"x": 40,
+"y": 13,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_DOWN_RIGHT_UP_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.33,
+"win": 100,
+"name": "GILBERT",
+"klass": "Swimmer M",
+"mons": [
+"SHARPEDO",
+"KINGAMBIT",
+"CLAWITZER",
+"CARRACOSTA"
+]
+},
+{
+"map": "Route132",
+"script": "Dana",
+"tid": "DANA",
+"x": 10,
+"y": 6,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_UP_LEFT_DOWN_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.1,
+"win": 100,
+"name": "DANA",
+"klass": "Swimmer F",
+"mons": [
+"AZUMARILL",
+"LUDICOLO",
+"KLEFKI",
+"MR_MIME"
+]
+},
+{
+"map": "Route132",
+"script": "Kiyo",
+"tid": "KIYO",
+"x": 9,
+"y": 15,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 2.18,
+"win": 98,
+"name": "KIYO",
+"klass": "Black Belt",
+"mons": [
+"HARIYAMA",
+"BEWEAR",
+"PAWMOT",
+"KOMMO_O"
+]
+},
+{
+"map": "Route132",
+"script": "Ronald",
+"tid": "RONALD",
+"x": 49,
+"y": 28,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 6,
+"lv": [
+70,
+70,
+70,
+70,
+70,
+71
+],
+"items": 6,
+"lost": 2.92,
+"win": 72,
+"name": "RONALD",
+"klass": "Fisherman",
+"mons": [
+"GYARADOS",
+"GYARADOS",
+"GYARADOS",
+"GYARADOS",
+"GYARADOS",
+"GYARADOS"
+]
+},
+{
+"map": "Route132",
+"script": "Paxton",
+"tid": "PAXTON",
+"x": 33,
+"y": 26,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.08,
+"win": 100,
+"name": "PAXTON",
+"klass": "Expert",
+"mons": [
+"SWELLOW",
+"BRELOOM",
+"SMEARGLE",
+"CONKELDURR"
+]
+},
+{
+"map": "Route132",
+"script": "Darcy",
+"tid": "DARCY",
+"x": 33,
+"y": 31,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_UP_AND_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.38,
+"win": 100,
+"name": "DARCY",
+"klass": "Cooltrainer",
+"mons": [
+"PELIPPER",
+"CAMERUPT",
+"SQUAWKABILLY_GREEN",
+"PELIPPER"
+]
+},
+{
+"map": "Route132",
+"script": "Makayla",
+"tid": "MAKAYLA",
+"x": 21,
+"y": 30,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.18,
+"win": 100,
+"name": "MAKAYLA",
+"klass": "Expert",
+"mons": [
+"ROSERADE",
+"MEDICHAM",
+"SCOVILLAIN",
+"LUNATONE"
+]
+},
+{
+"map": "Route132",
+"script": "Jonathan",
+"tid": "JONATHAN",
+"x": 21,
+"y": 25,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+70,
+70,
+71
+],
+"items": 4,
+"lost": 2.53,
+"win": 98,
+"name": "JACOB",
+"klass": "Winstrate",
+"mons": [
+"TYRANITAR",
+"EXCADRILL",
+"KROOKODILE",
+"DARKRAI"
+]
+},
+{
+"map": "Route133",
+"script": "Franklin",
+"tid": "FRANKLIN",
+"x": 68,
+"y": 27,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_UP_AND_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.57,
+"win": 100,
+"name": "FRANKLIN",
+"klass": "Swimmer M",
+"mons": [
+"WALREIN",
+"WALREIN",
+"PRIMARINA",
+"PELIPPER"
+]
+},
+{
+"map": "Route133",
+"script": "Linda",
+"tid": "LINDA",
+"x": 13,
+"y": 3,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.9,
+"win": 97,
+"name": "LINDA",
+"klass": "Swimmer F",
+"mons": [
+"KINGDRA",
+"KINGDRA",
+"LUDICOLO",
+"CARRACOSTA"
+]
+},
+{
+"map": "Route133",
+"script": "Debra",
+"tid": "DEBRA",
+"x": 68,
+"y": 28,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 0.98,
+"win": 100,
+"name": "DEBRA",
+"klass": "Swimmer F",
+"mons": [
+"SEAKING",
+"WALREIN",
+"PELIPPER",
+"AZUMARILL"
+]
+},
+{
+"map": "Route133",
+"script": "Beck",
+"tid": "BECK",
+"x": 7,
+"y": 14,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.05,
+"win": 100,
+"name": "BECK",
+"klass": "Bird Keeper",
+"mons": [
+"TROPIUS",
+"MARACTUS",
+"TALONFLAME",
+"TALONFLAME"
+]
+},
+{
+"map": "Route133",
+"script": "Warren",
+"tid": "WARREN",
+"x": 37,
+"y": 15,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.12,
+"win": 100,
+"name": "WARREN",
+"klass": "Cooltrainer",
+"mons": [
+"GOLEM",
+"LUDICOLO",
+"GOLURK",
+"SUNFLORA"
+]
+},
+{
+"map": "Route133",
+"script": "Mollie",
+"tid": "MOLLIE",
+"x": 56,
+"y": 11,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.23,
+"win": 100,
+"name": "MOLLIE",
+"klass": "Expert",
+"mons": [
+"WHISCASH",
+"MEDICHAM",
+"KABUTOPS",
+"FARIGIRAF"
+]
+},
+{
+"map": "Route133",
+"script": "Conor",
+"tid": "CONOR",
+"x": 56,
+"y": 15,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.45,
+"win": 100,
+"name": "CONOR",
+"klass": "Expert",
+"mons": [
+"LANTURN",
+"HARIYAMA",
+"PLUSLE",
+"LUXRAY"
+]
+},
+{
+"map": "Route134",
+"script": "Jack",
+"tid": "JACK",
+"x": 49,
+"y": 9,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_SEQUENCE_UP_RIGHT_DOWN_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.15,
+"win": 100,
+"name": "JACK",
+"klass": "Swimmer M",
+"mons": [
+"GYARADOS",
+"PELIPPER",
+"CORVIKNIGHT",
+"TOUCANNON"
+]
+},
+{
+"map": "Route134",
+"script": "Laurel",
+"tid": "LAUREL",
+"x": 58,
+"y": 7,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "LOOK_AROUND",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.0,
+"win": 100,
+"name": "LAUREL",
+"klass": "Swimmer F",
+"mons": [
+"LUVDISC",
+"LUVDISC",
+"CLAWITZER",
+"FERALIGATR"
+]
+},
+{
+"map": "Route134",
+"script": "Aaron",
+"tid": "AARON",
+"x": 41,
+"y": 23,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 2.58,
+"win": 98,
+"name": "AARON",
+"klass": "Dragon Tamer",
+"mons": [
+"SALAMENCE",
+"HAXORUS",
+"DRAMPA",
+"DRAGAPULT"
+]
+},
+{
+"map": "Route134",
+"script": "Alex",
+"tid": "ALEX",
+"x": 24,
+"y": 23,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_DOWN_AND_UP",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.53,
+"win": 100,
+"name": "ALEX",
+"klass": "Bird Keeper",
+"mons": [
+"XATU",
+"SWELLOW",
+"HELIOLISK",
+"BEHEEYEM"
+]
+},
+{
+"map": "Route134",
+"script": "Hitoshi",
+"tid": "HITOSHI",
+"x": 49,
+"y": 16,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_LEFT_AND_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.62,
+"win": 100,
+"name": "HITOSHI",
+"klass": "Black Belt",
+"mons": [
+"MACHAMP",
+"MACHAMP",
+"TOXICROAK",
+"HARIYAMA"
+]
+},
+{
+"map": "Route134",
+"script": "Marley",
+"tid": "MARLEY",
+"x": 43,
+"y": 23,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.57,
+"win": 100,
+"name": "MARLEY",
+"klass": "Cooltrainer",
+"mons": [
+"MANECTRIC",
+"ELECTRODE",
+"KILOWATTREL",
+"ZEBSTRIKA"
+]
+},
+{
+"map": "Route134",
+"script": "Kelvin",
+"tid": "KELVIN",
+"x": 24,
+"y": 30,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_UP_AND_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 2.05,
+"win": 100,
+"name": "KELVIN",
+"klass": "Sailor",
+"mons": [
+"MACHAMP",
+"WALREIN",
+"DRAGONITE",
+"AVALUGG"
+]
+},
+{
+"map": "Route134",
+"script": "Reyna",
+"tid": "REYNA",
+"x": 50,
+"y": 16,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "WALK_RIGHT_AND_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+71,
+70,
+70
+],
+"items": 4,
+"lost": 1.37,
+"win": 100,
+"name": "REYNA",
+"klass": "Battle Girl",
+"mons": [
+"MEDICHAM",
+"HARIYAMA",
+"METAGROSS",
+"BEHEEYEM"
+]
+},
+{
+"map": "Route134",
+"script": "Hudson",
+"tid": "HUDSON",
+"x": 63,
+"y": 14,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+71,
+70,
+70,
+70
+],
+"items": 4,
+"lost": 1.17,
+"win": 100,
+"name": "HUDSON",
+"klass": "Sailor",
+"mons": [
+"WAILORD",
+"CARRACOSTA",
+"CLAWITZER",
+"LUDICOLO"
+]
+},
+{
+"map": "RustboroCity_Gym",
+"script": "Josh",
+"tid": "JOSH",
+"x": 5,
+"y": 12,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 3,
+"lv": [
+13,
+14,
+14
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "JOSH",
+"klass": "Youngster",
+"mons": [
+"DWEBBLE",
+"CARBINK",
+"ROCKRUFF"
+]
+},
+{
+"map": "RustboroCity_Gym",
+"script": "Tommy",
+"tid": "TOMMY",
+"x": 8,
+"y": 8,
+"sight": "7",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 3,
+"lv": [
+13,
+14,
+14
+],
+"items": 1,
+"lost": 0.22,
+"win": 100,
+"name": "TOMMY",
+"klass": "Youngster",
+"mons": [
+"SHUCKLE",
+"CRANIDOS",
+"OMANYTE"
+]
+},
+{
+"map": "RustboroCity_Gym",
+"script": "Marc",
+"tid": "MARC",
+"x": 1,
+"y": 6,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 1,
+"cap": 18,
+"n": 3,
+"lv": [
+14,
+14,
+15
+],
+"items": 1,
+"lost": 0.02,
+"win": 100,
+"name": "MARC",
+"klass": "Hiker",
+"mons": [
+"ROGGENROLA",
+"ROLYCOLY",
+"TYRUNT"
+]
+},
+{
+"map": "RusturfTunnel",
+"script": "Grunt",
+"tid": "GRUNT_RUSTURF_TUNNEL",
+"x": 14,
+"y": 5,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NONE",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 4,
+"lv": [
+21,
+21,
+21,
+21
+],
+"items": 2,
+"lost": 0.13,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MIGHTYENA",
+"CARVANHA",
+"MAREANIE",
+"TENTACOOL"
+]
+},
+{
+"map": "RusturfTunnel",
+"script": "Mike",
+"tid": "MIKE_2",
+"x": 32,
+"y": 13,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 2,
+"cap": 26,
+"n": 3,
+"lv": [
+21,
+21,
+22
+],
+"items": 1,
+"lost": 0.02,
+"win": 100,
+"name": "MIKE",
+"klass": "Hiker",
+"mons": [
+"GEODUDE",
+"GEODUDE",
+"MACHOP"
+]
+},
+{
+"map": "SeafloorCavern_Room1",
+"script": "Grunt1",
+"tid": "GRUNT_SEAFLOOR_CAVERN_1",
+"x": 7,
+"y": 6,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+67,
+68,
+68,
+69
+],
+"items": 1,
+"lost": 0.45,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MUK",
+"PELIPPER",
+"WEAVILE",
+"SHARPEDO"
+]
+},
+{
+"map": "SeafloorCavern_Room1",
+"script": "Grunt2",
+"tid": "GRUNT_SEAFLOOR_CAVERN_2",
+"x": 5,
+"y": 13,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+67,
+67,
+69,
+69
+],
+"items": 1,
+"lost": 1.0,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MUK",
+"TENTACRUEL",
+"CRAWDAUNT",
+"MIGHTYENA"
+]
+},
+{
+"map": "SeafloorCavern_Room3",
+"script": "Grunt5",
+"tid": "GRUNT_SEAFLOOR_CAVERN_5",
+"x": 5,
+"y": 5,
+"sight": "6",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+67,
+68,
+69,
+69
+],
+"items": 1,
+"lost": 0.87,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"SHARPEDO",
+"MUK",
+"TENTACRUEL",
+"TOXAPEX"
+]
+},
+{
+"map": "SeafloorCavern_Room4",
+"script": "Grunt3",
+"tid": "GRUNT_SEAFLOOR_CAVERN_3",
+"x": 5,
+"y": 8,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+70,
+70,
+71
+],
+"items": 4,
+"lost": 1.05,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"CRAWDAUNT",
+"WEAVILE",
+"MUK",
+"MIGHTYENA"
+]
+},
+{
+"map": "SeafloorCavern_Room4",
+"script": "Grunt4",
+"tid": "GRUNT_SEAFLOOR_CAVERN_4",
+"x": 5,
+"y": 12,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 4,
+"lv": [
+70,
+70,
+70,
+71
+],
+"items": 4,
+"lost": 1.15,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"TOXAPEX",
+"MUK",
+"CROBAT",
+"SHARPEDO"
+]
+},
+{
+"map": "SlateportCity_OceanicMuseum_2F",
+"script": "CaptStern",
+"tid": "GRUNT_MUSEUM_1",
+"x": 13,
+"y": 6,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NONE",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+27,
+27,
+28
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"CARVANHA",
+"ZUBAT",
+"CORPHISH"
+]
+},
+{
+"map": "SlateportCity_OceanicMuseum_2F",
+"script": "CaptStern",
+"tid": "GRUNT_MUSEUM_2",
+"x": 13,
+"y": 6,
+"sight": "0",
+"ttype": "TRAINER_TYPE_NONE",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 3,
+"cap": 34,
+"n": 3,
+"lv": [
+27,
+27,
+28
+],
+"items": 1,
+"lost": 0.0,
+"win": 100,
+"name": "GRUNT",
+"klass": "Team Aqua",
+"mons": [
+"MAREANIE",
+"GRIMER",
+"MIGHTYENA"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Andrea",
+"tid": "ANDREA",
+"x": 7,
+"y": 17,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+67,
+67,
+67,
+67,
+68
+],
+"items": 5,
+"lost": 2.27,
+"win": 95,
+"name": "ANDREA",
+"klass": "Lass",
+"mons": [
+"VELUZA",
+"BARBARACLE",
+"BRUXISH",
+"DREDNAW",
+"EMPOLEON"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Connie",
+"tid": "CONNIE",
+"x": 9,
+"y": 19,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+67,
+67,
+67,
+67,
+68
+],
+"items": 5,
+"lost": 1.67,
+"win": 98,
+"name": "CONNIE",
+"klass": "Beauty",
+"mons": [
+"WHISCASH",
+"LUMINEON",
+"SLOWKING",
+"POLIWRATH",
+"FLOATZEL"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Brianna",
+"tid": "BRIANNA",
+"x": 12,
+"y": 7,
+"sight": "1",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+67,
+67,
+67,
+67,
+68
+],
+"items": 5,
+"lost": 1.6,
+"win": 100,
+"name": "BRIANNA",
+"klass": "Lady",
+"mons": [
+"WUGTRIO",
+"SHARPEDO",
+"SLOWBRO",
+"CORSOLA",
+"SAMUROTT"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Bridget",
+"tid": "BRIDGET",
+"x": 11,
+"y": 9,
+"sight": "5",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+67,
+67,
+67,
+68,
+68
+],
+"items": 5,
+"lost": 1.5,
+"win": 100,
+"name": "BRIDGET",
+"klass": "Beauty",
+"mons": [
+"BASCULEGION_M",
+"GOLDUCK",
+"AZUMARILL",
+"CLOYSTER",
+"BASCULIN_RED_STRIPED"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Tiffany",
+"tid": "TIFFANY",
+"x": 5,
+"y": 6,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 5,
+"lv": [
+67,
+67,
+69,
+69,
+69
+],
+"items": 5,
+"lost": 1.42,
+"win": 100,
+"name": "TIFFANY",
+"klass": "Beauty",
+"mons": [
+"LUDICOLO",
+"PRIMARINA",
+"CRAMORANT",
+"QUAQUAVAL",
+"GOREBYSS"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Bethany",
+"tid": "BETHANY",
+"x": 7,
+"y": 8,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 5,
+"lv": [
+67,
+67,
+68,
+68,
+69
+],
+"items": 5,
+"lost": 0.87,
+"win": 100,
+"name": "BETHANY",
+"klass": "Pokefan",
+"mons": [
+"SWANNA",
+"MANTINE",
+"BIBAREL",
+"FERALIGATR",
+"LUVDISC"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Crissy",
+"tid": "CRISSY",
+"x": 4,
+"y": 8,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 7,
+"cap": 68,
+"n": 5,
+"lv": [
+67,
+67,
+68,
+68,
+68
+],
+"items": 5,
+"lost": 1.93,
+"win": 100,
+"name": "CRISSY",
+"klass": "Lass",
+"mons": [
+"SIMIPOUR",
+"WAILORD",
+"GYARADOS",
+"CLAWITZER",
+"DRACOVISH"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Olivia",
+"tid": "OLIVIA",
+"x": 9,
+"y": 7,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 5,
+"lv": [
+67,
+67,
+67,
+68,
+69
+],
+"items": 5,
+"lost": 1.3,
+"win": 100,
+"name": "OLIVIA",
+"klass": "Beauty",
+"mons": [
+"PALAFIN_ZERO",
+"VAPOREON",
+"GRENINJA",
+"KABUTOPS",
+"GOLISOPOD"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Daphne",
+"tid": "DAPHNE",
+"x": 6,
+"y": 13,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 5,
+"lv": [
+67,
+67,
+67,
+69,
+69
+],
+"items": 5,
+"lost": 1.45,
+"win": 100,
+"name": "DAPHNE",
+"klass": "Lady",
+"mons": [
+"JELLICENT",
+"WALREIN",
+"ARAQUANID",
+"INTELEON",
+"SEAKING"
+]
+},
+{
+"map": "SootopolisCity_Gym_B1F",
+"script": "Annika",
+"tid": "ANNIKA",
+"x": 10,
+"y": 13,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "optional",
+"seg": 8,
+"cap": 74,
+"n": 5,
+"lv": [
+67,
+67,
+69,
+69,
+69
+],
+"items": 5,
+"lost": 1.52,
+"win": 98,
+"name": "ANNIKA",
+"klass": "Pokefan",
+"mons": [
+"GASTRODON_WEST",
+"DEWGONG",
+"SAMUROTT_HISUI",
+"BLASTOISE",
+"TOXAPEX"
+]
+},
+{
+"map": "VictoryRoad_1F",
+"script": "Edgar",
+"tid": "EDGAR",
+"x": 33,
+"y": 22,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+80,
+80,
+80,
+81
+],
+"items": 2,
+"lost": 1.15,
+"win": 100,
+"name": "EDGAR",
+"klass": "Cooltrainer",
+"mons": [
+"TORKOAL",
+"VENUSAUR",
+"HELIOLISK",
+"LILLIGANT_HISUI"
+]
+},
+{
+"map": "VictoryRoad_1F",
+"script": "Hope",
+"tid": "HOPE",
+"x": 6,
+"y": 15,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+81,
+81,
+81,
+82
+],
+"items": 2,
+"lost": 1.35,
+"win": 100,
+"name": "HOPE",
+"klass": "Cooltrainer",
+"mons": [
+"WHIMSICOTT",
+"TALONFLAME",
+"HAXORUS",
+"KLEAVOR"
+]
+},
+{
+"map": "VictoryRoad_1F",
+"script": "Albert",
+"tid": "ALBERT",
+"x": 27,
+"y": 34,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN_AND_RIGHT",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+81,
+80,
+80,
+80
+],
+"items": 2,
+"lost": 0.22,
+"win": 100,
+"name": "ALBERT",
+"klass": "Cooltrainer",
+"mons": [
+"RILLABOOM",
+"BRELOOM",
+"AMOONGUSS",
+"HYDRAPPLE"
+]
+},
+{
+"map": "VictoryRoad_1F",
+"script": "Katelynn",
+"tid": "KATELYNN",
+"x": 29,
+"y": 17,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_RIGHT",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+82,
+82,
+82,
+83
+],
+"items": 2,
+"lost": 0.92,
+"win": 100,
+"name": "KATELYNN",
+"klass": "Cooltrainer",
+"mons": [
+"LIEPARD",
+"GRIMMSNARL",
+"WEAVILE",
+"MEOWSCARADA"
+]
+},
+{
+"map": "VictoryRoad_1F",
+"script": "Quincy",
+"tid": "QUINCY",
+"x": 32,
+"y": 17,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+81,
+81,
+81,
+82
+],
+"items": 2,
+"lost": 1.68,
+"win": 100,
+"name": "QUINCY",
+"klass": "Cooltrainer",
+"mons": [
+"POLITOED",
+"LUDICOLO",
+"TOXICROAK",
+"BARRASKEWDA"
+]
+},
+{
+"map": "VictoryRoad_B1F",
+"script": "Samuel",
+"tid": "SAMUEL",
+"x": 37,
+"y": 12,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+82,
+82,
+82,
+83
+],
+"items": 2,
+"lost": 1.5,
+"win": 100,
+"name": "SAMUEL",
+"klass": "Cooltrainer",
+"mons": [
+"SIGILYPH",
+"MAMOSWINE",
+"ELECTIVIRE",
+"DRAGONITE"
+]
+},
+{
+"map": "VictoryRoad_B1F",
+"script": "Shannon",
+"tid": "SHANNON",
+"x": 26,
+"y": 16,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+83,
+83,
+83,
+84
+],
+"items": 2,
+"lost": 0.87,
+"win": 100,
+"name": "SHANNON",
+"klass": "Cooltrainer",
+"mons": [
+"GARGANACL",
+"SKARMORY",
+"GLIMMORA",
+"GOODRA_HISUI"
+]
+},
+{
+"map": "VictoryRoad_B1F",
+"script": "Michelle",
+"tid": "MICHELLE",
+"x": 5,
+"y": 21,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 4,
+"lv": [
+83,
+83,
+83,
+84
+],
+"items": 4,
+"lost": 0.82,
+"win": 100,
+"name": "MICHELLE",
+"klass": "Cooltrainer",
+"mons": [
+"HERACROSS",
+"DRIFBLIM",
+"ZANGOOSE",
+"URSALUNA"
+]
+},
+{
+"map": "VictoryRoad_B1F",
+"script": "Mitchell",
+"tid": "MITCHELL",
+"x": 14,
+"y": 16,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 5,
+"lv": [
+84,
+84,
+84,
+84,
+85
+],
+"items": 2,
+"lost": 1.75,
+"win": 100,
+"name": "MITCHELL",
+"klass": "Cooltrainer",
+"mons": [
+"RIBOMBEE",
+"GALVANTULA",
+"LYCANROC_MIDDAY",
+"CINDERACE",
+"NOIVERN"
+]
+},
+{
+"map": "VictoryRoad_B1F",
+"script": "Halle",
+"tid": "HALLE",
+"x": 14,
+"y": 20,
+"sight": "3",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP_AND_RIGHT",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 5,
+"lv": [
+84,
+84,
+84,
+84,
+85
+],
+"items": 2,
+"lost": 2.12,
+"win": 100,
+"name": "HALLE",
+"klass": "Cooltrainer",
+"mons": [
+"ABOMASNOW",
+"BEARTIC",
+"ARCTOZOLT",
+"SANDSLASH_ALOLA",
+"CETITAN"
+]
+},
+{
+"map": "VictoryRoad_B2F",
+"script": "Vito",
+"tid": "VITO",
+"x": 15,
+"y": 6,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 5,
+"lv": [
+85,
+85,
+85,
+85,
+86
+],
+"items": 2,
+"lost": 1.77,
+"win": 100,
+"name": "VITO",
+"klass": "Cooltrainer",
+"mons": [
+"INDEEDEE_M",
+"ESPEON",
+"GALLADE",
+"BRUXISH",
+"ARMAROUGE"
+]
+},
+{
+"map": "VictoryRoad_B2F",
+"script": "Owen",
+"tid": "OWEN",
+"x": 43,
+"y": 14,
+"sight": "4",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 5,
+"lv": [
+85,
+85,
+85,
+85,
+86
+],
+"items": 2,
+"lost": 1.53,
+"win": 100,
+"name": "OWEN",
+"klass": "Cooltrainer",
+"mons": [
+"QUAGSIRE",
+"CLODSIRE",
+"TOXAPEX",
+"MANDIBUZZ",
+"DONDOZO"
+]
+},
+{
+"map": "VictoryRoad_B2F",
+"script": "Caroline",
+"tid": "CAROLINE",
+"x": 2,
+"y": 17,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 5,
+"lv": [
+86,
+86,
+86,
+86,
+87
+],
+"items": 2,
+"lost": 0.95,
+"win": 100,
+"name": "CAROLINE",
+"klass": "Cooltrainer",
+"mons": [
+"FROSLASS",
+"CURSOLA",
+"PYUKUMUKU",
+"DUSKNOIR",
+"HOUNDSTONE"
+]
+},
+{
+"map": "VictoryRoad_B2F",
+"script": "Julie",
+"tid": "JULIE",
+"x": 35,
+"y": 22,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_LEFT",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 5,
+"lv": [
+86,
+86,
+86,
+86,
+87
+],
+"items": 5,
+"lost": 1.52,
+"win": 100,
+"name": "JULIE",
+"klass": "Cooltrainer",
+"mons": [
+"KLEFKI",
+"DELPHOX",
+"LOPUNNY",
+"MR_RIME",
+"SLOWKING_GALAR"
+]
+},
+{
+"map": "VictoryRoad_B2F",
+"script": "Dianne",
+"tid": "DIANNE",
+"x": 25,
+"y": 18,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_DOWN",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 5,
+"lv": [
+87,
+87,
+87,
+87,
+88
+],
+"items": 2,
+"lost": 1.78,
+"win": 100,
+"name": "DIANNE",
+"klass": "Cooltrainer",
+"mons": [
+"HATTERENE",
+"REUNICLUS",
+"CONKELDURR",
+"RHYPERIOR",
+"COPPERAJAH"
+]
+},
+{
+"map": "VictoryRoad_B2F",
+"script": "Felix",
+"tid": "FELIX",
+"x": 25,
+"y": 21,
+"sight": "2",
+"ttype": "TRAINER_TYPE_NORMAL",
+"move": "FACE_UP",
+"cls": "mandatory",
+"seg": 9,
+"cap": 94,
+"n": 5,
+"lv": [
+87,
+87,
+87,
+87,
+88
+],
+"items": 2,
+"lost": 1.35,
+"win": 100,
+"name": "FELIX",
+"klass": "Cooltrainer",
+"mons": [
+"GENGAR",
+"ALTARIA",
+"LAPRAS",
+"GOTHITELLE",
+"AEGISLASH_SHIELD"
+]
+},
+{
+"map": "Route111",
+"script": "Winstrates",
+"tid": "VICTORIA",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 2,
+"lv": [
+34,
+35
+],
+"items": 2,
+"lost": 0.53,
+"win": 100,
+"name": "SAMI",
+"klass": "Winstrate",
+"mons": [
+"WIGGLYTUFF",
+"SCRAFTY"
+]
+},
+{
+"map": "Route111",
+"script": "Winstrates",
+"tid": "VIVI",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 3,
+"lv": [
+34,
+34,
+35
+],
+"items": 3,
+"lost": 0.13,
+"win": 100,
+"name": "HOA",
+"klass": "Winstrate",
+"mons": [
+"PICHU",
+"PIKACHU",
+"RAICHU_ALOLA"
+]
+},
+{
+"map": "Route111",
+"script": "Winstrates",
+"tid": "VICKY",
+"cls": "optional",
+"seg": 4,
+"cap": 38,
+"n": 2,
+"lv": [
+35,
+37
+],
+"items": 2,
+"lost": 0.8,
+"win": 100,
+"name": "MICHELLE",
+"klass": "Winstrate",
+"mons": [
+"PELIPPER",
+"SWAMPERT"
+]
+}
+]

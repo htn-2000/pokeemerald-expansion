@@ -181,12 +181,12 @@ static const u8 sText_1MinutePlus[] = _("1 minute +");
 static const u8 sText_SpaceSeconds[] = _(" seconds");
 static const u8 sText_SpaceTimes[] = _(" time(s)");
 
-static const u8 sText_Wallace[] = _("WALLACE");
-static const u8 sText_Steven[] = _("STEVEN");
-static const u8 sText_Brawly[] = _("BRAWLY");
-static const u8 sText_Winona[] = _("WINONA");
-static const u8 sText_Phoebe[] = _("PHOEBE");
-static const u8 sText_Glacia[] = _("GLACIA");
+static const u8 sText_Wallace[] = _("KIP");
+static const u8 sText_Steven[] = _("SALMAN");
+static const u8 sText_Brawly[] = _("BRIAN");
+static const u8 sText_Winona[] = _("RAIIE");
+static const u8 sText_Phoebe[] = _("ARIZ");
+static const u8 sText_Glacia[] = _("TATE");
 
 void Special_ShowDiploma(void)
 {

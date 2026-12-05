@@ -746,9 +746,12 @@ MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay:
 	.string "in the GAME CORNER.$"
 
 MauvilleCity_GameCorner_Text_RouletteOnlyLuck:
-	.string "This ROULETTE thing…\n"
-	.string "It's rather demanding.\p"
-	.string "Win or lose, it's only by luck.$"
+	.string "This ROULETTE thing… It's rather\n"
+	.string "demanding.\p"
+	.string "Win or lose, it's only by luck.\p"
+	.string "Envy is counting the other\n"
+	.string "fellow's blessings instead of your\l"
+	.string "own. Same with his COINS.$"
 
 MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed:
 	.string "Up to three COINS can be used to play\n"

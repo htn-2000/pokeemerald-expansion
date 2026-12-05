@@ -103,28 +103,40 @@ FortreeCity_Text_SomethingBlockingGym:
 	.string "training on ROUTE 120…$"
 
 FortreeCity_Text_ThisTimeIllBeatWinona:
-	.string "I've got my pride-and-joy POKéMON\n"
-	.string "with me. This time, I'll beat WINONA.$"
+	.string "Last time I lost to RAIIE, I threw\n"
+	.string "my BADGE case across the room.\p"
+	.string "My POKéMON looked so scared of me.\p"
+	.string "This time I'm going in calm. I owe\n"
+	.string "them that.$"
 
 FortreeCity_Text_TreesGrowByDrinkingRainwater:
 	.string "The ground absorbs rainwater, and\n"
 	.string "trees grow by drinking that water…\p"
 	.string "Our FORTREE CITY exists because\n"
-	.string "there's both water and soil.$"
+	.string "there's both water and soil.\p"
+	.string "Soft rain grows trees. A soft\n"
+	.string "answer turns away anger. It's the\l"
+	.string "same idea.$"
 
 FortreeCity_Text_EveryoneHealthyAndLively:
-	.string "The CITY consists of homes built on\n"
-	.string "trees.\p"
-	.string "Perhaps because of that lifestyle,\n"
-	.string "everyone is healthy and lively.\p"
-	.string "Why, even myself--I feel as if I've\n"
-	.string "grown thirty years younger.$"
+	.string "I spent thirty years angry at\n"
+	.string "someone who never even knew it.\p"
+	.string "Then I moved up into the trees,\n"
+	.string "and one morning I just… set it\l"
+	.string "down.\p"
+	.string "Felt thirty years younger. Anger's\n"
+	.string "heavy, kid.\p"
+	.string "You don't have to carry it to\n"
+	.string "prove anything.$"
 
 FortreeCity_Text_BugPokemonComeThroughWindow:
 	.string "Living on top of trees is okay.\p"
 	.string "But sometimes BUG POKéMON come in\n"
-	.string "through windows.\l"
-	.string "It can be really startling.$"
+	.string "through windows. It can be really\l"
+	.string "startling.\p"
+	.string "I used to get furious. But every\n"
+	.string "minute you're angry, you lose\l"
+	.string "sixty seconds of happiness.$"
 
 FortreeCity_Text_PokemonThatEvolveWhenTraded:
 	.string "There are POKéMON that evolve when\n"
@@ -150,7 +162,7 @@ FortreeCity_Text_CitySign:
 
 FortreeCity_Text_GymSign:
 	.string "FORTREE CITY POKéMON GYM\n"
-	.string "LEADER: WINONA\p"
+	.string "LEADER: RAIIE\p"
 	.string "“The bird user taking flight into\n"
 	.string "the world.”$"
 

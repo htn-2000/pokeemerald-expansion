@@ -10,6 +10,7 @@ MeteorFalls_1F_2R_EventScript_Nicolas::
 	end
 
 MeteorFalls_1F_2R_EventScript_RegisterNicolas::
+	giveitem ITEM_DRAGON_FANG
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox MeteorFalls_1F_2R_Text_NicolasRegister, MSGBOX_DEFAULT

@@ -1,0 +1,71 @@
+{
+  "title": "Mendelssohn, The Hebrides Overture Op. 26, bars 1-13 (Team Aqua encounter)",
+  "source": "hebrides-source.mid",
+  "tempo_bpm": 88,
+  "beats_per_bar": 4,
+  "start_beat": 0,
+  "end_beat": 52,
+  "loop_start_beat": 0,
+  "tracks": [
+    {
+      "name": "melody",
+      "from": [
+        1
+      ],
+      "program": 48,
+      "max_poly": 1,
+      "volume": 119,
+      "pan": 8
+    },
+    {
+      "name": "cello",
+      "from": [
+        2
+      ],
+      "program": 42,
+      "max_poly": 1,
+      "volume": 90,
+      "pan": -10
+    },
+    {
+      "name": "pad",
+      "from": [
+        3
+      ],
+      "program": 60,
+      "max_poly": 1,
+      "volume": 57,
+      "pan": -16
+    },
+    {
+      "name": "harp",
+      "from": [
+        4
+      ],
+      "program": 46,
+      "max_poly": 2,
+      "volume": 70,
+      "pan": 14
+    },
+    {
+      "name": "bass",
+      "from": [
+        5
+      ],
+      "program": 87,
+      "max_poly": 1,
+      "volume": 66
+    },
+    {
+      "name": "shimmer",
+      "from": [
+        1
+      ],
+      "program": 81,
+      "max_poly": 1,
+      "volume": 15,
+      "octave": 1,
+      "pan": 22
+    }
+  ]
+}

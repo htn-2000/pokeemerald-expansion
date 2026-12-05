@@ -148,8 +148,12 @@ LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
 	.string "just for my children.$"
 
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
-	.string "I'm not big enough to raise POKéMON,\n"
-	.string "so I'm getting a cute DOLL instead.$"
+	.string "I'm not big enough to raise\n"
+	.string "POKéMON, so I'm getting a cute\l"
+	.string "DOLL instead.\p"
+	.string "Alone we can do so little.\n"
+	.string "Together we can do so much. So I'm\l"
+	.string "getting TWO DOLLS!$"
 
 LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere:
 	.string "They sell many cute MATS here.\p"

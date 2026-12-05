@@ -1,3 +1,15 @@
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomPortal;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomTracey;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomTomas;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomMykoFisherman;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomBallOfLight;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomRivalAdventure;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomRivalGluttony;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomRivalSadness;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomRivalEnvy;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomRivalAnger;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomRivalIsolation;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CustomRivalAmbition;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanNormal;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanMachBike;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanSurfing;
@@ -536,6 +548,18 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_LIZA] =                     &gObjectEventGraphicsInfo_Liza,
     [OBJ_EVENT_GFX_TATE] =                     &gObjectEventGraphicsInfo_Tate,
     [OBJ_EVENT_GFX_WALLACE] =                  &gObjectEventGraphicsInfo_Wallace,
+    [OBJ_EVENT_GFX_PORTAL] = &gObjectEventGraphicsInfo_CustomPortal,
+    [OBJ_EVENT_GFX_TRACEY] = &gObjectEventGraphicsInfo_CustomTracey,
+    [OBJ_EVENT_GFX_TOMAS] = &gObjectEventGraphicsInfo_CustomTomas,
+    [OBJ_EVENT_GFX_MYKO_FISHERMAN] = &gObjectEventGraphicsInfo_CustomMykoFisherman,
+    [OBJ_EVENT_GFX_BALL_OF_LIGHT] = &gObjectEventGraphicsInfo_CustomBallOfLight,
+    [OBJ_EVENT_GFX_RIVAL_ADVENTURE] = &gObjectEventGraphicsInfo_CustomRivalAdventure,
+    [OBJ_EVENT_GFX_RIVAL_GLUTTONY] = &gObjectEventGraphicsInfo_CustomRivalGluttony,
+    [OBJ_EVENT_GFX_RIVAL_SADNESS] = &gObjectEventGraphicsInfo_CustomRivalSadness,
+    [OBJ_EVENT_GFX_RIVAL_ENVY] = &gObjectEventGraphicsInfo_CustomRivalEnvy,
+    [OBJ_EVENT_GFX_RIVAL_ANGER] = &gObjectEventGraphicsInfo_CustomRivalAnger,
+    [OBJ_EVENT_GFX_RIVAL_ISOLATION] = &gObjectEventGraphicsInfo_CustomRivalIsolation,
+    [OBJ_EVENT_GFX_RIVAL_AMBITION] = &gObjectEventGraphicsInfo_CustomRivalAmbition,
     [OBJ_EVENT_GFX_STEVEN] =                   &gObjectEventGraphicsInfo_Steven,
     [OBJ_EVENT_GFX_WALLY] =                    &gObjectEventGraphicsInfo_Wally,
     [OBJ_EVENT_GFX_LITTLE_BOY_3] =             &gObjectEventGraphicsInfo_RubySapphireLittleBoy,

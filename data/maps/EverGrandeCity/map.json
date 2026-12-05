@@ -2,7 +2,7 @@
   "id": "MAP_EVER_GRANDE_CITY",
   "name": "EverGrandeCity",
   "layout": "LAYOUT_EVER_GRANDE_CITY",
-  "music": "MUS_EVER_GRANDE",
+  "music": "MUS_EVER_GRANDE_POMP",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_EVER_GRANDE_CITY",
   "requires_flash": false,
@@ -20,7 +20,22 @@
       "direction": "left"
     }
   ],
-  "object_events": [],
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAN_2",
+      "x": 17,
+      "y": 43,
+      "elevation": 5,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EverGrandeCity_EventScript_VictoryRoadGuide",
+      "flag": "0",
+      "local_id": "LOCALID_EVER_GRANDE_VR_GUIDE"
+    }
+  ],
   "warp_events": [
     {
       "x": 18,
@@ -150,6 +165,15 @@
       "var": "VAR_TEMP_1",
       "var_value": "0",
       "script": "EverGrandeCity_EventScript_SetVisitedEverGrande"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 43,
+      "elevation": 5,
+      "var": "VAR_UNUSED_0x409B",
+      "var_value": "0",
+      "script": "EverGrandeCity_EventScript_VictoryRoadGuideStop"
     }
   ],
   "bg_events": [

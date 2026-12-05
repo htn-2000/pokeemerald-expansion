@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Applies EVERY drafted change, in the right order, for the rough-draft playtest build (2026-12-01).
+# Use on a clean copy of your pokeemerald-expansion folder (a fresh branch is best: git checkout -b rough-draft).
+# Run from that folder:  bash /path/to/emerald-setup/run-all.sh   then:  make -j$(nproc)
+set -euo pipefail
+D="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+step() { echo "== $1"; }
+step apply-settings.sh;          bash "$D/apply-settings.sh"
+step rename-cast.sh;             bash "$D/rename-cast.sh"
+step rewrite-family.py;          python3 "$D/rewrite-family.py"
+step update-teams-caps-reveal.py; python3 "$D/update-teams-caps-reveal.py"
+for f in salman-lines brian-lines gandhar-lines natalyn-lines max-lines raiie-lines myko-tiff-lines \
+         meggie-lines ariz-lines gsandy-lines brothers-lines champion-lines champion-room \
+         rival-lines rival-house wally-cleanup jody-tutorial route104-tommy-text route-trainer-lines evil-team-lines grunt-lines world-npc-lines emotion-quotes story-seams \
+         granite-cave-salman sootopolis-birch-ariz legendary-portals wild-encounters \
+         victory-road-lines victory-road-guide infinite-candy apply-teams install-sprites install-portal evo-rebalance pc-guide balance-fixes; do
+  step "$f.py"; python3 "$D/$f.py"
+done
+step music/install-music.py;   python3 "$D/music/install-music.py"
+step town-grass.py;            python3 "$D/town-grass.py"
+step oldale-old-rod.py;        python3 "$D/oldale-old-rod.py"
+step story-expansion.py;       python3 "$D/story-expansion.py"   # last: needs MUS_NOCTURNE20 and every line script before it
+step release-1.0.py;          python3 "$D/release-1.0.py"     # Family Emerald name, SET-only battle style, version tag
+echo "All changes applied. Now build with: make -j\$(nproc)"

@@ -71,7 +71,11 @@ FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
 FortreeCity_House1_Text_TradingMemoriesWithOthers:
 	.string "Trading POKéMON with others…\p"
 	.string "It's as if you're trading your own\n"
-	.string "memories with other people.$"
+	.string "memories with other people.\p"
+	.string "Holding on to anger is like\n"
+	.string "holding a hot coal to throw at\l"
+	.string "someone. You're the one who gets\l"
+	.string "burned.$"
 
 FortreeCity_House1_Text_Zigzagoon:
 	.string "ZIGZAGOON: Gumomoh?$"

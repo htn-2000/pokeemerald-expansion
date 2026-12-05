@@ -1,0 +1,16 @@
+{
+  "title": "Rimsky-Korsakov, Scheherazade Op. 35, I. The Sea and Sinbad's Ship (Tracey battle)",
+  "source": "scheherazade-source.mid",
+  "tempo_bpm": 168, "beats_per_bar": 6,
+  "start_beat": 0, "end_beat": 96, "loop_start_beat": 0,
+  "tracks": [
+    {"name": "theme",  "from": [1], "program": 60, "max_poly": 1, "volume": 116, "pan": -6},
+    {"name": "theme_lo","from": [1], "program": 42, "max_poly": 1, "volume": 80, "octave": -1, "pan": 4},
+    {"name": "waves",  "from": [2], "program": 48, "max_poly": 1, "volume": 86,  "pan": 12},
+    {"name": "horn",   "from": [3], "program": 81, "max_poly": 1, "volume": 20,  "pan": -20},
+    {"name": "solo",   "from": [4], "program": 110,"max_poly": 1, "volume": 104, "pan": 8},
+    {"name": "harp",   "from": [5], "program": 46, "max_poly": 2, "volume": 70,  "pan": -12},
+    {"name": "bass",   "from": [6], "program": 87, "max_poly": 1, "volume": 64},
+    {"name": "timp",   "from": [7], "program": 47, "max_poly": 1, "volume": 76}
+  ]
+}

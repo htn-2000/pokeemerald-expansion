@@ -1,0 +1,451 @@
+[
+  {
+    "name": "mus_nimrod",
+    "mid": "songs/nimrod/mus_nimrod.mid",
+    "volume": 90,
+    "reverb": 50,
+    "priority": 1,
+    "playbgm": [
+      "data/maps/EverGrandeCity_ChampionsRoom/scripts.inc@@addobject LOCALID_CHAMPIONS_ROOM_TATE"
+    ],
+    "trainer": [
+      "TRAINER_WALLACE"
+    ]
+  },
+  {
+    "name": "mus_rach2",
+    "mid": "songs/rach2/mus_rach2.mid",
+    "volume": 90,
+    "trainer": [
+      "TRAINER_MAXIE_MT_CHIMNEY",
+      "TRAINER_MAXIE_MAGMA_HIDEOUT",
+      "TRAINER_MAXIE_MOSSDEEP"
+    ]
+  },
+  {
+    "name": "mus_passacaglia",
+    "mid": "songs/passacaglia/mus_passacaglia.mid",
+    "volume": 90,
+    "trainer": [
+      "TRAINER_ARCHIE"
+    ]
+  },
+  {
+    "name": "mus_nocturne20",
+    "mid": "songs/nocturne20/mus_nocturne20.mid",
+    "volume": 95,
+    "trainer": [
+      "TRAINER_BRENDAN_LILYCOVE_MUDKIP",
+      "TRAINER_BRENDAN_LILYCOVE_TORCHIC",
+      "TRAINER_BRENDAN_LILYCOVE_TREECKO",
+      "TRAINER_BRENDAN_ROUTE_103_MUDKIP",
+      "TRAINER_BRENDAN_ROUTE_103_TORCHIC",
+      "TRAINER_BRENDAN_ROUTE_103_TREECKO",
+      "TRAINER_BRENDAN_ROUTE_110_MUDKIP",
+      "TRAINER_BRENDAN_ROUTE_110_TORCHIC",
+      "TRAINER_BRENDAN_ROUTE_110_TREECKO",
+      "TRAINER_BRENDAN_ROUTE_119_MUDKIP",
+      "TRAINER_BRENDAN_ROUTE_119_TORCHIC",
+      "TRAINER_BRENDAN_ROUTE_119_TREECKO",
+      "TRAINER_BRENDAN_RUSTBORO_MUDKIP",
+      "TRAINER_BRENDAN_RUSTBORO_TORCHIC",
+      "TRAINER_BRENDAN_RUSTBORO_TREECKO",
+      "TRAINER_MAY_LILYCOVE_MUDKIP",
+      "TRAINER_MAY_LILYCOVE_TORCHIC",
+      "TRAINER_MAY_LILYCOVE_TREECKO",
+      "TRAINER_MAY_ROUTE_103_MUDKIP",
+      "TRAINER_MAY_ROUTE_103_TORCHIC",
+      "TRAINER_MAY_ROUTE_103_TREECKO",
+      "TRAINER_MAY_ROUTE_110_MUDKIP",
+      "TRAINER_MAY_ROUTE_110_TORCHIC",
+      "TRAINER_MAY_ROUTE_110_TREECKO",
+      "TRAINER_MAY_ROUTE_119_MUDKIP",
+      "TRAINER_MAY_ROUTE_119_TORCHIC",
+      "TRAINER_MAY_ROUTE_119_TREECKO",
+      "TRAINER_MAY_RUSTBORO_MUDKIP",
+      "TRAINER_MAY_RUSTBORO_TORCHIC",
+      "TRAINER_MAY_RUSTBORO_TREECKO",
+      "TRAINER_WALLY_MAUVILLE",
+      "TRAINER_WALLY_VR_1"
+    ]
+  },
+  {
+    "name": "mus_saturday_waltz",
+    "mid": "songs/saturday_waltz/mus_saturday_waltz.mid",
+    "volume": 120,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "PetalburgCity",
+      "PetalburgCity_House1",
+      "PetalburgCity_House2",
+      "PetalburgCity_WallysHouse"
+    ]
+  },
+  {
+    "name": "mus_isle_of_the_dead",
+    "mid": "songs/isle_dead/mus_isle_of_the_dead.mid",
+    "volume": 95,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "MagmaHideout_1F",
+      "MagmaHideout_2F_1R",
+      "MagmaHideout_2F_2R",
+      "MagmaHideout_2F_3R",
+      "MagmaHideout_3F_1R",
+      "MagmaHideout_3F_2R",
+      "MagmaHideout_3F_3R",
+      "MagmaHideout_4F"
+    ]
+  },
+  {
+    "name": "mus_waves_of_the_danube",
+    "mid": "songs/danube/mus_waves_of_the_danube.mid",
+    "volume": 127,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "SeafloorCavern_Entrance",
+      "SeafloorCavern_Room1",
+      "SeafloorCavern_Room2",
+      "SeafloorCavern_Room3",
+      "SeafloorCavern_Room4",
+      "SeafloorCavern_Room5",
+      "SeafloorCavern_Room6",
+      "SeafloorCavern_Room7",
+      "SeafloorCavern_Room8",
+      "SeafloorCavern_Room9"
+    ]
+  },
+  {
+    "name": "mus_oh_susanna",
+    "mid": "songs/susanna/mus_oh_susanna.mid",
+    "volume": 120,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "VerdanturfTown",
+      "VerdanturfTown_FriendshipRatersHouse",
+      "VerdanturfTown_House",
+      "VerdanturfTown_WandasHouse"
+    ]
+  },
+  {
+    "name": "mus_danny_boy",
+    "mid": "songs/danny_boy/mus_danny_boy.mid",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "MtPyre_1F",
+      "MtPyre_2F",
+      "MtPyre_3F",
+      "MtPyre_4F",
+      "MtPyre_5F",
+      "MtPyre_6F",
+      "MtPyre_Exterior",
+      "MtPyre_Summit"
+    ]
+  },
+  {
+    "name": "mus_vs_magma",
+    "mid": "songs/rach_prelude_g/mus_magma_battle.mid",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1,
+    "trainer_class": [
+      "TRAINER_CLASS_TEAM_MAGMA",
+      "TRAINER_CLASS_MAGMA_ADMIN"
+    ]
+  },
+  {
+    "name": "mus_bells_moscow",
+    "replace": "mus_encounter_magma",
+    "mid": "songs/bells_moscow/mus_encounter_magma_new.mid",
+    "volume": 95,
+    "reverb": 50,
+    "priority": 1
+  },
+  {
+    "name": "mus_vs_aqua",
+    "mid": "songs/dutchman/mus_vs_aqua.mid",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1,
+    "trainer_class": [
+      "TRAINER_CLASS_TEAM_AQUA",
+      "TRAINER_CLASS_AQUA_ADMIN"
+    ]
+  },
+  {
+    "name": "mus_hebrides",
+    "replace": "mus_encounter_aqua",
+    "mid": "songs/hebrides/mus_encounter_aqua_new.mid",
+    "volume": 110,
+    "reverb": 50,
+    "priority": 1
+  },
+  {
+    "name": "mus_vs_tomas",
+    "mid": "songs/rach3/mus_vs_tomas.mid",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1,
+    "trainer": [
+      "TRAINER_TABITHA_MT_CHIMNEY",
+      "TRAINER_TABITHA_MAGMA_HIDEOUT",
+      "TRAINER_TABITHA_MOSSDEEP"
+    ]
+  },
+  {
+    "name": "mus_vs_tracey",
+    "mid": "songs/scheherazade/mus_vs_tracey.mid",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1,
+    "trainer": [
+      "TRAINER_SHELLY_WEATHER_INSTITUTE",
+      "TRAINER_MATT",
+      "TRAINER_SHELLY_SEAFLOOR_CAVERN"
+    ]
+  },
+  {
+    "name": "mus_sunken_cathedral",
+    "mid": "songs/sunken_cathedral/mus_aqua_hideout.mid",
+    "volume": 127,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "AquaHideout_1F",
+      "AquaHideout_B1F",
+      "AquaHideout_B2F"
+    ]
+  },
+  {
+    "name": "mus_vs_gsandy",
+    "mid": "songs/danse_macabre/mus_vs_gsandy.mid",
+    "volume": 112,
+    "reverb": 50,
+    "priority": 1,
+    "trainer": [
+      "TRAINER_SIDNEY"
+    ]
+  },
+  {
+    "name": "mus_vs_ariz",
+    "mid": "songs/winter/mus_vs_ariz.mid",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1,
+    "trainer": [
+      "TRAINER_PHOEBE"
+    ]
+  },
+  {
+    "name": "mus_vs_tate",
+    "mid": "songs/new_world/mus_vs_tate.mid",
+    "volume": 105,
+    "reverb": 50,
+    "priority": 1,
+    "trainer": [
+      "TRAINER_GLACIA"
+    ]
+  },
+  {
+    "name": "mus_vs_kip",
+    "mid": "songs/mars/mus_vs_kip.mid",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1,
+    "trainer": [
+      "TRAINER_DRAKE"
+    ]
+  },
+  {
+    "name": "mus_city_rhapsody",
+    "mid": "songs/rhapsody_town/mus_city_rhapsody.mid",
+    "volume": 127,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "LilycoveCity",
+      "LilycoveCity_CoveLilyMotel_1F",
+      "LilycoveCity_CoveLilyMotel_2F",
+      "LilycoveCity_DepartmentStoreElevator",
+      "LilycoveCity_DepartmentStoreRooftop",
+      "LilycoveCity_DepartmentStore_1F",
+      "LilycoveCity_Harbor",
+      "LilycoveCity_House1",
+      "LilycoveCity_House2",
+      "LilycoveCity_House3",
+      "LilycoveCity_House4",
+      "LilycoveCity_MoveDeletersHouse",
+      "LilycoveCity_PokemonTrainerFanClub"
+    ]
+  },
+  {
+    "name": "mus_littleroot_goin_home",
+    "mid": "songs/goin_home/mus_littleroot_goin_home.mid",
+    "volume": 110,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "LittlerootTown",
+      "LittlerootTown_BrendansHouse_1F",
+      "LittlerootTown_BrendansHouse_2F",
+      "LittlerootTown_MaysHouse_1F",
+      "LittlerootTown_MaysHouse_2F"
+    ]
+  },
+  {
+    "name": "mus_mauville_entertainer",
+    "mid": "songs/entertainer/mus_mauville_entertainer.mid",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "MauvilleCity",
+      "MauvilleCity_BikeShop",
+      "MauvilleCity_House1",
+      "MauvilleCity_House2"
+    ]
+  },
+  {
+    "name": "mus_fortree_morning",
+    "mid": "songs/morning_mood/mus_fortree_morning.mid",
+    "volume": 105,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "FortreeCity",
+      "FortreeCity_DecorationShop",
+      "FortreeCity_House1",
+      "FortreeCity_House2",
+      "FortreeCity_House3",
+      "FortreeCity_House4",
+      "FortreeCity_House5"
+    ]
+  },
+  {
+    "name": "mus_mossdeep_clair",
+    "mid": "songs/clair_de_lune/mus_mossdeep_clair.mid",
+    "volume": 115,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "MossdeepCity",
+      "MossdeepCity_GameCorner_1F",
+      "MossdeepCity_GameCorner_B1F",
+      "MossdeepCity_House1",
+      "MossdeepCity_House2",
+      "MossdeepCity_House3",
+      "MossdeepCity_House4",
+      "MossdeepCity_SpaceCenter_1F",
+      "MossdeepCity_SpaceCenter_2F",
+      "MossdeepCity_StevensHouse",
+      "EverGrandeCity_HallOfFame"
+    ]
+  },
+  {
+    "name": "mus_ever_grande_pomp",
+    "mid": "songs/pomp/mus_ever_grande_pomp.mid",
+    "volume": 105,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "EverGrandeCity"
+    ]
+  },
+  {
+    "name": "mus_rach2_adagio",
+    "mid": "songs/rach2_adagio/mus_rach2_adagio.mid",
+    "volume": 115,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "SkyPillar_Entrance",
+      "SkyPillar_Outside",
+      "SkyPillar_1F",
+      "SkyPillar_2F",
+      "SkyPillar_3F",
+      "SkyPillar_4F",
+      "SkyPillar_5F",
+      "SkyPillar_Top"
+    ]
+  },
+  {
+    "name": "mus_cave_of_origin_toccata",
+    "mid": "songs/toccata/mus_cave_of_origin_toccata.mid",
+    "volume": 115,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "CaveOfOrigin_Entrance",
+      "CaveOfOrigin_1F"
+    ]
+  },
+  {
+    "name": "mus_shoal_cave_neptune",
+    "mid": "songs/neptune/mus_shoal_cave_neptune.mid",
+    "volume": 110,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "ShoalCave_HighTideEntranceRoom",
+      "ShoalCave_HighTideInnerRoom",
+      "ShoalCave_LowTideEntranceRoom",
+      "ShoalCave_LowTideIceRoom",
+      "ShoalCave_LowTideInnerRoom",
+      "ShoalCave_LowTideLowerRoom",
+      "ShoalCave_LowTideStairsRoom"
+    ]
+  },
+  {
+    "name": "mus_victory_road_zarathustra",
+    "mid": "songs/zarathustra/mus_victory_road_zarathustra.mid",
+    "volume": 115,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "VictoryRoad_1F",
+      "VictoryRoad_B1F",
+      "VictoryRoad_B2F"
+    ]
+  },
+  {
+    "name": "mus_league_hungarian5",
+    "mid": "songs/hungarian5/mus_league_hungarian5.mid",
+    "volume": 112,
+    "reverb": 50,
+    "priority": 0,
+    "map": [
+      "EverGrandeCity_Hall1",
+      "EverGrandeCity_Hall2",
+      "EverGrandeCity_Hall3",
+      "EverGrandeCity_Hall4",
+      "EverGrandeCity_Hall5",
+      "EverGrandeCity_SidneysRoom",
+      "EverGrandeCity_PhoebesRoom",
+      "EverGrandeCity_GlaciasRoom",
+      "EverGrandeCity_DrakesRoom",
+      "EverGrandeCity_ChampionsRoom"
+    ]
+  },
+  {
+    "name": "mus_hall_of_fame",
+    "mid": "songs/clair_de_lune/mus_mossdeep_clair.mid",
+    "replace": "mus_hall_of_fame",
+    "volume": 115,
+    "reverb": 50,
+    "priority": 0
+  },
+  {
+    "name": "mus_credits",
+    "mid": "songs/goin_home/mus_littleroot_goin_home.mid",
+    "replace": "mus_credits",
+    "volume": 110,
+    "reverb": 50,
+    "priority": 0
+  }
+]

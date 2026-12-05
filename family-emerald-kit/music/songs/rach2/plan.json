@@ -1,0 +1,73 @@
+{
+  "title": "Rachmaninoff Piano Concerto No. 2, mvt 1: opening bells + main theme",
+  "source": "rach2-source.mid",
+  "tempo_bpm": 132,
+  "beats_per_bar": 4,
+  "start_beat": 0,
+  "end_beat": 200,
+  "loop_start_beat": 40,
+  "tempo_map": [
+    [
+      28,
+      120
+    ],
+    [
+      32,
+      132
+    ],
+    [
+      196,
+      120
+    ]
+  ],
+  "tracks": [
+    {
+      "name": "melody",
+      "from": [
+        1
+      ],
+      "program": 48,
+      "max_poly": 1,
+      "volume": 118,
+      "pan": 4
+    },
+    {
+      "name": "horn",
+      "from": [
+        1
+      ],
+      "program": 60,
+      "max_poly": 1,
+      "volume": 66,
+      "pan": -10
+    },
+    {
+      "name": "piano",
+      "from": [
+        2
+      ],
+      "program": 1,
+      "max_poly": 5,
+      "volume": 92,
+      "pan": 10
+    },
+    {
+      "name": "bass",
+      "from": [
+        3
+      ],
+      "program": 87,
+      "max_poly": 1,
+      "volume": 96
+    },
+    {
+      "name": "timpani",
+      "from": [
+        4
+      ],
+      "program": 47,
+      "max_poly": 1,
+      "volume": 90
+    }
+  ]
+}

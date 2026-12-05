@@ -43,8 +43,11 @@ VictoryRoad_B2F_Text_VitoDefeat:
 VictoryRoad_B2F_Text_VitoPostBattle:
 	.string "I was better than everyone in my\n"
 	.string "family. I've never lost before…\p"
-	.string "I've lost my confidence…\n"
-	.string "Maybe I'll go home…$"
+	.string "I've lost my confidence… Maybe\n"
+	.string "I'll go home…\p"
+	.string "What good is winning the whole\n"
+	.string "world, if you lose yourself doing\l"
+	.string "it? …I'll go home.$"
 
 VictoryRoad_B2F_Text_OwenIntro:
 	.string "I'd heard that there was a tough\n"
@@ -79,7 +82,9 @@ VictoryRoad_B2F_Text_JulieDefeat:
 
 VictoryRoad_B2F_Text_JuliePostBattle:
 	.string "Gaze on your collected BADGES and\n"
-	.string "remember the TRAINERS you've faced.$"
+	.string "remember the TRAINERS you've\l"
+	.string "faced.\p"
+	.string "And before the end… know thyself.$"
 
 VictoryRoad_B2F_Text_FelixIntro:
 	.string "I've come this far, but the tension's\n"
@@ -90,9 +95,13 @@ VictoryRoad_B2F_Text_FelixDefeat:
 	.string "It hurts…$"
 
 VictoryRoad_B2F_Text_FelixPostBattle:
-	.string "I can't help getting all tense knowing\n"
-	.string "that I'm nearing the POKéMON LEAGUE.\p"
-	.string "It's all I can do to feign calm.$"
+	.string "I can't help getting all tense\n"
+	.string "knowing that I'm nearing the\l"
+	.string "POKéMON LEAGUE.\p"
+	.string "It's all I can do to feign calm.\p"
+	.string "The higher we soar, the smaller we\n"
+	.string "look to those who can't fly. …It's\l"
+	.string "lonely up here.$"
 
 VictoryRoad_B2F_Text_DianneIntro:
 	.string "The elite among the elite gather in\n"

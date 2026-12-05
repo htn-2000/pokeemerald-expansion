@@ -65,23 +65,27 @@ EverGrandeCity_SidneysRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_SidneysRoom_Text_IntroSpeech:
-	.string "Welcome, challenger!\n"
-	.string "I'm SIDNEY of the ELITE FOUR.\p"
-	.string "I like that look you're giving me.\n"
-	.string "I guess you'll give me a good match.\l"
-	.string "That's good! Looking real good!\p"
-	.string "All right! You and me, let's enjoy\n"
-	.string "a battle that can only be staged\l"
-	.string "here in the POKéMON LEAGUE!$"
+	.string "Oh! There's my grandbaby!\p"
+	.string "Come here, let G. SANDY look at you.\n"
+	.string "So skinny! Are you eating enough?\p"
+	.string "All I ever wanted was a simple life.\n"
+	.string "A garden, a porch, Sunday church.\p"
+	.string "Then your mother runs off with\n"
+	.string "TEAM AQUA to flood the whole world!\p"
+	.string "And your father and his volcanoes…\n"
+	.string "I told her that man was trouble.\p"
+	.string "Well! Now that I've got all the time\n"
+	.string "in the world, I took up GHOSTS.\p"
+	.string "Don't make that face, sweetie.\n"
+	.string "Grandma's still got some fight in her!$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat:
-	.string "Well, how do you like that? I lost!\n"
-	.string "Eh, it was fun, so it doesn't matter.$"
+	.string "Oh my! Look at you go, sweetie!$"
 
 EverGrandeCity_SidneysRoom_Text_PostBattleSpeech:
-	.string "Well, listen to what this loser has\n"
-	.string "to say.\p"
-	.string "You've got what it takes to go far.\n"
-	.string "Now, go on to the next room and enjoy\l"
-	.string "your next battle!$"
+	.string "You grew up so well, sweetie.\p"
+	.string "Your parents made their choices,\n"
+	.string "but you turned out just fine.\p"
+	.string "Go on now, don't keep them waiting.\n"
+	.string "And eat something!$"
 

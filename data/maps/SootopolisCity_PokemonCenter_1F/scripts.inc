@@ -44,12 +44,12 @@ SootopolisCity_PokemonCenter_1F_EventScript_WomanNoLegendaries::
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn:
-	.string "WALLACE is rumored to be the toughest\n"
-	.string "TRAINER in the whole HOENN region.\p"
-	.string "This town's GYM is led by the TRAINER\n"
-	.string "who taught WALLACE.\p"
-	.string "But the ELITE FOUR… They're said to be\n"
-	.string "even stronger than WALLACE's mentor.\p"
+	.string "The CHAMPION is rumored to be the\n"
+	.string "toughest TRAINER in all of HOENN.\p"
+	.string "Nobody around here even knows the\n"
+	.string "CHAMPION's name.\p"
+	.string "And the ELITE FOUR stand between you\n"
+	.string "and finding out.\p"
 	.string "How strong could they be?$"
 
 SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
@@ -59,10 +59,11 @@ SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
 	.string "outside.$"
 
 SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon:
-	.string "Whenever, wherever, and whatever\n"
-	.string "happens, I will always be friends with\l"
-	.string "POKéMON.\p"
-	.string "Because it's fun to be with POKéMON!$"
+	.string "MEGGIE told me once that friends\n"
+	.string "don't have to stay in your life to\l"
+	.string "stay in your heart.\p"
+	.string "I didn't get it until I moved\n"
+	.string "here. Now I do.$"
 
 SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends:
 	.string "Aren't POKéMON our friends?\p"
