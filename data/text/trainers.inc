@@ -295,17 +295,16 @@ Route104_Text_IvanPostBattle:
 	.string "I forgot I had to raise my POKéMON…$"
 
 Route104_Text_BillyIntro:
-	.string "Leaving footprints in the sand is\n"
-	.string "so fun!$"
+	.string "My big brother gave me these\n"
+	.string "MAGIKARP to beat you with!$"
 
 Route104_Text_BillyDefeat:
-	.string "Waah! I got sand in my runners!\n"
-	.string "They're all gritty!$"
+	.string "Waah! My brother said they'd\n"
+	.string "get really strong someday!$"
 
 Route104_Text_BillyPostBattle:
-	.string "I want to leave my footprints in\n"
-	.string "the sand everywhere, but they\l"
-	.string "disappear quickly…$"
+	.string "Maybe I should go fishing with\n"
+	.string "my brother and train them more…$"
 
 Route104_Text_HaleyIntro:
 	.string "Should I…\n"
@@ -382,50 +381,54 @@ Route104_Text_WinstonPostRematch:
 	.string "It's so deep, the world of POKéMON…$"
 
 Route104_Text_CindyIntro:
-	.string "We must have been fated to meet.\n"
-	.string "May I ask you for a battle?$"
+	.string "Hi hi, {PLAYER}! MYKO's been\n"
+	.string "fishing for HOURS.\p"
+	.string "I already did the math. He has\n"
+	.string "a 0% chance of catching dinner.\p"
+	.string "So! Battle me while we wait!$"
 
 Route104_Text_CindyDefeat:
-	.string "Oh, my!$"
+	.string "Aww, my poor TANDEMAUS!\n"
+	.string "I'll recalculate!$"
 
 Route104_Text_CindyPostBattle:
-	.string "“Hello” is the beginning of “good-bye.”\n"
-	.string "I hope we meet again.$"
+	.string "MYKO's so cute when he's\n"
+	.string "focused. Don't tell him I said\l"
+	.string "that!$"
 
 Route104_Text_CindyRegister1:
-	.string "Hello, we meet again.\p"
-	.string "We seem to be drawn together. Let's\n"
-	.string "register each other in our POKéNAVS.$"
+	.string "Hi again, {PLAYER}! Let's swap\n"
+	.string "POKéNAV numbers. More battles!$"
 
 Route104_Text_CindyRegister2:
-	.string "We should commemorate how we seem\n"
-	.string "to be drawn to each other.\p"
-	.string "Let's register each other in our\n"
-	.string "POKéNAVS.$"
+	.string "That was fun! Let's swap\n"
+	.string "POKéNAV numbers. More battles!$"
 
 Route104_Text_CindyRematchIntro:
-	.string "Hello, we meet again.\n"
-	.string "May I ask you for a battle?$"
+	.string "Round two! I made a whole\n"
+	.string "strategy this time!$"
 
 Route104_Text_CindyRematchDefeat:
-	.string "Oh, my…\n"
-	.string "I did the best that I could…$"
+	.string "Okay, the strategy needs work.$"
 
 Route104_Text_CindyPostRematch:
-	.string "“Hello” is the beginning of “good-bye.”\n"
-	.string "I hope we meet again.$"
+	.string "MYKO and I are getting PHO\n"
+	.string "later. You should come!$"
 
 Route104_Text_DarianIntro:
-	.string "I fished up a tough-looking POKéMON!\p"
-	.string "It has this magical quality to it!\n"
-	.string "It surely looks tough, yes it does!$"
+	.string "Oh hey, {PLAYER}! Just chilling,\n"
+	.string "catching some MAGIKARP.\p"
+	.string "Wanna see 'em splash around?$"
 
 Route104_Text_DarianDefeat:
-	.string "What the…$"
+	.string "Haha! Yeah, that's fair.\n"
+	.string "They're just babies.$"
 
 Route104_Text_DarianPostBattle:
-	.string "Hey, MAGIKARP, you sure don't live up\n"
-	.string "to your name, do you?$"
+	.string "No big deal. Good day to fish\n"
+	.string "anyway.\p"
+	.string "My little bro TOMMY's got some\n"
+	.string "too. Go easy on him, yeah?$"
 
 Route105_Text_FosterIntro:
 	.string "There's supposed to be a mystical\n"
@@ -1158,33 +1161,32 @@ Route110_Text_DalePostBattle:
 	.string "You have to focus on the floater.$"
 
 Route110_Text_IsabelIntro:
-	.string "Ahahaha! I would go anywhere to show\n"
-	.string "off my delightful POKéMON.$"
+	.string "{PLAYER}? From next door?!\p"
+	.string "We keep saying we'll catch up.\n"
+	.string "Battle first, then we talk!$"
 
 Route110_Text_IsabelDefeated:
-	.string "Oh, dear, this won't do.$"
+	.string "Okay, you win this round!$"
 
 Route110_Text_IsabelPostBattle:
-	.string "Rather than battling, perhaps I should\n"
-	.string "show off my POKéMON at the FAN CLUB.$"
+	.string "That was more fun than the last\n"
+	.string "board game night!\p"
+	.string "…Don't tell anyone I said that.$"
 
 Route110_Text_IsabelRegister:
-	.string "That wasn't close to what I could\n"
-	.string "do to show off my POKéMON.\p"
-	.string "I'll have you as my captive audience\n"
-	.string "as often as possible!$"
+	.string "We can't go this long without\n"
+	.string "catching up again. POKéNAV me!$"
 
 Route110_Text_IsabelRematchIntro:
-	.string "Ahahahaha! I would be happy to show\n"
-	.string "off my POKéMON as often as you like!$"
+	.string "Ready for a rematch?\n"
+	.string "Best two out of three!$"
 
 Route110_Text_IsabelRematchDefeated:
-	.string "Oh, dear, this won't do.$"
+	.string "Ugh! You rolled better again!$"
 
 Route110_Text_IsabelRematchPostBattle:
-	.string "I don't think that I could ever stop\n"
-	.string "from showing off my POKéMON.\p"
-	.string "But I like to battle, too!$"
+	.string "Next board game night, I'm\n"
+	.string "bringing my POKéMON too.$"
 
 Route110_Text_TimmyIntro:
 	.string "I found some cool POKéMON in the grass\n"
@@ -1425,17 +1427,19 @@ Route111_Text_BrookePostRematch:
 	.string "learned better moves…$"
 
 Route111_Text_CeliaIntro:
-	.string "I shouldn't have come to a place like\n"
-	.string "this for a picnic!$"
+	.string "{PLAYER}! I finally got a day\n"
+	.string "off from the hospital.\p"
+	.string "Let's make this battle quick and\n"
+	.string "efficient!$"
 
 Route111_Text_CeliaDefeat:
-	.string "Aww!\n"
-	.string "I really shouldn't have come!$"
+	.string "Well run. I respect a good\n"
+	.string "operation.$"
 
 Route111_Text_CeliaPostBattle:
-	.string "In a sandstorm like this, I can't set\n"
-	.string "the places for a picnic even with my\l"
-	.string "GO-GOGGLES on…$"
+	.string "Stop by my boba shop sometime.\n"
+	.string "First drink's on the house.\p"
+	.string "SINISTCHA helps with the tea.$"
 
 Route111_Text_BryanIntro:
 	.string "How tough are you?\n"
@@ -1749,17 +1753,19 @@ Route113_Text_CobyPostBattle:
 	.string "beaten so easily…$"
 
 Route113_Text_SophieIntro:
-	.string "The warmth here is making me drowsy.\n"
-	.string "Battle with me so I can stay awake.$"
+	.string "Oye, {PLAYER}! You look like\n"
+	.string "you need some fun!\p"
+	.string "Battle first, then a round of\n"
+	.string "CASA MAESTRI. Vamos!$"
 
 Route113_Text_SophieDefeat:
-	.string "This is a dream.\n"
-	.string "I'm sure of it…$"
+	.string "Ay, no! Okay, okay, you win.\n"
+	.string "Salud to you!$"
 
 Route113_Text_SophiePostBattle:
-	.string "Losing burns me up…\n"
-	.string "I'm just going to sleep right here!\l"
-	.string "Zzz!$"
+	.string "Life's too short for boring.\n"
+	.string "Games, friends, good tequila.\p"
+	.string "That's the recipe!$"
 
 Route113_Text_LawrenceIntro:
 	.string "Were you maybe in the middle\n"
@@ -2207,15 +2213,21 @@ Route116_Text_JosePostBattle:
 	.string "So they get strong quickly, too.$"
 
 Route116_Text_JaniceIntro:
-	.string "Let me teach you how strong my\n"
-	.string "adorable POKéMON is!$"
+	.string "YOOO, {PLAYER}! No way!\n"
+	.string "You hacked through a tree just\l"
+	.string "to find me? I LOVE that!\p"
+	.string "Okay okay okay. Battle! Now!\n"
+	.string "Loser does ten cartwheels!$"
 
 Route116_Text_JaniceDefeat:
-	.string "You're a notch above me…$"
+	.string "WHAT?! Okay, that was awesome!\n"
+	.string "Cartwheels it is!$"
 
 Route116_Text_JanicePostBattle:
-	.string "POKéMON that possess cuteness and\n"
-	.string "power, that's ideal, I think.$"
+	.string "LINH and I go way back to\n"
+	.string "college. Tell her I said HEYYY!\p"
+	.string "Whatever's next, I'm so down.\n"
+	.string "Seriously. Anything!$"
 
 Route116_Text_JerryIntro:
 	.string "We learn all sorts of things at the\n"
@@ -2229,7 +2241,7 @@ Route116_Text_JerryDefeat:
 Route116_Text_JerryPostBattle:
 	.string "I'll have to redo some courses at\n"
 	.string "the TRAINER'S SCHOOL.\l"
-	.string "If I don't, ROXANNE will be steamed.$"
+	.string "If I don't, SALMAN will be steamed.$"
 
 Route116_Text_JerryRegister1:
 	.string "I learned at the TRAINER'S SCHOOL\n"
@@ -2255,38 +2267,39 @@ Route116_Text_JerryRematchDefeat:
 Route116_Text_JerryPostRematch:
 	.string "I'll have to redo some courses at\n"
 	.string "the TRAINER'S SCHOOL.\l"
-	.string "If I don't, ROXANNE will be steamed.$"
+	.string "If I don't, SALMAN will be steamed.$"
 
 Route116_Text_KarenIntro:
-	.string "I study at school, and I study on\n"
-	.string "the way home, too!$"
+	.string "Halt! You stand before PRINCESS\n"
+	.string "KAREN and her royal guard!\p"
+	.string "Justice will be served!$"
 
 Route116_Text_KarenDefeat:
-	.string "I'm in shock--I lost?$"
+	.string "Hmph! This is NOT how the\n"
+	.string "story is supposed to go!$"
 
 Route116_Text_KarenPostBattle:
-	.string "Awww, I'll never become an elegant\n"
-	.string "TRAINER like ROXANNE this way!$"
+	.string "A real princess never gives up.\n"
+	.string "I'll win next time. I decree it!$"
 
 Route116_Text_KarenRegister1:
-	.string "Oh, wow! Isn't that a POKéNAV?\n"
-	.string "I have one, too! Please register me!$"
+	.string "A POKéNAV? Excellent! I hereby\n"
+	.string "appoint you my royal contact!$"
 
 Route116_Text_KarenRegister2:
-	.string "Oh, wow! Isn't that a POKéNAV?\n"
-	.string "I have one, too! Please register me!$"
+	.string "A POKéNAV? Excellent! I hereby\n"
+	.string "appoint you my royal contact!$"
 
 Route116_Text_KarenRematchIntro:
-	.string "I studied a whole lot since I saw you.\n"
-	.string "You must see my achievements!$"
+	.string "The royal guard has trained!\n"
+	.string "Prepare for justice!$"
 
 Route116_Text_KarenRematchDefeat:
-	.string "I'm in shock.\n"
-	.string "I lost again?$"
+	.string "Unacceptable! …But fair.$"
 
 Route116_Text_KarenPostRematch:
-	.string "You've beaten ROXANNE?\n"
-	.string "I can't beat you, then. Not yet.$"
+	.string "Fine. You may keep your title.\n"
+	.string "For now.$"
 
 Route116_Text_SarahIntro:
 	.string "Just so you know, I've never once been\n"
@@ -2368,30 +2381,36 @@ Route117_Text_IsaacPostRematch:
 	.string "You should enter them in CONTESTS.$"
 
 Route117_Text_LydiaIntro:
-	.string "Please, allow me to evaluate if you\n"
-	.string "have raised your POKéMON properly.$"
+	.string "{PLAYER}! You got out of ETOILE.\n"
+	.string "Lucky.\p"
+	.string "My boss called me on my day off.\n"
+	.string "TWICE. I need to hit something.$"
 
 Route117_Text_LydiaDefeat:
-	.string "Yes, they are growing properly.$"
+	.string "Great. Now I'm losing on my\n"
+	.string "day off too.$"
 
 Route117_Text_LydiaPostBattle:
-	.string "Try raising POKéMON with more\n"
-	.string "attention to their character traits.$"
+	.string "Should I quit? …Nah. Who'd keep\n"
+	.string "that place running?\p"
+	.string "PAOLO and LINH are out on\n"
+	.string "ROUTE 118. Ask them about HR.$"
 
 Route117_Text_LydiaRegister:
-	.string "I'm glad I met a superb TRAINER in you.\n"
-	.string "I hope to see you again.$"
+	.string "Register me. I need someone to\n"
+	.string "vent to after work.$"
 
 Route117_Text_LydiaRematchIntro:
-	.string "Allow me to reevaluate if you have\n"
-	.string "raised your POKéMON properly.$"
+	.string "HR sent ANOTHER email.\n"
+	.string "Battle me. Please.$"
 
 Route117_Text_LydiaRematchDefeat:
-	.string "They are growing admirably.$"
+	.string "Even worse than my\n"
+	.string "performance review.$"
 
 Route117_Text_LydiaPostRematch:
-	.string "POKéMON seem to like different kinds\n"
-	.string "of {POKEBLOCK}S, depending on their nature.$"
+	.string "Same job, same boss, same HR.\n"
+	.string "At least my EEVEE gets me.$"
 
 Route117_Text_DylanIntro:
 	.string "I'm in the middle of a triathlon, but,\n"
@@ -2576,34 +2595,36 @@ Route117_Text_AishaPostBattle:
 	.string "you're more likely to lose.$"
 
 Route118_Text_RoseIntro:
-	.string "The aroma of flowers has a magical\n"
-	.string "power. It cleanses us body and soul.$"
+	.string "{PLAYER}! Hiii!\p"
+	.string "PAOLO says I need to battle more.\n"
+	.string "I picked the cutest ones!\p"
+	.string "…How does this work again?$"
 
 Route118_Text_RoseDefeat:
-	.string "Oh, dear me.\n"
-	.string "I seem to have lost.$"
+	.string "Oh no! Was that bad? It looked\n"
+	.string "bad.$"
 
 Route118_Text_RosePostBattle:
-	.string "Flowers, POKéMON…\n"
-	.string "I love whatever smells nice.\p"
-	.string "Stinky things…\n"
-	.string "I'll pass.$"
+	.string "You're so good at this! If you\n"
+	.string "ever want a new job, call me.\p"
+	.string "I'm a recruiter, you know! I'd\n"
+	.string "place you in a heartbeat.$"
 
 Route118_Text_RoseRegister:
-	.string "Sniff… That odor--it's a POKéNAV!\n"
-	.string "We must register each other!$"
+	.string "Let's add each other! I love\n"
+	.string "meeting people out here!$"
 
 Route118_Text_RoseRematchIntro:
-	.string "Were you drawn here by the sweet\n"
-	.string "aroma?$"
+	.string "I've been practicing! Well,\n"
+	.string "mostly cuddling them. Battle?$"
 
 Route118_Text_RoseRematchDefeat:
-	.string "The power of aroma…\n"
-	.string "It didn't seem to do much.$"
+	.string "Aww! It's okay, my sweeties.\n"
+	.string "You did great!$"
 
 Route118_Text_RosePostRematch:
-	.string "If you use a sweet aroma properly,\n"
-	.string "POKéMON will be attracted by it.$"
+	.string "My bunnies at home would love\n"
+	.string "these guys. So fluffy!$"
 
 Route118_Text_PerryIntro:
 	.string "BIRD POKéMON that FLY elegantly in\n"
@@ -2618,15 +2639,21 @@ Route118_Text_PerryPostBattle:
 	.string "I'll have to train mine better.$"
 
 Route118_Text_ChesterIntro:
-	.string "Take flight!\n"
-	.string "My BIRD POKéMON!$"
+	.string "MONEY MAN! What's up!\p"
+	.string "LINH and I came out to hike\n"
+	.string "and climb. Good day for it!\p"
+	.string "See my little buddy at the\n"
+	.string "front? Be careful!$"
 
 Route118_Text_ChesterDefeat:
-	.string "They did take flight…$"
+	.string "Ha! You passed. Gold star,\n"
+	.string "MONEY MAN!$"
 
 Route118_Text_ChesterPostBattle:
-	.string "If they'd get stronger, they'd be able\n"
-	.string "to fly more freely…$"
+	.string "A Lv. 1 CYNDAQUIL with a FOCUS\n"
+	.string "SASH. Why not? It works!\p"
+	.string "Go say hi to LINH. She'll\n"
+	.string "probably beat you, though.$"
 
 Route118_Text_BarnyIntro:
 	.string "I'm a FISHERMAN, but also a TRAINER.\n"
@@ -2654,31 +2681,35 @@ Route118_Text_WadePostBattle:
 	.string "between a FISHERMAN and a POKéMON.$"
 
 Route118_Text_DaltonIntro:
-	.string "Let my melody rock your soul!$"
+	.string "{PLAYER}! Last time I saw you,\n"
+	.string "we were tuning up in orchestra.\p"
+	.string "Now let's see if you can keep\n"
+	.string "tempo with my team!$"
 
 Route118_Text_DaltonDefeat:
-	.string "La-lalala…$"
+	.string "Ha! You won fair and square.\n"
+	.string "I'd still demand a recount.$"
 
 Route118_Text_DaltonPostBattle:
-	.string "An electric guitar doesn't always\n"
-	.string "have to be noisy…\p"
-	.string "It can be strummed to squeeze out\n"
-	.string "this heart-stirring melody…$"
+	.string "A good battle's like a good\n"
+	.string "debate. Passion, then respect.\p"
+	.string "Don't forget to vote, by the way!$"
 
 Route118_Text_DaltonRegister:
-	.string "When I compose better melodies,\n"
-	.string "you have to come listen, okay?$"
+	.string "Register me! If there's a rally\n"
+	.string "or a battle, I'm there.$"
 
 Route118_Text_DaltonRematchIntro:
-	.string "A melody from my POKéMON and me…\n"
-	.string "Let us deliver it to your soul.$"
+	.string "Round two. I've been\n"
+	.string "campaigning hard for this one!$"
 
 Route118_Text_DaltonRematchDefeat:
-	.string "La-lalala…$"
+	.string "The people have spoken…\n"
+	.string "and they picked you.$"
 
 Route118_Text_DaltonPostRematch:
-	.string "When I play, my emotions should reach\n"
-	.string "you through my electric guitar…$"
+	.string "Still the best section mate\n"
+	.string "I ever had. Keep it up!$"
 
 Route118_Text_DeandreIntro:
 	.string "Go, go, go!\n"
@@ -3139,16 +3170,20 @@ Route120_Text_LeonelPostBattle:
 	.string "battling with your favorite POKéMON.$"
 
 Route121_Text_VanessaIntro:
-	.string "Will you play with my delightfully\n"
-	.string "pretty POKéMON?$"
+	.string "{PLAYER}! I haven't seen you\n"
+	.string "since pickleball!\p"
+	.string "Let's play. I'll even let you\n"
+	.string "serve first.$"
 
 Route121_Text_VanessaDefeat:
-	.string "This isn't what I meant!$"
+	.string "Game, set, match. Fine, you\n"
+	.string "win this one.$"
 
 Route121_Text_VanessaPostBattle:
-	.string "I'm going to a CONTEST in LILYCOVE.\p"
-	.string "My POKéMON should have no problem\n"
-	.string "sweeping the MASTER CLASS.$"
+	.string "Doctor's note: you need a break.\n"
+	.string "Good food and a board game.\p"
+	.string "I heard there's a new spot in\n"
+	.string "LILYCOVE. My treat next time?$"
 
 Route121_Text_WalterIntro:
 	.string "With my POKéMON, I have traveled\n"
@@ -3338,15 +3373,22 @@ Route121_Text_MarcelPostBattle:
 	.string "before entering any CONTEST.$"
 
 Route123_Text_WendyIntro:
-	.string "Want to determine how strong you are?\n"
-	.string "I'll be the test!$"
+	.string "{PLAYER}?! Wow, it's been\n"
+	.string "YEARS!\p"
+	.string "Surprise! Bet you didn't think\n"
+	.string "you'd see me out here.\p"
+	.string "The kid's napping, so I've got\n"
+	.string "time for one battle. Let's go!$"
 
 Route123_Text_WendyDefeat:
-	.string "You passed with flying colors!$"
+	.string "Ha! Still got it, huh? Good\n"
+	.string "times.$"
 
 Route123_Text_WendyPostBattle:
-	.string "To best even me…\n"
-	.string "Your strength is marvelous!$"
+	.string "Life's busy with the family now,\n"
+	.string "but I wouldn't change a thing.\p"
+	.string "Don't be a stranger this time,\n"
+	.string "okay?$"
 
 Route123_Text_BraxtonIntro:
 	.string "You seem to have a big collection\n"
@@ -4218,27 +4260,36 @@ Route128_Text_AlexaPostBattle:
 	.string "I won't give up after one setback.$"
 
 Route128_Text_RubenIntro:
-	.string "There is no stronger TRAINER than I!$"
+	.string "Whoa, KIP's big brother?!\n"
+	.string "Man, it's been a minute!\p"
+	.string "I ship out for the military\n"
+	.string "soon. One last battle first!$"
 
 Route128_Text_RubenDefeat:
-	.string "This can't be!$"
+	.string "No way… Even my GARCHOMP?\n"
+	.string "KIP's gonna love this.$"
 
 Route128_Text_RubenPostBattle:
-	.string "There probably is no stronger TRAINER\n"
-	.string "than you!$"
+	.string "Me, KIP and WYNN were always\n"
+	.string "inseparable back in school.\p"
+	.string "Tell KIP I said hey, and to\n"
+	.string "write me. Look out for him!$"
 
 Route128_Text_WayneIntro:
-	.string "I want to visit EVER GRANDE, so I\n"
-	.string "caught myself a POKéMON that knows\l"
-	.string "the move WATERFALL to crest the falls.$"
+	.string "Yo, it's KIP's big brother!\p"
+	.string "I'm on a break from my\n"
+	.string "construction management class.\p"
+	.string "Fish aren't biting, though.\n"
+	.string "Maybe you will!$"
 
 Route128_Text_WayneDefeat:
-	.string "I'm crestfallen!$"
+	.string "Ha! Okay, that one got away.$"
 
 Route128_Text_WaynePostBattle:
-	.string "Awww, phooey!\p"
-	.string "My POKéMON knows WATERFALL, but\n"
-	.string "I don't have the SOOTOPOLIS GYM BADGE!$"
+	.string "Did TRISTAN find you? He ships\n"
+	.string "out soon. Wild, right?\p"
+	.string "Anyway, I'm starving. Down for\n"
+	.string "a bite? Literally anything.$"
 
 Route128_Text_HarrisonIntro:
 	.string "You're looking awfully tough.\n"
@@ -4548,17 +4599,20 @@ Route132_Text_MakaylaPostBattle:
 	.string "He's making me blush!$"
 
 Route132_Text_JonathanIntro:
-	.string "Someone's been watching me intently.\n"
-	.string "Was it you?$"
+	.string "Yo! JACOB, from ROUTE 111!\p"
+	.string "Took a break from the firm to\n"
+	.string "get some sun out on the water.\p"
+	.string "Back home was my chill team.\n"
+	.string "This is the real one. Ready?$"
 
 Route132_Text_JonathanDefeat:
-	.string "Wow!\n"
-	.string "That's pretty strong, all right!$"
+	.string "Ha… Okay, that's a wrap.\n"
+	.string "You built that win right.$"
 
 Route132_Text_JonathanPostBattle:
-	.string "I can't shake this feeling that\n"
-	.string "someone's watching me.\p"
-	.string "I can't concentrate!$"
+	.string "No hard feelings. Next round's\n"
+	.string "on me, and I know a good spot\l"
+	.string "for food in SLATEPORT.$"
 
 Route132_Text_PaxtonIntro:
 	.string "Now where could my wife have gone?\n"

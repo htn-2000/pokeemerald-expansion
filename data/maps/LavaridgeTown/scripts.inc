@@ -75,12 +75,10 @@ LavaridgeTown_EventScript_BrendanGiveGoGoggles::
 
 LavaridgeTown_EventScript_RivalExit::
 	closemessage
-	removeobject LOCALID_LAVARIDGE_RIVAL
-	addobject LOCALID_LAVARIDGE_RIVAL_ON_BIKE
 	delay 30
 	call_if_eq VAR_0x8008, 9, LavaridgeTown_EventScript_RivalExit1
 	call_if_ne VAR_0x8008, 9, LavaridgeTown_EventScript_RivalExit2
-	removeobject LOCALID_LAVARIDGE_RIVAL_ON_BIKE
+	removeobject LOCALID_LAVARIDGE_RIVAL
 	setvar VAR_LAVARIDGE_TOWN_STATE, 2
 	clearflag FLAG_HIDE_MAP_NAME_POPUP
 	savebgm MUS_DUMMY
@@ -137,26 +135,26 @@ LavaridgeTown_EventScript_RivalApproachPlayer2::
 
 LavaridgeTown_EventScript_RivalExit1::
 	applymovement LOCALID_PLAYER, LavaridgeTown_Movement_PlayerWatchRivalExit
-	applymovement LOCALID_LAVARIDGE_RIVAL_ON_BIKE, LavaridgeTown_Movement_RivalExit1
+	applymovement LOCALID_LAVARIDGE_RIVAL, LavaridgeTown_Movement_RivalExit1
 	waitmovement 0
 	return
 
 LavaridgeTown_EventScript_RivalExit2::
-	applymovement LOCALID_LAVARIDGE_RIVAL_ON_BIKE, LavaridgeTown_Movement_RivalExit2
+	applymovement LOCALID_LAVARIDGE_RIVAL, LavaridgeTown_Movement_RivalExit2
 	waitmovement 0
 	return
 
 LavaridgeTown_Movement_RivalExit2:
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
-	walk_fast_up
+	walk_right
+	walk_right
+	walk_right
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
 	step_end
 
 LavaridgeTown_Movement_PlayerWatchRivalExit:
@@ -166,15 +164,15 @@ LavaridgeTown_Movement_PlayerWatchRivalExit:
 	step_end
 
 LavaridgeTown_Movement_RivalExit1:
-	walk_fast_down
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
 	step_end
 
 LavaridgeTown_Movement_RivalApproachPlayer2:
@@ -274,48 +272,38 @@ LavaridgeTown_EventScript_HerbShopSign::
 	end
 
 LavaridgeTown_Text_MayNiceBadgesTakeThis:
-	.string "MAY: {PLAYER}{KUN}! Long time no see!\p"
-	.string "Oh? While I visited the hot springs,\n"
-	.string "you got the LAVARIDGE GYM BADGE.\p"
-	.string "You must have collected\n"
-	.string "good POKéMON…\l"
-	.string "No, I believe you raised some.\p"
-	.string "I guess it would be okay for you to\n"
-	.string "have this.$"
+	.string "TATE: Yo, MONKEY! Over here!\p"
+	.string "Look at you, swinging through\n"
+	.string "the GYMS like it's nothing!\p"
+	.string "Thought you'd need these for the\n"
+	.string "desert. Can't have sand in those\l"
+	.string "monkey eyes!$"
 
 LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
-	.string "MAY: With those GO-GOGGLES, you'll\n"
-	.string "have no trouble getting through the\l"
-	.string "desert near ROUTE 111.\p"
-	.string "But, wow, {PLAYER}{KUN}…\n"
-	.string "Challenging GYMS…\p"
-	.string "You're trying hard because you don't\n"
-	.string "want to lose to me, I bet!\p"
-	.string "{PLAYER}{KUN}, I think I should challenge\n"
-	.string "your dad in PETALBURG GYM.\p"
-	.string "See you again!$"
+	.string "TATE: GO-GOGGLES. Sand won't\n"
+	.string "bother you in the desert near\l"
+	.string "ROUTE 111 with those on.\p"
+	.string "Me? I'm heading back to the city.\n"
+	.string "Too much dirt out here for me.\p"
+	.string "Keep climbing, MONKEY.\n"
+	.string "I'll see you at the top!$"
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
-	.string "BRENDAN: {PLAYER}, hey, it's been a while.\n"
-	.string "How's it going?\p"
-	.string "Hmm…\n"
-	.string "That's a decent collection of BADGES.\p"
-	.string "All right, then.\n"
-	.string "You may as well have this.$"
+	.string "TATE: Yo, MONKEY! Over here!\p"
+	.string "Look at you, swinging through\n"
+	.string "the GYMS like it's nothing!\p"
+	.string "Thought you'd need these for the\n"
+	.string "desert. Can't have sand in those\l"
+	.string "monkey eyes!$"
 
 LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
-	.string "BRENDAN: Keep those with you if you're\n"
-	.string "planning on going into that desert near\l"
-	.string "ROUTE 111.\p"
-	.string "There should be some POKéMON that\n"
-	.string "are exclusively desert-dwellers.\l"
-	.string "You might look around for those.\p"
-	.string "As for me…\n"
-	.string "I'm considering challenging NORMAN,\l"
-	.string "the GYM LEADER of PETALBURG.\p"
-	.string "Unlike you, {PLAYER}, your dad looks like\n"
-	.string "he really is tough.\p"
-	.string "See you around!$"
+	.string "TATE: GO-GOGGLES. Sand won't\n"
+	.string "bother you in the desert near\l"
+	.string "ROUTE 111 with those on.\p"
+	.string "Me? I'm heading back to the city.\n"
+	.string "Too much dirt out here for me.\p"
+	.string "Keep climbing, MONKEY.\n"
+	.string "I'll see you at the top!$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
 	.string "I have here an EGG.\p"
@@ -369,13 +357,18 @@ LavaridgeTown_Text_PokemonNippedBackside:
 
 LavaridgeTown_Text_OhYouLikeHotSprings:
 	.string "Oh, you like hot springs, do you?\p"
-	.string "That's surprising for one as young\n"
-	.string "as you.$"
+	.string "You look like you've had a hard\n"
+	.string "few days, dear.\p"
+	.string "Families are complicated. Soak a\n"
+	.string "while. It'll keep.$"
 
 LavaridgeTown_Text_BatheInHotSpringsEveryDay:
-	.string "I bathe in the hot springs every day.\p"
-	.string "I want to become a beautiful and strong\n"
-	.string "GYM LEADER like FLANNERY.$"
+	.string "I bathe in the hot springs every\n"
+	.string "day.\p"
+	.string "I used to want to be exactly like\n"
+	.string "NATALYN.\p"
+	.string "Now I just want to be someone\n"
+	.string "she'd want to battle.$"
 
 LavaridgeTown_Text_IfPokemonInHotSprings:
 	.string "If people put POKéMON in hot springs,\n"
@@ -384,11 +377,15 @@ LavaridgeTown_Text_IfPokemonInHotSprings:
 	.string "a bubble bath, or even a lava bath…$"
 
 LavaridgeTown_Text_HotSpringsClaims:
-	.string "They're claiming that these hot springs\n"
-	.string "are good for calming nervous tension,\l"
-	.string "relieving aching muscles, solving\l"
+	.string "They're claiming that these hot\n"
+	.string "springs are good for calming\l"
+	.string "nervous tension,\p"
+	.string "relieving aching muscles, solving\n"
 	.string "romantic problems, and attracting\l"
-	.string "money…$"
+	.string "money…\p"
+	.string "The grass is always greener on the\n"
+	.string "other side. The water's just as\l"
+	.string "warm on this side, though.$"
 
 LavaridgeTown_Text_TownSign:
 	.string "LAVARIDGE TOWN\p"
@@ -397,7 +394,7 @@ LavaridgeTown_Text_TownSign:
 
 LavaridgeTown_Text_GymSign:
 	.string "LAVARIDGE TOWN POKéMON GYM\n"
-	.string "LEADER: FLANNERY\l"
+	.string "LEADER: NATALYN\l"
 	.string "“One with a fiery passion that burns!”$"
 
 LavaridgeTown_Text_HerbShopSign:

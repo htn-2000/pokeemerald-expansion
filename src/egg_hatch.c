@@ -337,7 +337,9 @@ static void AddHatchedMonToParty(u8 id)
     metLevel = 0;
     SetMonData(mon, MON_DATA_MET_LEVEL, &metLevel);
 
-    metLocation = GetCurrentRegionMapSectionId();
+    metLocation = GetMonData(mon, MON_DATA_MET_LOCATION);
+    if (metLocation < MAPSEC_GIFT_BIRCHS_BAG || metLocation >= MAPSEC_NONE)
+        metLocation = GetCurrentRegionMapSectionId(); // gift eggs keep their gift location
     SetMonData(mon, MON_DATA_MET_LOCATION, &metLocation);
 
     SetMonData(mon, MON_DATA_MET_GAME, &gGameVersion);

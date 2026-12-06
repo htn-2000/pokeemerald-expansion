@@ -2,6 +2,7 @@ SkyPillar_Top_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, SkyPillar_Top_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, SkyPillar_Top_OnTransition
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, SkyPillar_Top_OnWarp
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, SkyPillar_Top_OnFrame
 	.byte 0
 
 SkyPillar_Top_OnResume:
@@ -15,6 +16,7 @@ SkyPillar_Top_EventScript_TryRemoveRayquaza::
 	return
 
 SkyPillar_Top_OnTransition:
+	call SkyPillar_EventScript_MagmaStandVisibility
 	call_if_lt VAR_SKY_PILLAR_STATE, 2, SkyPillar_Top_EventScript_SetCleanLayout
 	call_if_ge VAR_SKY_PILLAR_STATE, 2, SkyPillar_Top_EventScript_TryShowRayquaza
 	end
@@ -179,4 +181,116 @@ SkyPillar_Top_Movement_CameraPanDown:
 
 SkyPillar_Top_Text_RayquazaFlewOff:
 	.string "The awakened RAYQUAZA flew off…$"
+
+SkyPillar_Top_OnFrame:
+	map_script_2 VAR_UNUSED_0x40FC, 0, SkyPillar_Top_EventScript_MagmaStandoff
+	.2byte 0
+
+SkyPillar_Top_EventScript_MagmaStandoff::
+	lockall
+	setvar VAR_UNUSED_0x40FC, 1
+	goto_if_ne VAR_SOOTOPOLIS_CITY_STATE, 4, SkyPillar_Top_EventScript_MagmaStandoffEnd
+	delay 20
+	msgbox SkyPillar_Top_Text_ArizIveGotTomas, MSGBOX_DEFAULT
+	msgbox SkyPillar_Top_Text_TomasTooLate, MSGBOX_DEFAULT
+	closemessage
+SkyPillar_Top_EventScript_MagmaStandoffEnd:
+	releaseall
+	end
+
+SkyPillar_Top_EventScript_Ariz::
+	lock
+	msgbox SkyPillar_Top_Text_ArizTalk, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Top_EventScript_Tomas::
+	lock
+	msgbox SkyPillar_Top_Text_TomasTalk, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Top_EventScript_Quoc::
+	trainerbattle_single TRAINER_QUOC_SKY_PILLAR, SkyPillar_Top_Text_QuocIntro, SkyPillar_Top_Text_QuocDefeat, SkyPillar_Top_EventScript_QuocDefeated
+	msgbox SkyPillar_Top_Text_QuocGoOn, MSGBOX_NPC
+	end
+
+SkyPillar_Top_EventScript_QuocDefeated::
+	msgbox SkyPillar_Top_Text_QuocProud, MSGBOX_DEFAULT
+	msgbox SkyPillar_Top_Text_TomasAlright, MSGBOX_DEFAULT
+	msgbox SkyPillar_Top_Text_ArizGo, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SKY_PILLAR_QUOC, SkyPillar_Top_Movement_QuocStepAside
+	waitmovement 0
+	clearflag FLAG_HIDE_SOOTOPOLIS_CITY_MAXIE
+	release
+	end
+
+SkyPillar_Top_Movement_QuocStepAside:
+	walk_up
+	walk_left
+	face_right
+	step_end
+
+SkyPillar_Top_Text_ArizIveGotTomas:
+	.string "ARIZ: …{PLAYER}.\p"
+	.string "…I've got TOMAS.\p"
+	.string "…Go.$"
+
+SkyPillar_Top_Text_TomasTooLate:
+	.string "TOMAS: Hehehe… The BOSS's kid.\n"
+	.string "You're too late!$"
+
+SkyPillar_Top_Text_ArizTalk:
+	.string "ARIZ: …Go. Your dad's waiting.$"
+
+SkyPillar_Top_Text_TomasTalk:
+	.string "TOMAS: Can't you see I'm a little\n"
+	.string "busy with your hooded friend\l"
+	.string "here?!$"
+
+SkyPillar_Top_Text_QuocIntro:
+	.string "QUOC: So. You came all this way.\n"
+	.string "Up a tower. In this weather. Your\l"
+	.string "mother would have a fit.\p"
+	.string "KYOGRE is weak. You saw to that\n"
+	.string "yourself.\p"
+	.string "Now GROUDON finishes it, cleanly.\n"
+	.string "No sky dragon. No interruptions.\p"
+	.string "Years, I've fought for this. A\n"
+	.string "world with more land for my kids\l"
+	.string "to grow up on.\p"
+	.string "…And you're the last thing in the\n"
+	.string "way. Of course you are.\p"
+	.string "One last time. Let me remind you\n"
+	.string "who's in charge of this house!$"
+
+SkyPillar_Top_Text_QuocDefeat:
+	.string "…Hah.$"
+
+SkyPillar_Top_Text_QuocProud:
+	.string "QUOC: …Hahaha… HAHAHAHA!\p"
+	.string "Look at this little… Beaten by my\n"
+	.string "own kid. Again!\p"
+	.string "…What am I doing? Fighting my own\n"
+	.string "kid on top of a tower, for a world\l"
+	.string "I said was for my kids.\p"
+	.string "I've been a fool. A stubborn old\n"
+	.string "fool.\p"
+	.string "…I knew you were a CHINESE MONKEY.\p"
+	.string "…I'm proud of you, kid. I really\n"
+	.string "am.\p"
+	.string "Go on. Wake it up. Your old man\n"
+	.string "will clean up the mess.$"
+
+SkyPillar_Top_Text_TomasAlright:
+	.string "TOMAS: BOSS…? …Hehe. Yeah.\n"
+	.string "Alright.$"
+
+SkyPillar_Top_Text_ArizGo:
+	.string "ARIZ: … … …\p"
+	.string "…Go.$"
+
+SkyPillar_Top_Text_QuocGoOn:
+	.string "QUOC: Go on. Wake it up.$"
 

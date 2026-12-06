@@ -6,39 +6,37 @@ Gender: Male
 Music: Male
 
 === PARTNER_STEVEN ===
-Name: STEVEN
+Name: KIP
 Class: Rival
 Pic: Steven
 Gender: Male
 Music: Male
 AI: Basic Trainer
 
-Metang
-Brave Nature
-Level: 42
+Melmetal @ Sitrus Berry
+Ability: Iron Fist
+Level: 69
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Def / 6 SpA
-- Light Screen
-- Psychic
-- Reflect
-- Metal Claw
+- Double Iron Bash
+- Thunder Punch
+- Ice Punch
+- Acid Armor
 
-Skarmory
-Impish Nature
-Level: 43
+Falinks @ Black Belt
+Ability: Defiant
+Level: 69
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 6 SpA / 252 SpD
-- Toxic
-- Aerial Ace
-- Protect
-- Steel Wing
+- No Retreat
+- Close Combat
+- Iron Head
+- Rock Slide
 
-Aggron
-Adamant Nature
-Level: 44
+Metagross @ Metagrossite
+Ability: Clear Body
+Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 SpA / 6 SpD
-- Thunder
-- Protect
-- Solar Beam
-- Dragon Claw
+- Meteor Mash
+- Zen Headbutt
+- Ice Punch
+- Bullet Punch
+

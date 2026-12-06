@@ -2,7 +2,7 @@ Route107_MapScripts::
 	.byte 0
 
 Route107_EventScript_Darrin::
-	trainerbattle_single TRAINER_DARRIN, Route107_Text_DarrinIntro, Route107_Text_DarrinDefeated
+	trainerbattle_single TRAINER_DARRIN, Route107_Text_DarrinIntro, Route107_Text_DarrinDefeated, Route107_EventScript_DarrinReward
 	msgbox Route107_Text_DarrinPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -52,3 +52,8 @@ Route107_EventScript_Camron::
 	msgbox Route107_Text_CamronPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+
+Route107_EventScript_DarrinReward::
+	giveitem ITEM_SEA_INCENSE
+	release
+	end

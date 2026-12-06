@@ -99,7 +99,7 @@ Route113_EventScript_RematchLao::
 	end
 
 Route113_EventScript_Lung::
-	trainerbattle_single TRAINER_LUNG, Route113_Text_LungIntro, Route113_Text_LungDefeat
+	trainerbattle_single TRAINER_LUNG, Route113_Text_LungIntro, Route113_Text_LungDefeat, Route113_EventScript_LungReward
 	msgbox Route113_Text_LungPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -140,10 +140,10 @@ Route113_Text_AshCanBeFashionedIntoGlass:
 	.string "It can be fashioned into glass.$"
 
 Route113_Text_FunWalkingThroughAsh:
-	.string "It's fun walking through the volcano's\n"
-	.string "ashes on the ground and grass.\p"
-	.string "You can see where you walked--it's\n"
-	.string "really neat!$"
+	.string "You can see your footprints in the\n"
+	.string "ash. Look back at them!\p"
+	.string "Way more fun than staring at\n"
+	.string "someone else's.$"
 
 Route113_Text_RouteSign111:
 	.string "ROUTE 113\n"
@@ -164,3 +164,8 @@ Route113_Text_GlassWorkshopSign:
 	.string "GLASS WORKSHOP\n"
 	.string "“Turning Volcanic Ash into Glass Items”$"
 
+
+Route113_EventScript_LungReward::
+	giveitem ITEM_WIDE_LENS
+	release
+	end

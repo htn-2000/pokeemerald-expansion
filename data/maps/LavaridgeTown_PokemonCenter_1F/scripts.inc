@@ -29,10 +29,14 @@ LavaridgeTown_PokemonCenter_1F_EventScript_Gentleman::
 	end
 
 LavaridgeTown_PokemonCenter_1F_Text_TrainersPokemonSpendTimeTogether:
-	.string "I think POKéMON get closer to their\n"
-	.string "TRAINERS if they spend time together.\p"
-	.string "The longer the better.\n"
-	.string "That's what I think.$"
+	.string "I think POKéMON get closer to\n"
+	.string "their TRAINERS if they spend time\l"
+	.string "together.\p"
+	.string "The longer the better. That's what\n"
+	.string "I think.\p"
+	.string "Don't look at other people's\n"
+	.string "POKéMON and wish. Comparison is\l"
+	.string "the thief of joy.$"
 
 LavaridgeTown_PokemonCenter_1F_Text_HotSpringCanInvigorate:
 	.string "It's sort of magical how just sitting\n"

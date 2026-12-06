@@ -10,6 +10,7 @@ MtPyre_6F_EventScript_Valerie::
 	end
 
 MtPyre_6F_EventScript_RegisterValerie::
+	giveitem ITEM_SPELL_TAG
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox MtPyre_6F_Text_ValerieRegister, MSGBOX_DEFAULT

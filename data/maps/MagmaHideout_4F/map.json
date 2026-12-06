@@ -2,7 +2,7 @@
   "id": "MAP_MAGMA_HIDEOUT_4F",
   "name": "MagmaHideout_4F",
   "layout": "LAYOUT_MAGMA_HIDEOUT_4F",
-  "music": "MUS_AQUA_MAGMA_HIDEOUT",
+  "music": "MUS_ISLE_OF_THE_DEAD",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_MAGMA_HIDEOUT",
   "requires_flash": false,
@@ -73,7 +73,7 @@
     },
     {
       "local_id": "LOCALID_MAGMA_HIDEOUT_4F_TABITHA",
-      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
+      "graphics_id": "OBJ_EVENT_GFX_TOMAS",
       "x": 22,
       "y": 4,
       "elevation": 0,
@@ -125,6 +125,62 @@
       "trainer_sight_or_berry_tree_id": "ITEM_MAX_REVIVE",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_MAGMA_HIDEOUT_4F_MAX_REVIVE"
+    },
+    {
+      "local_id": "LOCALID_STORY_HIDEOUT_4F_ALLY",
+      "graphics_id": "OBJ_EVENT_GFX_DRAKE",
+      "x": 41,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Story_Hideout_KIP",
+      "flag": "FLAG_UNUSED_0x033"
+    },
+    {
+      "local_id": "LOCALID_STORY_HIDEOUT_4F_ALLYMON",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(KINGAMBIT)",
+      "x": 42,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_JOG_IN_PLACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_UNUSED_0x033"
+    },
+    {
+      "local_id": "LOCALID_STORY_HIDEOUT_4F_FOEMON",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(WEEZING)",
+      "x": 43,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_JOG_IN_PLACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_UNUSED_0x033"
+    },
+    {
+      "local_id": "LOCALID_STORY_HIDEOUT_4F_FOE",
+      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
+      "x": 44,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Story_Hideout_Foe3",
+      "flag": "FLAG_UNUSED_0x033"
     }
   ],
   "warp_events": [
@@ -144,5 +200,14 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 14,
+      "y": 23,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Story_EventScript_QuocDesk"
+    }
+  ]
 }

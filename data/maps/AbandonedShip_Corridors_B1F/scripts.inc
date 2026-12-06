@@ -49,7 +49,7 @@ AbandonedShip_Corridors_B1F_EventScript_DoorIsUnlocked::
 	end
 
 AbandonedShip_Corridors_B1F_EventScript_Duncan::
-	trainerbattle_single TRAINER_DUNCAN, AbandonedShip_Corridors_B1F_Text_DuncanIntro, AbandonedShip_Corridors_B1F_Text_DuncanDefeat
+	trainerbattle_single TRAINER_DUNCAN, AbandonedShip_Corridors_B1F_Text_DuncanIntro, AbandonedShip_Corridors_B1F_Text_DuncanDefeat, AbandonedShip_Corridors_B1F_EventScript_DuncanReward
 	msgbox AbandonedShip_Corridors_B1F_Text_DuncanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -84,3 +84,8 @@ AbandonedShip_Corridors_B1F_Text_InsertedStorageKey:
 AbandonedShip_Text_TheDoorIsOpen:
 	.string "The door is open.$"
 
+
+AbandonedShip_Corridors_B1F_EventScript_DuncanReward::
+	giveitem ITEM_CHOICE_SPECS
+	release
+	end

@@ -12,47 +12,36 @@ SeafloorCavern_Room3_EventScript_Grunt5::
 	end
 
 SeafloorCavern_Room3_Text_ShellyIntro:
-	.string "Ahahahaha!\p"
-	.string "How did you manage to get here without\n"
-	.string "a submarine?\l"
-	.string "What an impressive child!\p"
-	.string "But… It won't do to have you\n"
-	.string "meddling about here.\p"
-	.string "And, I do want payback for what\n"
-	.string "happened at the WEATHER INSTITUTE…\p"
-	.string "I'm going to give you a little taste\n"
-	.string "of pain! Resign yourself to it!$"
+	.string "Ahahahaha! You got here without a\n"
+	.string "submarine? What a child!\p"
+	.string "The BOSS would be so proud… if she\n"
+	.string "weren't so worried.\p"
+	.string "And I still owe you for the\n"
+	.string "WEATHER INSTITUTE and our HIDEOUT!\p"
+	.string "Resign yourself to a little pain!$"
 
 SeafloorCavern_Room3_Text_ShellyDefeat:
 	.string "Ahahahaha!\p"
 	.string "Ouch!$"
 
 SeafloorCavern_Room3_Text_ShellyPostBattle:
-	.string "Ahahahaha!\n"
-	.string "You're so darn strong.\p"
-	.string "It's terribly disappointing that you're\n"
-	.string "not a TEAM AQUA member.\p"
-	.string "You could have enjoyed the fabulous\n"
-	.string "world our BOSS has promised as\l"
-	.string "one of us…$"
+	.string "Ahahahaha! You're so darn strong.\n"
+	.string "Too bad you're not one of us.\p"
+	.string "Go on. Your mother's waiting… even\n"
+	.string "if she won't say it.$"
 
 SeafloorCavern_Room3_Text_Grunt5Intro:
-	.string "For our dream to become real, we need\n"
-	.string "the power of POKéMON.\p"
-	.string "But meddlers like you use the power of\n"
-	.string "POKéMON to mess with us even at\l"
-	.string "a place like this!\p"
-	.string "Life just doesn't work the way we\n"
-	.string "need it to!$"
+	.string "For our dream to come true, we\n"
+	.string "need the power of POKéMON.\p"
+	.string "But you keep using that power to\n"
+	.string "stop us! Even her own kid!$"
 
 SeafloorCavern_Room3_Text_Grunt5Defeat:
 	.string "Gwah!$"
 
 SeafloorCavern_Room3_Text_Grunt5PostBattle:
-	.string "You know, we don't dare question\n"
-	.string "the motives of our leader.\p"
-	.string "But here you are, just some punk,\n"
-	.string "going up against our BOSS.\p"
-	.string "Maybe…\n"
-	.string "You must be something…$"
+	.string "We never question the BOSS. But\n"
+	.string "you do. Every single time.\p"
+	.string "Maybe that's what she needed all\n"
+	.string "along.$"
 

@@ -1,0 +1,73 @@
+{
+ "title": "Elgar, Pomp and Circumstance March No. 1, trio (Ever Grande City)",
+ "source": "pomp-source.mid",
+ "tempo_bpm": 72,
+ "beats_per_bar": 2,
+ "start_beat": 0,
+ "end_beat": 112,
+ "loop_start_beat": 0,
+ "tracks": [
+  {
+   "name": "melody",
+   "from": [
+    1
+   ],
+   "program": 48,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 100,
+   "pan": 6
+  },
+  {
+   "name": "brass",
+   "from": [
+    2
+   ],
+   "program": 61,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 96,
+   "pan": -10
+  },
+  {
+   "name": "strings",
+   "from": [
+    3
+   ],
+   "program": 49,
+   "pick": "top",
+   "max_poly": 2,
+   "volume": 56,
+   "pan": 14
+  },
+  {
+   "name": "organ",
+   "from": [
+    4
+   ],
+   "program": 19,
+   "pick": "top",
+   "max_poly": 2,
+   "volume": 50,
+   "pan": 14
+  },
+  {
+   "name": "bass",
+   "from": [
+    5
+   ],
+   "program": 87,
+   "max_poly": 1,
+   "volume": 60
+  },
+  {
+   "name": "timp",
+   "from": [
+    6
+   ],
+   "program": 47,
+   "max_poly": 1,
+   "volume": 74
+  }
+ ]
+}

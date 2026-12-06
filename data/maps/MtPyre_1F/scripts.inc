@@ -37,9 +37,12 @@ MtPyre_1F_Text_ExplainCleanseTag:
 	.string "It will help ward off wild POKéMON.$"
 
 MtPyre_1F_Text_ComeToPayRespects:
-	.string "Did you come to pay your respect\n"
-	.string "to the spirits of departed POKéMON?\p"
-	.string "You must care for your POKéMON a lot.$"
+	.string "People think the ones resting here\n"
+	.string "are alone.\p"
+	.string "But someone climbs up every single\n"
+	.string "day to talk to them.\p"
+	.string "Nobody is ever as alone as they\n"
+	.string "feel.$"
 
 MtPyre_1F_Text_RestingPlaceOfZigzagoon:
 	.string "This is the final resting place of my\n"

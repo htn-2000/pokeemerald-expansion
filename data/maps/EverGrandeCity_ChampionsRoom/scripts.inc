@@ -38,7 +38,12 @@ EverGrandeCity_ChampionsRoom_Movement_PlayerApproachWallace:
 	step_end
 
 EverGrandeCity_ChampionsRoom_EventScript_Wallace::
-	playbgm MUS_ENCOUNTER_CHAMPION, FALSE
+	playse SE_M_GUST
+	playbgm MUS_NOCTURNE20, FALSE
+	msgbox Story_Text_ChampionWhisper, MSGBOX_DEFAULT
+	closemessage
+	fadeoutbgm 2
+	delay 30
 	msgbox EverGrandeCity_ChampionsRoom_Text_IntroSpeech, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_WALLACE, EverGrandeCity_ChampionsRoom_Text_Defeat
 	goto EverGrandeCity_ChampionsRoom_EventScript_Defeated
@@ -52,14 +57,33 @@ EverGrandeCity_ChampionsRoom_EventScript_Defeated::
 	msgbox EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT
 	closemessage
 	playse SE_DOOR
-	checkplayergender
-	call_if_eq VAR_RESULT, MALE, EverGrandeCity_ChampionsRoom_EventScript_PlayMayMusic
-	call_if_eq VAR_RESULT, FEMALE, EverGrandeCity_ChampionsRoom_EventScript_PlayBrendanMusic
-	addobject LOCALID_CHAMPIONS_ROOM_RIVAL
-	call EverGrandeCity_ChampionsRoom_EventScript_RivalApproachPlayer
-	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, EverGrandeCity_ChampionsRoom_EventScript_MayAdvice
-	goto_if_eq VAR_RESULT, FEMALE, EverGrandeCity_ChampionsRoom_EventScript_BrendanAdvice
+	playbgm MUS_NIMROD, FALSE
+	addobject LOCALID_CHAMPIONS_ROOM_TATE
+	applymovement LOCALID_CHAMPIONS_ROOM_TATE, EverGrandeCity_ChampionsRoom_Movement_TATERunIn
+	waitmovement 0
+	msgbox EverGrandeCity_ChampionsRoom_Text_TATECongrats, MSGBOX_DEFAULT
+	closemessage
+	addobject LOCALID_CHAMPIONS_ROOM_KIP
+	applymovement LOCALID_CHAMPIONS_ROOM_KIP, EverGrandeCity_ChampionsRoom_Movement_KIPRunIn
+	waitmovement 0
+	msgbox EverGrandeCity_ChampionsRoom_Text_KIPCongrats, MSGBOX_DEFAULT
+	closemessage
+	addobject LOCALID_CHAMPIONS_ROOM_QUOC
+	applymovement LOCALID_CHAMPIONS_ROOM_QUOC, EverGrandeCity_ChampionsRoom_Movement_QUOCRunIn
+	waitmovement 0
+	msgbox EverGrandeCity_ChampionsRoom_Text_QUOCCongrats, MSGBOX_DEFAULT
+	closemessage
+	addobject LOCALID_CHAMPIONS_ROOM_SHANA
+	applymovement LOCALID_CHAMPIONS_ROOM_SHANA, EverGrandeCity_ChampionsRoom_Movement_SHANARunIn
+	waitmovement 0
+	msgbox EverGrandeCity_ChampionsRoom_Text_SHANACongrats, MSGBOX_DEFAULT
+	closemessage
+	addobject LOCALID_CHAMPIONS_ROOM_GSANDY
+	applymovement LOCALID_CHAMPIONS_ROOM_GSANDY, EverGrandeCity_ChampionsRoom_Movement_GSANDYRunIn
+	waitmovement 0
+	msgbox EverGrandeCity_ChampionsRoom_Text_GSANDYCongrats, MSGBOX_DEFAULT
+	closemessage
+	goto EverGrandeCity_ChampionsRoom_EventScript_BirchArrivesExitForHoF
 	end
 
 EverGrandeCity_ChampionsRoom_EventScript_PlayMayMusic::
@@ -101,33 +125,40 @@ EverGrandeCity_ChampionsRoom_EventScript_BirchArrivesExitForHoF::
 	addobject LOCALID_CHAMPIONS_ROOM_BIRCH
 	applymovement LOCALID_CHAMPIONS_ROOM_BIRCH, EverGrandeCity_ChampionsRoom_Movement_BirchArrives
 	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	msgbox EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex, MSGBOX_DEFAULT
 	call ProfBirch_EventScript_RatePokedex
 	msgbox EverGrandeCity_ChampionsRoom_Text_BirchCongratulations, MSGBOX_DEFAULT
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
 	applymovement LOCALID_CHAMPIONS_ROOM_WALLACE, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
 	delay 20
 	applymovement LOCALID_CHAMPIONS_ROOM_WALLACE, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	msgbox EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe, MSGBOX_DEFAULT
+	msgbox EverGrandeCity_ChampionsRoom_Text_LightFades, MSGBOX_DEFAULT
+	closemessage
+	playse SE_M_MOONLIGHT
+	delay 30
+	removeobject LOCALID_CHAMPIONS_ROOM_WALLACE
+	addobject LOCALID_CHAMPIONS_ROOM_LIGHT
+	waitse
+	msgbox EverGrandeCity_ChampionsRoom_Text_LightFollowMe, MSGBOX_DEFAULT
 	closemessage
 	delay 30
-	applymovement LOCALID_CHAMPIONS_ROOM_WALLACE, EverGrandeCity_ChampionsRoom_Movement_WallaceExitStart
+	applymovement LOCALID_CHAMPIONS_ROOM_LIGHT, EverGrandeCity_ChampionsRoom_Movement_WallaceExitStart
 	applymovement LOCALID_PLAYER, EverGrandeCity_ChampionsRoom_Movement_PlayerExitStart
 	applymovement LOCALID_CHAMPIONS_ROOM_BIRCH, Common_Movement_WalkInPlaceFasterUp
-	applymovement LOCALID_CHAMPIONS_ROOM_RIVAL, EverGrandeCity_ChampionsRoom_Movement_RivalFollows
 	waitmovement 0
 	delay 20
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	msgbox EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside, MSGBOX_DEFAULT
-	checkplayergender
-	call_if_eq VAR_RESULT, MALE, EverGrandeCity_ChampionsRoom_EventScript_MayCongratulations
-	call_if_eq VAR_RESULT, FEMALE, EverGrandeCity_ChampionsRoom_EventScript_BrendanCongratulations
+	msgbox EverGrandeCity_ChampionsRoom_Text_MayCongratulations, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_CHAMPIONS_ROOM_WALLACE, EverGrandeCity_ChampionsRoom_Movement_WallaceExit
+	applymovement LOCALID_CHAMPIONS_ROOM_LIGHT, EverGrandeCity_ChampionsRoom_Movement_WallaceExit
 	applymovement LOCALID_PLAYER, EverGrandeCity_ChampionsRoom_Movement_PlayerExit
 	waitmovement 0
 	setflag FLAG_HIDE_PETALBURG_GYM_GREETER
@@ -214,57 +245,53 @@ EverGrandeCity_ChampionsRoom_Movement_BirchArrives:
 	walk_up
 	walk_up
 	walk_up
-	walk_right
-	walk_up
-	walk_in_place_faster_left
 	step_end
 
 EverGrandeCity_ChampionsRoom_Text_IntroSpeech:
-	.string "WALLACE: Welcome, {PLAYER}{KUN}.\p"
-	.string "That incident in SOOTOPOLIS CITY…\n"
-	.string "That was superb work, putting an end\l"
-	.string "to that crisis all by yourself.\p"
-	.string "Oops!\p"
-	.string "It wouldn't be fair to say that you\n"
-	.string "alone ended the crisis.\p"
-	.string "You overcame that difficult situation\n"
-	.string "by working as one with your POKéMON.\p"
-	.string "We TRAINERS raise POKéMON by giving\n"
-	.string "them items and by teaching them new\l"
-	.string "techniques for battle.\p"
-	.string "But we ourselves also learn many\n"
-	.string "things from POKéMON.\p"
-	.string "And this is where your achievements\n"
-	.string "are put to the test against what\l"
-	.string "others like you have achieved.\p"
-	.string "Now!\p"
-	.string "Who can most elegantly dance with\n"
-	.string "their POKéMON in HOENN?\p"
-	.string "Show me right here and now!$"
+	.string "HESTON: Hello, {PLAYER}.\p"
+	.string "I'm glad you made it here.\p"
+	.string "You see, you've experienced many\n"
+	.string "friends, family, and acquaintances.\p"
+	.string "But you've also faced many\n"
+	.string "challenges on the road to get here.\p"
+	.string "The spirit of adventure…\n"
+	.string "the pleasures of gluttony…\p"
+	.string "The pain of sadness…\n"
+	.string "the nerve of envy…\p"
+	.string "The blood of your anger…\n"
+	.string "The coldness of isolation…\p"
+	.string "And finally… the desire to be\n"
+	.string "greater than yourself… Ambition.\p"
+	.string "Today, you overcome those emotions.\n"
+	.string "You overcome the greatest enemy\l"
+	.string "to being the best version you\l"
+	.string "can be.\p"
+	.string "Yourself.$"
 
 EverGrandeCity_ChampionsRoom_Text_Defeat:
-	.string "I, the CHAMPION, fall in defeat…\p"
-	.string "That was wonderful work.\n"
-	.string "You were elegant, infuriatingly so.\l"
-	.string "And yet it was utterly glorious!\p"
-	.string "Kudos to you, {PLAYER}{KUN}!\p"
-	.string "You are a truly noble POKéMON\n"
-	.string "TRAINER!$"
+	.string "HESTON: …\p"
+	.string "So this is what it feels like\n"
+	.string "to finally beat yourself.\p"
+	.string "Well done, {PLAYER}.$"
 
 EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
-	.string "WALLACE: The POKéMON you sent into\n"
-	.string "battle…\p"
-	.string "At times they danced like a spring\n"
-	.string "breeze, and at times they struck\l"
-	.string "like lightning.\p"
-	.string "It was with light, yet surefooted,\n"
-	.string "elegance that you led your POKéMON.\p"
-	.string "Even I felt bedazzled by your\n"
-	.string "masterful performance!\p"
-	.string "You now stand at the glorious peak\n"
-	.string "of the POKéMON LEAGUE.\p"
-	.string "I now proclaim you to be the new\n"
-	.string "HOENN region…$"
+	.string "HESTON: Every emotion you faced…\n"
+	.string "you didn't run from any of them.\p"
+	.string "You carried them all this way, and\n"
+	.string "you let them make you stronger.\p"
+	.string "A falcon from across the sea. A\n"
+	.string "teacher on the mat.\p"
+	.string "A brother at your side, and one\n"
+	.string "waiting at the top.\p"
+	.string "A father who finally laughed. A\n"
+	.string "mother who let go.\p"
+	.string "And an old friend who finally said\n"
+	.string "something.\p"
+	.string "You're not the person who started\n"
+	.string "this journey anymore.\p"
+	.string "You're better.\p"
+	.string "And so, I now proclaim you to be\n"
+	.string "the new HOENN region…$"
 
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
 	.string "MAY: {PLAYER}{KUN}!\p"
@@ -290,13 +317,13 @@ EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:
 
 EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
 	.string "PROF. BIRCH: See?\n"
-	.string "What did I tell you, {RIVAL}?\p"
+	.string "What did I tell you all?\p"
 	.string "Didn't I tell you that you don't need\n"
 	.string "to worry about {PLAYER}{KUN}?\p"
 	.string "… … … … … … … …\n"
 	.string "{PLAYER}{KUN}, you've finally done it.\p"
-	.string "When I heard that you defeated your\n"
-	.string "own father at the PETALBURG GYM,\l"
+	.string "When I heard that you defeated MAX\n"
+	.string "at the PETALBURG GYM,\l"
 	.string "I thought perhaps you had a chance…\p"
 	.string "But to think you've actually become\n"
 	.string "the CHAMPION!\p"
@@ -310,26 +337,19 @@ EverGrandeCity_ChampionsRoom_Text_BirchCongratulations:
 	.string "Now, go proudly into the final room!$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe:
-	.string "WALLACE: {PLAYER}{KUN}…\p"
-	.string "No, let me rephrase that properly.\p"
-	.string "The new CHAMPION!\p"
-	.string "Come with me.$"
+	.string "HESTON: {PLAYER}…\p"
+	.string "No. Let me say it properly.\p"
+	.string "The new CHAMPION!$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside:
-	.string "WALLACE: I'm sorry, but…\p"
-	.string "From here on, only those TRAINERS who\n"
-	.string "have become CHAMPIONS may enter.\p"
-	.string "You'll have to wait outside with\n"
-	.string "PROF. BIRCH.$"
+	.string "-Only those who have become\n"
+	.string "CHAMPIONS may pass…-\p"
+	.string "-…The rest must wait here…-$"
 
 EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
-	.string "MAY: Groan…\p"
-	.string "… … … … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "I'm just joking! That's okay!\n"
-	.string "That's the rule!\p"
-	.string "{PLAYER}{KUN}!\n"
-	.string "Honestly, congratulations!$"
+	.string "TATE: Go get 'em, MONKEY!\p"
+	.string "KIP: Don't trip on the way in,\n"
+	.string "CHINESE!$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
 	.string "BRENDAN: Whaaaat?! … … … … …\n"
@@ -338,3 +358,102 @@ EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
 	.string "{PLAYER}, way to go!\n"
 	.string "Congratulations!$"
 
+
+EverGrandeCity_ChampionsRoom_Movement_TATERunIn:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_in_place_faster_left
+	step_end
+
+EverGrandeCity_ChampionsRoom_Text_TATECongrats:
+	.string "TATE: MONKEY!! You actually did it!\p"
+	.string "I always said you'd end up on top.\n"
+	.string "Guess you just had to climb there\l"
+	.string "yourself!$"
+
+EverGrandeCity_ChampionsRoom_Movement_KIPRunIn:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_in_place_faster_left
+	step_end
+
+EverGrandeCity_ChampionsRoom_Text_KIPCongrats:
+	.string "KIP: Hah! CHINESE, you did it!\p"
+	.string "Guess all those times I knocked\n"
+	.string "you down finally paid off.$"
+
+EverGrandeCity_ChampionsRoom_Movement_QUOCRunIn:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_in_place_faster_right
+	step_end
+
+EverGrandeCity_ChampionsRoom_Text_QUOCCongrats:
+	.string "QUOC: {PLAYER}…\p"
+	.string "I wasn't there for much of your\n"
+	.string "journey. I know that.\p"
+	.string "But I'm here now.\n"
+	.string "And I've never been prouder.$"
+
+EverGrandeCity_ChampionsRoom_Movement_SHANARunIn:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_in_place_faster_right
+	step_end
+
+EverGrandeCity_ChampionsRoom_Text_SHANACongrats:
+	.string "SHANA: Oh, my baby…\n"
+	.string "Look at you!\p"
+	.string "We left to chase our own dreams…\n"
+	.string "and you went and caught yours.\p"
+	.string "I'm so proud of you, {PLAYER}.$"
+
+EverGrandeCity_ChampionsRoom_Movement_GSANDYRunIn:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	walk_fast_up
+	walk_in_place_faster_up
+	step_end
+
+EverGrandeCity_ChampionsRoom_Text_GSANDYCongrats:
+	.string "G. SANDY: Ho ho! Well, would you\n"
+	.string "look at that!\p"
+	.string "All that fuss and running around,\n"
+	.string "and the little one beats you all\l"
+	.string "to it!\p"
+	.string "Now come home soon, dear.\n"
+	.string "I'll make your favorite.$"
+
+
+EverGrandeCity_ChampionsRoom_Text_LightFades:
+	.string "-HESTON's form begins to glow…-\p"
+	.string "-…and fades into a soft ball\n"
+	.string "of light.-$"
+
+EverGrandeCity_ChampionsRoom_Text_LightFollowMe:
+	.string "-…Follow me…-$"

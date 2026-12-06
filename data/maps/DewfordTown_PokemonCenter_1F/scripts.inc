@@ -27,8 +27,10 @@ DewfordTown_PokemonCenter_1F_EventScript_Man::
 DewfordTown_PokemonCenter_1F_Text_StoneCavern:
 	.string "There's a stone cavern at the edge\n"
 	.string "of town.\p"
-	.string "I've heard you can find rare stones\n"
-	.string "there.$"
+	.string "A young man from far away has been\n"
+	.string "studying the stones in there.\p"
+	.string "Says he crossed an ocean to find\n"
+	.string "something worth the trip.$"
 
 DewfordTown_PokemonCenter_1F_Text_FaintedMonCanUseHM:
 	.string "Even if a POKéMON faints and can't\n"

@@ -26,7 +26,7 @@ Route125_EventScript_Nolen::
 	end
 
 Route125_EventScript_Stan::
-	trainerbattle_single TRAINER_STAN, Route125_Text_StanIntro, Route125_Text_StanDefeat
+	trainerbattle_single TRAINER_STAN, Route125_Text_StanIntro, Route125_Text_StanDefeat, Route125_EventScript_StanReward
 	msgbox Route125_Text_StanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -81,3 +81,8 @@ Route125_EventScript_Auron::
 	msgbox Route125_Text_AuronPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+
+Route125_EventScript_StanReward::
+	giveitem ITEM_SHELL_BELL
+	release
+	end

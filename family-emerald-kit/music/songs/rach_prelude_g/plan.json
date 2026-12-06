@@ -1,0 +1,15 @@
+{
+  "title": "Rachmaninoff, Prelude in G minor Op. 23 No. 5, A section (Magma battle)",
+  "source": "rach-prelude23-05.mid",
+  "tempo_bpm": 118, "beats_per_bar": 4,
+  "start_beat": 0, "end_beat": 92, "loop_start_beat": 0,
+  "tracks": [
+    {"name":"melody","from":[1],"program":48,"pick":"top","max_poly":1,"volume":100,"pan":8},
+    {"name":"horns","from":[1],"program":60,"pick":"below_top","max_poly":1,"volume":70,"pan":-10},
+    {"name":"chords","from":[2],"program":1,"pick":"below_top","max_poly":2,"volume":78,"pan":-4,"staccato":0.4},
+    {"name":"timp","from":[2],"program":47,"pick":"bottom","max_poly":1,"volume":62,"staccato":0.5},
+    {"name":"bass","from":[2],"program":87,"pick":"bottom","max_poly":1,"volume":66},
+    {"name":"lead_chip","from":[1],"program":81,"pick":"top","max_poly":1,"volume":20,"pan":20}
+  ],
+  "dynamics": [[0,72],[8,96],[30,88],[36,78],[40,98],[60,108],[88,112],[92,72]]
+}

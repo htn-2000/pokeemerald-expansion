@@ -20,7 +20,12 @@ Route128_EventScript_KyogreAwakenedScene::
 	closemessage
 	applymovement LOCALID_ROUTE128_ARCHIE, Route128_Movement_ArchieBackUp
 	waitmovement 0
+	fadeoutbgm 1
 	msgbox Route128_Text_ArchieIOnlyWanted, MSGBOX_DEFAULT
+	msgbox Story_Text_R128Forgive, MSGBOX_YESNO
+	call_if_eq VAR_RESULT, YES, Story_R128_Yes
+	call_if_eq VAR_RESULT, NO, Story_R128_No
+	fadedefaultbgm
 	closemessage
 	applymovement LOCALID_ROUTE128_MAXIE, Route128_Movement_MaxieApproachArchie
 	waitmovement 0
@@ -227,7 +232,7 @@ Route128_EventScript_Ruben::
 	end
 
 Route128_EventScript_Wayne::
-	trainerbattle_single TRAINER_WAYNE, Route128_Text_WayneIntro, Route128_Text_WayneDefeat
+	trainerbattle_single TRAINER_WAYNE, Route128_Text_WayneIntro, Route128_Text_WayneDefeat, Route128_EventScript_WayneReward
 	msgbox Route128_Text_WaynePostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -242,43 +247,40 @@ Route128_EventScript_Carlee::
 	end
 
 Route128_Text_ArchieWhatHappened:
-	.string "ARCHIE: What happened…\n"
+	.string "SHANA: What happened…\n"
 	.string "What is this wretched scene…\p"
 	.string "Did I…make a horrible mistake?$"
 
 Route128_Text_ArchieIOnlyWanted:
-	.string "I…\n"
-	.string "I only wanted…$"
+	.string "I… I only wanted a better world\n"
+	.string "for you…\p"
+	.string "…But you never needed me to make\n"
+	.string "one, did you?$"
 
 Route128_Text_MaxieDoYouUnderstandNow:
-	.string "MAXIE: Do you understand now,\n"
-	.string "ARCHIE?\p"
-	.string "Do you finally see how disastrous\n"
-	.string "your dream turned out to be?\p"
-	.string "We have to hurry! We have to do\n"
-	.string "something before the situation goes\l"
+	.string "QUOC: See, SHANA? We were both\n"
+	.string "fools. …Me a little more than you.\p"
+	.string "We have to hurry, before this gets\n"
 	.string "completely out of control!$"
 
 Route128_Text_MaxieResposibilityFallsToArchieAndMe:
-	.string "MAXIE: {PLAYER}, don't say anything.\p"
-	.string "I know that I have no right to be\n"
-	.string "critical of ARCHIE…\p"
-	.string "But the way things are now, I doubt\n"
-	.string "that we humans will be capable of\l"
-	.string "doing anything about it.\p"
-	.string "But neither can we stand by and\n"
-	.string "just watch helplessly.\p"
-	.string "The responsibility for putting an end\n"
-	.string "to this falls to ARCHIE and me…$"
+	.string "QUOC: {PLAYER}, don't say anything.\n"
+	.string "I know, I know.\p"
+	.string "This mess is ours. Your mother's\n"
+	.string "and mine.\p"
+	.string "We can't just stand around and\n"
+	.string "watch.\p"
+	.string "Cleaning this up falls to us… not\n"
+	.string "to you. …For once.$"
 
 Route128_Text_MaxieThisDefiesBelief:
-	.string "MAXIE: This defies belief…\p"
+	.string "QUOC: This defies belief…\p"
 	.string "Those super-ancient POKéMON…\p"
 	.string "Their power is unbelievable.\n"
 	.string "They've upset the balance of nature…$"
 
 Route128_Text_StevenWhatIsHappening:
-	.string "STEVEN: {PLAYER}{KUN}!\n"
+	.string "PROF. BIRCH: {PLAYER}{KUN}!\n"
 	.string "What is happening?$"
 
 Route128_Text_StevenWholeWorldWillDrown:
@@ -300,3 +302,9 @@ Route128_Text_StevenImGoingToSootopolis:
 	.string "Okay.\n"
 	.string "I'm going to SOOTOPOLIS.$"
 
+
+Route128_EventScript_WayneReward::
+	giveitem ITEM_LUCKY_EGG
+	giveitem ITEM_SITRUS_BERRY, 5
+	release
+	end

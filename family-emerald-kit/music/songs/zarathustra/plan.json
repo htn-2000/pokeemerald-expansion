@@ -1,0 +1,72 @@
+{
+ "title": "Strauss, Also sprach Zarathustra, Sunrise + extension (Victory Road)",
+ "source": "zarathustra-source.mid",
+ "tempo_bpm": 60,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 112,
+ "loop_start_beat": 0,
+ "tracks": [
+  {
+   "name": "trumpet",
+   "from": [
+    1
+   ],
+   "program": 56,
+   "max_poly": 1,
+   "volume": 110,
+   "pan": 8
+  },
+  {
+   "name": "brass",
+   "from": [
+    2
+   ],
+   "program": 61,
+   "pick": "top",
+   "max_poly": 2,
+   "volume": 104,
+   "pan": -8
+  },
+  {
+   "name": "organ",
+   "from": [
+    3
+   ],
+   "program": 19,
+   "pick": "bottom",
+   "max_poly": 2,
+   "volume": 96
+  },
+  {
+   "name": "timpani",
+   "from": [
+    4
+   ],
+   "program": 47,
+   "max_poly": 1,
+   "volume": 127
+  },
+  {
+   "name": "strings",
+   "from": [
+    5
+   ],
+   "program": 48,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 80,
+   "pan": 14
+  },
+  {
+   "name": "horn",
+   "from": [
+    6
+   ],
+   "program": 60,
+   "max_poly": 1,
+   "volume": 96,
+   "pan": -12
+  }
+ ]
+}

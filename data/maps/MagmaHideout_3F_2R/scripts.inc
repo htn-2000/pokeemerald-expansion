@@ -9,18 +9,19 @@ MagmaHideout_3F_2R_EventScript_Grunt10::
 MagmaHideout_3F_2R_Text_Grunt10Intro:
 	.string "I understand everything our leader\n"
 	.string "says. But you know what?\p"
-	.string "Doing stuff like digging up a super-\n"
-	.string "ancient POKéMON and ripping off\l"
-	.string "someone's METEORITE…\p"
-	.string "I think we're going a little too far.\n"
-	.string "What do you think?$"
+	.string "Digging up an ancient POKéMON,\n"
+	.string "stealing a METEORITE…\p"
+	.string "and now fighting his own kid? I\n"
+	.string "think we've gone too far.$"
 
 MagmaHideout_3F_2R_Text_Grunt10Defeat:
 	.string "Yeah, I think we are doing something\n"
 	.string "wrong somehow.$"
 
 MagmaHideout_3F_2R_Text_Grunt10PostBattle:
-	.string "You know, losing to you cleared my mind.\p"
-	.string "The next time I see our leader,\n"
-	.string "I'm going to ask him about what we do.$"
+	.string "Losing to you cleared my mind.\p"
+	.string "Next time I see the BOSS, I'm\n"
+	.string "going to ask him what we're really\l"
+	.string "doing.\p"
+	.string "…Maybe you should ask him, too.$"
 

@@ -1,0 +1,15 @@
+{
+  "title": "Grieg, Morning Mood (Fortree City)",
+  "source": "morning-source.mid",
+  "tempo_bpm": 132, "beats_per_bar": 6,
+  "start_beat": 0, "end_beat": 216, "loop_start_beat": 0,
+  "tracks": [
+    {"name": "flute",   "from": [1], "program": 73, "max_poly": 1, "volume": 100, "pan": 10},
+    {"name": "oboe",    "from": [2], "program": 68, "max_poly": 1, "volume": 96, "pan": -10},
+    {"name": "strings", "from": [3], "program": 48, "max_poly": 1, "volume": 100, "pan": 4},
+    {"name": "pad",     "from": [4], "program": 49, "pick": "top", "max_poly": 2, "volume": 50, "pan": 16},
+    {"name": "harp",    "from": [5], "program": 46, "max_poly": 1, "volume": 44, "pan": -18},
+    {"name": "bass",    "from": [6], "program": 87, "max_poly": 1, "volume": 48},
+    {"name": "horn",    "from": [6], "program": 60, "max_poly": 1, "volume": 40, "octave": 1}
+  ]
+}

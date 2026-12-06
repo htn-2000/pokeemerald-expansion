@@ -82,6 +82,7 @@ Route117_EventScript_Isaac::
 	end
 
 Route117_EventScript_RegisterIsaac::
+	giveitem ITEM_LUCKY_EGG
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route117_Text_IsaacRegister, MSGBOX_DEFAULT
@@ -103,6 +104,7 @@ Route117_EventScript_Lydia::
 	end
 
 Route117_EventScript_RegisterLydia::
+	giveitem ITEM_EXPERT_BELT
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route117_Text_LydiaRegister, MSGBOX_DEFAULT
@@ -222,9 +224,12 @@ Route117_Text_DayCarePokemonHadNewMove:
 	.string "I was really, really surprised.$"
 
 Route117_Text_ArentTheseFlowersPretty:
-	.string "What do you think?\n"
-	.string "Aren't these flowers pretty?\p"
-	.string "I planted them all!$"
+	.string "I planted these for someone I\n"
+	.string "lost.\p"
+	.string "They don't make it hurt less.\n"
+	.string "That's not what they're for.\p"
+	.string "But every spring, something comes\n"
+	.string "back.$"
 
 Route117_Text_AirIsTastyHere:
 	.string "The air is tasty here!$"
