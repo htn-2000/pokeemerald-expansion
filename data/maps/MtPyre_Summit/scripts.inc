@@ -422,74 +422,71 @@ MtPyre_Summit_EventScript_Grunt4::
 	end
 
 MtPyre_Summit_Text_Grunt1Intro:
-	.string "No! Those TEAM MAGMA goons got\n"
-	.string "here ahead of us!\p"
-	.string "We can't fall behind!$"
+	.string "No! TEAM MAGMA got here ahead of\n"
+	.string "us! Your dad's lot is FAST!$"
 
 MtPyre_Summit_Text_Grunt1Defeat:
-	.string "I thought you were one of the MAGMAS\n"
-	.string "who happened to come back…$"
+	.string "I thought you were a MAGMA coming\n"
+	.string "back!$"
 
 MtPyre_Summit_Text_Grunt1PostBattle:
-	.string "Yeah, so you are strong…\n"
-	.string "But there're a lot of us!$"
+	.string "Strong AND stubborn. You really\n"
+	.string "are both of theirs.$"
 
 MtPyre_Summit_Text_Grunt2Intro:
-	.string "Hah!\n"
-	.string "Too bad for you!\p"
-	.string "If you came earlier, you only would've\n"
-	.string "had to battle the wimpy TEAM MAGMA.\p"
-	.string "But since you arrived now, you have\n"
-	.string "to take on us toughies!$"
+	.string "The BOSS made every one of us\n"
+	.string "promise:\p"
+	.string "if her kid shows up, nobody goes\n"
+	.string "too hard.\p"
+	.string "…I'm going a LITTLE hard!$"
 
 MtPyre_Summit_Text_Grunt2Defeat:
-	.string "Urgh… I should've let you take on\n"
-	.string "TEAM MAGMA first…$"
+	.string "I went a little hard… and still\n"
+	.string "lost.$"
 
 MtPyre_Summit_Text_Grunt2PostBattle:
-	.string "You don't know anything!\n"
-	.string "So why are you messing with us?$"
+	.string "Don't tell the BOSS I went hard on\n"
+	.string "you. Please.$"
 
 MtPyre_Summit_Text_Grunt3Intro:
-	.string "You…\n"
-	.string "We saw you at MT. CHIMNEY.\p"
-	.string "You don't belong to either TEAM,\n"
-	.string "so why would you be here?$"
+	.string "We saw you at MT. CHIMNEY. You're\n"
+	.string "QUOC's kid… AND the BOSS's?\p"
+	.string "Man, what's dinner like at your\n"
+	.string "house?$"
 
 MtPyre_Summit_Text_Grunt3Defeat:
-	.string "If you're going to mess with anyone,\n"
-	.string "let it be TEAM MAGMA…$"
+	.string "Keep TEAM MAGMA busy instead!$"
 
 MtPyre_Summit_Text_Grunt3PostBattle:
-	.string "Heh, it doesn't matter!\n"
-	.string "We bought ourselves some time!\p"
-	.string "The BOSS should have snatched what\n"
-	.string "he was after!$"
+	.string "Heh, doesn't matter! We bought her\n"
+	.string "some time!\p"
+	.string "The BOSS should have the ORB by\n"
+	.string "now.$"
 
 MtPyre_Summit_Text_Grunt4Intro:
-	.string "Oh, I know!\n"
-	.string "You tried to join TEAM MAGMA,\l"
-	.string "but they wouldn't have you!\p"
-	.string "Well, don't think that we'll let you\n"
-	.string "join our TEAM AQUA!$"
+	.string "Want to join TEAM AQUA? The BOSS\n"
+	.string "would never allow it.\p"
+	.string "She wants you as far from all this\n"
+	.string "as possible.$"
 
 MtPyre_Summit_Text_Grunt4Defeat:
-	.string "If you want to join TEAM AQUA that\n"
-	.string "badly, we can consider it…$"
+	.string "You don't need to join. You're\n"
+	.string "basically family.$"
 
 MtPyre_Summit_Text_Grunt4PostBattle:
-	.string "We have a great combination going\n"
-	.string "with us members and our leader.$"
+	.string "We've got a great crew. The BOSS\n"
+	.string "is quiet, MS. TRACEY is loud.\p"
+	.string "Somehow it works.$"
 
 MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo:
-	.string "ARCHIE: TEAM MAGMA's MAXIE got ahead\n"
-	.string "of us, but we also got what we wanted.\p"
-	.string "The RED ORB preserved at MT. PYRE…\n"
-	.string "I, ARCHIE, now have it in my possession!\p"
-	.string "Fufufu… Now we can bring our ultimate\n"
-	.string "objective to fruition!\p"
-	.string "Okay, TEAM!\n"
-	.string "We're pulling out!$"
+	.string "SHANA: {PLAYER}… You're still\n"
+	.string "following us.\p"
+	.string "Your father got ahead of us, but\n"
+	.string "we got what we came for.\p"
+	.string "The RED ORB… It's mine now.\p"
+	.string "I'm doing this for a better world,\n"
+	.string "{PLAYER}. For you.\p"
+	.string "…Okay, TEAM! We're pulling out!$"
 
 MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
 	.string "Oh, no…\n"
@@ -532,10 +529,12 @@ MtPyre_Summit_Text_GroudonKyogreAwakened:
 	.string "a POKéMON, but no one knows.$"
 
 MtPyre_Summit_Text_ThoseTwoMenReturnedOrbs:
-	.string "The two men who took the ORBS came\n"
-	.string "back to return them on their own.\p"
-	.string "Those men…\n"
-	.string "Perhaps they are not so evil after all…$"
+	.string "The two who took the ORBS came\n"
+	.string "back together to return them.\p"
+	.string "A man and a woman… They walked\n"
+	.string "down the mountain side by side.\p"
+	.string "Perhaps they are not so evil after\n"
+	.string "all…$"
 
 MtPyre_Summit_Text_SuperAncientPokemonTaughtUs:
 	.string "The embodiments of the land, sea,\n"
@@ -584,9 +583,23 @@ MtPyre_Summit_Text_WellThatTooIsFine:
 	.string "Well, that, too, is fine…$"
 
 MtPyre_Summit_Text_MaxieSilence:
-	.string "MAXIE: {PLAYER}…\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …$"
+	.string "QUOC: {PLAYER}…\p"
+	.string "We just gave the ORBS back. Both\n"
+	.string "of us.\p"
+	.string "SHANA: We're sorry, sweetie. For\n"
+	.string "all of it.\p"
+	.string "QUOC: Your mother and I have some\n"
+	.string "talking to do.\p"
+	.string "SHANA: The real kind. Not the\n"
+	.string "dinner-table kind.\p"
+	.string "QUOC: Go on. You've got a LEAGUE\n"
+	.string "to get to.\p"
+	.string "SHANA: We'll be there. I promise.\n"
+	.string "This time, we'll be there.\p"
+	.string "QUOC: …And {PLAYER}? You're still\n"
+	.string "grounded.\p"
+	.string "SHANA: QUOC.\p"
+	.string "QUOC: …Kidding.$"
 
 MtPyre_Summit_Text_HearTheNewLegendOfHoenn:
 	.string "It is my role to pass on the legends\n"

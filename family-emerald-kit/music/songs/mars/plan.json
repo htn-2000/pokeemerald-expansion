@@ -1,0 +1,16 @@
+{
+  "title": "Holst, The Planets: Mars, the Bringer of War, bars 1-65 (Elite Four Kip)",
+  "source": "mars-lotro.mid",
+  "tempo_bpm": 172, "beats_per_bar": 5,
+  "start_beat": 0, "end_beat": 325, "loop_start_beat": 10,
+  "tracks": [
+    {"name": "horn",     "from": [8], "program": 60, "pick": "top", "max_poly": 1, "volume": 104, "pan": -6},
+    {"name": "brass",    "from": [1, 4], "program": 61, "pick": "top", "max_poly": 1, "volume": 84, "pan": 14},
+    {"name": "trombone", "from": [2, 5], "program": 57, "pick": "bottom", "max_poly": 1, "volume": 78, "pan": -16},
+    {"name": "flute",    "from": [6], "program": 80, "pick": "top", "max_poly": 1, "volume": 16, "pan": 20},
+    {"name": "harp",     "from": [7, 9], "program": 81, "pick": "top", "max_poly": 1, "volume": 14, "pan": -22, "staccato": 0.2},
+    {"name": "ostinato", "from": [10], "program": 48, "pick": "bottom", "max_poly": 1, "volume": 80, "staccato": 0.25},
+    {"name": "timp",     "from": [10], "program": 47, "pick": "bottom", "max_poly": 1, "volume": 74, "octave": -1},
+    {"name": "bass",     "from": [10], "program": 87, "pick": "bottom", "max_poly": 1, "volume": 56, "octave": -1, "staccato": 0.3}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Chopin, Nocturne No. 20 in C-sharp minor (B. 49)",
+  "source": "nocturne20-source.mid",
+  "tempo_bpm": 69,
+  "beats_per_bar": 4,
+  "start_beat": 0,
+  "end_beat": 208,
+  "loop_start_beat": 4,
+  "tempo_map": [[196, 62], [200, 56], [204, 50]],
+  "tracks": [
+    {"name": "melody",   "from": [1], "program": 1,  "max_poly": 1, "volume": 118, "pan": 6},
+    {"name": "violin",   "from": [1], "program": 48, "max_poly": 1, "volume": 46, "min_len": 0.75, "pan": 14},
+    {"name": "lefthand", "from": [2], "program": 1,  "max_poly": 2, "volume": 80, "pan": -10},
+    {"name": "pad",      "from": [3], "program": 81, "max_poly": 1, "volume": 22},
+    {"name": "bass",     "from": [4], "program": 87, "max_poly": 1, "volume": 60}
+  ]
+}

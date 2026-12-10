@@ -5,7 +5,7 @@ RustboroCity_MapScripts::
 
 RustboroCity_OnTransition:
 	setflag FLAG_VISITED_RUSTBORO_CITY
-	call Common_EventScript_SetupRivalGfxId
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_GLUTTONY
 	call_if_eq VAR_RUSTBORO_CITY_STATE, 6, RustboroCity_EventScript_HideMapNamePopup
 	getplayerxy VAR_TEMP_0, VAR_TEMP_1
 	goto_if_eq VAR_RUSTBORO_CITY_STATE, 6, RustboroCity_EventScript_PositionScientistForExit
@@ -682,11 +682,11 @@ RustboroCity_EventScript_PlayRivalMusic::
 	return
 
 RustboroCity_EventScript_PlayMayMusic::
-	playbgm MUS_ENCOUNTER_MAY, TRUE
+	playbgm MUS_NOCTURNE20, TRUE
 	return
 
 RustboroCity_EventScript_PlayBrendanMusic::
-	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	playbgm MUS_NOCTURNE20, TRUE
 	return
 
 RustboroCity_EventScript_RivalTrigger0::
@@ -865,6 +865,10 @@ RustboroCity_EventScript_BattleMay::
 RustboroCity_EventScript_MayBrineyHint::
 	msgbox RustboroCity_Text_MayMrBrineyHint, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8008, 0, RustboroCity_EventScript_RestoreBgm
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_RUSTBORO_RIVAL
+	setflag FLAG_HIDE_RUSTBORO_CITY_RIVAL
+	fadescreen FADE_FROM_BLACK
 	releaseall
 	end
 
@@ -931,6 +935,10 @@ RustboroCity_EventScript_BattleBrendan::
 RustboroCity_EventScript_BrendanBrineyHint::
 	msgbox RustboroCity_Text_BrendanMrBrineyHint, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8008, 0, RustboroCity_EventScript_RestoreBgm
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_RUSTBORO_RIVAL
+	setflag FLAG_HIDE_RUSTBORO_CITY_RIVAL
+	fadescreen FADE_FROM_BLACK
 	releaseall
 	end
 
@@ -1024,11 +1032,11 @@ RustboroCity_Text_SneakyLookingManWentAroundCorner:
 	.string "looking guy went around the corner.$"
 
 RustboroCity_Text_HaveYouChallengedGym:
-	.string "Have you taken the POKéMON GYM\n"
-	.string "challenge?\p"
-	.string "When you get that shiny GYM BADGE\n"
-	.string "in hand, I guess TRAINERS begin to\l"
-	.string "realize what is required of them.$"
+	.string "Have you taken the GYM challenge?\p"
+	.string "Once you get one BADGE, you want\n"
+	.string "the next. And the next.\p"
+	.string "Some TRAINERS collect so much,\n"
+	.string "they forget to enjoy any of it.$"
 
 RustboroCity_Text_HeyThatsRustborosGymBadge:
 	.string "Hey, that's RUSTBORO's GYM BADGE!\p"
@@ -1126,97 +1134,82 @@ RustboroCity_Text_PleaseComeWithMe:
 	.string "Please come with me!$"
 
 RustboroCity_Text_MayHiLetsRegister:
-	.string "MAY: Oh, hi, {PLAYER}{KUN}!\p"
-	.string "You had a MATCH CALL feature put\n"
-	.string "on your POKéNAV!\p"
-	.string "Let's register each other so we can\n"
-	.string "contact one another anytime!\p"
-	.string "… … … … … …$"
+	.string "…\p"
+	.string "-A wind blows as you hear\n"
+	.string "whispers…-$"
 
 RustboroCity_Text_RegisteredMay:
-	.string "Registered MAY\n"
+	.string "-Your POKéNAV buzzes…-\p"
+	.string "{PLAYER} registered ???\n"
 	.string "in the POKéNAV.$"
 
 RustboroCity_Text_MayPassedBrineyWantToBattle:
-	.string "MAY: Oh, by the way, I passed\n"
-	.string "MR. BRINEY in PETALBURG WOODS.\p"
-	.string "I guess he's on his way home to his\n"
-	.string "cottage by the sea.\p"
-	.string "How's your POKéDEX coming along,\n"
-	.string "{PLAYER}{KUN}? Mine's looking pretty decent!\p"
-	.string "So…\n"
-	.string "How about a little battle?$"
+	.string "???: God I love this sandwich!\p"
+	.string "And sushi… And burgers…\n"
+	.string "And fries!\p"
+	.string "It's time for food!\p"
+	.string "…You hungry for a battle?$"
 
 RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
-	.string "MAY: Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "POKéMON very much?\p"
-	.string "That's not very good for a TRAINER!$"
+	.string "???: No? More for me, then!$"
 
 RustboroCity_Text_MayWantToBattle:
-	.string "MAY: So, what do you think?\n"
-	.string "How about a little battle here?$"
+	.string "???: Back for seconds?\n"
+	.string "Let's battle!$"
 
 RustboroCity_Text_MayImNotGoingToLose:
-	.string "MAY: You just became a TRAINER,\n"
-	.string "{PLAYER}{KUN}. I'm not going to lose!$"
+	.string "GLUTTONYYYY!$"
 
 RustboroCity_Text_MayDefeat:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "Urp… I bit off more than\n"
+	.string "I could chew.$"
 
 RustboroCity_Text_MayMrBrineyHint:
-	.string "MAY: Oh, by the way, MR. BRINEY, who\n"
-	.string "I just passed…\p"
-	.string "{PLAYER}{KUN}, you just moved here so you\n"
-	.string "might not know this, but MR. BRINEY\l"
-	.string "was once a revered seafarer.$"
+	.string "???: Hah… I'm stuffed.\p"
+	.string "The old sailor's back at his\n"
+	.string "cottage by the sea, y'know.\p"
+	.string "I hear he's got a boat…\n"
+	.string "and fresh fish…\p"
+	.string "-The voice fades, still munching…-$"
 
 RustboroCity_Text_BrendanHiLetsRegister:
-	.string "BRENDAN: Oh, hey, {PLAYER}!\p"
-	.string "You had a MATCH CALL feature put\n"
-	.string "on your POKéNAV! Cool!\p"
-	.string "Let's register each other so we can\n"
-	.string "get in touch anytime!\p"
-	.string "… … … … … …$"
+	.string "…\p"
+	.string "-A wind blows as you hear\n"
+	.string "whispers…-$"
 
 RustboroCity_Text_RegisteredBrendan:
-	.string "Registered BRENDAN\n"
+	.string "-Your POKéNAV buzzes…-\p"
+	.string "{PLAYER} registered ???\n"
 	.string "in the POKéNAV.$"
 
 RustboroCity_Text_BrendanPassedBrineyWantToBattle:
-	.string "BRENDAN: By the way, {PLAYER}, I walked\n"
-	.string "by MR. BRINEY in PETALBURG WOODS.\p"
-	.string "I bet he was on his way home to his\n"
-	.string "cottage by the sea.\p"
-	.string "{PLAYER}, how's your POKéDEX?\n"
-	.string "Have you filled in any pages yet?\p"
-	.string "Mine rules.\p"
-	.string "Want to have a battle to test how\n"
-	.string "far you've progressed?$"
+	.string "???: God I love this sandwich!\p"
+	.string "And sushi… And burgers…\n"
+	.string "And fries!\p"
+	.string "It's time for food!\p"
+	.string "…You hungry for a battle?$"
 
 RustboroCity_Text_BrendanNoConfidenceInPokemon:
-	.string "BRENDAN: What's the matter? Don't have\n"
-	.string "any confidence in your POKéMON?$"
+	.string "???: No? More for me, then!$"
 
 RustboroCity_Text_BrendanWantToBattle:
-	.string "BRENDAN: What's up?\n"
-	.string "Want to have a battle with me?$"
+	.string "???: Back for seconds?\n"
+	.string "Let's battle!$"
 
 RustboroCity_Text_BrendanIWontGoEasy:
-	.string "BRENDAN: I know you just became\n"
-	.string "a TRAINER, but I won't go easy!$"
+	.string "GLUTTONYYYY!$"
 
 RustboroCity_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "Urp… I bit off more than\n"
+	.string "I could chew.$"
 
 RustboroCity_Text_BrendanMrBrineyHint:
-	.string "BRENDAN: By the way, you know\n"
-	.string "MR. BRINEY? The guy I just passed?\p"
-	.string "I bet you didn't know this, since you\n"
-	.string "just moved here, {PLAYER}, but\l"
-	.string "MR. BRINEY was once a great sailor.$"
+	.string "???: Hah… I'm stuffed.\p"
+	.string "The old sailor's back at his\n"
+	.string "cottage by the sea, y'know.\p"
+	.string "I hear he's got a boat…\n"
+	.string "and fresh fish…\p"
+	.string "-The voice fades, still munching…-$"
 
 RustboroCity_Text_TunnelNearingCompletion:
 	.string "“Timesaving tunnel nearing\n"
@@ -1232,8 +1225,9 @@ RustboroCity_Text_DevonCorpSign:
 
 RustboroCity_Text_GymSign:
 	.string "RUSTBORO CITY POKéMON GYM\n"
-	.string "LEADER: ROXANNE\p"
-	.string "“The ROCK-loving honors student!”$"
+	.string "LEADER: SALMAN\p"
+	.string "“ROCK-solid, all the way from\n"
+	.string "SAUDI ARABIA!”$"
 
 RustboroCity_Text_DevonCorpBranchOfficeSign:
 	.string "DEVON CORP. BRANCH OFFICE\p"
@@ -1288,3 +1282,50 @@ RustboroCity_Text_YouCanHave2On2Battle:
 	.string "they'll both challenge you.\p"
 	.string "Don't you think it'd be cool if you\n"
 	.string "could beat two TRAINERS by yourself?$"
+
+RustboroCity_EventScript_RoadBlockHiker::
+	msgbox RustboroCity_Text_Route116Closed, MSGBOX_NPC
+	end
+
+RustboroCity_EventScript_RoadBlockArchen::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_ARCHEN, CRY_MODE_NORMAL
+	msgbox RustboroCity_Text_RoadBlockArchen, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+RustboroCity_EventScript_RoadBlockStop::
+	lockall
+	goto_if_set FLAG_BADGE01_GET, RustboroCity_EventScript_RoadBlockOpen
+	msgbox RustboroCity_Text_Route116Closed, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, RustboroCity_Movement_RoadBlockStepBack
+	waitmovement 0
+	releaseall
+	end
+
+RustboroCity_EventScript_RoadBlockOpen::
+	setvar VAR_UNUSED_0x40A1, 1
+	releaseall
+	end
+
+RustboroCity_Movement_RoadBlockStepBack:
+	walk_left
+	step_end
+
+RustboroCity_Text_Route116Closed:
+	.string "HIKER: Hold on a second!\p"
+	.string "SALMAN is surveying the rocks along\n"
+	.string "ROUTE 116 and wants the road clear.\p"
+	.string "He said to send new TRAINERS to his\n"
+	.string "GYM first.\p"
+	.string "Earn the STONE BADGE and the road\n"
+	.string "is all yours.$"
+
+RustboroCity_Text_RoadBlockArchen:
+	.string "ARCHEN: Kraaa!\p"
+	.string "It's one of SALMAN's ARCHEN.\n"
+	.string "It's watching the road like a hawk.$"

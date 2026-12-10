@@ -60,6 +60,11 @@ MagmaHideout_4F_EventScript_Maxie::
 	clearflag FLAG_HIDE_SLATEPORT_CITY_GABBY_AND_TY
 	setvar VAR_SLATEPORT_CITY_STATE, 1
 	setflag FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT
+	setflag FLAG_UNUSED_0x033
+	removeobject LOCALID_STORY_HIDEOUT_4F_ALLY
+	removeobject LOCALID_STORY_HIDEOUT_4F_ALLYMON
+	removeobject LOCALID_STORY_HIDEOUT_4F_FOEMON
+	removeobject LOCALID_STORY_HIDEOUT_4F_FOE
 	setvar VAR_SLATEPORT_HARBOR_STATE, 1
 	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_MAGMA_HIDEOUT_4F_MAXIE
@@ -125,35 +130,33 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "I want to see GROUDON, too, but they\n"
-	.string "won't let me see even its tail…\p"
-	.string "It's got me feeling really frustrated.\p"
-	.string "Oh, no!\n"
-	.string "I blabbed about GROUDON!$"
+	.string "I want to see GROUDON, but they\n"
+	.string "won't even let me see its tail!\p"
+	.string "Oh, no! I blabbed about GROUDON!\n"
+	.string "To the BOSS's kid, no less!$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
 	.string "I guess it's impossible to win if one\n"
 	.string "doesn't have a calm mind…$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
-	.string "I wonder if GROUDON even has a tail?$"
+	.string "I wonder if GROUDON even has a\n"
+	.string "tail?$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
-	.string "Fuhahaha!\n"
-	.string "Soon! Very soon!\l"
-	.string "Our grand objective will be achieved!$"
+	.string "Fuhahaha! Soon! Very soon! Our\n"
+	.string "grand objective will be achieved!$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
 	.string "Grrr…\n"
 	.string "I've come so far, but now this?$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
-	.string "MAXIE, sir!\n"
-	.string "An intruder is headed your way!$"
+	.string "BOSS! Your kid is headed your way!$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "You're not finished yet!\n"
-	.string "You're not getting by me easily!$"
+	.string "You're not finished yet! Not even\n"
+	.string "family gets by me easily!$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
 	.string "Was I that easy to knock down?$"
@@ -162,25 +165,28 @@ MagmaHideout_4F_Text_Grunt13PostBattle:
 	.string "C-come on, one more match…$"
 
 MagmaHideout_4F_Text_TabithaIntro:
-	.string "Hehehe!\n"
-	.string "You made it this far, so I'll tell you!\p"
-	.string "That's right!\n"
-	.string "Up ahead, GROUDON is sleeping!\p"
-	.string "MAXIE went to GROUDON just seconds\n"
-	.string "ago!\p"
-	.string "It's going to awaken real soon!\n"
-	.string "Hehe! Hehehe!$"
+	.string "Hehehe! I should've known it at\n"
+	.string "METEOR FALLS.\p"
+	.string "Last time I saw you, you were THIS\n"
+	.string "tall, chewing on your dad's\l"
+	.string "business cards.\p"
+	.string "Twenty years I've worked with that\n"
+	.string "man. He talks about you more than\l"
+	.string "you'd think.\p"
+	.string "Up ahead, GROUDON is sleeping! The\n"
+	.string "BOSS went to it just seconds ago!\l"
+	.string "Hehehe!$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
-	.string "Taken down again…\n"
-	.string "Hehe…$"
+	.string "Taken down again… Hehe… Must run\n"
+	.string "in the family…$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
 	.string "…And while you wasted time with me,\n"
-	.string "MAXIE should have awakened GROUDON…$"
+	.string "QUOC should have awakened GROUDON…$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
-	.string "MAXIE: GROUDON…\p"
+	.string "QUOC: GROUDON…\p"
 	.string "Nothing could awaken you from your\n"
 	.string "sleep bathed in magma…\p"
 	.string "This BLUE ORB is what you sought.\n"
@@ -191,33 +197,36 @@ MagmaHideout_4F_Text_MaxieAwakenGroudon:
 	.string "Show me the full extent of your power!$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "MAXIE: GROUDON!\n"
+	.string "QUOC: GROUDON!\n"
 	.string "What's wrong?\p"
 	.string "Wasn't the BLUE ORB the key?\p"
 	.string "GROUDON!\n"
 	.string "Where have you gone…$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "MAXIE: Oh, so it was you?\p"
-	.string "I've seen you poking around uninvited\n"
-	.string "here and there…\p"
-	.string "I get it now!\n"
-	.string "You must have pulled a cheap stunt!$"
+	.string "QUOC: {PLAYER}! Of course it's you.\p"
+	.string "Poking around where you don't\n"
+	.string "belong… Just like your mother.\p"
+	.string "You pulled some cheap stunt,\n"
+	.string "didn't you?\p"
+	.string "Time I reminded you who's in\n"
+	.string "charge of this house!$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "What makes you so adept at handling\n"
-	.string "POKéMON?$"
+	.string "Again?!\p"
+	.string "Where did you learn to battle like\n"
+	.string "this?! …Did you teach your\l"
+	.string "brothers this too?$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "MAXIE: There has to be some reason\n"
-	.string "why GROUDON fled…\p"
+	.string "QUOC: There must be a reason\n"
+	.string "GROUDON fled…\p"
 	.string "That's what you're trying to say,\n"
-	.string "aren't you?\p"
-	.string "… … … … … …\n"
+	.string "isn't it?\p"
 	.string "… … … … … …\p"
-	.string "Humph…\n"
-	.string "You think I didn't know that?\p"
-	.string "With GROUDON gone, there is no longer\n"
-	.string "any need for this blasted volcano.\p"
-	.string "I am going after GROUDON, so this\n"
-	.string "is where we part!$"
+	.string "Hmph. You think I didn't know\n"
+	.string "that?\p"
+	.string "Don't lecture me, {PLAYER}. I\n"
+	.string "changed your diapers.\p"
+	.string "I'm going after GROUDON. Stay out\n"
+	.string "of my way!$"

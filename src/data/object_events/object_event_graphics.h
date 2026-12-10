@@ -633,3 +633,87 @@ const u16 gObjectEventPic_PidgeyOld[] = INCGFX_U16("graphics/object_events/pics/
 const u16 gObjectEventPic_ClefairyOld[] = INCGFX_U16("graphics/object_events/pics/pokemon_old/clefairy.png", ".4bpp", "-mwidth 2 -mheight 2");
 
 #endif // IS_FRLG
+
+// Custom character sprites (install-sprites.py)
+const u32 gObjectEventPic_CustomSalman[] = INCGFX_U32("graphics/object_events/pics/people/custom/salman.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomSalman[] = INCGFX_U16("graphics/object_events/palettes/custom/salman.pal", ".gbapal");
+const u32 gObjectEventPic_CustomBrian[] = INCGFX_U32("graphics/object_events/pics/people/custom/brian.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomBrian[] = INCGFX_U16("graphics/object_events/palettes/custom/brian.pal", ".gbapal");
+const u32 gObjectEventPic_CustomGandhar[] = INCGFX_U32("graphics/object_events/pics/people/custom/gandhar.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomGandhar[] = INCGFX_U16("graphics/object_events/palettes/custom/gandhar.pal", ".gbapal");
+const u32 gObjectEventPic_CustomNatalyn[] = INCGFX_U32("graphics/object_events/pics/people/custom/natalyn.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomNatalyn[] = INCGFX_U16("graphics/object_events/palettes/custom/natalyn.pal", ".gbapal");
+const u32 gObjectEventPic_CustomMax[] = INCGFX_U32("graphics/object_events/pics/people/custom/max.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomMax[] = INCGFX_U16("graphics/object_events/palettes/custom/max.pal", ".gbapal");
+const u32 gObjectEventPic_CustomRaiie[] = INCGFX_U32("graphics/object_events/pics/people/custom/raiie.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomRaiie[] = INCGFX_U16("graphics/object_events/palettes/custom/raiie.pal", ".gbapal");
+const u32 gObjectEventPic_CustomMeggie[] = INCGFX_U32("graphics/object_events/pics/people/custom/meggie.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomMeggie[] = INCGFX_U16("graphics/object_events/palettes/custom/meggie.pal", ".gbapal");
+const u32 gObjectEventPic_CustomMyko[] = INCGFX_U32("graphics/object_events/pics/people/custom/myko.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomMyko[] = INCGFX_U16("graphics/object_events/palettes/custom/myko.pal", ".gbapal");
+const u32 gObjectEventPic_CustomTiff[] = INCGFX_U32("graphics/object_events/pics/people/custom/tiff.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomTiff[] = INCGFX_U16("graphics/object_events/palettes/custom/tiff.pal", ".gbapal");
+const u32 gObjectEventPic_CustomGsandy[] = INCGFX_U32("graphics/object_events/pics/people/custom/gsandy.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomGsandy[] = INCGFX_U16("graphics/object_events/palettes/custom/gsandy.pal", ".gbapal");
+const u32 gObjectEventPic_CustomAriz[] = INCGFX_U32("graphics/object_events/pics/people/custom/ariz.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomAriz[] = INCGFX_U16("graphics/object_events/palettes/custom/ariz.pal", ".gbapal");
+const u32 gObjectEventPic_CustomTate[] = INCGFX_U32("graphics/object_events/pics/people/custom/tate.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomTate[] = INCGFX_U16("graphics/object_events/palettes/custom/tate.pal", ".gbapal");
+const u32 gObjectEventPic_CustomKip[] = INCGFX_U32("graphics/object_events/pics/people/custom/kip.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomKip[] = INCGFX_U16("graphics/object_events/palettes/custom/kip.pal", ".gbapal");
+const u32 gObjectEventPic_CustomHeston[] = INCGFX_U32("graphics/object_events/pics/people/custom/heston.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomHeston[] = INCGFX_U16("graphics/object_events/palettes/custom/heston.pal", ".gbapal");
+const u32 gObjectEventPic_CustomQuoc[] = INCGFX_U32("graphics/object_events/pics/people/custom/quoc.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomQuoc[] = INCGFX_U16("graphics/object_events/palettes/custom/quoc.pal", ".gbapal");
+const u32 gObjectEventPic_CustomShana[] = INCGFX_U32("graphics/object_events/pics/people/custom/shana.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomShana[] = INCGFX_U16("graphics/object_events/palettes/custom/shana.pal", ".gbapal");
+const u32 gObjectEventPic_CustomTracey[] = INCGFX_U32("graphics/object_events/pics/people/custom/tracey.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomTracey[] = INCGFX_U16("graphics/object_events/palettes/custom/tracey.pal", ".gbapal");
+const u32 gObjectEventPic_CustomTomas[] = INCGFX_U32("graphics/object_events/pics/people/custom/tomas.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomTomas[] = INCGFX_U16("graphics/object_events/palettes/custom/tomas.pal", ".gbapal");
+const u32 gObjectEventPic_CustomMykoFisherman[] = INCGFX_U32("graphics/object_events/pics/people/custom/myko-fisherman.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomMykoFisherman[] = INCGFX_U16("graphics/object_events/palettes/custom/myko-fisherman.pal", ".gbapal");
+const u32 gObjectEventPic_CustomLight[] = INCGFX_U32("graphics/object_events/pics/people/custom/light.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomLight[] = INCGFX_U16("graphics/object_events/palettes/custom/light.pal", ".gbapal");
+const u32 gObjectEventPic_CustomRivalAdventure[] = INCGFX_U32("graphics/object_events/pics/people/custom/rival-adventure.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomRivalAdventure[] = INCGFX_U16("graphics/object_events/palettes/custom/rival-adventure.pal", ".gbapal");
+const u32 gObjectEventPic_CustomRivalGluttony[] = INCGFX_U32("graphics/object_events/pics/people/custom/rival-gluttony.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomRivalGluttony[] = INCGFX_U16("graphics/object_events/palettes/custom/rival-gluttony.pal", ".gbapal");
+const u32 gObjectEventPic_CustomRivalSadness[] = INCGFX_U32("graphics/object_events/pics/people/custom/rival-sadness.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomRivalSadness[] = INCGFX_U16("graphics/object_events/palettes/custom/rival-sadness.pal", ".gbapal");
+const u32 gObjectEventPic_CustomRivalEnvy[] = INCGFX_U32("graphics/object_events/pics/people/custom/rival-envy.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomRivalEnvy[] = INCGFX_U16("graphics/object_events/palettes/custom/rival-envy.pal", ".gbapal");
+const u32 gObjectEventPic_CustomRivalAnger[] = INCGFX_U32("graphics/object_events/pics/people/custom/rival-anger.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomRivalAnger[] = INCGFX_U16("graphics/object_events/palettes/custom/rival-anger.pal", ".gbapal");
+const u32 gObjectEventPic_CustomRivalIsolation[] = INCGFX_U32("graphics/object_events/pics/people/custom/rival-isolation.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomRivalIsolation[] = INCGFX_U16("graphics/object_events/palettes/custom/rival-isolation.pal", ".gbapal");
+const u32 gObjectEventPic_CustomRivalAmbition[] = INCGFX_U32("graphics/object_events/pics/people/custom/rival-ambition.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomRivalAmbition[] = INCGFX_U16("graphics/object_events/palettes/custom/rival-ambition.pal", ".gbapal");
+
+// Friends batch (install-sprites.py, v1.0.4)
+const u32 gObjectEventPic_CustomJimmy[] = INCGFX_U32("graphics/object_events/pics/people/custom/jimmy.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomJimmy[] = INCGFX_U16("graphics/object_events/palettes/custom/jimmy.pal", ".gbapal");
+const u32 gObjectEventPic_CustomIrene[] = INCGFX_U32("graphics/object_events/pics/people/custom/irene.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomIrene[] = INCGFX_U16("graphics/object_events/palettes/custom/irene.pal", ".gbapal");
+const u32 gObjectEventPic_CustomJacob[] = INCGFX_U32("graphics/object_events/pics/people/custom/jacob.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomJacob[] = INCGFX_U16("graphics/object_events/palettes/custom/jacob.pal", ".gbapal");
+const u32 gObjectEventPic_CustomSami[] = INCGFX_U32("graphics/object_events/pics/people/custom/sami.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomSami[] = INCGFX_U16("graphics/object_events/palettes/custom/sami.pal", ".gbapal");
+const u32 gObjectEventPic_CustomHoa[] = INCGFX_U32("graphics/object_events/pics/people/custom/hoa.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomHoa[] = INCGFX_U16("graphics/object_events/palettes/custom/hoa.pal", ".gbapal");
+const u32 gObjectEventPic_CustomMichelleWinstrate[] = INCGFX_U32("graphics/object_events/pics/people/custom/michelle-winstrate.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomMichelleWinstrate[] = INCGFX_U16("graphics/object_events/palettes/custom/michelle-winstrate.pal", ".gbapal");
+const u32 gObjectEventPic_CustomLinh[] = INCGFX_U32("graphics/object_events/pics/people/custom/linh.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomLinh[] = INCGFX_U16("graphics/object_events/palettes/custom/linh.pal", ".gbapal");
+const u32 gObjectEventPic_CustomPaolo[] = INCGFX_U32("graphics/object_events/pics/people/custom/paolo.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomPaolo[] = INCGFX_U16("graphics/object_events/palettes/custom/paolo.pal", ".gbapal");
+const u32 gObjectEventPic_CustomAudrey[] = INCGFX_U32("graphics/object_events/pics/people/custom/audrey.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomAudrey[] = INCGFX_U16("graphics/object_events/palettes/custom/audrey.pal", ".gbapal");
+const u32 gObjectEventPic_CustomDestinee[] = INCGFX_U32("graphics/object_events/pics/people/custom/destinee.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomDestinee[] = INCGFX_U16("graphics/object_events/palettes/custom/destinee.pal", ".gbapal");
+const u32 gObjectEventPic_CustomHolly[] = INCGFX_U32("graphics/object_events/pics/people/custom/holly.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_CustomHolly[] = INCGFX_U16("graphics/object_events/palettes/custom/holly.pal", ".gbapal");
+
+// Legendary portal (install-portal.py)
+const u32 gObjectEventPic_CustomPortal[] = INCGFX_U32("graphics/object_events/pics/misc/custom_portal.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u16 gObjectEventPal_CustomPortal[] = INCGFX_U16("graphics/object_events/palettes/custom/portal.pal", ".gbapal");

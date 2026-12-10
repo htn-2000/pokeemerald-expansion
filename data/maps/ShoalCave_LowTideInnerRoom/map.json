@@ -2,7 +2,7 @@
   "id": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
   "name": "ShoalCave_LowTideInnerRoom",
   "layout": "LAYOUT_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
-  "music": "MUS_MT_PYRE",
+  "music": "MUS_SHOAL_CAVE_NEPTUNE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SHOAL_CAVE",
   "requires_flash": false,
@@ -24,7 +24,7 @@
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_RARE_CANDY",
+      "trainer_sight_or_berry_tree_id": "ITEM_NEVER_MELT_ICE",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_SHOAL_CAVE_INNER_ROOM_RARE_CANDY"
     }

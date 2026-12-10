@@ -1,0 +1,15 @@
+{
+  "title": "Dvorak, Symphony No. 9 'From the New World', IV. Allegro con fuoco, bars 1-59 (Elite Four Tate)",
+  "source": "nw-source.mid",
+  "tempo_bpm": 152, "beats_per_bar": 4,
+  "start_beat": 0, "end_beat": 236, "loop_start_beat": 36,
+  "tracks": [
+    {"name": "brass",    "from": [4], "program": 61, "pick": "top", "max_poly": 1, "volume": 106, "pan": -6},
+    {"name": "violins",  "from": [1], "program": 48, "pick": "top", "max_poly": 1, "volume": 84, "pan": 14},
+    {"name": "lowbrass", "from": [2, 4], "program": 57, "pick": "bottom", "max_poly": 1, "volume": 76, "pan": -18},
+    {"name": "lute",     "from": [6], "program": 80, "pick": "top", "max_poly": 1, "volume": 14, "pan": 22, "staccato": 0.3},
+    {"name": "harp",     "from": [3], "program": 81, "pick": "bottom", "max_poly": 1, "volume": 12, "pan": -22, "staccato": 0.25},
+    {"name": "bass",     "from": [1, 2, 4], "program": 87, "pick": "bottom", "max_poly": 1, "volume": 62, "octave": -1},
+    {"name": "drums", "generate": "drums", "pattern": "battle", "crash_every": 8, "fill_every": 8, "hats": false, "volume": 66}
+  ]
+}

@@ -1,0 +1,185 @@
+Salman (Gym 1)                 cap 18 lv 14-16 box  97 prepared 100.0% strongest6 100.0% random6  99.3% left 5.8 best (True, 6, 0)
+      GEODUDE                L14 hard  36 soft  76 ['LECHONK', 'BIDOOF', 'SEEDOT', 'POOCHYENA'] leg {}
+      NUMEL                  L14 hard  50 soft  88 ['LECHONK', 'BIDOOF', 'SEEDOT', 'POLIWAG'] leg {}
+      NACLI                  L15 hard  48 soft  78 ['LECHONK', 'BIDOOF', 'SEEDOT', 'NIDORAN_F'] leg {}
+      ARCHEN                 L16 hard   6 soft  22 ['BIDOOF', 'POOCHYENA', 'BUIZEL', 'SLAKOTH'] leg {}
+Rival 2 (Rustboro)             cap 26 lv 22-22 box 148 prepared 100.0% strongest6 100.0% random6 100.0% left 6.0 best (True, 6, 0)
+      FUECOCO                L22 hard  83 soft 128 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'PIDGEY'] leg {}
+      SCREAM_TAIL            L22 hard  58 soft 107 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'BIDOOF'] leg {}
+      GULPIN                 L22 hard  86 soft 132 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'PIDGEY'] leg {}
+      MUNCHLAX               L22 hard  42 soft  83 ['LECHONK', 'BIDOOF', 'SKWOVET', 'SPEAROW'] leg {}
+Brian (Gym 2)                  cap 26 lv 22-24 box 148 prepared 100.0% strongest6 100.0% random6  97.0% left 5.9 best (True, 6, 0)
+      PRIMEAPE               L22 hard  62 soft 113 ['PIDGEY', 'SPEAROW', 'TAILLOW', 'ODDISH'] leg {}
+      KUBFU                  L22 hard  38 soft 103 ['LECHONK', 'PIDGEY', 'SPEAROW', 'TAILLOW'] leg {}
+      HARIYAMA               L23 hard  28 soft  53 ['TAILLOW', 'WINGULL', 'SURSKIT', 'AZURILL'] leg {}
+      MACHOKE                L24 hard  15 soft  44 ['TAILLOW', 'BUDEW', 'MURKROW', 'AZURILL'] leg {}
+Rival 3 (Route 110)            cap 34 lv 27-28 box 194 prepared 100.0% strongest6 100.0% random6 100.0% left 6.0 best (True, 6, 0)
+      CUBONE                 L27 hard 120 soft 172 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'PIDGEY'] leg {}
+      PHANTUMP               L27 hard 168 soft 188 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'PIDGEY'] leg {}
+      MUNCHLAX               L27 hard 100 soft 156 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'BIDOOF'] leg {}
+      CROCALOR               L28 hard  83 soft 136 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'BIDOOF'] leg {}
+Rival 4 (Mauville)             cap 34 lv 28-29 box 194 prepared 100.0% strongest6 100.0% random6 100.0% left 6.0 best (True, 6, 0)
+      MUNCHLAX               L28 hard  56 soft 123 ['STARLY', 'LECHONK', 'SKWOVET', 'SEEDOT'] leg {}
+      CROCALOR               L28 hard  83 soft 135 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'BIDOOF'] leg {}
+      ZORUA                  L28 hard 135 soft 172 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'PIDGEY'] leg {}
+      DITTO                  L29 hard 193 soft 193 ['ZIGZAGOON', 'STARLY', 'LECHONK', 'PIDGEY'] leg {}
+Gandhar (Gym 3)                cap 34 lv 30-32 box 194 prepared 100.0% strongest6 100.0% random6  93.0% left 5.8 best (True, 6, 0)
+      MAGNETON               L30 hard  18 soft  59 ['WOOPER', 'BARBOACH', 'GRUBBIN', 'MAREEP'] leg {}
+      BELLIBOLT              L30 hard  66 soft 134 ['LECHONK', 'SEEDOT', 'WOOPER', 'BARBOACH'] leg {}
+      LUXIO                  L31 hard  75 soft 150 ['LECHONK', 'SEEDOT', 'WOOPER', 'BARBOACH'] leg {}
+      TOXTRICITY_AMPED       L31 hard  25 soft  82 ['WOOPER', 'BARBOACH', 'DIGLETT', 'GRUBBIN'] leg {}
+      MANECTRIC              L32 hard  37 soft  96 ['LECHONK', 'SEEDOT', 'WOOPER', 'BARBOACH'] leg {}
+Tomas (Mt. Chimney)            cap 38 lv 34-35 box 235 prepared 100.0% strongest6 100.0% random6  97.0% left 5.3 best (True, 6, 0)
+      TORKOAL                L34 hard  56 soft 153 ['TORKOAL', 'MAKUHITA', 'GROWLITHE', 'NIDORAN_F'] leg {}
+      WEEZING                L34 hard  55 soft 151 ['PIDGEY', 'ZUBAT', 'PIKIPEK', 'GROWLITHE'] leg {}
+      TOXICROAK              L34 hard  44 soft 134 ['STARLY', 'PIDGEY', 'TORKOAL', 'MEDITITE'] leg {}
+      KROOKODILE             L34 hard   8 soft  60 ['STARLY', 'SEEDOT', 'TANGELA', 'HAWLUCHA'] leg {}
+      HOUNDOOM               L35 hard  17 soft 103 ['MAKUHITA', 'GROWLITHE', 'BARBOACH', 'TENTACOOL'] leg {}
+Quoc (Mt. Chimney)             cap 38 lv 35-36 box 235 prepared  99.3% strongest6  98.7% random6  89.0% left 5.7 best (True, 6, 0)
+      CROBAT                 L35 hard  46 soft 151 ['GEODUDE', 'ARON', 'PHANPY', 'MUDBRAY'] leg {}
+      HONCHKROW              L35 hard  31 soft 131 ['STARLY', 'MAGIKARP', 'GEODUDE', 'SLAKOTH'] leg {}
+      ZWEILOUS               L35 hard  79 soft 184 ['STARLY', 'POLIWAG', 'BARBOACH', 'MAGIKARP'] leg {}
+      CAMERUPT               L35 hard  45 soft 152 ['BIDOOF', 'FLETCHLING', 'POLIWAG', 'BARBOACH'] leg {}
+      ENTEI                  L36 hard  14 soft  62 ['BUIZEL', 'TENTACOOL', 'REMORAID', 'CLAUNCHER'] leg {}
+Natalyn (Gym 4)                cap 38 lv 33-35 box 235 prepared 100.0% strongest6  99.7% random6  95.0% left 5.4 best (True, 6, 0)
+      STARMIE                L33 hard  28 soft 131 ['SEEDOT', 'HELIOPTILE', 'TOEDSCOOL', 'SLAKOTH'] leg {}
+      MEOWSTIC_M             L33 hard 140 soft 209 ['STARLY', 'LECHONK', 'SKWOVET', 'SPEAROW'] leg {}
+      MALAMAR                L34 hard  51 soft 167 ['LECHONK', 'SEEDOT', 'ZIGZAGOON_GALAR', 'LITLEO'] leg {}
+      ARMAROUGE              L34 hard  13 soft 113 ['MAGIKARP', 'HOUNDOUR', 'CHEWTLE', 'TYMPOLE'] leg {}
+      GARDEVOIR              L35 hard   8 soft  98 ['MAGIKARP', 'MAGNEMITE', 'DRILBUR', 'CUFANT'] leg {}
+Max (Gym 5)                    cap 48 lv 43-45 box 243 prepared  99.7% strongest6  99.0% random6  89.7% left 4.1 best (True, 6, 0)
+      URSARING               L43 hard  62 soft 196 ['STARLY', 'TORKOAL', 'SKARMORY', 'DWEBBLE'] leg {}
+      DUDUNSPARCE_TWO_SEGMENT L43 hard  21 soft 132 ['STARLY', 'SKARMORY', 'STUFFUL', 'BELDUM'] leg {}
+      STARAPTOR              L44 hard   4 soft  69 ['GROWLITHE', 'GLIMMET', 'VULPIX_ALOLA', 'HONEDGE'] leg {}
+      SLAKING                L44 hard  94 soft 215 ['STARLY', 'ROGGENROLA', 'TORKOAL', 'SKARMORY'] leg {}
+      KANGASKHAN (Mega)      L45 hard   4 soft  34 ['TINKATINK', 'PAWMI', 'GROWLITHE', 'MANKEY'] leg {}
+Tracey (Weather Inst.)         cap 53 lv 47-49 box 257 prepared 100.0% strongest6  99.7% random6  97.7% left 5.2 best (True, 6, 0)
+      PELIPPER               L47 hard  73 soft 200 ['MAGIKARP', 'WINGULL', 'HORSEA', 'MAGNEMITE'] leg {'A': 5}
+      BEWEAR                 L47 hard  31 soft 140 ['MAGIKARP', 'WINGULL', 'WAILMER', 'CLAUNCHER'] leg {'A': 2}
+      SKUNTANK               L47 hard  80 soft 175 ['STARLY', 'MAGIKARP', 'WAILMER', 'HORSEA'] leg {'A': 3}
+      GOLISOPOD              L48 hard  21 soft 127 ['STARLY', 'POLIWAG', 'MAGIKARP', 'WINGULL'] leg {'A': 1}
+      BARRASKEWDA            L49 hard   8 soft  96 ['MAGIKARP', 'STUFFUL', 'APPLIN', 'TANGELA'] leg {'A': 0}
+Rival 5 (Route 119)            cap 53 lv 46-48 box 257 prepared 100.0% strongest6  99.0% random6  91.7% left 5.2 best (True, 6, 0)
+      ANNIHILAPE             L46 hard  30 soft 139 ['STARLY', 'MAGIKARP', 'MANKEY', 'ZUBAT'] leg {'A': 3}
+      TAUROS                 L46 hard  41 soft 202 ['STARLY', 'MAGIKARP', 'MANKEY', 'AXEW'] leg {'A': 3}
+      SNORLAX                L47 hard  20 soft  84 ['STARLY', 'MANKEY', 'MUDKIP', 'SANDILE'] leg {'A': 0}
+      SKELEDIRGE             L47 hard  14 soft 122 ['MAGIKARP', 'INKAY', 'MUDKIP', 'BINACLE'] leg {'A': 1}
+      GYARADOS (Mega)        L48 hard  13 soft  92 ['STARLY', 'MANKEY', 'TYROGUE', 'MEDITITE'] leg {'A': 1}
+Raiie (Gym 6)                  cap 53 lv 48-50 box 257 prepared  99.0% strongest6  97.3% random6  84.0% left 5.1 best (True, 6, 0)
+      AERODACTYL             L48 hard  46 soft 172 ['SKWOVET', 'BUIZEL', 'POLIWAG', 'MAGIKARP'] leg {'A': 0}
+      TALONFLAME             L48 hard  62 soft 185 ['MAREEP', 'STARYU', 'GOOMY', 'SPHEAL'] leg {'A': 3}
+      CELESTEELA             L49 hard  18 soft  95 ['GOOMY', 'GROWLITHE', 'DARUMAKA', 'MAGIKARP'] leg {'A': 1}
+      ARTICUNO               L49 hard  44 soft 139 ['GOOMY', 'RIOLU', 'ELEKID', 'SPHEAL'] leg {'A': 2}
+      DRIFBLIM               L49 hard  86 soft 206 ['MAREEP', 'GOOMY', 'ELEKID', 'SPHEAL'] leg {'A': 3}
+      ALTARIA (Mega)         L50 hard   9 soft 103 ['NIDORAN_F', 'LITLEO', 'GASTLY', 'TINKATINK'] leg {'A': 0}
+Rival 6 (Lilycove)             cap 68 lv 59-61 box 313 prepared 100.0% strongest6 100.0% random6  97.7% left 5.8 best (True, 6, 0)
+      MIMIKYU_DISGUISED      L59 hard  42 soft 185 ['STARLY', 'DONDOZO', 'ARON', 'STANTLER'] leg {'A': 1}
+      WAILORD                L59 hard 119 soft 268 ['STARLY', 'ZIGZAGOON_GALAR', 'KRABBY', 'DONDOZO'] leg {'A': 6}
+      SNORLAX                L60 hard  26 soft  86 ['STARLY', 'DONDOZO', 'MANKEY', 'ARON'] leg {'A': 0}
+      SKELEDIRGE             L60 hard  32 soft 170 ['GIBLE', 'BINACLE', 'BAGON', 'FRIGIBAX'] leg {'A': 2}
+      ABSOL (Mega)           L61 hard  93 soft 240 ['STARLY', 'ZIGZAGOON_GALAR', 'SANDILE', 'KRABBY'] leg {'A': 3}
+Tomas (Magma Hideout)          cap 68 lv 62-63 box 313 prepared 100.0% strongest6  98.0% random6  86.0% left 5.0 best (True, 6, 0)
+      TORKOAL                L62 hard 117 soft 242 ['DRATINI', 'DONDOZO', 'TRAPINCH', 'MANKEY'] leg {'A': 3}
+      WEEZING_GALAR          L62 hard 151 soft 260 ['SANDILE', 'TRAPINCH', 'PHANPY', 'MUDBRAY'] leg {'A': 5}
+      TOXICROAK              L62 hard 103 soft 225 ['DRATINI', 'SANDILE', 'DONDOZO', 'TRAPINCH'] leg {'A': 4}
+      INCINEROAR             L62 hard   7 soft  88 ['DEINO', 'MUDKIP', 'STARLY', 'CRANIDOS'] leg {'A': 0}
+      KROOKODILE             L62 hard  38 soft 158 ['TRAPINCH', 'MANKEY', 'DEINO', 'BAGON'] leg {'A': 1}
+      HOUNDOOM (Mega)        L63 hard   7 soft  90 ['MUDKIP', 'STARLY', 'MAKUHITA', 'JANGMO_O'] leg {'A': 1}
+Quoc (Magma Hideout)           cap 68 lv 63-64 box 313 prepared 100.0% strongest6  91.3% random6  77.7% left 5.0 best (True, 6, 0)
+      CROBAT                 L63 hard  54 soft 169 ['ARON', 'LARVITAR', 'FRIGIBAX', 'EEVEE'] leg {'A': 3}
+      HONCHKROW              L63 hard  51 soft 159 ['SANDILE', 'ARON', 'DEINO', 'LARVITAR'] leg {'A': 2}
+      PYROAR                 L63 hard  54 soft 195 ['STARLY', 'GIBLE', 'DEINO', 'LARVITAR'] leg {'A': 1}
+      HYDREIGON              L64 hard  24 soft 128 ['STARLY', 'RALTS', 'HATENNA', 'EEVEE'] leg {'A': 1}
+      MOLTRES_GALAR          L64 hard  17 soft 152 ['ZIGZAGOON_GALAR', 'DEINO', 'LARVITAR', 'FRIGIBAX'] leg {'A': 2}
+      CAMERUPT (Mega)        L64 hard  39 soft 134 ['RALTS', 'DRATINI', 'SANDILE', 'MUDBRAY'] leg {'A': 0}
+Tracey (Aqua Hideout)          cap 68 lv 62-63 box 313 prepared 100.0% strongest6  99.0% random6  90.7% left 5.5 best (True, 6, 0)
+      ARBOK                  L62 hard  59 soft 195 ['STARLY', 'DRATINI', 'DONDOZO', 'MANKEY'] leg {'A': 3}
+      MUK_ALOLA              L62 hard  95 soft 198 ['STARLY', 'DRATINI', 'DONDOZO', 'TYNAMO'] leg {'A': 2}
+      MABOSSTIFF             L62 hard  37 soft 175 ['STARLY', 'PAWNIARD', 'RIOLU', 'STUFFUL'] leg {'A': 1}
+      REVAVROOM              L62 hard  42 soft 158 ['DONDOZO', 'PHANPY', 'GIBLE', 'DEINO'] leg {'A': 0}
+      SCIZOR                 L62 hard  76 soft 173 ['STARLY', 'DRATINI', 'HORSEA', 'DONDOZO'] leg {'A': 2}
+      CRAWDAUNT              L63 hard  57 soft 197 ['STARLY', 'DRATINI', 'CLAUNCHER', 'TYNAMO'] leg {'A': 2}
+Myko & Tiff (Gym 7)            cap 68 lv 62-64 box 313 prepared 100.0% strongest6  95.7% random6  84.3% left 5.0 best (True, 6, 0)
+      GRIMMSNARL             L62 hard  81 soft 246 ['STARLY', 'MAGIKARP', 'MAGNEMITE', 'SLAKOTH'] leg {'A': 1}
+      SYLVEON                L62 hard  72 soft 225 ['MAGIKARP', 'MAGNEMITE', 'SLAKOTH', 'ARON'] leg {'A': 1}
+      HATTERENE              L63 hard  18 soft 192 ['ARON', 'CUFANT', 'PAWNIARD', 'RALTS'] leg {'A': 1}
+      TOGEKISS               L63 hard  51 soft 206 ['MAGIKARP', 'MAGNEMITE', 'ARON', 'CUFANT'] leg {'A': 2}
+      MAUSHOLD_THREE         L64 hard  40 soft 142 ['STARLY', 'MANKEY', 'ARON', 'PAWNIARD'] leg {'A': 3}
+      GYARADOS (Mega)        L64 hard  17 soft  92 ['STARLY', 'MANKEY', 'ARON', 'RALTS'] leg {'A': 1}
+Quoc + Tomas (Space Center)    cap 74 lv 68-70 box 326 prepared 100.0% strongest6  96.0% random6  88.0% left 5.6 best (True, 6, 0)
+      HYDREIGON              L69 hard  16 soft 133 ['RALTS', 'STARLY', 'EEVEE', 'MIENFOO'] leg {'A': 2}
+      HEATRAN                L69 hard  18 soft  69 ['RALTS', 'MANKEY', 'MAKUHITA', 'GIBLE'] leg {'A': 1}
+      CAMERUPT (Mega)        L70 hard   8 soft  97 ['STARYU', 'GIBLE', 'MAGIKARP', 'HORSEA'] leg {'A': 0}
+      TORKOAL                L68 hard  84 soft 246 ['RALTS', 'POLIWAG', 'DRATINI', 'STARYU'] leg {'A': 3}
+      KROOKODILE             L68 hard  38 soft 177 ['RALTS', 'MANKEY', 'DEINO', 'JANGMO_O'] leg {'A': 2}
+      HOUNDOOM               L69 hard  53 soft 188 ['RALTS', 'POLIWAG', 'DRATINI', 'STARYU'] leg {'A': 1}
+Tracey (Seafloor)              cap 74 lv 68-69 box 326 prepared  99.7% strongest6  96.0% random6  91.7% left 4.6 best (True, 6, 0)
+      PELIPPER               L68 hard  94 soft 248 ['MAGIKARP', 'DRATINI', 'EEVEE', 'MAREEP'] leg {'A': 5}
+      BEWEAR                 L68 hard  32 soft 180 ['MAGIKARP', 'DRATINI', 'EEVEE', 'CLAUNCHER'] leg {'A': 2}
+      SKUNTANK               L68 hard  92 soft 212 ['MAGIKARP', 'DRATINI', 'HORSEA', 'RUFFLET'] leg {'A': 2}
+      GOLISOPOD              L68 hard  33 soft 162 ['MAGIKARP', 'DRATINI', 'MAREEP', 'GOOMY'] leg {'A': 1}
+      KINGDRA                L68 hard   3 soft  89 ['GOOMY', 'LAPRAS', 'CLEFFA'] leg {'A': 0}
+      BARRASKEWDA            L69 hard  18 soft 136 ['MAGIKARP', 'DRATINI', 'EEVEE', 'MAREEP'] leg {'A': 0}
+Shana (Seafloor)               cap 74 lv 69-70 box 326 prepared  97.3% strongest6  54.3% random6  31.3% left 4.5 best (True, 4, 0)
+      KYOGRE                 L70 hard   0 soft  20 [] leg {'A': 0}
+      WEAVILE                L69 hard 129 soft 243 ['LOTAD', 'HORSEA', 'SAWK', 'FRIGIBAX'] leg {'A': 2}
+      MILOTIC                L69 hard  20 soft 150 ['SEEDOT', 'LOTAD', 'FRIGIBAX', 'MAGIKARP'] leg {'A': 1}
+      GYARADOS               L69 hard  24 soft 122 ['LOTAD', 'JANGMO_O', 'FRIGIBAX', 'MAGIKARP'] leg {'A': 1}
+      SUICUNE                L70 hard  12 soft  80 ['LOTAD', 'HORSEA', 'FRIGIBAX', 'MAGIKARP'] leg {'A': 1}
+      SHARPEDO (Mega)        L70 hard  13 soft 133 ['ELECTRIKE', 'PICHU', 'STARLY', 'RALTS'] leg {'A': 3}
+Quoc (Sky Pillar)              cap 74 lv 69-70 box 326 prepared  97.3% strongest6  69.3% random6  45.3% left 5.0 best (True, 6, 0)
+      LANDORUS_THERIAN       L69 hard   7 soft 103 ['STARLY', 'GLIGAR', 'STARYU', 'SKARMORY'] leg {'A': 0}
+      ROARING_MOON           L69 hard  19 soft 132 ['GIBLE', 'BAGON', 'TEDDIURSA', 'DONDOZO'] leg {'A': 0}
+      MOLTRES_GALAR          L69 hard  27 soft 166 ['ZIGZAGOON_GALAR', 'GIBLE', 'DEINO', 'FRIGIBAX'] leg {'A': 3}
+      HYDREIGON              L69 hard  30 soft 147 ['STARLY', 'MANKEY', 'SLAKOTH', 'TEDDIURSA'] leg {'A': 3}
+      HEATRAN                L70 hard  34 soft 110 ['STARLY', 'MANKEY', 'JANGMO_O', 'SAWK'] leg {'A': 1}
+      TYRANITAR (Mega)       L70 hard  26 soft  83 ['STARLY', 'SANDILE', 'MANKEY', 'SLAKOTH'] leg {'A': 3}
+Meggie (Gym 8)                 cap 74 lv 68-70 box 326 prepared  99.3% strongest6  82.0% random6  57.7% left 4.9 best (True, 6, 0)
+      PELIPPER               L68 hard  86 soft 242 ['EEVEE', 'LAPRAS', 'FRIGIBAX', 'RALTS'] leg {'A': 4, 'B': 9}
+      KINGDRA                L68 hard   8 soft 100 ['EEVEE', 'HORSEA', 'LAPRAS', 'GOOMY'] leg {'A': 0, 'B': 1}
+      LANTURN                L69 hard  15 soft 148 ['LOTAD', 'SNOVER', 'BOUNSWEET', 'FRIGIBAX'] leg {'A': 1, 'B': 3}
+      SEISMITOAD             L69 hard  33 soft 147 ['LOTAD', 'BUDEW', 'EEVEE', 'HORSEA'] leg {'A': 1, 'B': 3}
+      STARMIE                L69 hard  26 soft 142 ['SEEDOT', 'LOTAD', 'EEVEE', 'HORSEA'] leg {'A': 2, 'B': 5}
+      SWAMPERT (Mega)        L70 hard   3 soft  50 ['LOTAD', 'SNOVER', 'WIMPOD'] leg {'A': 0, 'B': 0}
+Rival 7 (Victory Road)         cap 94 lv 87-89 box 328 prepared  97.7% strongest6  42.0% random6  28.0% left 4.6 best (True, 5, 0)
+      SNORLAX                L87 hard  13 soft  53 ['MANKEY', 'RALTS', 'HERACROSS', 'TEDDIURSA'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 0}
+      SKELEDIRGE             L87 hard  19 soft 138 ['MAGIKARP', 'GIBLE', 'DEINO', 'JANGMO_O'] leg {'A': 0, 'B': 1, 'B2': 1, 'C': 2}
+      MILOTIC                L88 hard  29 soft 182 ['MANKEY', 'RALTS', 'MAGIKARP', 'HERACROSS'] leg {'A': 3, 'B': 5, 'B2': 5, 'C': 8}
+      KINGAMBIT              L88 hard  49 soft 127 ['MANKEY', 'SAWK', 'RALTS', 'MAGIKARP'] leg {'A': 3, 'B': 2, 'B2': 2, 'C': 5}
+      GHOLDENGO              L88 hard  20 soft 133 ['MAGIKARP', 'SANDILE', 'GIBLE', 'DRATINI'] leg {'A': 1, 'B': 3, 'B2': 3, 'C': 3}
+      GARCHOMP (Mega)        L89 hard  11 soft  76 ['RALTS', 'GIBLE', 'FRIGIBAX', 'DRATINI'] leg {'A': 0, 'B': 1, 'B2': 1, 'C': 2}
+G. Sandy (E4)                  cap 94 lv 87-89 box 328 prepared  94.7% strongest6  54.0% random6  26.0% left 4.2 best (True, 5, 0)
+      MARSHADOW              L87 hard   9 soft  74 ['ZORUA_HISUI', 'BAGON', 'WIMPOD', 'FLETCHLING'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 2}
+      CERULEDGE              L87 hard  93 soft 209 ['DRATINI', 'PHANPY', 'GIBLE', 'BAGON'] leg {'A': 1, 'B': 4, 'B2': 4, 'C': 7}
+      GHOLDENGO              L87 hard  24 soft 152 ['DRATINI', 'GIBLE', 'WIMPOD', 'MAGIKARP'] leg {'A': 1, 'B': 3, 'B2': 3, 'C': 3}
+      CHANDELURE             L88 hard  31 soft 181 ['DRATINI', 'GIBLE', 'BAGON', 'GLIGAR'] leg {'A': 1, 'B': 2, 'B2': 2, 'C': 4}
+      DRAGAPULT              L88 hard  32 soft 143 ['WIMPOD', 'SANDILE', 'EEVEE', 'DRILBUR'] leg {'A': 1, 'B': 3, 'B2': 3, 'C': 2}
+      GENGAR (Mega)          L89 hard   5 soft 110 ['GIBLE', 'WIMPOD', 'GRIMER_ALOLA', 'MUDKIP'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 1}
+Ariz (E4)                      cap 94 lv 88-90 box 328 prepared  98.3% strongest6  54.3% random6  30.3% left 4.1 best (True, 5, 0)
+      NINETALES_ALOLA        L88 hard  65 soft 175 ['TYNAMO', 'ORTHWORM', 'SCYTHER', 'LARVESTA'] leg {'A': 2, 'B': 2, 'B2': 2, 'C': 6}
+      WEAVILE                L88 hard 107 soft 207 ['SAWK', 'DURALUDON', 'GRUBBIN', 'CLAUNCHER'] leg {'A': 2, 'B': 4, 'B2': 4, 'C': 8}
+      GLASTRIER              L88 hard   3 soft  55 ['SLOWPOKE', 'SIZZLIPEDE', 'HERACROSS'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 1}
+      MAMOSWINE              L89 hard  13 soft  86 ['ORTHWORM', 'WIMPOD', 'SLOWPOKE', 'CRABRAWLER'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 1}
+      BAXCALIBUR             L89 hard  11 soft  42 ['BELDUM', 'ARON', 'TINKATINK', 'RIOLU'] leg {'A': 1, 'B': 1, 'B2': 1, 'C': 2}
+      ABOMASNOW (Mega)       L90 hard  31 soft 122 ['TYNAMO', 'SCYTHER', 'LARVESTA', 'WIMPOD'] leg {'A': 1, 'B': 1, 'B2': 1, 'C': 4}
+Tate (E4)                      cap 94 lv 89-91 box 328 prepared 100.0% strongest6  71.3% random6  51.7% left 4.6 best (True, 5, 0)
+      HIPPOWDON              L89 hard 108 soft 213 ['SMOLIV', 'DONDOZO', 'TRAPINCH', 'APPLIN'] leg {'A': 4, 'B': 10, 'B2': 10, 'C': 8}
+      GLISCOR                L89 hard 104 soft 239 ['SMOLIV', 'BUIZEL', 'HORSEA', 'DONDOZO'] leg {'A': 3, 'B': 11, 'B2': 11, 'C': 8}
+      EXCADRILL              L90 hard  13 soft 116 ['DONDOZO', 'GLIGAR', 'TEDDIURSA', 'STARLY'] leg {'A': 0, 'B': 1, 'B2': 1, 'C': 0}
+      KROOKODILE             L90 hard  24 soft 140 ['APPLIN', 'GIBLE', 'DEINO', 'BAGON'] leg {'A': 1, 'B': 3, 'B2': 3, 'C': 4}
+      STEELIX (Mega)         L91 hard  21 soft 120 ['SMOLIV', 'DONDOZO', 'TRAPINCH', 'APPLIN'] leg {'A': 0, 'B': 2, 'B2': 2, 'C': 0}
+      GROUDON                L89 hard   4 soft  63 ['TRAPINCH', 'APPLIN', 'GIBLE', 'TREECKO'] leg {'A': 1, 'B': 2, 'B2': 2, 'C': 0}
+Kip (E4)                       cap 94 lv 90-92 box 328 prepared  98.0% strongest6  74.7% random6  44.0% left 4.9 best (True, 6, 0)
+      MELMETAL               L90 hard  25 soft  86 ['CHARCADET', 'TURTONATOR', 'NUMEL', 'ONIX'] leg {'A': 1, 'B': 0, 'B2': 0, 'C': 2}
+      MAGNEZONE              L90 hard  22 soft 118 ['NUMEL', 'GIBLE', 'ONIX', 'PAWMI'] leg {'A': 0, 'B': 1, 'B2': 1, 'C': 4}
+      FALINKS                L90 hard  75 soft 197 ['CHARCADET', 'NIDORAN_F', 'RALTS', 'MANKEY'] leg {'A': 3, 'B': 11, 'B2': 11, 'C': 10}
+      SCIZOR                 L91 hard  54 soft 140 ['CHARCADET', 'TURTONATOR', 'NIDORAN_F', 'RALTS'] leg {'A': 0, 'B': 2, 'B2': 2, 'C': 6}
+      KINGAMBIT              L91 hard  40 soft 107 ['SANDILE', 'MANKEY', 'GIBLE', 'STUFFUL'] leg {'A': 2, 'B': 2, 'B2': 2, 'C': 5}
+      METAGROSS (Mega)       L92 hard   2 soft  39 ['WIMPOD', 'SLOWPOKE'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 0}
+Champion Heston                cap 94 lv 91-93 box 328 prepared  58.0% strongest6   0.3% random6   0.0% left 2.5 best (True, 1, 0)
+      SKELEDIRGE             L91 hard   9 soft 117 ['BAGON', 'FRIGIBAX', 'TEDDIURSA', 'MAGIKARP'] leg {'A': 0, 'B': 1, 'B2': 1, 'C': 2}
+      SNORLAX                L91 hard  28 soft  67 ['WIMPOD', 'BAGON', 'FRIGIBAX', 'TEDDIURSA'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 3}
+      GREAT_TUSK             L92 hard   1 soft  71 ['CUTIEFLY'] leg {'A': 1, 'B': 1, 'B2': 1, 'C': 3}
+      DIALGA                 L92 hard   1 soft  20 ['RALTS'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 0}
+      ALAKAZAM (Mega)        L93 hard   3 soft  72 ['WIMPOD', 'GRIMER_ALOLA', 'ABSOL'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 0}
+      RAYQUAZA               L93 hard   7 soft  69 ['WIMPOD', 'SKARMORY', 'BERGMITE', 'BELDUM'] leg {'A': 0, 'B': 0, 'B2': 0, 'C': 2}

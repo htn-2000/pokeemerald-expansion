@@ -440,7 +440,7 @@ Route111_EventScript_Beau::
 	end
 
 Route111_EventScript_Becky::
-	trainerbattle_single TRAINER_BECKY, Route111_Text_BeckyIntro, Route111_Text_BeckyDefeat
+	trainerbattle_single TRAINER_BECKY, Route111_Text_BeckyIntro, Route111_Text_BeckyDefeat, Route111_EventScript_BeckyReward
 	msgbox Route111_Text_BeckyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -453,6 +453,7 @@ Route111_EventScript_Dusty::
 	end
 
 Route111_EventScript_RegisterDusty::
+	giveitem ITEM_SAFETY_GOGGLES
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route111_Text_DustyRegister, MSGBOX_DEFAULT
@@ -543,7 +544,7 @@ Route111_EventScript_Celina::
 	end
 
 Route111_EventScript_Celia::
-	trainerbattle_single TRAINER_CELIA, Route111_Text_CeliaIntro, Route111_Text_CeliaDefeat
+	trainerbattle_single TRAINER_CELIA, Route111_Text_CeliaIntro, Route111_Text_CeliaDefeat, Route111_EventScript_CeliaReward
 	msgbox Route111_Text_CeliaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -553,7 +554,7 @@ Route111_EventScript_Bryan::
 	end
 
 Route111_EventScript_Branden::
-	trainerbattle_single TRAINER_BRANDEN, Route111_Text_BrandenIntro, Route111_Text_BrandenDefeat
+	trainerbattle_single TRAINER_BRANDEN, Route111_Text_BrandenIntro, Route111_Text_BrandenDefeat, Route111_EventScript_BrandenReward
 	msgbox Route111_Text_BrandenPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -562,65 +563,60 @@ Route111_EventScript_TrainerHillSign::
 	end
 
 Route111_Text_BattleOurFamily:
-	.string "Hello! I take it you're a traveler.\p"
-	.string "How's this? What do you say to taking\n"
-	.string "on our family of four in a series of\l"
-	.string "POKéMON battles?$"
+	.string "Hey! Where are you headed?\p"
+	.string "This is our group house! How\n"
+	.string "about taking on all four of us,\l"
+	.string "one after another?$"
 
 Route111_Text_IsThatSo:
 	.string "Is that so?\n"
 	.string "Drop in, if you change your mind!$"
 
 Route111_Text_VictorIntro:
-	.string "That's the spirit! I like you!$"
+	.string "Nice. No pressure, just vibes.\n"
+	.string "Let's go!$"
 
 Route111_Text_VictorDefeat:
-	.string "Aiyah!\n"
-	.string "You're a lot tougher than I expected!$"
+	.string "Ha! All good, all good.\n"
+	.string "You've got skills.$"
 
 Route111_Text_VictorPostBattle:
-	.string "Hey, all!\n"
-	.string "I've found a pretty strong TRAINER!$"
+	.string "Hey, everyone! {PLAYER}'s here!\n"
+	.string "Come battle, then we eat!$"
 
 Route111_Text_VictoriaIntro:
-	.string "Oh, my goodness! Aren't you young?\p"
-	.string "You must be quite the TRAINER to beat\n"
-	.string "my husband, though.\p"
-	.string "It's my turn to battle now!$"
+	.string "You beat JACOB? Nice!\p"
+	.string "My turn, though. No mercy!$"
 
 Route111_Text_VictoriaDefeat:
-	.string "Oh, gosh!\n"
-	.string "I can't get over how strong you are!$"
+	.string "Okay, wow. I take it back.$"
 
 Route111_Text_VictoriaPostBattle:
-	.string "There's a strong TRAINER here!\n"
+	.string "Heads up, you two!\n"
 	.string "This one's really strong!$"
 
 Route111_Text_ViviIntro:
-	.string "You're stronger than Mommy? Wow!\p"
-	.string "But I'm strong, too!\n"
-	.string "Really! Honestly!$"
+	.string "You beat both of them?!\p"
+	.string "My PIKACHU family will show you!$"
 
 Route111_Text_ViviDefeat:
-	.string "Huh? Did I just lose?$"
+	.string "No way! Not my PIKACHU!$"
 
 Route111_Text_ViviPostBattle:
-	.string "This stinks…\p"
-	.string "…Snivel… Grandma!$"
+	.string "…Fine. MICHELLE, get 'em!$"
 
 Route111_Text_VickyIntro:
-	.string "How dare you make my granddaughter\n"
-	.string "cry!\p"
-	.string "For that, I'm going to smack you!\n"
-	.string "Prepare to lose!$"
+	.string "Okay, you made HOA sad.\p"
+	.string "Time for the rain to fall.\n"
+	.string "Get ready!$"
 
 Route111_Text_VickyDefeat:
-	.string "Kwah! You are strong…\n"
-	.string "My granddaughter was right…$"
+	.string "Huh. Even in the rain…\n"
+	.string "You're the real deal.$"
 
 Route111_Text_VickyPostBattle:
-	.string "If you're not in any hurry,\n"
-	.string "visit with us awhile.$"
+	.string "I don't even live here. I just\n"
+	.string "came for the snacks.$"
 
 Route111_Text_ToughToKeepWinningUpTheRanks:
 	.string "If you don't raise your POKéMON some\n"
@@ -631,17 +627,17 @@ Route111_Text_ToughToKeepWinningUpTheRanks:
 	.string "any GYM LEADER.$"
 
 Route111_Text_WinstrateFamilyDestroyedMe:
-	.string "I challenged the WINSTRATE family,\n"
-	.string "but four matches in a row is tough\l"
-	.string "going… They destroyed me.$"
+	.string "I challenged the friends in that\n"
+	.string "group house. Four in a row?\p"
+	.string "They destroyed me.$"
 
 Route111_Text_RouteSignMauville:
 	.string "ROUTE 111\n"
 	.string "{DOWN_ARROW} MAUVILLE CITY$"
 
 Route111_Text_WinstrateHouseSign:
-	.string "“Our family's hearts beat as one!”\n"
-	.string "THE WINSTRATE'S HOUSE$"
+	.string "“Friends first, battles second!”\n"
+	.string "THE GROUP HOUSE$"
 
 Route111_Text_RouteSign112:
 	.string "ROUTE 111\n"
@@ -715,3 +711,18 @@ Route111_Text_TrainerHillSign:
 	.string "“Scale the heights, you hot-blooded\n"
 	.string "TRAINERS!”$"
 
+
+Route111_EventScript_BeckyReward::
+	giveitem ITEM_SMOOTH_ROCK
+	release
+	end
+
+Route111_EventScript_CeliaReward::
+	giveitem ITEM_BIG_ROOT
+	release
+	end
+
+Route111_EventScript_BrandenReward::
+	giveitem ITEM_ABILITY_CAPSULE
+	release
+	end

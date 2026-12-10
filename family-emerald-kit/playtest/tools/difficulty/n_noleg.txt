@@ -1,0 +1,30 @@
+runs 400 claim at 3 badges, legend prob 0.0: full clears 24.0%
+Salman (Gym 1)                 reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.33  usable box 10.0
+Rival 2 (Rustboro)             reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.00  usable box 14.6
+Brian (Gym 2)                  reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.04  usable box 14.6
+Rival 3 (Route 110)            reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.00  usable box 20.5
+Rival 4 (Mauville)             reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.00  usable box 20.5
+Gandhar (Gym 3)                reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.13  usable box 20.5
+Tomas (Mt. Chimney)            reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.36  usable box 31.4
+Quoc (Mt. Chimney)             reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.03  usable box 31.0
+Natalyn (Gym 4)                reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.34  usable box 31.3
+Max (Gym 5)                    reach 100.0%  wiped here   0.0% of arrivals  avg deaths 1.15  usable box 34.0
+Tracey (Weather Inst.)         reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.13  usable box 40.4
+Rival 5 (Route 119)            reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.40  usable box 40.2
+Raiie (Gym 6)                  reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.91  usable box 40.8
+Rival 6 (Lilycove)             reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.09  usable box 50.8
+Tomas (Magma Hideout)          reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.56  usable box 50.7
+Quoc (Magma Hideout)           reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.70  usable box 50.2
+Tracey (Aqua Hideout)          reach 100.0%  wiped here   0.0% of arrivals  avg deaths 0.20  usable box 49.5
+Myko & Tiff (Gym 7)            reach 100.0%  wiped here   0.2% of arrivals  avg deaths 0.94  usable box 49.3
+Quoc + Tomas (Space Center)    reach  99.8%  wiped here   0.0% of arrivals  avg deaths 0.31  usable box 48.4
+Tracey (Seafloor)              reach  99.8%  wiped here   0.0% of arrivals  avg deaths 0.73  usable box 50.6
+Shana (Seafloor)               reach  99.8%  wiped here   2.3% of arrivals  avg deaths 0.82  usable box 49.9
+Quoc (Sky Pillar)              reach  97.5%  wiped here   0.0% of arrivals  avg deaths 0.53  usable box 52.3
+Meggie (Gym 8)                 reach  97.5%  wiped here   0.0% of arrivals  avg deaths 0.32  usable box 57.0
+Rival 7 (Victory Road)         reach  97.5%  wiped here   0.0% of arrivals  avg deaths 1.26  usable box 58.7
+G. Sandy (E4)                  reach  97.5%  wiped here   1.8% of arrivals  avg deaths 1.48  usable box 57.4
+Ariz (E4)                      reach  95.8%  wiped here   0.5% of arrivals  avg deaths 1.56  usable box 56.1
+Tate (E4)                      reach  95.2%  wiped here   0.0% of arrivals  avg deaths 1.40  usable box 54.6
+Kip (E4)                       reach  95.2%  wiped here   2.6% of arrivals  avg deaths 1.40  usable box 53.2
+Champion Heston                reach  92.8%  wiped here  74.1% of arrivals  avg deaths 5.40  usable box 52.0

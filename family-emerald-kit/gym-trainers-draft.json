@@ -1,0 +1,3340 @@
+{
+ "Rustboro Gym": {
+  "TRAINER_JOSH": [
+   [
+    "Dwebble",
+    13,
+    null,
+    "Sturdy",
+    [
+     "Fury Cutter",
+     "Sticky Web",
+     "Smack Down",
+     "Rock Blast"
+    ],
+    "DWEBBLE"
+   ],
+   [
+    "Carbink",
+    14,
+    null,
+    "Clear Body",
+    [
+     "Tackle",
+     "Harden",
+     "Guard Split",
+     "Smack Down"
+    ],
+    "CARBINK"
+   ],
+   [
+    "Rockruff",
+    14,
+    "Hard Stone",
+    "Keen Eye",
+    [
+     "Tackle",
+     "Leer",
+     "Rock Throw",
+     "Howl"
+    ],
+    "ROCKRUFF"
+   ]
+  ],
+  "TRAINER_TOMMY": [
+   [
+    "Shuckle",
+    13,
+    null,
+    "Sturdy",
+    [
+     "Toxic",
+     "Wrap",
+     "Rollout",
+     "Struggle Bug"
+    ],
+    "SHUCKLE"
+   ],
+   [
+    "Cranidos",
+    14,
+    null,
+    "Mold Breaker",
+    [
+     "Headbutt",
+     "Leer",
+     "Head Smash",
+     "Rock Smash"
+    ],
+    "CRANIDOS"
+   ],
+   [
+    "Omanyte",
+    14,
+    "Hard Stone",
+    "Swift Swim",
+    [
+     "Bind",
+     "Withdraw",
+     "Rollout",
+     "Water Gun"
+    ],
+    "OMANYTE"
+   ]
+  ],
+  "TRAINER_MARC": [
+   [
+    "Roggenrola",
+    14,
+    null,
+    "Sturdy",
+    [
+     "Rock Slide",
+     "Rock Polish",
+     "Stealth Rock",
+     "Headbutt"
+    ],
+    "ROGGENROLA"
+   ],
+   [
+    "Rolycoly",
+    14,
+    null,
+    "Steam Engine",
+    [
+     "Bulldoze",
+     "Rapid Spin",
+     "Smack Down",
+     "Flame Charge"
+    ],
+    "ROLYCOLY"
+   ],
+   [
+    "Tyrunt",
+    15,
+    "Hard Stone",
+    "Strong Jaw",
+    [
+     "Crunch",
+     "Roar",
+     "Ancient Power",
+     "Charm"
+    ],
+    "TYRUNT"
+   ]
+  ]
+ },
+ "Dewford Gym": {
+  "TRAINER_LAURA": [
+   [
+    "Scraggy",
+    20,
+    null,
+    "Shed Skin",
+    [
+     "Low Kick",
+     "Payback",
+     "Headbutt",
+     "Facade"
+    ],
+    "SCRAGGY"
+   ],
+   [
+    "Sneasel-Hisui",
+    20,
+    null,
+    "Inner Focus",
+    [
+     "Rock Smash",
+     "Taunt",
+     "Quick Attack",
+     "Metal Claw"
+    ],
+    "SNEASEL_HISUI"
+   ],
+   [
+    "Pawmo",
+    22,
+    "Black Belt",
+    "Volt Absorb",
+    [
+     "Charge",
+     "Nuzzle",
+     "Dig",
+     "Bite"
+    ],
+    "PAWMO"
+   ]
+  ],
+  "TRAINER_TAKAO": [
+   [
+    "Monferno",
+    19,
+    null,
+    "Blaze",
+    [
+     "Ember",
+     "Taunt",
+     "Fury Swipes",
+     "Flame Wheel"
+    ],
+    "MONFERNO"
+   ],
+   [
+    "Machop",
+    19,
+    null,
+    "Guts",
+    [
+     "Focus Energy",
+     "Revenge",
+     "Low Sweep",
+     "Knock Off"
+    ],
+    "MACHOP"
+   ],
+   [
+    "Hawlucha",
+    22,
+    "Black Belt",
+    "Limber",
+    [
+     "Detect",
+     "Aerial Ace",
+     "Encore",
+     "Feather Dance"
+    ],
+    "HAWLUCHA"
+   ]
+  ],
+  "TRAINER_BRENDEN": [
+   [
+    "Heracross",
+    21,
+    "Loaded Dice",
+    "Swarm",
+    [
+     "Arm Thrust",
+     "Fury Attack",
+     "Pin Missile",
+     "Protect"
+    ],
+    "HERACROSS"
+   ],
+   [
+    "Stufful",
+    22,
+    null,
+    "Fluffy",
+    [
+     "Payback",
+     "Brutal Swing",
+     "Hammer Arm",
+     "Strength"
+    ],
+    "STUFFUL"
+   ],
+   [
+    "Croagunk",
+    22,
+    "Black Belt",
+    "Anticipation",
+    [
+     "Taunt",
+     "Fake Out",
+     "Low Kick",
+     "Venoshock"
+    ],
+    "CROAGUNK"
+   ]
+  ],
+  "TRAINER_LILITH": [
+   [
+    "Mienfoo",
+    21,
+    null,
+    "Inner Focus",
+    [
+     "Fake Out",
+     "Reversal",
+     "Fury Swipes",
+     "Endure"
+    ],
+    "MIENFOO"
+   ],
+   [
+    "Farfetch'd-Galar",
+    21,
+    null,
+    "Steadfast",
+    [
+     "Leer",
+     "Fury Cutter",
+     "Rock Smash",
+     "Brutal Swing"
+    ],
+    "FARFETCHD_GALAR"
+   ],
+   [
+    "Hitmonchan",
+    23,
+    "Black Belt",
+    "Iron Fist",
+    [
+     "Mach Punch",
+     "Bullet Punch",
+     "Fake Out",
+     "Detect"
+    ],
+    "HITMONCHAN"
+   ]
+  ],
+  "TRAINER_CRISTIAN": [
+   [
+    "Riolu",
+    20,
+    null,
+    "Steadfast",
+    [
+     "Metal Claw",
+     "Counter",
+     "Work Up",
+     "Rock Smash"
+    ],
+    "RIOLU"
+   ],
+   [
+    "Lilligant-Hisui",
+    22,
+    null,
+    "Chlorophyll",
+    [
+     "Leech Seed",
+     "Mega Drain",
+     "Absorb",
+     "Axe Kick"
+    ],
+    "LILLIGANT_HISUI"
+   ],
+   [
+    "Tyrogue",
+    23,
+    "Black Belt",
+    "Guts",
+    [
+     "Tackle",
+     "Focus Energy",
+     "Fake Out"
+    ],
+    "TYROGUE"
+   ]
+  ],
+  "TRAINER_JOCELYN": [
+   [
+    "Makuhita",
+    20,
+    null,
+    "Thick Fat",
+    [
+     "Fake Out",
+     "Force Palm",
+     "Whirlwind",
+     "Knock Off"
+    ],
+    "MAKUHITA"
+   ],
+   [
+    "Tauros-Paldea-Aqua",
+    22,
+    null,
+    "Intimidate",
+    [
+     "Work Up",
+     "Double Kick",
+     "Aqua Jet",
+     "Headbutt"
+    ],
+    "TAUROS_PALDEA_AQUA"
+   ],
+   [
+    "Passimian",
+    23,
+    "Black Belt",
+    "Receiver",
+    [
+     "Rock Smash",
+     "Focus Energy",
+     "Beat Up",
+     "Scary Face"
+    ],
+    "PASSIMIAN"
+   ]
+  ]
+ },
+ "Mauville Gym": {
+  "TRAINER_VIVIAN": [
+   [
+    "Dedenne",
+    27,
+    null,
+    "Cheek Pouch",
+    [
+     "Charge",
+     "Thunder Shock",
+     "Charm",
+     "Parabolic Charge"
+    ],
+    "DEDENNE"
+   ],
+   [
+    "Chinchou",
+    27,
+    null,
+    "Volt Absorb",
+    [
+     "Bubble Beam",
+     "Confuse Ray",
+     "Spark",
+     "Charge"
+    ],
+    "CHINCHOU"
+   ],
+   [
+    "Charjabug",
+    29,
+    "Sitrus Berry",
+    "Battery",
+    [
+     "Bug Bite",
+     "Bite",
+     "Spark",
+     "Sticky Web"
+    ],
+    "CHARJABUG"
+   ],
+   [
+    "Blitzle",
+    30,
+    "Magnet",
+    "Lightning Rod",
+    [
+     "Flame Charge",
+     "Spark",
+     "Stomp",
+     "Discharge"
+    ],
+    "BLITZLE"
+   ]
+  ],
+  "TRAINER_KIRK": [
+   [
+    "Minun",
+    27,
+    null,
+    "Minus",
+    [
+     "Switcheroo",
+     "Swift",
+     "Electro Ball",
+     "Charge"
+    ],
+    "MINUN"
+   ],
+   [
+    "Magnemite",
+    27,
+    null,
+    "Magnet Pull",
+    [
+     "Electro Ball",
+     "Gyro Ball",
+     "Spark",
+     "Screech"
+    ],
+    "MAGNEMITE"
+   ],
+   [
+    "Arctozolt",
+    28,
+    "Sitrus Berry",
+    "Volt Absorb",
+    [
+     "Charge",
+     "Echoed Voice",
+     "Ancient Power",
+     "Pluck"
+    ],
+    "ARCTOZOLT"
+   ],
+   [
+    "Helioptile",
+    30,
+    "Magnet",
+    "Dry Skin",
+    [
+     "Charge",
+     "Bulldoze",
+     "Volt Switch",
+     "Parabolic Charge"
+    ],
+    "HELIOPTILE"
+   ]
+  ],
+  "TRAINER_BEN": [
+   [
+    "Graveler-Alola",
+    27,
+    null,
+    "Magnet Pull",
+    [
+     "Spark",
+     "Rock Throw",
+     "Smack Down",
+     "Thunder Punch"
+    ],
+    "GRAVELER_ALOLA"
+   ],
+   [
+    "Emolga",
+    30,
+    null,
+    "Static",
+    [
+     "Thunder Shock",
+     "Charge",
+     "Acrobatics",
+     "Spark"
+    ],
+    "EMOLGA"
+   ],
+   [
+    "Zebstrika",
+    30,
+    "Sitrus Berry",
+    "Lightning Rod",
+    [
+     "Charge",
+     "Shock Wave",
+     "Flame Charge",
+     "Spark"
+    ],
+    "ZEBSTRIKA"
+   ],
+   [
+    "Heliolisk",
+    30,
+    "Magnet",
+    "Dry Skin",
+    [
+     "Thunder",
+     "Tail Whip",
+     "Pound",
+     "Thunder Shock"
+    ],
+    "HELIOLISK"
+   ]
+  ],
+  "TRAINER_ANGELO": [
+   [
+    "Flaaffy",
+    28,
+    null,
+    "Static",
+    [
+     "Cotton Spore",
+     "Charge",
+     "Take Down",
+     "Electro Ball"
+    ],
+    "FLAAFFY"
+   ],
+   [
+    "Pikachu",
+    28,
+    null,
+    "Static",
+    [
+     "Feint",
+     "Spark",
+     "Agility",
+     "Iron Tail"
+    ],
+    "PIKACHU"
+   ],
+   [
+    "Pachirisu",
+    30,
+    "Sitrus Berry",
+    "Run Away",
+    [
+     "Nuzzle",
+     "Swift",
+     "Electro Ball",
+     "Sweet Kiss"
+    ],
+    "PACHIRISU"
+   ],
+   [
+    "Pawmo",
+    31,
+    "Magnet",
+    "Volt Absorb",
+    [
+     "Dig",
+     "Bite",
+     "Spark",
+     "Thunder Wave"
+    ],
+    "PAWMO"
+   ]
+  ],
+  "TRAINER_SHAWN": [
+   [
+    "Electrike",
+    28,
+    null,
+    "Static",
+    [
+     "Shock Wave",
+     "Bite",
+     "Thunder Fang",
+     "Roar"
+    ],
+    "ELECTRIKE"
+   ],
+   [
+    "Togedemaru",
+    28,
+    null,
+    "Iron Barbs",
+    [
+     "Charge",
+     "Thunder Shock",
+     "Fell Stinger",
+     "Spark"
+    ],
+    "TOGEDEMARU"
+   ],
+   [
+    "Voltorb",
+    29,
+    "Sitrus Berry",
+    "Soundproof",
+    [
+     "Charge Beam",
+     "Swift",
+     "Electro Ball",
+     "Light Screen"
+    ],
+    "VOLTORB"
+   ],
+   [
+    "Electabuzz",
+    31,
+    "Magnet",
+    "Static",
+    [
+     "Shock Wave",
+     "Thunder Wave",
+     "Screech",
+     "Thunder Punch"
+    ],
+    "ELECTABUZZ"
+   ]
+  ]
+ },
+ "Lavaridge Gym": {
+  "TRAINER_COLE": [
+   [
+    "Kirlia",
+    33,
+    null,
+    "Synchronize",
+    [
+     "Teleport",
+     "Psybeam",
+     "Life Dew",
+     "Charm"
+    ],
+    "KIRLIA"
+   ],
+   [
+    "Sigilyph",
+    33,
+    null,
+    "Wonder Skin",
+    [
+     "Air Cutter",
+     "Psybeam",
+     "Whirlwind",
+     "Cosmic Power"
+    ],
+    "SIGILYPH"
+   ],
+   [
+    "Bronzong",
+    36,
+    "Sitrus Berry",
+    "Levitate",
+    [
+     "Gyro Ball",
+     "Hypnosis",
+     "Extrasensory",
+     "Heavy Slam"
+    ],
+    "BRONZONG"
+   ],
+   [
+    "Flittle",
+    36,
+    "Twisted Spoon",
+    "Anticipation",
+    [
+     "Quick Attack",
+     "Psybeam",
+     "Pluck",
+     "Agility"
+    ],
+    "FLITTLE"
+   ]
+  ],
+  "TRAINER_AXLE": [
+   [
+    "Drowzee",
+    33,
+    null,
+    "Insomnia",
+    [
+     "Poison Gas",
+     "Psybeam",
+     "Psych Up",
+     "Zen Headbutt"
+    ],
+    "DROWZEE"
+   ],
+   [
+    "Oranguru",
+    34,
+    null,
+    "Inner Focus",
+    [
+     "Calm Mind",
+     "Stored Power",
+     "Psych Up",
+     "Nasty Plot"
+    ],
+    "ORANGURU"
+   ],
+   [
+    "Raichu-Alola",
+    36,
+    "Sitrus Berry",
+    "Surge Surfer",
+    [
+     "Thunder Shock",
+     "Growl",
+     "Tail Whip",
+     "Thunderbolt"
+    ],
+    "RAICHU_ALOLA"
+   ],
+   [
+    "Ponyta-Galar",
+    36,
+    "Twisted Spoon",
+    "Run Away",
+    [
+     "Fairy Wind",
+     "Agility",
+     "Psybeam",
+     "Stomp"
+    ],
+    "PONYTA_GALAR"
+   ]
+  ],
+  "TRAINER_KEEGAN": [
+   [
+    "Mr. Mime-Galar",
+    33,
+    null,
+    "Vital Spirit",
+    [
+     "Confusion",
+     "Icy Wind",
+     "Double Kick",
+     "Psybeam"
+    ],
+    "MR_MIME_GALAR"
+   ],
+   [
+    "Munna",
+    33,
+    null,
+    "Forewarn",
+    [
+     "Moonlight",
+     "Magic Coat",
+     "Zen Headbutt",
+     "Calm Mind"
+    ],
+    "MUNNA"
+   ],
+   [
+    "Bronzor",
+    35,
+    "Sitrus Berry",
+    "Levitate",
+    [
+     "Gyro Ball",
+     "Hypnosis",
+     "Extrasensory",
+     "Heavy Slam"
+    ],
+    "BRONZOR"
+   ],
+   [
+    "Hatenna",
+    36,
+    "Twisted Spoon",
+    "Healer",
+    [
+     "Aromatic Mist",
+     "Psybeam",
+     "Heal Pulse",
+     "Dazzling Gleam"
+    ],
+    "HATENNA"
+   ]
+  ],
+  "TRAINER_DANIELLE": [
+   [
+    "Hypno",
+    33,
+    null,
+    "Insomnia",
+    [
+     "Headbutt",
+     "Poison Gas",
+     "Psybeam",
+     "Psych Up"
+    ],
+    "HYPNO"
+   ],
+   [
+    "Girafarig",
+    33,
+    null,
+    "Inner Focus",
+    [
+     "Stomp",
+     "Psybeam",
+     "Agility",
+     "Double Hit"
+    ],
+    "GIRAFARIG"
+   ],
+   [
+    "Solosis",
+    33,
+    "Sitrus Berry",
+    "Overcoat",
+    [
+     "Charm",
+     "Psyshock",
+     "Light Screen",
+     "Reflect"
+    ],
+    "SOLOSIS"
+   ],
+   [
+    "Meditite",
+    36,
+    "Twisted Spoon",
+    "Pure Power",
+    [
+     "Zen Headbutt",
+     "High Jump Kick",
+     "Psych Up",
+     "Acupressure"
+    ],
+    "MEDITITE"
+   ]
+  ],
+  "TRAINER_GERALD": [
+   [
+    "Solrock",
+    34,
+    null,
+    "Levitate",
+    [
+     "Rock Slide",
+     "Zen Headbutt",
+     "Cosmic Power",
+     "Psychic"
+    ],
+    "SOLROCK"
+   ],
+   [
+    "Gothita",
+    34,
+    null,
+    "Frisk",
+    [
+     "Charm",
+     "Psyshock",
+     "Hypnosis",
+     "Fake Tears"
+    ],
+    "GOTHITA"
+   ],
+   [
+    "Slowking",
+    36,
+    "Sitrus Berry",
+    "Oblivious",
+    [
+     "Headbutt",
+     "Amnesia",
+     "Surf",
+     "Slack Off"
+    ],
+    "SLOWKING"
+   ],
+   [
+    "Slowpoke-Galar",
+    37,
+    "Twisted Spoon",
+    "Gluttony",
+    [
+     "Zen Headbutt",
+     "Amnesia",
+     "Surf",
+     "Slack Off"
+    ],
+    "SLOWPOKE_GALAR"
+   ]
+  ],
+  "TRAINER_JACE": [
+   [
+    "Metang",
+    34,
+    null,
+    "Clear Body",
+    [
+     "Zen Headbutt",
+     "Magnet Rise",
+     "Flash Cannon",
+     "Take Down"
+    ],
+    "METANG"
+   ],
+   [
+    "Swoobat",
+    34,
+    null,
+    "Unaware",
+    [
+     "Air Cutter",
+     "Imprison",
+     "Assurance",
+     "Amnesia"
+    ],
+    "SWOOBAT"
+   ],
+   [
+    "Lunatone",
+    35,
+    "Sitrus Berry",
+    "Levitate",
+    [
+     "Rock Slide",
+     "Psyshock",
+     "Cosmic Power",
+     "Psychic"
+    ],
+    "LUNATONE"
+   ],
+   [
+    "Kadabra",
+    37,
+    "Twisted Spoon",
+    "Synchronize",
+    [
+     "Reflect",
+     "Psycho Cut",
+     "Recover",
+     "Psyshock"
+    ],
+    "KADABRA"
+   ]
+  ],
+  "TRAINER_JEFF": [
+   [
+    "Inkay",
+    34,
+    null,
+    "Contrary",
+    [
+     "Slash",
+     "Night Slash",
+     "Psycho Cut",
+     "Switcheroo"
+    ],
+    "INKAY"
+   ],
+   [
+    "Baltoy",
+    36,
+    null,
+    "Levitate",
+    [
+     "Imprison",
+     "Cosmic Power",
+     "Extrasensory",
+     "Earth Power"
+    ],
+    "BALTOY"
+   ],
+   [
+    "Slowking-Galar",
+    36,
+    "Sitrus Berry",
+    "Curious Medicine",
+    [
+     "Zen Headbutt",
+     "Amnesia",
+     "Surf",
+     "Slack Off"
+    ],
+    "SLOWKING_GALAR"
+   ],
+   [
+    "Elgyem",
+    37,
+    "Twisted Spoon",
+    "Telepathy",
+    [
+     "Psybeam",
+     "Power Split",
+     "Guard Split",
+     "Headbutt"
+    ],
+    "ELGYEM"
+   ]
+  ],
+  "TRAINER_ELI": [
+   [
+    "Spoink",
+    34,
+    null,
+    "Thick Fat",
+    [
+     "Psych Up",
+     "Confuse Ray",
+     "Rest",
+     "Power Gem"
+    ],
+    "SPOINK"
+   ],
+   [
+    "Mr. Mime",
+    35,
+    null,
+    "Soundproof",
+    [
+     "Role Play",
+     "Protect",
+     "Recycle",
+     "Psybeam"
+    ],
+    "MR_MIME"
+   ],
+   [
+    "Hattrem",
+    37,
+    "Sitrus Berry",
+    "Healer",
+    [
+     "Aromatic Mist",
+     "Psybeam",
+     "Heal Pulse",
+     "Dazzling Gleam"
+    ],
+    "HATTREM"
+   ],
+   [
+    "Exeggcute",
+    37,
+    "Twisted Spoon",
+    "Chlorophyll",
+    [
+     "Mega Drain",
+     "Confusion",
+     "Synthesis",
+     "Bullet Seed"
+    ],
+    "EXEGGCUTE"
+   ]
+  ]
+ },
+ "Petalburg Gym": {
+  "TRAINER_RANDALL": [
+   [
+    "Braviary",
+    40,
+    null,
+    "Keen Eye",
+    [
+     "Tailwind",
+     "Aerial Ace",
+     "Slash",
+     "Scary Face"
+    ],
+    "BRAVIARY"
+   ],
+   [
+    "Ambipom",
+    41,
+    null,
+    "Technician",
+    [
+     "Fake Out",
+     "Double Hit",
+     "Swift",
+     "Agility"
+    ],
+    "AMBIPOM"
+   ],
+   [
+    "Cyclizar",
+    42,
+    "Sitrus Berry",
+    "Shed Skin",
+    [
+     "Quick Attack",
+     "Dragon Claw",
+     "U-turn",
+     "Shift Gear"
+    ],
+    "CYCLIZAR"
+   ],
+   [
+    "Cinccino",
+    43,
+    "Silk Scarf",
+    "Technician",
+    [
+     "Tail Slap",
+     "Bullet Seed",
+     "Rock Blast",
+     "Encore"
+    ],
+    "CINCCINO"
+   ]
+  ],
+  "TRAINER_PARKER": [
+   [
+    "Spinda",
+    40,
+    null,
+    "Own Tempo",
+    [
+     "Teeter Dance",
+     "Body Slam",
+     "Psybeam",
+     "Sucker Punch"
+    ],
+    "SPINDA"
+   ],
+   [
+    "Stantler",
+    41,
+    null,
+    "Intimidate",
+    [
+     "Confuse Ray",
+     "Stomp",
+     "Zen Headbutt",
+     "Hypnosis"
+    ],
+    "STANTLER"
+   ],
+   [
+    "Exploud",
+    42,
+    "Sitrus Berry",
+    "Soundproof",
+    [
+     "Supersonic",
+     "Echoed Voice",
+     "Crunch",
+     "Stomp"
+    ],
+    "EXPLOUD"
+   ],
+   [
+    "Chatot",
+    44,
+    "Silk Scarf",
+    "Keen Eye",
+    [
+     "Chatter",
+     "Echoed Voice",
+     "Swagger",
+     "Roost"
+    ],
+    "CHATOT"
+   ]
+  ],
+  "TRAINER_GEORGE": [
+   [
+    "Delcatty",
+    40,
+    null,
+    "Cute Charm",
+    [
+     "Wish",
+     "Heal Bell",
+     "Protect",
+     "Double-Edge"
+    ],
+    "DELCATTY"
+   ],
+   [
+    "Kecleon",
+    41,
+    null,
+    "Color Change",
+    [
+     "Recover",
+     "Shadow Claw",
+     "Slash",
+     "Substitute"
+    ],
+    "KECLEON"
+   ],
+   [
+    "Vigoroth",
+    42,
+    "Sitrus Berry",
+    "Vital Spirit",
+    [
+     "Slack Off",
+     "Bulk Up",
+     "Slash",
+     "Throat Chop"
+    ],
+    "VIGOROTH"
+   ],
+   [
+    "Greedent",
+    44,
+    "Chesto Berry",
+    "Cheek Pouch",
+    [
+     "Rest",
+     "Stuff Cheeks",
+     "Body Slam",
+     "Bullet Seed"
+    ],
+    "GREEDENT"
+   ]
+  ],
+  "TRAINER_BERKE": [
+   [
+    "Lickilicky",
+    41,
+    null,
+    "Oblivious",
+    [
+     "Explosion",
+     "Body Slam",
+     "Stomp",
+     "Disable"
+    ],
+    "LICKILICKY"
+   ],
+   [
+    "Tauros",
+    42,
+    null,
+    "Intimidate",
+    [
+     "Hyper Beam",
+     "Double-Edge",
+     "Work Up",
+     "Scary Face"
+    ],
+    "TAUROS"
+   ],
+   [
+    "Linoone",
+    43,
+    "Sitrus Berry",
+    "Gluttony",
+    [
+     "Belly Drum",
+     "Extreme Speed",
+     "Slash",
+     "Rest"
+    ],
+    "LINOONE"
+   ],
+   [
+    "Bouffalant",
+    44,
+    "Silk Scarf",
+    "Reckless",
+    [
+     "Head Charge",
+     "Skull Bash",
+     "Swords Dance",
+     "Scary Face"
+    ],
+    "BOUFFALANT"
+   ]
+  ],
+  "TRAINER_MARY": [
+   [
+    "Toucannon",
+    40,
+    null,
+    "Keen Eye",
+    [
+     "Swift",
+     "Bullet Seed",
+     "Drill Peck",
+     "Roost"
+    ],
+    "TOUCANNON"
+   ],
+   [
+    "Noctowl",
+    41,
+    null,
+    "Keen Eye",
+    [
+     "Aerial Ace",
+     "Swift",
+     "Extrasensory",
+     "Roost"
+    ],
+    "NOCTOWL"
+   ],
+   [
+    "Heliolisk",
+    42,
+    "Sitrus Berry",
+    "Dry Skin",
+    [
+     "Shock Wave",
+     "Swift",
+     "Parabolic Charge",
+     "Thunder Wave"
+    ],
+    "HELIOLISK"
+   ],
+   [
+    "Porygon2",
+    44,
+    "Silk Scarf",
+    "Download",
+    [
+     "Lock-On",
+     "Zap Cannon",
+     "Tri Attack",
+     "Recover"
+    ],
+    "PORYGON2"
+   ]
+  ],
+  "TRAINER_ALEXIA": [
+   [
+    "Dunsparce",
+    40,
+    null,
+    "Serene Grace",
+    [
+     "Defense Curl",
+     "Glare",
+     "Body Slam",
+     "Roost"
+    ],
+    "DUNSPARCE"
+   ],
+   [
+    "Audino",
+    41,
+    null,
+    "Regenerator",
+    [
+     "Reflect",
+     "Light Screen",
+     "Hyper Voice",
+     "Life Dew"
+    ],
+    "AUDINO"
+   ],
+   [
+    "Chansey",
+    42,
+    "Eviolite",
+    "Natural Cure",
+    [
+     "Soft-Boiled",
+     "Seismic Toss",
+     "Defense Curl",
+     "Thunder Wave"
+    ],
+    "CHANSEY"
+   ],
+   [
+    "Miltank",
+    44,
+    "Sitrus Berry",
+    "Thick Fat",
+    [
+     "Defense Curl",
+     "Rollout",
+     "Body Slam",
+     "Milk Drink"
+    ],
+    "MILTANK"
+   ]
+  ],
+  "TRAINER_JODY": [
+   [
+    "Glameow",
+    41,
+    null,
+    "Limber",
+    [
+     "Fake Out",
+     "Slash",
+     "Sucker Punch",
+     "Aerial Ace"
+    ],
+    "GLAMEOW"
+   ],
+   [
+    "Persian",
+    42,
+    null,
+    "Technician",
+    [
+     "Slash",
+     "Assurance",
+     "Power Gem",
+     "Fake Out"
+    ],
+    "PERSIAN"
+   ],
+   [
+    "Farfetch'd",
+    43,
+    "Leek",
+    "Inner Focus",
+    [
+     "Slash",
+     "Night Slash",
+     "Leaf Blade",
+     "Air Cutter"
+    ],
+    "FARFETCHD"
+   ],
+   [
+    "Fearow",
+    44,
+    "Scope Lens",
+    "Sniper",
+    [
+     "Focus Energy",
+     "Drill Peck",
+     "Aerial Ace",
+     "Take Down"
+    ],
+    "FEAROW"
+   ]
+  ]
+ },
+ "Fortree Gym": {
+  "TRAINER_HUMBERTO": [
+   [
+    "Vullaby",
+    45,
+    null,
+    "Big Pecks",
+    [
+     "Knock Off",
+     "Iron Defense",
+     "Whirlwind",
+     "Air Slash"
+    ],
+    "VULLABY"
+   ],
+   [
+    "Crobat",
+    45,
+    null,
+    "Inner Focus",
+    [
+     "Quick Guard",
+     "Air Cutter",
+     "Bite",
+     "Haze"
+    ],
+    "CROBAT"
+   ],
+   [
+    "Cramorant",
+    46,
+    null,
+    "Gulp Missile",
+    [
+     "Pluck",
+     "Dive",
+     "Drill Peck",
+     "Amnesia"
+    ],
+    "CRAMORANT"
+   ],
+   [
+    "Rufflet",
+    47,
+    "Sitrus Berry",
+    "Keen Eye",
+    [
+     "Scary Face",
+     "Aerial Ace",
+     "Slash",
+     "Whirlwind"
+    ],
+    "RUFFLET"
+   ],
+   [
+    "Toucannon",
+    48,
+    "Sharp Beak",
+    "Keen Eye",
+    [
+     "Screech",
+     "Drill Peck",
+     "Bullet Seed",
+     "Feather Dance"
+    ],
+    "TOUCANNON"
+   ]
+  ],
+  "TRAINER_ASHLEY": [
+   [
+    "Mantine",
+    45,
+    null,
+    "Swift Swim",
+    [
+     "Air Slash",
+     "Aqua Ring",
+     "Bounce",
+     "Take Down"
+    ],
+    "MANTINE"
+   ],
+   [
+    "Gligar",
+    45,
+    null,
+    "Hyper Cutter",
+    [
+     "U-turn",
+     "Screech",
+     "X-Scissor",
+     "Crabhammer"
+    ],
+    "GLIGAR"
+   ],
+   [
+    "Pidgeot",
+    45,
+    null,
+    "Keen Eye",
+    [
+     "Feather Dance",
+     "Agility",
+     "Wing Attack",
+     "Roost"
+    ],
+    "PIDGEOT"
+   ],
+   [
+    "Butterfree",
+    48,
+    "Sitrus Berry",
+    "Compound Eyes",
+    [
+     "Air Slash",
+     "Bug Buzz",
+     "Tailwind",
+     "Quiver Dance"
+    ],
+    "BUTTERFREE"
+   ],
+   [
+    "Gyarados",
+    48,
+    "Sharp Beak",
+    "Intimidate",
+    [
+     "Dragon Dance",
+     "Hydro Pump",
+     "Hurricane",
+     "Thrash"
+    ],
+    "GYARADOS"
+   ]
+  ],
+  "TRAINER_JARED": [
+   [
+    "Pelipper",
+    45,
+    null,
+    "Keen Eye",
+    [
+     "Soak",
+     "Wing Attack",
+     "Water Pulse",
+     "Mist"
+    ],
+    "PELIPPER"
+   ],
+   [
+    "Ledian",
+    45,
+    null,
+    "Swarm",
+    [
+     "Baton Pass",
+     "Agility",
+     "Bug Buzz",
+     "Air Slash"
+    ],
+    "LEDIAN"
+   ],
+   [
+    "Swellow",
+    47,
+    null,
+    "Scrappy",
+    [
+     "Aerial Ace",
+     "Facade",
+     "Quick Attack",
+     "U-turn"
+    ],
+    "SWELLOW"
+   ],
+   [
+    "Noctowl",
+    48,
+    "Sitrus Berry",
+    "Insomnia",
+    [
+     "Uproar",
+     "Roost",
+     "Moonblast",
+     "Hypnosis"
+    ],
+    "NOCTOWL"
+   ],
+   [
+    "Oricorio",
+    48,
+    "Sharp Beak",
+    "Dancer",
+    [
+     "Air Slash",
+     "Revelation Dance",
+     "Agility",
+     "Hurricane"
+    ],
+    "ORICORIO_BAILE"
+   ]
+  ],
+  "TRAINER_FLINT": [
+   [
+    "Hawlucha",
+    46,
+    null,
+    "Limber",
+    [
+     "Taunt",
+     "Roost",
+     "Swords Dance",
+     "Flying Press"
+    ],
+    "HAWLUCHA"
+   ],
+   [
+    "Flamigo",
+    46,
+    null,
+    "Scrappy",
+    [
+     "Roost",
+     "Air Slash",
+     "Mega Kick",
+     "Wide Guard"
+    ],
+    "FLAMIGO"
+   ],
+   [
+    "Delibird",
+    47,
+    null,
+    "Vital Spirit",
+    [
+     "Present",
+     "Drill Peck"
+    ],
+    "DELIBIRD"
+   ],
+   [
+    "Beautifly",
+    48,
+    "Sitrus Berry",
+    "Swarm",
+    [
+     "Giga Drain",
+     "Bug Buzz",
+     "Protect",
+     "Quiver Dance"
+    ],
+    "BEAUTIFLY"
+   ],
+   [
+    "Farfetch'd",
+    49,
+    "Sharp Beak",
+    "Keen Eye",
+    [
+     "Knock Off",
+     "False Swipe",
+     "Slash",
+     "Swords Dance"
+    ],
+    "FARFETCHD"
+   ]
+  ],
+  "TRAINER_DARIUS": [
+   [
+    "Bombirdier",
+    46,
+    null,
+    "Big Pecks",
+    [
+     "Torment",
+     "Rock Tomb",
+     "Payback",
+     "Dual Wingbeat"
+    ],
+    "BOMBIRDIER"
+   ],
+   [
+    "Charizard",
+    46,
+    null,
+    "Blaze",
+    [
+     "Slash",
+     "Flamethrower",
+     "Scary Face",
+     "Fire Spin"
+    ],
+    "CHARIZARD"
+   ],
+   [
+    "Unfezant",
+    49,
+    null,
+    "Big Pecks",
+    [
+     "Swagger",
+     "Feather Dance",
+     "Detect",
+     "Air Slash"
+    ],
+    "UNFEZANT"
+   ],
+   [
+    "Swanna",
+    49,
+    "Sitrus Berry",
+    "Keen Eye",
+    [
+     "Roost",
+     "Rain Dance",
+     "Tailwind",
+     "Brave Bird"
+    ],
+    "SWANNA"
+   ],
+   [
+    "Fearow",
+    49,
+    "Sharp Beak",
+    "Keen Eye",
+    [
+     "Focus Energy",
+     "Roost",
+     "Drill Peck",
+     "Drill Run"
+    ],
+    "FEAROW"
+   ]
+  ],
+  "TRAINER_EDWARDO": [
+   [
+    "Corviknight",
+    46,
+    null,
+    "Pressure",
+    [
+     "Taunt",
+     "Scary Face",
+     "Drill Peck",
+     "Swagger"
+    ],
+    "CORVIKNIGHT"
+   ],
+   [
+    "Xatu",
+    46,
+    null,
+    "Synchronize",
+    [
+     "Psycho Shift",
+     "Power Swap",
+     "Guard Swap",
+     "Psychic"
+    ],
+    "XATU"
+   ],
+   [
+    "Jumpluff",
+    49,
+    null,
+    "Chlorophyll",
+    [
+     "Cotton Spore",
+     "U-turn",
+     "Giga Drain",
+     "Bounce"
+    ],
+    "JUMPLUFF"
+   ],
+   [
+    "Yanmega",
+    49,
+    "Sitrus Berry",
+    "Speed Boost",
+    [
+     "Feint",
+     "Slash",
+     "Screech",
+     "U-turn"
+    ],
+    "YANMEGA"
+   ],
+   [
+    "Gliscor",
+    49,
+    "Sharp Beak",
+    "Hyper Cutter",
+    [
+     "U-turn",
+     "Screech",
+     "X-Scissor",
+     "Crabhammer"
+    ],
+    "GLISCOR"
+   ]
+  ]
+ },
+ "Mossdeep Gym": {
+  "TRAINER_PRESTON": [
+   [
+    "Mimikyu",
+    61,
+    "Babiri Berry",
+    "Disguise",
+    [
+     "Slash",
+     "Shadow Claw",
+     "Charm",
+     "Play Rough"
+    ],
+    "MIMIKYU_DISGUISED"
+   ],
+   [
+    "Mawile",
+    61,
+    "Kebia Berry",
+    "Hyper Cutter",
+    [
+     "Iron Head",
+     "Taunt",
+     "Fake Tears",
+     "Play Rough"
+    ],
+    "MAWILE"
+   ],
+   [
+    "Azumarill",
+    61,
+    "Persim Berry",
+    "Thick Fat",
+    [
+     "Rain Dance",
+     "Hydro Pump",
+     "Double-Edge",
+     "Superpower"
+    ],
+    "AZUMARILL"
+   ],
+   [
+    "Whimsicott",
+    62,
+    "Sitrus Berry",
+    "Prankster",
+    [
+     "Mega Drain",
+     "Absorb",
+     "Fairy Wind",
+     "Gust"
+    ],
+    "WHIMSICOTT"
+   ],
+   [
+    "Slurpuff",
+    62,
+    "Fairy Feather",
+    "Sweet Veil",
+    [
+     "Play Rough",
+     "Cotton Guard",
+     "Endeavor",
+     "Sticky Web"
+    ],
+    "SLURPUFF"
+   ]
+  ],
+  "TRAINER_VIRGIL": [
+   [
+    "Gardevoir",
+    61,
+    "Babiri Berry",
+    "Synchronize",
+    [
+     "Calm Mind",
+     "Psychic",
+     "Moonblast",
+     "Dream Eater"
+    ],
+    "GARDEVOIR"
+   ],
+   [
+    "Rapidash-Galar",
+    61,
+    "Kebia Berry",
+    "Run Away",
+    [
+     "Heal Pulse",
+     "Take Down",
+     "Dazzling Gleam",
+     "Psychic"
+    ],
+    "RAPIDASH_GALAR"
+   ],
+   [
+    "Tinkaton",
+    61,
+    "Persim Berry",
+    "Mold Breaker",
+    [
+     "Fake Out",
+     "Flatter",
+     "Skitter Smack",
+     "Knock Off"
+    ],
+    "TINKATON"
+   ],
+   [
+    "Shiinotic",
+    62,
+    "Sitrus Berry",
+    "Illuminate",
+    [
+     "Dazzling Gleam",
+     "Spore",
+     "Moonblast",
+     "Dream Eater"
+    ],
+    "SHIINOTIC"
+   ],
+   [
+    "Klefki",
+    62,
+    "Fairy Feather",
+    "Prankster",
+    [
+     "Flash Cannon",
+     "Play Rough",
+     "Magic Room",
+     "Foul Play"
+    ],
+    "KLEFKI"
+   ]
+  ],
+  "TRAINER_BLAKE": [
+   [
+    "Granbull",
+    61,
+    "Babiri Berry",
+    "Intimidate",
+    [
+     "Roar",
+     "Play Rough",
+     "Payback",
+     "Crunch"
+    ],
+    "GRANBULL"
+   ],
+   [
+    "Mr. Mime",
+    61,
+    "Kebia Berry",
+    "Soundproof",
+    [
+     "Reflect",
+     "Sucker Punch",
+     "Dazzling Gleam",
+     "Psychic"
+    ],
+    "MR_MIME"
+   ],
+   [
+    "Wigglytuff",
+    61,
+    "Persim Berry",
+    "Cute Charm",
+    [
+     "Double-Edge",
+     "Body Slam",
+     "Charm",
+     "Play Rough"
+    ],
+    "WIGGLYTUFF"
+   ],
+   [
+    "Dachsbun",
+    62,
+    "Sitrus Berry",
+    "Well Baked Body",
+    [
+     "Roar",
+     "Double-Edge",
+     "Charm",
+     "Crunch"
+    ],
+    "DACHSBUN"
+   ],
+   [
+    "Aromatisse",
+    62,
+    "Fairy Feather",
+    "Healer",
+    [
+     "Calm Mind",
+     "Moonblast",
+     "Skill Swap",
+     "Psych Up"
+    ],
+    "AROMATISSE"
+   ]
+  ],
+  "TRAINER_HANNAH": [
+   [
+    "Comfey",
+    61,
+    "Babiri Berry",
+    "Flower Veil",
+    [
+     "Play Rough",
+     "Sweet Scent",
+     "Petal Dance",
+     "Grassy Terrain"
+    ],
+    "COMFEY"
+   ],
+   [
+    "Ninetales-Alola",
+    61,
+    "Kebia Berry",
+    "Snow Warning",
+    [
+     "Tail Whip",
+     "Blizzard",
+     "Icy Wind",
+     "Imprison"
+    ],
+    "NINETALES_ALOLA"
+   ],
+   [
+    "Dedenne",
+    61,
+    "Persim Berry",
+    "Cheek Pouch",
+    [
+     "Discharge",
+     "Play Rough",
+     "Super Fang",
+     "Thunder"
+    ],
+    "DEDENNE"
+   ],
+   [
+    "Primarina",
+    62,
+    "Sitrus Berry",
+    "Torrent",
+    [
+     "Misty Terrain",
+     "Hyper Voice",
+     "Moonblast",
+     "Hydro Pump"
+    ],
+    "PRIMARINA"
+   ],
+   [
+    "Carbink",
+    62,
+    "Fairy Feather",
+    "Clear Body",
+    [
+     "Power Gem",
+     "Stealth Rock",
+     "Moonblast",
+     "Stone Edge"
+    ],
+    "CARBINK"
+   ]
+  ],
+  "TRAINER_SAMANTHA": [
+   [
+    "Clefable",
+    61,
+    "Babiri Berry",
+    "Cute Charm",
+    [
+     "Disarming Voice",
+     "Meteor Mash",
+     "Moonblast",
+     "Life Dew"
+    ],
+    "CLEFABLE"
+   ],
+   [
+    "Ribombee",
+    61,
+    "Kebia Berry",
+    "Honey Gather",
+    [
+     "Covet",
+     "Switcheroo",
+     "Dazzling Gleam",
+     "Bug Buzz"
+    ],
+    "RIBOMBEE"
+   ],
+   [
+    "Weezing-Galar",
+    61,
+    "Persim Berry",
+    "Levitate",
+    [
+     "Sludge",
+     "Fairy Wind",
+     "Sludge Bomb",
+     "Toxic"
+    ],
+    "WEEZING_GALAR"
+   ],
+   [
+    "Dachsbun",
+    62,
+    "Sitrus Berry",
+    "Well Baked Body",
+    [
+     "Roar",
+     "Double-Edge",
+     "Charm",
+     "Crunch"
+    ],
+    "DACHSBUN"
+   ],
+   [
+    "Slurpuff",
+    62,
+    "Fairy Feather",
+    "Sweet Veil",
+    [
+     "Play Rough",
+     "Cotton Guard",
+     "Endeavor",
+     "Sticky Web"
+    ],
+    "SLURPUFF"
+   ]
+  ],
+  "TRAINER_MAURA": [
+   [
+    "Klefki",
+    61,
+    "Babiri Berry",
+    "Prankster",
+    [
+     "Flash Cannon",
+     "Play Rough",
+     "Magic Room",
+     "Foul Play"
+    ],
+    "KLEFKI"
+   ],
+   [
+    "Aromatisse",
+    61,
+    "Kebia Berry",
+    "Healer",
+    [
+     "Calm Mind",
+     "Moonblast",
+     "Skill Swap",
+     "Psych Up"
+    ],
+    "AROMATISSE"
+   ],
+   [
+    "Ninetales-Alola",
+    61,
+    "Persim Berry",
+    "Snow Warning",
+    [
+     "Tail Whip",
+     "Blizzard",
+     "Icy Wind",
+     "Imprison"
+    ],
+    "NINETALES_ALOLA"
+   ],
+   [
+    "Rapidash-Galar",
+    61,
+    "Sitrus Berry",
+    "Run Away",
+    [
+     "Heal Pulse",
+     "Take Down",
+     "Dazzling Gleam",
+     "Psychic"
+    ],
+    "RAPIDASH_GALAR"
+   ],
+   [
+    "Whimsicott",
+    62,
+    "Fairy Feather",
+    "Prankster",
+    [
+     "Mega Drain",
+     "Absorb",
+     "Fairy Wind",
+     "Gust"
+    ],
+    "WHIMSICOTT"
+   ]
+  ],
+  "TRAINER_SYLVIA": [
+   [
+    "Klefki",
+    61,
+    "Babiri Berry",
+    "Prankster",
+    [
+     "Flash Cannon",
+     "Play Rough",
+     "Magic Room",
+     "Foul Play"
+    ],
+    "KLEFKI"
+   ],
+   [
+    "Gardevoir",
+    61,
+    "Kebia Berry",
+    "Synchronize",
+    [
+     "Calm Mind",
+     "Psychic",
+     "Moonblast",
+     "Dream Eater"
+    ],
+    "GARDEVOIR"
+   ],
+   [
+    "Azumarill",
+    61,
+    "Persim Berry",
+    "Thick Fat",
+    [
+     "Rain Dance",
+     "Hydro Pump",
+     "Double-Edge",
+     "Superpower"
+    ],
+    "AZUMARILL"
+   ],
+   [
+    "Primarina",
+    63,
+    "Sitrus Berry",
+    "Torrent",
+    [
+     "Misty Terrain",
+     "Hyper Voice",
+     "Moonblast",
+     "Hydro Pump"
+    ],
+    "PRIMARINA"
+   ],
+   [
+    "Carbink",
+    63,
+    "Fairy Feather",
+    "Clear Body",
+    [
+     "Power Gem",
+     "Stealth Rock",
+     "Moonblast",
+     "Stone Edge"
+    ],
+    "CARBINK"
+   ]
+  ],
+  "TRAINER_NATE": [
+   [
+    "Whimsicott",
+    61,
+    "Babiri Berry",
+    "Prankster",
+    [
+     "Mega Drain",
+     "Absorb",
+     "Fairy Wind",
+     "Gust"
+    ],
+    "WHIMSICOTT"
+   ],
+   [
+    "Wigglytuff",
+    62,
+    "Kebia Berry",
+    "Cute Charm",
+    [
+     "Double-Edge",
+     "Body Slam",
+     "Charm",
+     "Play Rough"
+    ],
+    "WIGGLYTUFF"
+   ],
+   [
+    "Ninetales-Alola",
+    63,
+    "Persim Berry",
+    "Snow Warning",
+    [
+     "Tail Whip",
+     "Blizzard",
+     "Icy Wind",
+     "Imprison"
+    ],
+    "NINETALES_ALOLA"
+   ],
+   [
+    "Aromatisse",
+    63,
+    "Sitrus Berry",
+    "Healer",
+    [
+     "Calm Mind",
+     "Moonblast",
+     "Skill Swap",
+     "Psych Up"
+    ],
+    "AROMATISSE"
+   ],
+   [
+    "Rapidash-Galar",
+    63,
+    "Fairy Feather",
+    "Run Away",
+    [
+     "Heal Pulse",
+     "Take Down",
+     "Dazzling Gleam",
+     "Psychic"
+    ],
+    "RAPIDASH_GALAR"
+   ]
+  ],
+  "TRAINER_MACEY": [
+   [
+    "Mimikyu",
+    61,
+    "Babiri Berry",
+    "Disguise",
+    [
+     "Shadow Claw",
+     "Charm",
+     "Play Rough",
+     "Pain Split"
+    ],
+    "MIMIKYU_DISGUISED"
+   ],
+   [
+    "Shiinotic",
+    62,
+    "Kebia Berry",
+    "Illuminate",
+    [
+     "Dazzling Gleam",
+     "Spore",
+     "Moonblast",
+     "Dream Eater"
+    ],
+    "SHIINOTIC"
+   ],
+   [
+    "Clefable",
+    62,
+    "Persim Berry",
+    "Cute Charm",
+    [
+     "Disarming Voice",
+     "Meteor Mash",
+     "Moonblast",
+     "Life Dew"
+    ],
+    "CLEFABLE"
+   ],
+   [
+    "Mr. Mime",
+    62,
+    "Sitrus Berry",
+    "Soundproof",
+    [
+     "Reflect",
+     "Sucker Punch",
+     "Dazzling Gleam",
+     "Psychic"
+    ],
+    "MR_MIME"
+   ],
+   [
+    "Carbink",
+    63,
+    "Fairy Feather",
+    "Clear Body",
+    [
+     "Power Gem",
+     "Stealth Rock",
+     "Moonblast",
+     "Stone Edge"
+    ],
+    "CARBINK"
+   ]
+  ],
+  "TRAINER_CLIFFORD": [
+   [
+    "Gardevoir",
+    61,
+    "Babiri Berry",
+    "Synchronize",
+    [
+     "Calm Mind",
+     "Psychic",
+     "Moonblast",
+     "Dream Eater"
+    ],
+    "GARDEVOIR"
+   ],
+   [
+    "Granbull",
+    61,
+    "Kebia Berry",
+    "Intimidate",
+    [
+     "Roar",
+     "Play Rough",
+     "Payback",
+     "Crunch"
+    ],
+    "GRANBULL"
+   ],
+   [
+    "Weezing-Galar",
+    61,
+    "Persim Berry",
+    "Levitate",
+    [
+     "Sludge",
+     "Fairy Wind",
+     "Sludge Bomb",
+     "Toxic"
+    ],
+    "WEEZING_GALAR"
+   ],
+   [
+    "Ninetales-Alola",
+    63,
+    "Sitrus Berry",
+    "Snow Warning",
+    [
+     "Tail Whip",
+     "Blizzard",
+     "Icy Wind",
+     "Imprison"
+    ],
+    "NINETALES_ALOLA"
+   ],
+   [
+    "Mr. Mime",
+    63,
+    "Fairy Feather",
+    "Soundproof",
+    [
+     "Reflect",
+     "Sucker Punch",
+     "Dazzling Gleam",
+     "Psychic"
+    ],
+    "MR_MIME"
+   ]
+  ],
+  "TRAINER_NICHOLAS": [
+   [
+    "Wigglytuff",
+    61,
+    "Babiri Berry",
+    "Cute Charm",
+    [
+     "Double-Edge",
+     "Body Slam",
+     "Charm",
+     "Play Rough"
+    ],
+    "WIGGLYTUFF"
+   ],
+   [
+    "Tinkaton",
+    61,
+    "Kebia Berry",
+    "Mold Breaker",
+    [
+     "Fake Out",
+     "Flatter",
+     "Skitter Smack",
+     "Knock Off"
+    ],
+    "TINKATON"
+   ],
+   [
+    "Granbull",
+    62,
+    "Persim Berry",
+    "Intimidate",
+    [
+     "Roar",
+     "Play Rough",
+     "Payback",
+     "Crunch"
+    ],
+    "GRANBULL"
+   ],
+   [
+    "Gardevoir",
+    63,
+    "Sitrus Berry",
+    "Synchronize",
+    [
+     "Psychic",
+     "Moonblast",
+     "Dream Eater",
+     "Future Sight"
+    ],
+    "GARDEVOIR"
+   ],
+   [
+    "Shiinotic",
+    63,
+    "Fairy Feather",
+    "Illuminate",
+    [
+     "Dazzling Gleam",
+     "Spore",
+     "Moonblast",
+     "Dream Eater"
+    ],
+    "SHIINOTIC"
+   ]
+  ],
+  "TRAINER_KATHLEEN": [
+   [
+    "Klefki",
+    61,
+    "Babiri Berry",
+    "Prankster",
+    [
+     "Flash Cannon",
+     "Play Rough",
+     "Magic Room",
+     "Foul Play"
+    ],
+    "KLEFKI"
+   ],
+   [
+    "Shiinotic",
+    61,
+    "Kebia Berry",
+    "Illuminate",
+    [
+     "Dazzling Gleam",
+     "Spore",
+     "Moonblast",
+     "Dream Eater"
+    ],
+    "SHIINOTIC"
+   ],
+   [
+    "Ninetales-Alola",
+    61,
+    "Persim Berry",
+    "Snow Warning",
+    [
+     "Tail Whip",
+     "Blizzard",
+     "Icy Wind",
+     "Imprison"
+    ],
+    "NINETALES_ALOLA"
+   ],
+   [
+    "Azumarill",
+    62,
+    "Sitrus Berry",
+    "Thick Fat",
+    [
+     "Rain Dance",
+     "Hydro Pump",
+     "Double-Edge",
+     "Superpower"
+    ],
+    "AZUMARILL"
+   ],
+   [
+    "Mawile",
+    63,
+    "Fairy Feather",
+    "Hyper Cutter",
+    [
+     "Iron Head",
+     "Taunt",
+     "Fake Tears",
+     "Play Rough"
+    ],
+    "MAWILE"
+   ]
+  ]
+ },
+ "Sootopolis Gym": {
+  "TRAINER_ANDREA": [
+   [
+    "Veluza",
+    67,
+    "Wacan Berry",
+    "Mold Breaker",
+    [
+     "Night Slash",
+     "Psycho Cut",
+     "Liquidation",
+     "Crunch"
+    ],
+    "VELUZA"
+   ],
+   [
+    "Barbaracle",
+    67,
+    "Rindo Berry",
+    "Tough Claws",
+    [
+     "Razor Shell",
+     "Shell Smash",
+     "Cross Chop",
+     "Stone Edge"
+    ],
+    "BARBARACLE"
+   ],
+   [
+    "Bruxish",
+    67,
+    "Persim Berry",
+    "Dazzling",
+    [
+     "Aqua Tail",
+     "Screech",
+     "Psychic Fangs",
+     "Wave Crash"
+    ],
+    "BRUXISH"
+   ],
+   [
+    "Drednaw",
+    67,
+    "Sitrus Berry",
+    "Strong Jaw",
+    [
+     "Jaw Lock",
+     "Liquidation",
+     "Body Slam",
+     "Head Smash"
+    ],
+    "DREDNAW"
+   ],
+   [
+    "Empoleon",
+    68,
+    "Mystic Water",
+    "Torrent",
+    [
+     "Mist",
+     "Drill Peck",
+     "Hydro Pump",
+     "Wave Crash"
+    ],
+    "EMPOLEON"
+   ]
+  ],
+  "TRAINER_CRISSY": [
+   [
+    "Simipour",
+    67,
+    "Wacan Berry",
+    "Gluttony",
+    [
+     "Leer",
+     "Lick",
+     "Fury Swipes",
+     "Scald"
+    ],
+    "SIMIPOUR"
+   ],
+   [
+    "Wailord",
+    67,
+    "Rindo Berry",
+    "Water Veil",
+    [
+     "Rest",
+     "Amnesia",
+     "Hydro Pump",
+     "Water Spout"
+    ],
+    "WAILORD"
+   ],
+   [
+    "Gyarados",
+    68,
+    "Persim Berry",
+    "Intimidate",
+    [
+     "Hydro Pump",
+     "Hurricane",
+     "Thrash",
+     "Hyper Beam"
+    ],
+    "GYARADOS"
+   ],
+   [
+    "Clawitzer",
+    68,
+    "Sitrus Berry",
+    "Mega Launcher",
+    [
+     "Swords Dance",
+     "Aura Sphere",
+     "Bounce",
+     "Crabhammer"
+    ],
+    "CLAWITZER"
+   ],
+   [
+    "Dracovish",
+    68,
+    "Mystic Water",
+    "Water Absorb",
+    [
+     "Stomp",
+     "Super Fang",
+     "Crunch",
+     "Fishious Rend"
+    ],
+    "DRACOVISH"
+   ]
+  ],
+  "TRAINER_BRIANNA": [
+   [
+    "Wugtrio",
+    67,
+    "Wacan Berry",
+    "Gooey",
+    [
+     "Dig",
+     "Sucker Punch",
+     "Throat Chop",
+     "Liquidation"
+    ],
+    "WUGTRIO"
+   ],
+   [
+    "Sharpedo",
+    67,
+    "Rindo Berry",
+    "Rough Skin",
+    [
+     "Crunch",
+     "Agility",
+     "Liquidation",
+     "Take Down"
+    ],
+    "SHARPEDO"
+   ],
+   [
+    "Slowbro",
+    67,
+    "Persim Berry",
+    "Oblivious",
+    [
+     "Psychic",
+     "Psych Up",
+     "Rain Dance",
+     "Heal Pulse"
+    ],
+    "SLOWBRO"
+   ],
+   [
+    "Corsola",
+    67,
+    "Sitrus Berry",
+    "Hustle",
+    [
+     "Power Gem",
+     "Earth Power",
+     "Recover",
+     "Mirror Coat"
+    ],
+    "CORSOLA"
+   ],
+   [
+    "Samurott",
+    68,
+    "Mystic Water",
+    "Torrent",
+    [
+     "Aqua Tail",
+     "Retaliate",
+     "Swords Dance",
+     "Hydro Pump"
+    ],
+    "SAMUROTT"
+   ]
+  ],
+  "TRAINER_CONNIE": [
+   [
+    "Whiscash",
+    67,
+    "Wacan Berry",
+    "Oblivious",
+    [
+     "Aqua Tail",
+     "Earthquake",
+     "Future Sight",
+     "Muddy Water"
+    ],
+    "WHISCASH"
+   ],
+   [
+    "Lumineon",
+    67,
+    "Rindo Berry",
+    "Swift Swim",
+    [
+     "Whirlpool",
+     "U-turn",
+     "Bounce",
+     "Tailwind"
+    ],
+    "LUMINEON"
+   ],
+   [
+    "Slowking",
+    67,
+    "Persim Berry",
+    "Oblivious",
+    [
+     "Psychic",
+     "Psych Up",
+     "Rain Dance",
+     "Heal Pulse"
+    ],
+    "SLOWKING"
+   ],
+   [
+    "Poliwrath",
+    67,
+    "Sitrus Berry",
+    "Water Absorb",
+    [
+     "Circle Throw",
+     "Body Slam",
+     "Bubble Beam",
+     "Hypnosis"
+    ],
+    "POLIWRATH"
+   ],
+   [
+    "Floatzel",
+    68,
+    "Mystic Water",
+    "Swift Swim",
+    [
+     "Aqua Tail",
+     "Agility",
+     "Hydro Pump",
+     "Wave Crash"
+    ],
+    "FLOATZEL"
+   ]
+  ],
+  "TRAINER_BRIDGET": [
+   [
+    "Basculegion",
+    67,
+    "Wacan Berry",
+    "Swift Swim",
+    [
+     "Wave Crash",
+     "Thrash",
+     "Double-Edge",
+     "Head Smash"
+    ],
+    "BASCULEGION_M"
+   ],
+   [
+    "Golduck",
+    67,
+    "Rindo Berry",
+    "Damp",
+    [
+     "Psych Up",
+     "Amnesia",
+     "Hydro Pump",
+     "Wonder Room"
+    ],
+    "GOLDUCK"
+   ],
+   [
+    "Azumarill",
+    67,
+    "Persim Berry",
+    "Thick Fat",
+    [
+     "Rain Dance",
+     "Hydro Pump",
+     "Double-Edge",
+     "Superpower"
+    ],
+    "AZUMARILL"
+   ],
+   [
+    "Cloyster",
+    68,
+    "Sitrus Berry",
+    "Shell Armor",
+    [
+     "Supersonic",
+     "Leer",
+     "Tackle",
+     "Razor Shell"
+    ],
+    "CLOYSTER"
+   ],
+   [
+    "Basculin",
+    68,
+    "Mystic Water",
+    "Reckless",
+    [
+     "Wave Crash",
+     "Thrash",
+     "Double-Edge",
+     "Head Smash"
+    ],
+    "BASCULIN_RED_STRIPED"
+   ]
+  ],
+  "TRAINER_OLIVIA": [
+   [
+    "Palafin",
+    67,
+    "Wacan Berry",
+    "Zero To Hero",
+    [
+     "Mist",
+     "Hydro Pump",
+     "Focus Punch",
+     "Wave Crash"
+    ],
+    "PALAFIN_ZERO"
+   ],
+   [
+    "Vaporeon",
+    67,
+    "Rindo Berry",
+    "Water Absorb",
+    [
+     "Aurora Beam",
+     "Aqua Ring",
+     "Acid Armor",
+     "Hydro Pump"
+    ],
+    "VAPOREON"
+   ],
+   [
+    "Greninja",
+    67,
+    "Persim Berry",
+    "Torrent",
+    [
+     "Spikes",
+     "Aerial Ace",
+     "Substitute",
+     "Extrasensory"
+    ],
+    "GRENINJA"
+   ],
+   [
+    "Kabutops",
+    68,
+    "Sitrus Berry",
+    "Swift Swim",
+    [
+     "Protect",
+     "Leech Life",
+     "Liquidation",
+     "Metal Sound"
+    ],
+    "KABUTOPS"
+   ],
+   [
+    "Golisopod",
+    69,
+    "Mystic Water",
+    "Emergency Exit",
+    [
+     "Razor Shell",
+     "Pin Missile",
+     "Swords Dance",
+     "Liquidation"
+    ],
+    "GOLISOPOD"
+   ]
+  ],
+  "TRAINER_TIFFANY": [
+   [
+    "Ludicolo",
+    67,
+    "Wacan Berry",
+    "Swift Swim",
+    [
+     "Zen Headbutt",
+     "Fake Out",
+     "Rain Dance",
+     "Bubble Beam"
+    ],
+    "LUDICOLO"
+   ],
+   [
+    "Primarina",
+    67,
+    "Rindo Berry",
+    "Torrent",
+    [
+     "Misty Terrain",
+     "Hyper Voice",
+     "Moonblast",
+     "Hydro Pump"
+    ],
+    "PRIMARINA"
+   ],
+   [
+    "Cramorant",
+    69,
+    "Persim Berry",
+    "Gulp Missile",
+    [
+     "Drill Peck",
+     "Amnesia",
+     "Thrash",
+     "Hydro Pump"
+    ],
+    "CRAMORANT"
+   ],
+   [
+    "Quaquaval",
+    69,
+    "Sitrus Berry",
+    "Torrent",
+    [
+     "Liquidation",
+     "Feather Dance",
+     "Close Combat",
+     "Wave Crash"
+    ],
+    "QUAQUAVAL"
+   ],
+   [
+    "Gorebyss",
+    69,
+    "Mystic Water",
+    "Swift Swim",
+    [
+     "Psychic",
+     "Aqua Tail",
+     "Coil",
+     "Hydro Pump"
+    ],
+    "GOREBYSS"
+   ]
+  ],
+  "TRAINER_BETHANY": [
+   [
+    "Swanna",
+    67,
+    "Wacan Berry",
+    "Keen Eye",
+    [
+     "Rain Dance",
+     "Tailwind",
+     "Brave Bird",
+     "Hurricane"
+    ],
+    "SWANNA"
+   ],
+   [
+    "Mantine",
+    67,
+    "Rindo Berry",
+    "Swift Swim",
+    [
+     "Aqua Ring",
+     "Bounce",
+     "Take Down",
+     "Hydro Pump"
+    ],
+    "MANTINE"
+   ],
+   [
+    "Bibarel",
+    68,
+    "Persim Berry",
+    "Simple",
+    [
+     "Swords Dance",
+     "Amnesia",
+     "Superpower",
+     "Curse"
+    ],
+    "BIBAREL"
+   ],
+   [
+    "Feraligatr",
+    68,
+    "Sitrus Berry",
+    "Torrent",
+    [
+     "Screech",
+     "Thrash",
+     "Aqua Tail",
+     "Superpower"
+    ],
+    "FERALIGATR"
+   ],
+   [
+    "Luvdisc",
+    69,
+    "Mystic Water",
+    "Swift Swim",
+    [
+     "Baby-Doll Eyes",
+     "Aqua Ring",
+     "Soak",
+     "Hydro Pump"
+    ],
+    "LUVDISC"
+   ]
+  ],
+  "TRAINER_ANNIKA": [
+   [
+    "Gastrodon",
+    67,
+    "Wacan Berry",
+    "Sticky Hold",
+    [
+     "Ancient Power",
+     "Body Slam",
+     "Earth Power",
+     "Rain Dance"
+    ],
+    "GASTRODON_WEST"
+   ],
+   [
+    "Dewgong",
+    67,
+    "Rindo Berry",
+    "Thick Fat",
+    [
+     "Dive",
+     "Aqua Tail",
+     "Ice Beam",
+     "Snowscape"
+    ],
+    "DEWGONG"
+   ],
+   [
+    "Samurott-Hisui",
+    69,
+    "Persim Berry",
+    "Torrent",
+    [
+     "Aqua Tail",
+     "Retaliate",
+     "Swords Dance",
+     "Hydro Pump"
+    ],
+    "SAMUROTT_HISUI"
+   ],
+   [
+    "Blastoise",
+    69,
+    "Sitrus Berry",
+    "Torrent",
+    [
+     "Shell Smash",
+     "Iron Defense",
+     "Hydro Pump",
+     "Wave Crash"
+    ],
+    "BLASTOISE"
+   ],
+   [
+    "Toxapex",
+    69,
+    "Mystic Water",
+    "Merciless",
+    [
+     "Liquidation",
+     "Acid Spray",
+     "Poison Jab",
+     "Toxic"
+    ],
+    "TOXAPEX"
+   ]
+  ],
+  "TRAINER_DAPHNE": [
+   [
+    "Jellicent",
+    67,
+    "Wacan Berry",
+    "Water Absorb",
+    [
+     "Shadow Ball",
+     "Whirlpool",
+     "Hydro Pump",
+     "Water Spout"
+    ],
+    "JELLICENT"
+   ],
+   [
+    "Walrein",
+    67,
+    "Rindo Berry",
+    "Thick Fat",
+    [
+     "Body Slam",
+     "Surf",
+     "Blizzard",
+     "Hail"
+    ],
+    "WALREIN"
+   ],
+   [
+    "Araquanid",
+    67,
+    "Persim Berry",
+    "Water Bubble",
+    [
+     "Lunge",
+     "Liquidation",
+     "Leech Life",
+     "Mirror Coat"
+    ],
+    "ARAQUANID"
+   ],
+   [
+    "Inteleon",
+    69,
+    "Sitrus Berry",
+    "Torrent",
+    [
+     "Liquidation",
+     "Soak",
+     "Rain Dance",
+     "Hydro Pump"
+    ],
+    "INTELEON"
+   ],
+   [
+    "Seaking",
+    69,
+    "Mystic Water",
+    "Swift Swim",
+    [
+     "Waterfall",
+     "Soak",
+     "Megahorn",
+     "Agility"
+    ],
+    "SEAKING"
+   ]
+  ]
+ }
+}

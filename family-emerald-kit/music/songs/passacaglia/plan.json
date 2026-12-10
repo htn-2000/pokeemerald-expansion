@@ -1,0 +1,18 @@
+{
+  "title": "Handel, Passacaglia from Suite No. 7 in G minor, HWV 432",
+  "source": "passacaglia-source.mid",
+  "tempo_bpm": 80,
+  "beats_per_bar": 4,
+  "start_beat": 0,
+  "end_beat": 384,
+  "loop_start_beat": 0,
+  "tempo_map": [[376, 74], [380, 66]],
+  "tracks": [
+    {"name": "violin1", "from": [1], "program": 48, "max_poly": 1, "volume": 112, "pan": 8},
+    {"name": "sparkle", "from": [1], "program": 81, "max_poly": 1, "volume": 34, "pan": 20},
+    {"name": "oboe",    "from": [2], "program": 68, "max_poly": 1, "volume": 78, "pan": -12},
+    {"name": "viola",   "from": [3], "program": 48, "max_poly": 1, "volume": 78, "pan": -4},
+    {"name": "cello",   "from": [4], "program": 48, "max_poly": 1, "volume": 92},
+    {"name": "bass",    "from": [4], "program": 87, "max_poly": 1, "volume": 66, "octave": -1}
+  ]
+}

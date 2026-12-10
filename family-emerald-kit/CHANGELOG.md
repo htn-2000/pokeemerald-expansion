@@ -1,0 +1,258 @@
+# Pokemon Family Emerald - changelog
+
+Versions follow MAJOR.MINOR.PATCH (written as v1.0, v1.0.1, v1.1 ...).
+- PATCH (v1.0.1): bug fixes and small text or balance tweaks. Old saves keep working.
+- MINOR (v1.1): new content or bigger balance passes.
+- MAJOR (v2.0): changes that can break old saves.
+
+The current version lives in `VERSION`. To release: add a section here, bump `VERSION`,
+rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
+names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
+
+## v1.0.12 - 2026-12-10 (tier re-check follow-up, save-safe)
+
+### Balance
+- Re-rated every Pokemon on v1.0.11 and lifted the buffed ones that still rated at the bottom:
+  - LEDIAN (435 -> 485: 70 HP / 110 Atk / 65 Def / 110 SpD / 95 Spe) learns Leech Life (22), Lunge (34) and
+    Dual Wingbeat (38), so its Iron Fist punches finally have Bug and Flying hits beside them.
+  - SEVIPER (468 -> 490: 80 HP / 115 Atk) learns Poison Jab (24), Sucker Punch (36) and Gunk Shot (44).
+  - LURANTIS (480 -> 525: 75 HP / 115 Atk / 95 Def / 95 SpD / 65 Spe).
+  - DOLLIV (354 -> 396) learns Hyper Voice (28); ARBOLIVA (510 -> 538) gets Hyper Voice on evolving and Earth Power (36).
+  - SNOM and FROSMOTH always have ICE SCALES (special hits do half damage); Shield Dust is the hidden ability.
+
+## v1.0.11 - 2026-12-10 (Platinum Kaizo move picks, save-safe)
+
+### Moves
+- Weak and mid moves buffed in the spirit of Platinum Kaizo (a little under its numbers, so the big moves still win later):
+  FIRE / ICE / THUNDER PUNCH 90 | FIRE / ICE / THUNDER FANG 80 | POISON STING 40 | PECK 40 | RAZOR LEAF 60 |
+  FURY SWIPES 25 | HYPER FANG 90 (30% flinch) | TRI ATTACK 90 (30% status) | PURSUIT 70 | FORCE PALM 80 |
+  PSYCHO CUT 80 | POWER GEM 90 | DRAGON BREATH 70 | TWISTER 60 | STEEL WING 80 | PAYBACK 60 |
+  SLAM and BONE RUSH 100 acc | BLAZE KICK 20% burn | CROSS POISON 20% poison.
+- Trainers use the same numbers. No trainer team changed.
+
+## v1.0.10 - 2026-12-09 (move rebalance, save-safe)
+
+### Moves
+- Signature moves are now real picks during their part of the game (bigger moves still beat them later):
+  OCTAZOOKA 80 power, 100 acc | NEEDLE ARM 85 power, learned again by CACNEA / CACTURNE at Lv 13 (instead of Sand Attack) |
+  POISON TAIL 80 power | CRUSH CLAW 80 power, 100 acc | BLAZE KICK 90 power, 100 acc | CHATTER 75 power (still always confuses) |
+  LEAF TORNADO 75 power, 100 acc | NIGHT DAZE 100 acc | MUDDY WATER 95 acc | TRIPLE KICK 15/30/45, 100 acc |
+  SYRUP BOMB 70 power, 100 acc | PSYSHIELD BASH 80 power, 100 acc | SHADOW PUNCH 80 power |
+  100 acc for DUAL CHOP, GEAR GRIND, TRIPLE DIVE, BONEMERANG, ICE HAMMER, FROST BREATH, ELECTROWEB, TAIL SLAP,
+  STEEL WING, CRABHAMMER, METEOR MASH, SKITTER SMACK.
+- No more accuracy drops from attacks: OCTAZOOKA, LEAF TORNADO, NIGHT DAZE and MUDDY WATER have a 30% chance to lower Speed instead.
+- Every move that had 95 accuracy now has 100 (Air Slash, Rock Tomb, Ice/Fire/Thunder Fang, Icy Wind, Razor Leaf, Drill Run,
+  High Horsepower, Snarl, Fly, Cut and the rest).
+- Run & Bun accuracy fixes: 100 for Rock Slide, Rock Throw, Rock Blast, Zen Headbutt, Play Rough, Icicle Crash, Heat Wave,
+  Overheat, Leaf Storm, Draco Meteor, Hyper Beam, the trapping moves (Bind, Wrap, Fire Spin, Whirlpool, Sand Tomb) and more;
+  95 for Aqua Tail, Circle Throw, Dragon Tail, Bounce; 90 for Cross Chop, Fury Swipes, Megahorn, Power Whip;
+  85 for Hydro Pump, Stone Edge, Gunk Shot, Head Smash, Iron Tail; 80 for Thunder, Hurricane, Focus Blast.
+- Weak everyday moves hit harder (Run & Bun / Platinum): Absorb 40, Mega Drain 60, Lick 40, Astonish 40, Rock Smash 60,
+  Disarming Voice 50, Draining Kiss 60, Poison Fang 65, Flame Wheel / Aurora Beam / Bubble Beam / Sludge 75, Cut 60,
+  Shadow Claw 80, Cross Poison 80, Strength 90, Wild Charge 100. SMOG always poisons (90 acc); CHARGE BEAM is 40 power,
+  100 acc and always raises Sp. Atk.
+- Trainers use the same numbers. No trainer team changed.
+
+## v1.0.9 - 2026-12-09 (Ledian ability, more ability items, save-safe)
+
+### Balance
+- LEDYBA and LEDIAN can no longer have EARLY BIRD. Ledian is IRON FIST (or SWARM as its hidden ability);
+  Ledyba is SWARM (or RATTLED). A Ledyba that had Early Bird becomes Iron Fist when it evolves.
+
+### Items
+- Three more optional trainers hand over an ability item when you beat them: Triathlete ABIGAIL (Route 110)
+  and Camper BRANDEN (Route 111) give an ABILITY CAPSULE, Cooltrainer BRAXTON (Route 123) an ABILITY PATCH.
+
+## v1.0.8 - Pokemon buffs, part 3 (save-safe)
+
+### Balance
+- The rest of the Platinum Kaizo-style buff plan (old -> new base stat total; "X first" = new main ability):
+  - Route bugs that stall out: METAPOD 205 -> 235 | KAKUNA 205 -> 235 | SILCOON 205 -> 235 | CASCOON 205 -> 235 | BUTTERFREE 395 -> 445; learns Quiver Dance (30), Tailwind (26), Hurricane (40) | BEAUTIFLY 395 -> 445; TINTED LENS first; learns Quiver Dance (30), Hurricane (40), Bug Buzz (28) | DUSTOX 385 -> 465; learns Roost (24), Quiver Dance (34), Sludge Bomb (40) | BEEDRILL 395 -> 430; learns First Impression (20), U-turn (24) | LEDYBA 265 -> 295 | LEDIAN 390 -> 435; IRON FIST first; learns Mach Punch (18), Drain Punch (26), Thunder Punch (30), Ice Punch (30), Fire Punch (30) | SPIDOPS 404 -> 438; learns Sticky Web (20), First Impression (24), Silk Trap (28) | SURSKIT 269 -> 324 | MASQUERAIN 454 -> 474; learns Quiver Dance (30), Hurricane (38) | VOLBEAT 430 -> 470; PRANKSTER first; learns Lunge (28), U-turn (24) | ILLUMISE 430 -> 470; PRANKSTER first; learns Bug Buzz (28), Wish (24) | LOKIX 450 -> 470; learns Sucker Punch (28).
+  - Everyday Normals and birds: SENTRET 215 -> 225 | FURRET 415 -> 420; FUR COAT first; learns Knock Off (30), U-turn (26) | PERSIAN 440 -> 460; TECHNICIAN first; learns U-turn (30), Knock Off (34) | DELCATTY 400 -> 460; WONDER SKIN first | PURUGLY 452 -> 485; DEFIANT first; learns U-turn (34), Sucker Punch (38) | GUMSHOOS 418 -> 443; ADAPTABILITY first | BIBAREL 410 -> 440; SIMPLE first; learns Curse (20), Aqua Jet (15) | FEAROW 442 -> 467; SNIPER first; learns Drill Run (30) | NOCTOWL 452 -> 482; TINTED LENS first; learns Calm Mind (24), Roost (20), Hurricane (34) | CHATOT 411 -> 458; PUNK ROCK first; learns Boomburst (40), Nasty Plot (30).
+  - One-of-a-kind oddballs: SPINDA 360 -> 480; CONTRARY first; learns Superpower (30), Drain Punch (24) | SMEARGLE 250 -> 455; TECHNICIAN first; learns Spore (21), Sticky Web (31), Stealth Rock (41), Shell Smash (51) | DELIBIRD 330 -> 460; SKILL LINK first; learns Icicle Spear (1), Ice Shard (1), Brave Bird (40) | CASTFORM 420 -> 470 | KECLEON 440 -> 465; PROTEAN first; learns Shadow Sneak (1), Knock Off (30), Drain Punch (35) | LUVDISC 330 -> 480; HYDRATION first; now Water/Fairy; learns Draining Kiss (1), Wish (1), Calm Mind (1), Moonblast (1) | PLUSLE 405 -> 460; LIGHTNING ROD first | MINUN 405 -> 465; VOLT ABSORB first; learns Wish (20) | DEDENNE 431 -> 461 | TOGEDEMARU 435 -> 470 | CARNIVINE 454 -> 493; learns Power Whip (40) | TROPIUS 460 -> 490; HARVEST first; learns Dragon Dance (30) | SEVIPER 458 -> 468; learns Coil (30), Glare (20) | CORSOLA 410 -> 450; REGENERATOR first | HEATMOR 484 -> 504; learns Sucker Punch (30) | WUGTRIO 425 -> 455 | QWILFISH 440 -> 460; INTIMIDATE first | SEAKING 450 -> 480; SWIFT SWIM first | LUMINEON 460 -> 477 | SOLROCK 460 -> 470; LEVITATE first | LUNATONE 460 -> 470; learns Moonblast (40) | MARACTUS 461 -> 481; STORM DRAIN first.
+  - Ghosts, psychics and grass that fade mid-game: SHUPPET 295 -> 305 | BANETTE 455 -> 475; learns Shadow Sneak (1), Gunk Shot (40) | DUSKNOIR 525 -> 525 | COFAGRIGUS 483 -> 500 | BEHEEYEM 485 -> 495; ANALYTIC first | GRUMPIG 470 -> 490 | JUMPLUFF 460 -> 490 | ELDEGOSS 460 -> 485; REGENERATOR first | CACTURNE 475 -> 495; SAND RUSH first; learns Spiky Shield (1), Sucker Punch (30) | LURANTIS CONTRARY first | SHIINOTIC 405 -> 435.
+  - Rocks and fossils: SLUGMA 250 -> 300 | MAGCARGO 430 -> 470 | SANDSLASH 450 -> 460; SAND RUSH first; learns Rapid Spin (20), Knock Off (30) | ALOLAN SANDSLASH 450 -> 470; SLUSH RUSH first; learns Rapid Spin (1) | BASTIODON 495 -> 515; learns Body Press (30) | CRADILY 495 -> 515.
+  - Slow starters (strong late, painful early): SNOM evolves at 30 | NOIBAT 245 -> 315; evolves at 40 | JOLTIK evolves at 24 | FLITTLE evolves at 28 | IMPIDIMP evolves at 24 / 36 | HATENNA evolves at 24 / 36 | BRAMBLIN 275 -> 325; evolves at 26 | SINISTEA 308 -> 353 | SMOLIV 260 -> 285 | JIGGLYPUFF 270 -> 333 | WIGGLYTUFF 435 -> 475 | HONEDGE evolves at 30 | BRONZOR 300 -> 380; evolves at 30 | BALTOY evolves at 30 | KLINK evolves at 30 / 42 | LITWICK evolves at 32 | VANILLITE evolves at 30 / 40 | MIENFOO evolves at 40 | SKRELP evolves at 40 | MAREANIE evolves at 34 | ELGYEM evolves at 36 | GLAMEOW evolves at 35 | PAWNIARD evolves at 42 / 56 | LARVESTA evolves at 52.
+- Trainer teams re-checked: trainer Kecleon get PROTEAN, Spinda and Lurantis CONTRARY (Superpower / Leaf Storm instead of
+  Teeter Dance or Swords Dance), Bird Keeper JARED's Ledian IRON FIST punches, Delibird SKILL LINK Icicle Spear, Chatot PUNK ROCK
+  Boomburst, Beautifly TINTED LENS; Luvdisc lose Tera Blast (Tera is off) for Draining Kiss / Moonblast; CHARLOTTE's Seviper turns
+  physical. Furret trainers get FUR COAT. No boss team uses any of these Pokemon.
+
+### Level caps and splits
+- Level caps are now 18 / 26 / 34 / 42 / 50 / 56 / 70 / 78 / 100 (were 18 / 26 / 34 / 38 / 48 / 53 / 68 / 74 / 94).
+  Badge speeches and the Pokemon Center guide name the new caps.
+- Every gym leader's ace is 2 levels under the cap (NATALYN 40, MAX 48, RAIIE 54, MYKO & TIFF 68, MEGGIE 76).
+  The Elite Four aces are 93 / 94 / 95 / 96 and Champion HESTON's are 97.
+- Trainers rise through each split by how early you meet them: NATALYN's split 34-40, MAX's 43-48, RAIIE's 49-54,
+  MYKO & TIFF's 56-68, MEGGIE's 70-76, Victory Road 84-92. ??? (Ambition) stays at 87-89.
+  Wild Pokemon from MAX's split on are 3-4 levels higher to keep pace.
+- An area belongs to the split in which you can first walk into it. Re-leveled to match: Route 118's Mauville bank
+  (27-29), Route 123 west (49-50), Routes 128-134 (now MYKO & TIFF's split), Route 120 south of the bridge,
+  Route 126's diver, Rusturf Tunnel MIKE and the Route 103 swimmers.
+
+### Trainer AI
+- Every trainer now leans toward super effective moves. It is a nudge, not a damage calculator: a trainer with one
+  super effective attack picks it about 7 turns in 10 and still mixes in status and setup moves.
+
+### World
+- Roads stay shut until the badge: Mauville's exits to Routes 117 and 111 are blocked by riders and GANDHAR's
+  VOLTORB / ELECTRODE until you beat him, and Rustboro's east exit to Route 116 by a HIKER and SALMAN's ARCHEN.
+- LINH now stands next to her husband PAOLO across the water on Route 118.
+- JACLYN (Route 110) has her own team instead of a copy of Psychic EDWARD's.
+- Fallarbor Town's encounter patch is normal tall grass now; the grey ash strip looked like decoration.
+
+### Text
+- You are the eldest of the three brothers, and TATE, KIP, G. SANDY, TRACEY and QUOC now talk to you that way.
+
+## v1.0.7 - 2026-12-06 (Champion tuning, save-safe)
+
+### Balance
+- Champion HESTON carries 2 Full Restores instead of 4.
+- His DIALGA holds an ADAMANT ORB (Dragon and Steel moves 1.2x) instead of CHOICE SPECS (every move 1.5x).
+  He stays the hardest fight in the game, just winnable for a prepared player who isn't a rom-hack veteran.
+
+## v1.0.6 - 2026-12-06 (Jimmy and Irene lines, save-safe)
+
+### Text
+- Camper JIMMY and Picnicker IRENE on Route 112 now have their own intro, defeat and after-battle lines
+  (JIMMY: architect and car guy, always up for motocross, autocross or a road trip; IRENE: his quiet engineer
+  girlfriend who tunes her weather team like an engine). They mention each other.
+
+### Build
+- The ROM is built with `make release` again (v1.0.5 went out as a debug build by mistake).
+
+## v1.0.5 - 2026-12-06 (Seedot line buff, save-safe)
+
+### Balance
+- SEEDOT line is now a real pick from start to finish (A tier early, mid and late game on the boss check):
+  - SEEDOT (220 -> 315), NUZLEAF (340 -> 430: 80 HP / 95 Atk / 75 Spe), SHIFTRY (480 -> 540: 95 HP / 120 Atk / 70 Def / 90 SpA / 70 SpD / 95 Spe).
+  - New ability SHARPNESS on the whole line (slicing moves hit 1.5x harder: Razor Leaf, Leaf Blade, Night Slash,
+    Air Slash, Sacred Sword...). Chlorophyll stays as the hidden ability.
+  - NUZLEAF learns Air Slash (16) and Night Slash (20); SHIFTRY gets Air Slash and Night Slash on evolving and
+    Sacred Sword at 56 (for Steel, Ice and Rock types late in the game).
+- Trainers' Nuzleaf and Shiftry get the new stats but keep Chlorophyll. No boss uses this line.
+
+## v1.0.4 - 2026-12-05 (Pokemon buffs and new sprites, save-safe)
+
+### Balance
+- First Pokemon buffs, Platinum Kaizo style (total base stats in brackets, old -> new):
+  - DRIFBLIM: +20 Attack, +20 Speed (498 -> 538). RAIIE's Unburden Acrobatics Drifblim hits harder and outspeeds more.
+  - CROCALOR (411 -> 450) and SKELEDIRGE (530 -> 600: 110 HP / 75 Atk / 110 Def / 130 SpA / 90 SpD / 85 Spe).
+    The rival's and the Champion's Skeledirge now stands with the greats.
+  - MUNCHLAX (390 -> 425) and SNORLAX (540 -> 570: 165 HP / 120 Atk / 80 Def / 110 SpD).
+  - CUBONE (320 -> 355), MAROWAK and ALOLAN MAROWAK (425 -> 475).
+  - FARFETCH'D (377 -> 455): new ability SUPER LUCK (replaces Keen Eye; with a Leek nearly every hit crits),
+    learns Leaf Blade (22), Night Slash (26) and Brave Bird (34) by level.
+  - PAWNIARD (340 -> 410) and ONIX (385 -> 430), the brothers' gifts, are useful before they evolve.
+  - MINCCINO (300 -> 355) and SNOM (185 -> 290).
+  - HATENNA (265 -> 325), HATTREM (370 -> 430), HATTERENE (510 -> 535).
+  - MIENFOO (350 -> 415): bulky brawler, REGENERATOR first, learns Drain Punch (18) and Bulk Up (24).
+  - MIENSHAO (510 -> 525): fast counter-sweeper (130 Atk / 115 Spe), RECKLESS first, gets Upper Hand,
+    High Jump Kick, Knock Off and Bulk Up when it evolves.
+- LEEK and THICK CLUB are sold in every Poke Mart (plus the Lilycove 3F and League shops) from 2 badges.
+- Harder as a result: rival fights 5-7 and the Champion (Skeledirge, Snorlax), Raiie (Drifblim).
+
+### Sprites
+- New battle pictures and walking sprites for 11 friends: Camper JIMMY and Picnicker IRENE (Route 112),
+  the four WINSTRATES (JACOB, SAMI, HOA, MICHELLE; Route 111 and their house), Parasol Lady LINH and
+  Ranger PAOLO (Route 118), Expert AUDREY (Route 117), Battle Girl DESTINEE (Route 116) and Psychic HOLLY (Route 121).
+  JACOB keeps his look on Route 132, HOA's walker also stands at her Mauville shop, and the friends at Sky Pillar use theirs.
+- Every custom battle picture is now full body (head to feet): G. SANDY, MEGGIE, NATALYN, RAIIE, TATE, KIP,
+  TOMAS, TRACEY, the player, the Champion and all 7 ??? rival pictures (the others already were).
+
+## v1.0.3 - 2026-12-05 (gift Pokemon and the Game Corner prize, save-safe)
+
+### New
+- MAUVILLE GAME CORNER prize POKEMON (Run & Bun style): a new clerk at the prize counter gives ONE free
+  Pokemon, once ever. It's a random pick from a pool that gets better with every badge, so waiting pays.
+  The pick is tied to your save, so soft-resetting won't re-roll it. Level = your level cap - 5.
+  - 2 badges: Smoochum, Elekid, Magby, Happiny
+  - 3 badges: Tauros, Miltank, Pinsir, Heracross
+  - 4 badges: Druddigon, Hawlucha, Rotom, Toxel
+  - 5 badges: Larvitar, Bagon, Axew, Frigibax
+  - 6 badges: Dratini, Deino, Goomy
+  - 7 badges: Gible, Jangmo-o, Dreepy
+  - 8 badges: Celebi, Victini, Shaymin, Keldeo, Magearna, Hoopa
+
+### Gift Pokemon
+- Every gift Pokemon has perfect IVs (31 in every stat): your starter, KIP's Pawniard, TATE's Onix,
+  the Devon fossil, Castform, the Wynaut egg, Beldum, the Johto starters and the Game Corner prize.
+- Every gift has its own met location, so none share an area with a wild first encounter (Nuzlocke):
+  BIRCH'S BAG, KIP'S GIFT, TATE'S GIFT, DEVON LAB, WEATHER LAB, HOT SPRINGS (Wynaut, kept after hatching),
+  TATE'S LETTER, BIRCH'S LAB, GAME CORNER.
+
+## v1.0.2 - 2026-12-05 (HOA's shop and the SKY PILLAR finale, save-safe)
+
+### New
+- SKY PILLAR is TEAM MAGMA's last stand. After losing at the SPACE CENTER, QUOC runs instead of giving up,
+  and KIP calls in everyone you know. At SKY PILLAR, MAGMA grunts fill the cave, the outside and every floor,
+  and your friends are there fighting them: the WINSTRATES in the cave; DESTINEE, PAOLO, LINH and AUDREY outside;
+  SALMAN and BRIAN (1F), GANDHAR and NATALYN (2F), MAX, RAIIE and MEGGIE (3F), and MYKO & TIFF (5F).
+  LINH and MYKO & TIFF heal your team.
+- 8 MAGMA grunt fights on the climb (Lv 68-70), one guarding each set of stairs.
+- At the top, ARIZ holds off TOMAS while QUOC makes his final stand: Landorus-T, Roaring Moon, Galarian Moltres,
+  Hydreigon, Heatran and Mega Tyranitar (Lv 69-70). His proud-dad moment now happens here, then you wake RAYQUAZA.
+- QUOC no longer stands in SOOTOPOLIS during the crisis; he shows up there after RAYQUAZA.
+- HOA (the Winstrate with the PIKACHU family) runs a black-market shop in the back alley left of
+  the MAUVILLE GAME CORNER. She only deals with you after you beat her on Route 111.
+- She sells powerful items with a catch: LIFE ORB (50,000), CHOICE BAND / SPECS / SCARF (20,000),
+  BLACK SLUDGE (10,000), FLAME ORB / TOXIC ORB (8,000), STICKY BARB (5,000),
+  IRON BALL / LAGGING TAIL / RING TARGET (3,000). Each comes with a shady pitch.
+- Her menu uses street names (CURSED ORB, GRUDGE BAND, SHADY SPECS, ZOOMY SCARF, HOT ROCK, FUNKY ORB,
+  MYSTERY GOO, HOT POTATO, BOWLING BALL, NAP TAIL, KICK ME SIGN); the real name shows once it is in your bag.
+- Limit: 3 items from HOA in total, ever.
+- HOA's line in the Winstrate house now hints at the alley.
+
+## v1.0.1 - 2026-12-05 (patch: early trainers, save-safe)
+
+### Battles and balance
+- Route 104 Fisherman MYKO: every Magikarp knows Tackle, and his Lv 12 Magikarp knows Hydro Pump.
+- Route 104 Fisherman IVAN: his Magikarp knows Tackle too (Flail, Tackle, Splash).
+- Petalburg Woods Bug Catcher LYLE: three of his four Wurmple are now Joltik, Cutiefly and Nymble.
+  Every Pokemon in the fight has four moves.
+- Petalburg Woods Bug Catcher JAMES: his last Nincada is now a Lv 14 Ninjask (Speed Boost,
+  Fury Cutter, Aerial Ace, Metal Claw, Screech), above the Woods level band on purpose.
+  Every Pokemon in the fight has four moves.
+
+## v1.0 - 2026-12-05 (first release for friends)
+
+Base: pokeemerald-expansion (Heston's fork, master f878591d), built with `make release`.
+
+### Name and release
+- Game renamed to **Pokemon Family Emerald**: new "FAMILY / EMERALD" title-screen logo,
+  ROM header title `FAMILY EMER` (game code stays BPEE so emulators pick the right save type).
+- Options menu header shows `FAMILY EMERALD v1.0`, so friends can tell which build they have.
+- Battle style is locked to **SET** (no free switch after a KO). Applies to old saves too;
+  the Options menu shows SET only.
+
+### Story
+- A family story: Champion Heston as the final challenge, Quoc (Team Magma) and Shana
+  (Team Aqua) as the player's parents, brothers Tate and Kip in the Elite Four, grandmother
+  G. Sandy, the "???" rival with seven emotion fights, and friends as gym leaders and trainers.
+- Rewritten dialogue for leaders, Elite Four, Champion, rival, evil teams, grunts, world NPCs,
+  plus story scenes (Granite Cave, Sootopolis, Mossdeep, Champion's Room, dinner ending).
+
+### Battles and balance
+- Custom teams for every story trainer (gyms, rival, evil-team bosses and grunts, route
+  trainers, Victory Road puzzle teams, Elite Four, Champion). Maxed IVs, neutral natures.
+- Hard level caps 18/26/34/38/48/53/68/74/94, no EVs, no Terastallizing.
+- Mega Evolution from Gym 5 on (Mega Ring after Max, stones sold in Poke Marts).
+- Optional trainers are tougher than mandatory ones and give a prize item.
+- Infinite Rare Candy (stops at the level cap) is part of the design.
+
+### Final sweep fixes (before release)
+- Space Center partner is named KIP (was STEVEN); Mr. Stone's calls name SALMAN, who is "him"
+  in phone calls and the Rustboro Gym.
+- The Rayquaza phone call is a ??? whisper instead of MAY/BRENDAN.
+- Champion HESTON is no longer named before the League (Meggie's call, two Sootopolis townspeople).
+- Lilycove Fan Club gossip uses the new cast names.
+- Verdanturf, Petalburg and Seafloor Cavern music raised to match the rest of the game.
+- A Seafloor Cavern grunt's Crawdaunt no longer knows Guillotine (no OHKO moves).
+
+### World
+- New wild encounter tables (mixed generations, 2% Paradox slot after Gym 2), town grass,
+  Oldale Old Rod, legendary portals, fishing that never fails.
+- Quality of life: reusable TMs, move relearner and tutors, followers, HGSS Pokedex, battle type
+  icons, Gen 5 map popups, Poke Rider, IVs on the summary screen, faster battle text,
+  Bottle Caps in stone shops, double prize money.
+- Custom sprites for the whole cast and custom music (classical pieces for key fights and towns).

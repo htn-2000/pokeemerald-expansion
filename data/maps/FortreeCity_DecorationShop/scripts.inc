@@ -64,5 +64,10 @@ FortreeCity_DecorationShop_Text_BuyingDeskForDolls:
 	.string "putting my cute DOLLS on it.\p"
 	.string "If I don't, when I decorate my\n"
 	.string "SECRET BASE, my DOLLS will get\l"
-	.string "dirty or poked with splinters.$"
+	.string "dirty or poked with splinters.\p"
+	.string "My brother broke one once. I\n"
+	.string "stayed mad for a month.\p"
+	.string "Anger is an acid. It hurts the jar\n"
+	.string "it's kept in more than anything\l"
+	.string "it's poured on.$"
 

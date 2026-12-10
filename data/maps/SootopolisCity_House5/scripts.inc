@@ -16,5 +16,11 @@ SootopolisCity_House5_Text_SootopolisMtPyreConnection:
 	.string "it at the lab where I used to work.$"
 
 SootopolisCity_House5_Text_BrotherUsedToStudySea:
-	.string "My big brother used to study the sea.$"
+	.string "My big brother used to study the\n"
+	.string "sea.\p"
+	.string "He went quiet for years. I kept\n"
+	.string "writing him anyway.\p"
+	.string "A friend knows the song in your\n"
+	.string "heart, and sings it back when you\l"
+	.string "forget the words.$"
 

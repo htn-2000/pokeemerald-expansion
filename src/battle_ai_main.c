@@ -63,6 +63,7 @@ EWRAM_DATA AiSwitchFunc gDynamicAiSwitchFunc = NULL;
 
 // const rom data
 static s32 AI_CheckBadMove(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
+static s32 AI_FamilySuperEffectiveLean(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
 static s32 AI_TryToFaint(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
 static s32 AI_CheckViability(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
 static s32 AI_ForceSetupFirstTurn(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score);
@@ -83,7 +84,7 @@ static s32 AI_CheckPpStall(enum BattlerId battlerAtk, enum BattlerId battlerDef,
 
 static s32 (*const sBattleAiFuncTable[])(enum BattlerId, enum BattlerId, enum Move, s32) =
 {
-    [0] = AI_CheckBadMove,           // AI_FLAG_CHECK_BAD_MOVE
+    [0] = AI_FamilySuperEffectiveLean,           // AI_FLAG_CHECK_BAD_MOVE
     [1] = AI_TryToFaint,             // AI_FLAG_TRY_TO_FAINT
     [2] = AI_CheckViability,         // AI_FLAG_CHECK_VIABILITY
     [3] = AI_ForceSetupFirstTurn,    // AI_FLAG_FORCE_SETUP_FIRST_TURN
@@ -6783,4 +6784,20 @@ void ResetDynamicAiFunctions(void)
 {
     sDynamicAiFunc = NULL;
     gDynamicAiSwitchFunc = NULL;
+}
+
+// Family Emerald: Check Bad Move, plus a mild lean toward super effective attacks (balance-fixes.py #64).
+static s32 AI_FamilySuperEffectiveLean(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score)
+{
+    s32 newScore = AI_CheckBadMove(battlerAtk, battlerDef, move, score);
+
+    if (newScore >= score
+     && (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+     && !IsTargetingPartner(battlerAtk, battlerDef)
+     && !IsBattleMoveStatus(move)
+     && GetMovePower(move) > 1
+     && gAiLogicData->effectiveness[battlerAtk][battlerDef][gAiThinkingStruct->movesetIndex] >= UQ_4_12(2.0)
+     && (Random() % 100) < 60)
+        newScore += 1;
+    return newScore;
 }

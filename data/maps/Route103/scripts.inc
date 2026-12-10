@@ -4,7 +4,7 @@ Route103_MapScripts::
 	.byte 0
 
 Route103_OnTransition:
-	call Common_EventScript_SetupRivalGfxId
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_ADVENTURE
 	call ProfBirch_EventScript_UpdateLocation
 	end
 
@@ -27,7 +27,7 @@ Route103_EventScript_Rival::
 Route103_EventScript_RivalMay::
 	msgbox Route103_Text_MayRoute103Pokemon, MSGBOX_DEFAULT
 	closemessage
-	playbgm MUS_ENCOUNTER_MAY, TRUE
+	playbgm MUS_NOCTURNE20, TRUE
 	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_FacePlayer
 	waitmovement 0
 	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_ExclamationMark
@@ -44,7 +44,7 @@ Route103_EventScript_RivalMay::
 Route103_EventScript_RivalBrendan::
 	msgbox Route103_Text_BrendanRoute103Pokemon, MSGBOX_DEFAULT
 	closemessage
-	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	playbgm MUS_NOCTURNE20, TRUE
 	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_FacePlayer
 	waitmovement 0
 	applymovement LOCALID_ROUTE103_RIVAL, Common_Movement_ExclamationMark
@@ -139,7 +139,6 @@ Route103_EventScript_RivalExitFacingSouth::
 Route103_EventScript_RivalEnd::
 	removeobject LOCALID_ROUTE103_RIVAL
 	setvar VAR_BIRCH_LAB_STATE, 4
-	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL
 	setflag FLAG_DEFEATED_RIVAL_ROUTE103
 	setvar VAR_OLDALE_RIVAL_STATE, 1
 	clearflag FLAG_HIDE_OLDALE_TOWN_RIVAL
@@ -272,7 +271,7 @@ Route103_EventScript_Marcos::
 	end
 
 Route103_EventScript_Rhett::
-	trainerbattle_single TRAINER_RHETT, Route103_Text_RhettIntro, Route103_Text_RhettDefeated
+	trainerbattle_single TRAINER_RHETT, Route103_Text_RhettIntro, Route103_Text_RhettDefeated, Route103_EventScript_RhettReward
 	msgbox Route103_Text_RhettPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -287,67 +286,72 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "MAY: Let's see… The POKéMON found\n"
-	.string "on ROUTE 103 include…$"
+	.string "…\p"
+	.string "-A wind blows as you hear\n"
+	.string "whispers…-$"
 
 Route103_Text_MayLetsBattle:
-	.string "Oh, hi, {PLAYER}{KUN}!\p"
-	.string "…Oh, I see, my dad gave you\n"
-	.string "a POKéMON as a gift.\p"
-	.string "Since we're here, let's have a quick\n"
-	.string "battle!\p"
-	.string "I'll give you a taste of what being\n"
-	.string "a TRAINER is like.$"
+	.string "-The whispers grow into a voice…\n"
+	.string "a familiar voice…-\p"
+	.string "???: Hey {PLAYER}, it's time to\n"
+	.string "embark on the spirit of adventure!$"
 
 Route103_Text_MayDefeated:
-	.string "Wow! That's great!\n"
-	.string "{PLAYER}{KUN}, you're pretty good!$"
+	.string "…Heh. Not bad for a\n"
+	.string "first step.$"
 
 Route103_Text_MayTimeToHeadBack:
-	.string "MAY: I think I know why my dad has\n"
-	.string "an eye out for you now.\p"
-	.string "I mean, you just got that POKéMON,\n"
-	.string "but it already likes you.\p"
-	.string "You might be able to befriend any\n"
-	.string "kind of POKéMON easily.\p"
-	.string "Well, it's time to head back to\n"
-	.string "the LAB.$"
+	.string "-The wind settles. The voice\n"
+	.string "fades…-\p"
+	.string "-But it feels like it'll be\n"
+	.string "back.-$"
 
 Route103_Text_BrendanRoute103Pokemon:
-	.string "BRENDAN: Okay, so it's this one and\n"
-	.string "that one that live on ROUTE 103…$"
+	.string "…\p"
+	.string "-A wind blows as you hear\n"
+	.string "whispers…-$"
 
 Route103_Text_BrendanLetsBattle:
-	.string "Hey, it's {PLAYER}!\p"
-	.string "…Oh, yeah, Dad gave you a POKéMON.\p"
-	.string "Since we're here, how about a little\n"
-	.string "battle?\p"
-	.string "I'll teach you what being a TRAINER's\n"
-	.string "about!$"
+	.string "-The whispers grow into a voice…\n"
+	.string "a familiar voice…-\p"
+	.string "???: Hey {PLAYER}, it's time to\n"
+	.string "embark on the spirit of adventure!$"
 
 Route103_Text_BrendanDefeated:
-	.string "Huh, {PLAYER}, you're not too shabby.$"
+	.string "…Heh. Not bad for a\n"
+	.string "first step.$"
 
 Route103_Text_BrendanTimeToHeadBack:
-	.string "BRENDAN: I think I get it.\n"
-	.string "I think I know why my dad has his eye\l"
-	.string "out for you now.\p"
-	.string "Look, your POKéMON already likes you,\n"
-	.string "even though you just got it.\p"
-	.string "{PLAYER}, I get the feeling that you\n"
-	.string "could befriend any POKéMON with ease.\p"
-	.string "We should head back to the LAB.$"
+	.string "-The wind settles. The voice\n"
+	.string "fades…-\p"
+	.string "-But it feels like it'll be\n"
+	.string "back.-$"
 
 Route103_Text_ShouldHaveBroughtPotion:
 	.string "My POKéMON is staggeringly tired…\n"
-	.string "I should have brought a POTION…$"
+	.string "I should have brought a POTION…\p"
+	.string "…What we've loved deeply, we never\n"
+	.string "really lose. It becomes part of\l"
+	.string "us.\p"
+	.string "Sorry. That's what my mom said\n"
+	.string "when my first POKéMON left. I\l"
+	.string "think about it a lot.$"
 
 Route103_Text_ShortcutToOldale:
 	.string "If you cross the sea from here,\n"
-	.string "it'll be a shortcut to OLDALE TOWN.\p"
-	.string "Fufufu, that's useful, isn't it?$"
+	.string "it'll be a shortcut to OLDALE\l"
+	.string "TOWN.\p"
+	.string "Fufufu, that's useful, isn't it?\p"
+	.string "They say tears are the silent\n"
+	.string "language of grief. The sea must\l"
+	.string "have a lot to say.$"
 
 Route103_Text_RouteSign:
 	.string "ROUTE 103\n"
 	.string "{DOWN_ARROW} OLDALE TOWN$"
 
+
+Route103_EventScript_RhettReward::
+	giveitem ITEM_SCOPE_LENS
+	release
+	end

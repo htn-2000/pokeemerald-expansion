@@ -74,7 +74,7 @@ Route102_EventScript_Allen::
 	end
 
 Route102_Text_WatchMeCatchPokemon:
-	.string "WALLY: {PLAYER}…\n"
+	.string "JODY: {PLAYER}…\n"
 	.string "POKéMON hide in tall grass like this,\l"
 	.string "don't they?\p"
 	.string "Please watch me and see if I can\n"
@@ -82,7 +82,7 @@ Route102_Text_WatchMeCatchPokemon:
 	.string "…Whoa!$"
 
 Route102_Text_WallyIDidIt:
-	.string "WALLY: I did it… It's my…\n"
+	.string "JODY: I did it… It's my…\n"
 	.string "My POKéMON!$"
 
 Route102_Text_LetsGoBack:
@@ -94,11 +94,17 @@ Route102_Text_ImNotVeryTall:
 	.string "into tall grass.\p"
 	.string "The grass goes up my nose and…\n"
 	.string "Fwafwafwafwafwa…\p"
-	.string "Fwatchoo!$"
+	.string "Fwatchoo!\p"
+	.string "Two roads diverged in a wood, and\n"
+	.string "I… took the one with the tallest\l"
+	.string "grass.$"
 
 Route102_Text_CatchWholeBunchOfPokemon:
-	.string "I'm going to catch a whole bunch of\n"
-	.string "POKéMON!$"
+	.string "I'm going to catch a whole bunch\n"
+	.string "of POKéMON!\p"
+	.string "Life is either a daring adventure\n"
+	.string "or nothing at all! I read that\l"
+	.string "somewhere!$"
 
 Route102_Text_RouteSignOldale:
 	.string "ROUTE 102\n"

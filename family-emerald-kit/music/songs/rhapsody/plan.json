@@ -1,0 +1,91 @@
+{
+ "title": "Gershwin, Rhapsody in Blue, battle medley (Elite Four Tate)",
+ "source": "rhapsody-source.mid",
+ "tempo_bpm": 132,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 72,
+ "loop_start_beat": 8,
+ "tracks": [
+  {
+   "name": "lead",
+   "from": [
+    1
+   ],
+   "program": 56,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 104,
+   "pan": 4
+  },
+  {
+   "name": "lead_chip",
+   "from": [
+    1
+   ],
+   "program": 80,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 14,
+   "pan": -10
+  },
+  {
+   "name": "counter",
+   "from": [
+    2
+   ],
+   "program": 65,
+   "max_poly": 1,
+   "volume": 78,
+   "pan": -18
+  },
+  {
+   "name": "comp",
+   "from": [
+    3
+   ],
+   "program": 1,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 70,
+   "pan": 16
+  },
+  {
+   "name": "comp2",
+   "from": [
+    3
+   ],
+   "program": 81,
+   "pick": "below_top",
+   "max_poly": 1,
+   "volume": 22,
+   "pan": -14,
+   "staccato": 0.5
+  },
+  {
+   "name": "bass",
+   "from": [
+    4
+   ],
+   "program": 87,
+   "max_poly": 1,
+   "volume": 70
+  },
+  {
+   "name": "drums",
+   "generate": "drums",
+   "pattern": "battle",
+   "crash_every": 8,
+   "fill_every": 8,
+   "hats": false,
+   "volume": 72
+  },
+  {
+   "name": "hats",
+   "generate": "hats",
+   "program": 127,
+   "hat_note": 84,
+   "volume": 40
+  }
+ ]
+}

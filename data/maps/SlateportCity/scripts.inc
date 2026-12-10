@@ -4,6 +4,7 @@ SlateportCity_MapScripts::
 	.byte 0
 
 SlateportCity_OnTransition:
+	call Story_Slateport_PlaceGuide
 	setvar VAR_SLATEPORT_MUSEUM_1F_STATE, 0
 	call SlateportCity_EventScript_EnterSlateport
 	call_if_eq VAR_SLATEPORT_CITY_STATE, 1, SlateportCity_EventScript_MovePeopleForSternInterview
@@ -47,6 +48,11 @@ SlateportCity_EventScript_MoveScottLeft::
 	return
 
 SlateportCity_OnFrame:
+	map_script_2 VAR_UNUSED_0x40F7, 4, Story_Slateport_Stop4
+	map_script_2 VAR_UNUSED_0x40F7, 3, Story_Slateport_Stop3
+	map_script_2 VAR_UNUSED_0x40F7, 2, Story_Slateport_Stop2
+	map_script_2 VAR_UNUSED_0x40F7, 1, Story_Slateport_Stop1
+	map_script_2 VAR_UNUSED_0x40F7, 0, Story_Slateport_TourStart
 	map_script_2 VAR_SLATEPORT_OUTSIDE_MUSEUM_STATE, 1, SlateportCity_EventScript_ScottScene
 	.2byte 0
 
@@ -1018,13 +1024,15 @@ SlateportCity_Text_AquaHasPolicy:
 
 SlateportCity_Text_BossIsBrilliant:
 	.string "Our BOSS is brilliant.\p"
-	.string "What would he want to do with\n"
-	.string "a MUSEUM now?$"
+	.string "What would she want with a MUSEUM,\n"
+	.string "though?$"
 
 SlateportCity_Text_WhatsNewSchemeIWonder:
 	.string "What's the new scheme, I wonder?\p"
-	.string "Our BOSS is scary when he's mad, so\n"
-	.string "I'd better not screw things up…$"
+	.string "The BOSS never raises her voice.\n"
+	.string "She just goes quiet.\p"
+	.string "That's way scarier. I'd better not\n"
+	.string "mess this up…$"
 
 SlateportCity_Text_ShouldTakeItAll:
 	.string "If there's something we need in\n"
@@ -1082,8 +1090,10 @@ SlateportCity_Text_SinkOldBoats:
 	.string "become habitats for POKéMON.$"
 
 SlateportCity_Text_BuyTooMuch:
-	.string "Whenever I visit here, I get carried\n"
-	.string "away and buy too much.$"
+	.string "Whenever I visit here, I get\n"
+	.string "carried away and buy too much.\p"
+	.string "Enough is as good as a feast, they\n"
+	.string "say. I've never once had enough.$"
 
 SlateportCity_Text_GetNameRaterToHelpYou:
 	.string "If you want to change your POKéMON's\n"

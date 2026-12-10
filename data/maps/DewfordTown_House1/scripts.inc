@@ -20,9 +20,12 @@ DewfordTown_House1_EventScript_Zigzagoon::
 	end
 
 DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland:
-	.string "There's a lot to be said for living on\n"
-	.string "a small island like this in harmony with\l"
-	.string "POKéMON and the family.$"
+	.string "There's a lot to be said for\n"
+	.string "living on a small island like this\l"
+	.string "in harmony with POKéMON and the\l"
+	.string "family.\p"
+	.string "Who is rich? The one who is happy\n"
+	.string "with what they have.$"
 
 DewfordTown_House1_Text_LifeGoesSlowlyOnIsland:
 	.string "I left the major port of SLATEPORT\n"

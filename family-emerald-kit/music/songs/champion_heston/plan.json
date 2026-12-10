@@ -1,0 +1,85 @@
+{
+  "title": "Champion Heston battle (Beethoven, Moonlight Sonata 3rd mvt, exposition)",
+  "source": "moonlight3-source.mid",
+  "tempo_bpm": 168,
+  "beats_per_bar": 4,
+  "start_beat": 0,
+  "end_beat": 256,
+  "loop_start_beat": 0,
+  "transpose": 0,
+  "tracks": [
+    {
+      "name": "lead",
+      "from": [
+        1
+      ],
+      "program": 80,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 52,
+      "pan": -12
+    },
+    {
+      "name": "piano_r",
+      "from": [
+        1
+      ],
+      "program": 1,
+      "pick": "top",
+      "max_poly": 2,
+      "volume": 100,
+      "pan": 8
+    },
+    {
+      "name": "piano_l",
+      "from": [
+        2
+      ],
+      "program": 1,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 88,
+      "pan": -8
+    },
+    {
+      "name": "bass",
+      "from": [
+        2
+      ],
+      "program": 87,
+      "pick": "bottom",
+      "max_poly": 1,
+      "volume": 90,
+      "octave": 0
+    },
+    {
+      "name": "strings",
+      "from": [
+        1,
+        2
+      ],
+      "program": 48,
+      "pick": "top",
+      "max_poly": 1,
+      "min_len": 0.75,
+      "volume": 70,
+      "velocity_min": 70
+    },
+    {
+      "name": "drums",
+      "generate": "drums",
+      "pattern": "battle",
+      "crash_every": 8,
+      "fill_every": 8,
+      "hats": false,
+      "volume": 78
+    },
+    {
+      "name": "hats",
+      "generate": "hats",
+      "program": 127,
+      "hat_note": 84,
+      "volume": 45
+    }
+  ]
+}

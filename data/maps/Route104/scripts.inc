@@ -13,7 +13,7 @@ Route104_EventScript_StartSailToDewford::
 	end
 
 Route104_OnTransition:
-	call Common_EventScript_SetupRivalGfxId
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_GLUTTONY
 	call Route104_EventScript_TrySetRivalPos
 	call Route104_EventScript_ShowOrHideWhiteHerbFlorist
 	end
@@ -77,11 +77,11 @@ Route104_EventScript_PlayRivalMusic::
 	return
 
 Route104_EventScript_PlayMayMusic::
-	playbgm MUS_ENCOUNTER_MAY, TRUE
+	playbgm MUS_NOCTURNE20, TRUE
 	return
 
 Route104_EventScript_PlayBrendanMusic::
-	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	playbgm MUS_NOCTURNE20, TRUE
 	return
 
 Route104_EventScript_RivalEncounter::
@@ -150,6 +150,10 @@ Route104_EventScript_BattleMay::
 Route104_EventScript_MayDefeated::
 	msgbox Route104_Text_MayPostBattle, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8008, 0, Route104_EventScript_RestoreMusic
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_ROUTE104_RIVAL
+	setflag FLAG_HIDE_ROUTE_104_RIVAL
+	fadescreen FADE_FROM_BLACK
 	releaseall
 	end
 
@@ -222,6 +226,10 @@ Route104_EventScript_BattleBrendan::
 Route104_EventScript_BrendanDefeated::
 	msgbox Route104_Text_BrendanPostBattle, MSGBOX_DEFAULT
 	call_if_eq VAR_0x8008, 0, Route104_EventScript_RestoreMusic
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_ROUTE104_RIVAL
+	setflag FLAG_HIDE_ROUTE_104_RIVAL
+	fadescreen FADE_FROM_BLACK
 	releaseall
 	end
 
@@ -848,7 +856,7 @@ Route104_EventScript_Ivan::
 	end
 
 Route104_EventScript_Billy::
-	trainerbattle_single TRAINER_BILLY, Route104_Text_BillyIntro, Route104_Text_BillyDefeat
+	trainerbattle_single TRAINER_BILLY, Route104_Text_BillyIntro, Route104_Text_BillyDefeat, Route104_EventScript_BillyReward
 	msgbox Route104_Text_BillyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -946,6 +954,7 @@ Route104_EventScript_Cindy::
 	end
 
 Route104_EventScript_TryRegisterCindyAfterBattle::
+	giveitem ITEM_SILK_SCARF
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	goto_if_set FLAG_HAS_MATCH_CALL, Route104_EventScript_RegisterCindyAfterBattle
@@ -990,15 +999,19 @@ Route104_EventScript_Mia::
 	end
 
 Route104_EventScript_Darian::
-	trainerbattle_single TRAINER_DARIAN, Route104_Text_DarianIntro, Route104_Text_DarianDefeat
+	trainerbattle_single TRAINER_DARIAN, Route104_Text_DarianIntro, Route104_Text_DarianDefeat, Route104_EventScript_DarianReward
 	msgbox Route104_Text_DarianPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route104_Text_BrineyLivesInSeasideCottage:
-	.string "That seaside cottage is where\n"
-	.string "MR. BRINEY lives.\p"
-	.string "He was once a mighty sailor who never\n"
-	.string "feared the sea, however stormy.$"
+	.string "That seaside cottage is where MR.\n"
+	.string "BRINEY lives.\p"
+	.string "He was once a mighty sailor who\n"
+	.string "never feared the sea, however\l"
+	.string "stormy.\p"
+	.string "He always says, “The world is a\n"
+	.string "book, and those who don't travel\l"
+	.string "read only one page.”$"
 
 Route104_Text_WhatsItLikeAtBottomOfSea:
 	.string "The sea, huh?\p"
@@ -1047,10 +1060,11 @@ Route104_Text_DontNeedThisTakeIt:
 	.string "Would you take it, please?$"
 
 Route104_Text_FlowerShopSellingSaplings:
-	.string "This FLOWER SHOP started selling\n"
-	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping. Where should I put them?$"
+	.string "I went overboard shopping again.\p"
+	.string "I always think one more will\n"
+	.string "finally make me happy.\p"
+	.string "Now where am I supposed to put\n"
+	.string "them all?$"
 
 Route104_Text_MrBrineysCottage:
 	.string "MR. BRINEY'S COTTAGE$"
@@ -1078,91 +1092,93 @@ Route104_Text_TrainerTipsDoubleBattles:
 	.string "Watch how POKéMON are lined up.$"
 
 Route104_Text_MayWeShouldRegister:
-	.string "MAY: Oh, hi, {PLAYER}{KUN}!\p"
-	.string "DEVON upgraded your POKéNAV with\n"
-	.string "the MATCH CALL system, huh?\p"
-	.string "We should register each other so we\n"
-	.string "can get in contact anytime.$"
+	.string "…\p"
+	.string "-A wind blows as you hear\n"
+	.string "whispers…-$"
 
 Route104_Text_RegisteredMay:
-	.string "{PLAYER} registered MAY\n"
+	.string "-Your POKéNAV buzzes…-\p"
+	.string "{PLAYER} registered ???\n"
 	.string "in the POKéNAV.$"
 
 Route104_Text_MayHowsYourPokedex:
-	.string "MAY: Oh, by the way, {PLAYER}{KUN},\n"
-	.string "how's your POKéDEX coming along?$"
+	.string "???: God I love this sandwich!$"
 
 Route104_Text_MayMinesDecentLetsBattle:
-	.string "Mine's looking pretty decent.\n"
-	.string "So…\l"
-	.string "How about a little battle?$"
+	.string "And sushi… And burgers…\n"
+	.string "And fries!\p"
+	.string "It's time for food!\p"
+	.string "…You hungry for a battle?$"
 
 Route104_Text_MayHaventRaisedPokemon:
-	.string "MAY: Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "POKéMON very much?\p"
-	.string "That's not very good for a TRAINER!$"
+	.string "???: No? More for me, then!$"
 
 Route104_Text_MayLetsBattle:
-	.string "MAY: So, what do you think?\n"
-	.string "How about a little battle here?$"
+	.string "???: Back for seconds?\n"
+	.string "Let's battle!$"
 
 Route104_Text_MayIntro:
-	.string "MAY: You just became a TRAINER,\n"
-	.string "{PLAYER}{KUN}. I'm not going to lose!$"
+	.string "GLUTTONYYYY!$"
 
 Route104_Text_MayDefeat:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "Urp… I bit off more than\n"
+	.string "I could chew.$"
 
 Route104_Text_MayPostBattle:
-	.string "MAY: I can tell you've gotten pretty\n"
-	.string "good with the way you handle POKéMON.\p"
-	.string "But instead of only making them\n"
-	.string "battle, you should be like MR. BRINEY.\p"
-	.string "It's important to become friends with\n"
-	.string "POKéMON, too.$"
+	.string "???: Hah… I'm stuffed.\p"
+	.string "The old sailor's back at his\n"
+	.string "cottage by the sea, y'know.\p"
+	.string "I hear he's got a boat…\n"
+	.string "and fresh fish…\p"
+	.string "-The voice fades, still munching…-$"
 
 Route104_Text_BrendanWeShouldRegister:
-	.string "BRENDAN: Oh, hey, {PLAYER}!\p"
-	.string "Cool, you had DEVON install the MATCH\n"
-	.string "CALL system on your POKéNAV!\p"
-	.string "Let's register each other in our\n"
-	.string "POKéNAVS so we can keep in touch.$"
+	.string "…\p"
+	.string "-A wind blows as you hear\n"
+	.string "whispers…-$"
 
 Route104_Text_RegisteredBrendan:
-	.string "{PLAYER} registered BRENDAN\n"
+	.string "-Your POKéNAV buzzes…-\p"
+	.string "{PLAYER} registered ???\n"
 	.string "in the POKéNAV.$"
 
 Route104_Text_BrendanHowsYourPokedex:
-	.string "BRENDAN: {PLAYER}, how's your POKéDEX?\n"
-	.string "Have you filled in any pages yet?$"
+	.string "???: God I love this sandwich!$"
 
 Route104_Text_BrendanDoingGreatLetsBattle:
-	.string "Me, I'm doing great!\p"
-	.string "Want to check out how good I am with\n"
-	.string "a battle?$"
+	.string "And sushi… And burgers…\n"
+	.string "And fries!\p"
+	.string "It's time for food!\p"
+	.string "…You hungry for a battle?$"
 
 Route104_Text_BrendanNoConfidence:
-	.string "BRENDAN: What's the matter? Don't have\n"
-	.string "any confidence in your POKéMON?$"
+	.string "???: No? More for me, then!$"
 
 Route104_Text_BrendanLetsBattle:
-	.string "BRENDAN: What's up?\n"
-	.string "Want to have a battle with me?$"
+	.string "???: Back for seconds?\n"
+	.string "Let's battle!$"
 
 Route104_Text_BrendanIntro:
-	.string "BRENDAN: I know you just became\n"
-	.string "a TRAINER, but I won't go easy!$"
+	.string "GLUTTONYYYY!$"
 
 Route104_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "Urp… I bit off more than\n"
+	.string "I could chew.$"
 
 Route104_Text_BrendanPostBattle:
-	.string "BRENDAN: You've gotten pretty decent\n"
-	.string "at handling POKéMON.\p"
-	.string "But, you know, you shouldn't just be\n"
-	.string "making POKéMON battle.\p"
-	.string "Like MR. BRINEY, it's important to\n"
-	.string "become friends with your POKéMON.$"
+	.string "???: Hah… I'm stuffed.\p"
+	.string "The old sailor's back at his\n"
+	.string "cottage by the sea, y'know.\p"
+	.string "I hear he's got a boat…\n"
+	.string "and fresh fish…\p"
+	.string "-The voice fades, still munching…-$"
+
+Route104_EventScript_DarianReward::
+	giveitem ITEM_MYSTIC_WATER
+	release
+	end
+
+Route104_EventScript_BillyReward::
+	giveitem ITEM_ORAN_BERRY, 5
+	release
+	end

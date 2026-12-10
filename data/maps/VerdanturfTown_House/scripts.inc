@@ -10,10 +10,13 @@ VerdanturfTown_House_EventScript_Woman2::
 	end
 
 VerdanturfTown_House_Text_TrainersGatherAtPokemonLeague:
-	.string "Far away, deep in EVER GRANDE CITY,\n"
-	.string "is the POKéMON LEAGUE.\p"
+	.string "Far away, deep in EVER GRANDE\n"
+	.string "CITY, is the POKéMON LEAGUE.\p"
 	.string "The TRAINERS who gather there are\n"
-	.string "all frighteningly well skilled.$"
+	.string "all frighteningly well skilled.\p"
+	.string "Don't compare your beginning to\n"
+	.string "someone else's middle, though.\l"
+	.string "They started somewhere, too.$"
 
 VerdanturfTown_House_Text_DefeatEliteFourInARow:
 	.string "In the POKéMON LEAGUE, I think the\n"

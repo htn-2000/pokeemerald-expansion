@@ -1,8 +1,10 @@
 MauvilleCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, MauvilleCity_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, Story_MauvilleCity_OnFrame
 	.byte 0
 
 MauvilleCity_OnTransition:
+	call Story_Mauville_PlaceGuide
 	setflag FLAG_VISITED_MAUVILLE_CITY
 	clearflag FLAG_FORCE_MIRAGE_TOWER_VISIBLE
 	clearflag FLAG_HIDE_SLATEPORT_MUSEUM_POPULATION
@@ -88,6 +90,7 @@ MauvilleCity_EventScript_Wally::
 	goto_if_set FLAG_DECLINED_WALLY_BATTLE_MAUVILLE, MauvilleCity_EventScript_WallyRequestBattleAgain
 	applymovement LOCALID_MAUVILLE_WALLY, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
+	playbgm MUS_NOCTURNE20, FALSE
 	msgbox MauvilleCity_Text_WallyWantToChallengeGym, MSGBOX_DEFAULT
 	msgbox MauvilleCity_Text_UncleYourePushingIt, MSGBOX_DEFAULT
 	msgbox MauvilleCity_Text_WallyWeCanBeatAnyone, MSGBOX_DEFAULT
@@ -153,11 +156,7 @@ MauvilleCity_EventScript_WallyAndUncleExitEast::
 MauvilleCity_EventScript_DefeatedWally::
 	removeobject LOCALID_MAUVILLE_WALLY
 	removeobject LOCALID_MAUVILLE_WALLYS_UNCLE
-	clearflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WALLY
-	clearflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WALLYS_UNCLE
 	setflag FLAG_DEFEATED_WALLY_MAUVILLE
-	setvar VAR_WALLY_CALL_STEP_COUNTER, 0
-	setflag FLAG_ENABLE_FIRST_WALLY_POKENAV_CALL
 	call_if_eq VAR_FACING, DIR_NORTH, MauvilleCity_EventScript_ScottApproachPlayerNorth
 	call_if_eq VAR_FACING, DIR_EAST, MauvilleCity_EventScript_ScottApproachPlayerEast
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
@@ -446,103 +445,71 @@ MauvilleCity_EventScript_ReceivedThunderbolt::
 
 MauvilleCity_EventScript_RegisterWallyCall::
 	lockall
-	pokenavcall MauvilleCity_Text_WallyPokenavCall
-	waitmessage
-	delay 30
-	playfanfare MUS_REGISTER_MATCH_CALL
-	msgbox MauvilleCity_Text_RegisteredWally, MSGBOX_DEFAULT
-	waitfanfare
-	closemessage
-	delay 30
-	setflag FLAG_ENABLE_WALLY_MATCH_CALL
 	clearflag FLAG_ENABLE_FIRST_WALLY_POKENAV_CALL
 	releaseall
 	end
 
 MauvilleCity_Text_UncleHesTooPeppy:
-	.string "UNCLE: It's because of POKéMON that\n"
-	.string "this boy's got more pep, I suppose…\l"
-	.string "But he's become a bit too peppy…$"
+	.string "MAN: What a night! Everybody's\n"
+	.string "out celebrating!$"
 
 MauvilleCity_Text_WallyWantToChallengeGym:
-	.string "WALLY: Aww, UNCLE, please?\p"
-	.string "I want to challenge this GYM and see\n"
-	.string "how much better I've become.\p"
-	.string "Please? May I, please?$"
+	.string "…\p"
+	.string "-A wind blows as you hear\n"
+	.string "whispers…-$"
 
 MauvilleCity_Text_UncleYourePushingIt:
-	.string "UNCLE: Now hold on, WALLY.\p"
-	.string "Since you started living with POKéMON,\n"
-	.string "you have grown quite a lot stronger.\p"
-	.string "But don't you think you're pushing it\n"
-	.string "to suddenly challenge a GYM?$"
+	.string "MAN: Ha ha! Cheers, everyone!\n"
+	.string "What a night!$"
 
 MauvilleCity_Text_WallyWeCanBeatAnyone:
-	.string "WALLY: I'm not pushing it.\p"
-	.string "If I combine forces with RALTS,\n"
-	.string "we can beat anyone!$"
+	.string "???: …Just look at them.\p"
+	.string "Look at all of them celebrating.$"
 
 MauvilleCity_Text_WallyWillYouBattleMe:
-	.string "WALLY: Oh! Hi, {PLAYER}!\p"
-	.string "I've gotten a lot stronger since\n"
-	.string "we met.\p"
-	.string "{PLAYER}, I want you and my UNCLE to\n"
-	.string "understand that.\p"
-	.string "{PLAYER}, please, will you have\n"
-	.string "a battle with me?$"
+	.string "You and I… we have to stick\n"
+	.string "around.\p"
+	.string "We have to be the ones that\n"
+	.string "stay behind.\p"
+	.string "We have to watch as the lights\n"
+	.string "go out.\p"
+	.string "…You feel it too, don't you?$"
 
 MauvilleCity_Text_WallyMyUncleWontKnowImStrong:
-	.string "WALLY: Oh… If you won't battle me,\n"
-	.string "{PLAYER}, my UNCLE won't know that I've\l"
-	.string "become really strong.$"
+	.string "???: …No? Then go.\n"
+	.string "Everyone always does.$"
 
 MauvilleCity_Text_UncleCanYouBattleWally:
-	.string "UNCLE: {PLAYER}{KUN}, was it?\n"
-	.string "On WALLY's behalf, can I ask you to\l"
-	.string "battle with him just this once?\p"
-	.string "I don't think he's going to listen to\n"
-	.string "any reason the way he is now.$"
+	.string "MAN: Ha ha! Come on, kid, don't\n"
+	.string "just stand there. Celebrate!$"
 
 MauvilleCity_Text_WallyPleaseBattleMe:
-	.string "WALLY: {PLAYER}, please!\n"
-	.string "Battle with me, please.$"
+	.string "???: …You came back.\n"
+	.string "You feel it too, don't you?$"
 
 MauvilleCity_Text_WallyHereICome:
-	.string "WALLY: {PLAYER}, thank you.\p"
-	.string "Okay… Here I come!$"
+	.string "I wish we had what they did.$"
 
 MauvilleCity_Text_WallyDefeat:
-	.string "WALLY: … … … … … … …\p"
-	.string "… … … … … … … …\p"
-	.string "I lost…$"
+	.string "…Even this.\n"
+	.string "Even this goes to someone else.$"
 
 MauvilleCity_Text_WallyIllGoBackToVerdanturf:
-	.string "WALLY: UNCLE…\n"
-	.string "I'll go back to VERDANTURF…$"
+	.string "???: …Must be nice.$"
 
 MauvilleCity_Text_ThankYouNotEnoughToBattle:
-	.string "{PLAYER}, thank you.\n"
-	.string "Being a TRAINER is tough, isn't it?\p"
-	.string "It's not enough just to have POKéMON\n"
-	.string "and make them battle. That isn't what\l"
-	.string "being a real TRAINER is about.$"
+	.string "Go on, then. Join them.\p"
+	.string "I'll be here.\n"
+	.string "Like always.$"
 
 MauvilleCity_Text_UncleNoNeedToBeDown:
-	.string "UNCLE: WALLY, there's no need to be so\n"
-	.string "down on yourself.\p"
-	.string "Why, what's keeping you from becoming\n"
-	.string "stronger and stronger?\p"
-	.string "Come on, let's go home.\n"
-	.string "Everyone's waiting for you.$"
+	.string "MAN: Hm? Who were you talking\n"
+	.string "to, kid?\p"
+	.string "…Must've been the wind.$"
 
 MauvilleCity_Text_UncleVisitUsSometime:
-	.string "UNCLE: {PLAYER}{KUN}, it just dawned on me\n"
-	.string "that you must be the TRAINER who kept\l"
-	.string "an eye out for WALLY when he caught\l"
-	.string "his POKéMON.\p"
-	.string "Why don't you visit us in VERDANTURF\n"
-	.string "sometime?\l"
-	.string "I'm sure WALLY would enjoy it.$"
+	.string "MAN: Well, don't just stand there,\n"
+	.string "kid. Go enjoy the party!$"
 
 
 MauvilleCity_Text_WallyPokenavCall:
@@ -563,18 +530,19 @@ MauvilleCity_Text_RegisteredWally:
 MauvilleCity_Text_ScottYouDidntHoldBack:
 	.string "SCOTT: Hehe…\n"
 	.string "I was watching that match!\p"
-	.string "You're friends with that boy WALLY,\n"
-	.string "aren't you?\p"
-	.string "But you didn't hold anything back\n"
-	.string "and beat him impressively.\p"
-	.string "Yeah! That's what a real POKéMON\n"
+	.string "…Huh? Who were you battling\n"
+	.string "just now?\p"
+	.string "I could've sworn I saw someone…\n"
+	.string "Must be the city lights.\p"
+	.string "Anyway, you didn't hold anything\n"
+	.string "back. That's what a real POKéMON\l"
 	.string "battle is all about!\p"
 	.string "I idolize TRAINERS like that!\p"
 	.string "… … … … … …\n"
 	.string "I'll be cheering for you!$"
 
 MauvilleCity_Text_WattsonNeedFavorTakeKey:
-	.string "WATTSON: Oh, {PLAYER}{KUN}!\n"
+	.string "GANDHAR: Oh, {PLAYER}{KUN}!\n"
 	.string "You look like you have a lot of zip!\l"
 	.string "That's a good thing, wahahahaha!\p"
 	.string "Fine! I've decided!\n"
@@ -589,7 +557,7 @@ MauvilleCity_Text_WattsonNeedFavorTakeKey:
 	.string "NEW MAUVILLE.$"
 
 MauvilleCity_Text_WattsonWontBeChallenge:
-	.string "WATTSON: Don't you worry about it.\n"
+	.string "GANDHAR: Don't you worry about it.\n"
 	.string "It won't be a challenge to you.\p"
 	.string "The entrance to NEW MAUVILLE is just\n"
 	.string "a short SURF away from ROUTE 110.\p"
@@ -597,7 +565,7 @@ MauvilleCity_Text_WattsonWontBeChallenge:
 	.string "Wahahahaha!$"
 
 MauvilleCity_Text_WattsonThanksTakeTM:
-	.string "WATTSON: Wahahahaha!\p"
+	.string "GANDHAR: Wahahahaha!\p"
 	.string "I knew it, {PLAYER}{KUN}! I knew I'd made\n"
 	.string "the right choice asking you!\p"
 	.string "This is my thanks--a TM containing\n"
@@ -605,7 +573,7 @@ MauvilleCity_Text_WattsonThanksTakeTM:
 	.string "Go on, you've earned it!$"
 
 MauvilleCity_Text_WattsonYoungTakeCharge:
-	.string "WATTSON: Wahahahaha!\p"
+	.string "GANDHAR: Wahahahaha!\p"
 	.string "It pleases me to no end to see\n"
 	.string "the young step up and take charge!$"
 
@@ -616,10 +584,14 @@ MauvilleCity_Text_NurseHurtMonBackToHealth:
 	.string "you have to nurse it back to health.$"
 
 MauvilleCity_Text_AllSortsOfPeopleComeThrough:
-	.string "The roads of this town stretch north\n"
-	.string "and south, and east and west.\p"
-	.string "Because of that, we get all sorts of\n"
-	.string "people coming through.$"
+	.string "The roads of this town go every\n"
+	.string "which way, so all sorts of people\l"
+	.string "come through.\p"
+	.string "Every one of them is staring at\n"
+	.string "someone else's bike, someone\l"
+	.string "else's BADGES.\p"
+	.string "Funny… Nobody ever looks at their\n"
+	.string "own.$"
 
 MauvilleCity_Text_RydelVeryGenerous:
 	.string "Have you been to RYDEL'S CYCLES yet?\p"
@@ -636,7 +608,7 @@ MauvilleCity_Text_CitySign:
 
 MauvilleCity_Text_GymSign:
 	.string "MAUVILLE CITY POKéMON GYM\n"
-	.string "LEADER: WATTSON\l"
+	.string "LEADER: GANDHAR\l"
 	.string "“The cheerfully electrifying man!”$"
 
 MauvilleCity_Text_BikeShopSign:
@@ -662,3 +634,82 @@ MauvilleCity_Text_ExplainTV:
 
 MauvilleCity_Text_BeenCheckingOutTV:
 	.string "Hi, have you been checking out TVs?$"
+
+MauvilleCity_EventScript_RoadBlockRiderWest::
+	msgbox MauvilleCity_Text_Route117Closed, MSGBOX_NPC
+	end
+
+MauvilleCity_EventScript_RoadBlockRiderNorth::
+	msgbox MauvilleCity_Text_Route111Closed, MSGBOX_NPC
+	end
+
+MauvilleCity_EventScript_RoadBlockElectrode::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_ELECTRODE, CRY_MODE_NORMAL
+	msgbox MauvilleCity_Text_RoadBlockElectrode, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MauvilleCity_EventScript_RoadBlockVoltorb::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_VOLTORB, CRY_MODE_NORMAL
+	msgbox MauvilleCity_Text_RoadBlockVoltorb, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+MauvilleCity_EventScript_RoadBlockNorthStop::
+	lockall
+	goto_if_set FLAG_BADGE03_GET, MauvilleCity_EventScript_RoadBlockOpen
+	msgbox MauvilleCity_Text_Route111Closed, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, MauvilleCity_Movement_RoadBlockStepBack
+	waitmovement 0
+	releaseall
+	end
+
+MauvilleCity_EventScript_RoadBlockOpen::
+	setvar VAR_UNUSED_0x409D, 1
+	releaseall
+	end
+
+MauvilleCity_Movement_RoadBlockStepBack:
+	walk_down
+	step_end
+
+MauvilleCity_Text_Route117Closed:
+	.string "RIDER: Whoa, hold it!\p"
+	.string "GANDHAR's riding club has ROUTE 117\n"
+	.string "closed for a race today.\p"
+	.string "Boss's rule: nobody gets through\n"
+	.string "until they've beaten him at the GYM.\p"
+	.string "…What? He likes an audience.$"
+
+MauvilleCity_Text_Route111Closed:
+	.string "RIDER: Sorry, ROUTE 111 is closed.\p"
+	.string "GANDHAR's crew is tuning bikes all\n"
+	.string "over the road up there.\p"
+	.string "Beat the boss at the GYM and we'll\n"
+	.string "clear out. He'd love the battle.$"
+
+MauvilleCity_Text_RoadBlockElectrode:
+	.string "ELECTRODE: Bzzzt!\p"
+	.string "It's one of GANDHAR's POKéMON.\n"
+	.string "It won't budge an inch.$"
+
+MauvilleCity_Text_RoadBlockVoltorb:
+	.string "VOLTORB: Bzzt…\p"
+	.string "It's guarding the road for GANDHAR.\n"
+	.string "Better not poke it.$"
+
+Story_MauvilleCity_OnFrame:
+	map_script_2 VAR_UNUSED_0x40F7, 8, Story_Mauville_Stop3
+	map_script_2 VAR_UNUSED_0x40F7, 7, Story_Mauville_Stop2
+	map_script_2 VAR_UNUSED_0x40F7, 6, Story_Mauville_Stop1
+	map_script_2 VAR_UNUSED_0x40F7, 5, Story_Mauville_TourStart
+	.2byte 0
