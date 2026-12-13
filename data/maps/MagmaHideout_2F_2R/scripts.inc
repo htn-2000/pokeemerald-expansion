@@ -22,57 +22,58 @@ MagmaHideout_2F_2R_EventScript_Grunt8::
 	end
 
 MagmaHideout_2F_2R_Text_Grunt15Intro:
-	.string "I don't have a bone to pick with you.\n"
-	.string "I'm just following orders!$"
+	.string "I don't have a bone to pick with\n"
+	.string "you. I'm just following your dad's\l"
+	.string "orders!$"
 
 MagmaHideout_2F_2R_Text_Grunt15Defeat:
 	.string "I may have lost, but…$"
 
 MagmaHideout_2F_2R_Text_Grunt15PostBattle:
 	.string "We dug up something beyond belief!\n"
-	.string "And, we got the BLUE ORB!\p"
-	.string "All that's left is for our leader to…\n"
-	.string "Fufufu… Fwahahaha!$"
+	.string "And we got the BLUE ORB!\p"
+	.string "All that's left is for your dad\n"
+	.string "to… Fwahahaha!$"
 
 MagmaHideout_2F_2R_Text_Grunt6Intro:
-	.string "I can't stand heat. Maybe I should've\n"
-	.string "joined TEAM AQUA instead…$"
+	.string "I can't stand heat. Maybe I\n"
+	.string "should've joined your mom's team\l"
+	.string "instead…$"
 
 MagmaHideout_2F_2R_Text_Grunt6Defeat:
 	.string "Yeah, I really may not be right for\n"
 	.string "TEAM MAGMA…$"
 
 MagmaHideout_2F_2R_Text_Grunt6PostBattle:
-	.string "Don't you get lonely for the sea\n"
-	.string "being in a place like this?$"
+	.string "Don't you get lonely for the sea,\n"
+	.string "down here?\p"
+	.string "…Don't you get lonely for your\n"
+	.string "folks? They're never home, are\l"
+	.string "they?$"
 
 MagmaHideout_2F_2R_Text_Grunt7Intro:
-	.string "You can hear tremors here sometimes.\p"
-	.string "Could it be the volcano rattling?\n"
-	.string "Or is it GROU…\p"
-	.string "Whoops!\n"
-	.string "No, no, never mind!$"
+	.string "You can hear tremors here\n"
+	.string "sometimes. Could it be GROU…\l"
+	.string "Whoops! Never mind!$"
 
 MagmaHideout_2F_2R_Text_Grunt7Defeat:
-	.string "You're a fiery battler.\n"
-	.string "Just like a volcano!$"
+	.string "You're a fiery battler. Just like\n"
+	.string "your dad!$"
 
 MagmaHideout_2F_2R_Text_Grunt7PostBattle:
-	.string "You just happened to win this time,\n"
-	.string "but that doesn't matter.\p"
-	.string "TEAM MAGMA's goal is about to be\n"
-	.string "reached!$"
+	.string "You won this time, but your dad's\n"
+	.string "goal is about to be reached!$"
 
 MagmaHideout_2F_2R_Text_Grunt8Intro:
-	.string "One of our guys was freaking out that\n"
-	.string "he lost his MAGMA EMBLEM…\p"
-	.string "Wait a minute!\n"
-	.string "Was it you who found it?$"
+	.string "One of our guys lost his MAGMA\n"
+	.string "EMBLEM… Was it you who found it?\p"
+	.string "Of course it was. The BOSS said\n"
+	.string "you'd find a way in.$"
 
 MagmaHideout_2F_2R_Text_Grunt8Defeat:
 	.string "I'm having trouble believing this…$"
 
 MagmaHideout_2F_2R_Text_Grunt8PostBattle:
-	.string "I'm getting this feeling that our plan\n"
-	.string "is going to end in failure…$"
+	.string "He said it like he was mad. But he\n"
+	.string "was kind of smiling.$"
 

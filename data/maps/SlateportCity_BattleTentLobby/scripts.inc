@@ -302,6 +302,9 @@ SlateportCity_BattleTentLobby_Text_BattleEvenWithoutToughMons:
 	.string "if you don't have any tough POKéMON.$"
 
 SlateportCity_BattleTentLobby_Text_NiceIfMoreSelection:
-	.string "Wouldn't it be nice if they had more of\n"
-	.string "a selection?$"
+	.string "Wouldn't it be nice if they had\n"
+	.string "more of a selection?\p"
+	.string "…Then again, the more you have,\n"
+	.string "the more you want. Maybe this is\l"
+	.string "plenty.$"
 

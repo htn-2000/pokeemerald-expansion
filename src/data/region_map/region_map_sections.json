@@ -1072,7 +1072,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_MANSION",
-      "name": "POKéMON MANSION",
+      "name": "POK\u00e9MON MANSION",
       "x": 4,
       "y": 14,
       "width": 1,
@@ -1088,7 +1088,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_LEAGUE",
-      "name": "POKéMON LEAGUE",
+      "name": "POK\u00e9MON LEAGUE",
       "x": 2,
       "y": 3,
       "width": 1,
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_TOWER",
-      "name": "POKéMON TOWER",
+      "name": "POK\u00e9MON TOWER",
       "x": 18,
       "y": 6,
       "width": 1,
@@ -1630,6 +1630,42 @@
       "y": 4,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_GIFT_BIRCHS_BAG",
+      "name": "BIRCH'S BAG"
+    },
+    {
+      "id": "MAPSEC_GIFT_KIPS_GIFT",
+      "name": "KIP'S GIFT"
+    },
+    {
+      "id": "MAPSEC_GIFT_TATES_GIFT",
+      "name": "TATE'S GIFT"
+    },
+    {
+      "id": "MAPSEC_GIFT_DEVON_LAB",
+      "name": "DEVON LAB"
+    },
+    {
+      "id": "MAPSEC_GIFT_WEATHER_LAB",
+      "name": "WEATHER LAB"
+    },
+    {
+      "id": "MAPSEC_GIFT_HOT_SPRINGS",
+      "name": "HOT SPRINGS"
+    },
+    {
+      "id": "MAPSEC_GIFT_TATES_LETTER",
+      "name": "TATE'S LETTER"
+    },
+    {
+      "id": "MAPSEC_GIFT_BIRCHS_LAB",
+      "name": "BIRCH'S LAB"
+    },
+    {
+      "id": "MAPSEC_GIFT_GAME_CORNER",
+      "name": "GAME CORNER"
     }
   ]
 }

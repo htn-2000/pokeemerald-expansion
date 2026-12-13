@@ -436,8 +436,11 @@ PetalburgWoods_Text_StayOutOfTallGrass:
 PetalburgWoods_Text_HiddenItemsExplanation:
 	.string "Sometimes, there are things on the\n"
 	.string "ground even if you can't see them.\p"
-	.string "That's why I always check where I'm\n"
-	.string "walking.$"
+	.string "That's why I always check where\n"
+	.string "I'm walking.\p"
+	.string "Adventure is worthwhile in itself.\n"
+	.string "But so is not tripping over\l"
+	.string "things.$"
 
 PetalburgWoods_Text_TryUsingThisItem:
 	.string "Oh, neat!\n"

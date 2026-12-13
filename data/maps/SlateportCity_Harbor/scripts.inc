@@ -446,15 +446,14 @@ SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
 	.string "the DEVON GOODS at the MUSEUM.$"
 
 SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
-	.string "ARCHIE: Oh?\n"
-	.string "Not you again…\p"
-	.string "You are tenacious to track us here,\n"
-	.string "that much I will give you.\p"
-	.string "But now…\n"
-	.string "No one can stop us! No one!\p"
-	.string "Or, will you follow us back to our\n"
-	.string "HIDEOUT in LILYCOVE CITY?\p"
-	.string "Fwahahahaha…$"
+	.string "SHANA: {PLAYER}?! Not you again…\p"
+	.string "You tracked us all the way here…\n"
+	.string "You always were stubborn.\p"
+	.string "But no one can stop us now. Not\n"
+	.string "even you.\p"
+	.string "Please, sweetie. Go home.\p"
+	.string "…Or will you follow me back to our\n"
+	.string "HIDEOUT in LILYCOVE, too?$"
 
 SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
 	.string "CAPT. STERN: Why…\p"

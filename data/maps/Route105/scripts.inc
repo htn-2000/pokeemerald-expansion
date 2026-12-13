@@ -36,7 +36,7 @@ Route105_EventScript_Luis::
 	end
 
 Route105_EventScript_Dominik::
-	trainerbattle_single TRAINER_DOMINIK, Route105_Text_DominikIntro, Route105_Text_DominikDefeated
+	trainerbattle_single TRAINER_DOMINIK, Route105_Text_DominikIntro, Route105_Text_DominikDefeated, Route105_EventScript_DominikReward
 	msgbox Route105_Text_DominikPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -79,19 +79,20 @@ Route105_EventScript_AndresRematch::
 Route104_Text_DadPokenavCall:
 	.string "… … … … … …\n"
 	.string "… … … … … Beep!\p"
-	.string "DAD: Oh, {PLAYER}?\p"
-	.string "… … … … … …\n"
-	.string "Where are you now?\l"
-	.string "It sounds windy wherever you are.\p"
-	.string "I just heard from DEVON's MR. STONE\n"
-	.string "about your POKéNAV, so I decided\l"
-	.string "to give you a call.\p"
-	.string "It sounds like you're doing fine,\n"
-	.string "so that's fine with me.\p"
-	.string "You take care now.\p"
+	.string "MAX: {PLAYER}.\p"
+	.string "… … … … … …\p"
+	.string "MR. STONE gave me this number.\n"
+	.string "I told your parents I'd check in.\p"
+	.string "…Sounds like you're doing fine.\p"
+	.string "Take care.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … Click!$"
 
 Route104_Text_RegisteredDadInPokenav:
-	.string "Registered DAD NORMAN\n"
+	.string "Registered MAX\n"
 	.string "in the POKéNAV.$"
+
+Route105_EventScript_DominikReward::
+	giveitem ITEM_MYSTIC_WATER
+	release
+	end

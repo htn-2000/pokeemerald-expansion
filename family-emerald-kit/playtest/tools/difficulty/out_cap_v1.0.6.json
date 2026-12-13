@@ -1,0 +1,4495 @@
+[
+ {
+  "label": "Salman (Gym 1)",
+  "seg": 1,
+  "kind": "gym",
+  "cap": 18,
+  "levels": [
+   14,
+   14,
+   15,
+   16
+  ],
+  "weather": null,
+  "pots": [
+   "Potion",
+   "Potion"
+  ],
+  "families": 97,
+  "prepared": 1.0,
+  "casual": 1.0,
+  "faint_prep": 0.21333333333333335,
+  "faint_strong": 0.6266666666666667,
+  "rnd": 0.9933333333333333,
+  "left": 5.786666666666667,
+  "best_team": [
+   "VIGOROTH",
+   "MIGHTYENA",
+   "BIBAREL",
+   "OINKOLOGNE_M",
+   "NUZLEAF",
+   "MARSHTOMP"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "GEODUDE",
+    "lvl": 14,
+    "hard": 36,
+    "soft": 76,
+    "hard_ex": [
+     "LECHONK",
+     "BIDOOF",
+     "SEEDOT",
+     "POOCHYENA",
+     "AZURILL",
+     "SANDILE"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "NUMEL",
+    "lvl": 14,
+    "hard": 50,
+    "soft": 88,
+    "hard_ex": [
+     "LECHONK",
+     "BIDOOF",
+     "SEEDOT",
+     "POLIWAG",
+     "POOCHYENA",
+     "BUIZEL"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "NACLI",
+    "lvl": 15,
+    "hard": 48,
+    "soft": 78,
+    "hard_ex": [
+     "LECHONK",
+     "BIDOOF",
+     "SEEDOT",
+     "NIDORAN_F",
+     "NIDORAN_M",
+     "POOCHYENA"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "ARCHEN",
+    "lvl": 16,
+    "hard": 6,
+    "soft": 22,
+    "hard_ex": [
+     "BIDOOF",
+     "POOCHYENA",
+     "BUIZEL",
+     "SLAKOTH",
+     "PAWMI",
+     "TOGEDEMARU"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [],
+  "status": []
+ },
+ {
+  "label": "Rival 2 (Rustboro)",
+  "seg": 2,
+  "kind": "rival",
+  "cap": 26,
+  "levels": [
+   22,
+   22,
+   22,
+   22
+  ],
+  "weather": null,
+  "pots": [],
+  "families": 148,
+  "prepared": 1.0,
+  "casual": 1.0,
+  "faint_prep": 0.0,
+  "faint_strong": 0.7566666666666667,
+  "rnd": 1.0,
+  "left": 6.0,
+  "best_team": [
+   "VIKAVOLT_TOTEM",
+   "LYCANROC_MIDDAY",
+   "DONPHAN",
+   "HITMONTOP",
+   "OCTILLERY",
+   "SWELLOW"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "FUECOCO",
+    "lvl": 22,
+    "hard": 83,
+    "soft": 128,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "PIDGEY",
+     "BIDOOF",
+     "SKWOVET"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "SCREAM_TAIL",
+    "lvl": 22,
+    "hard": 58,
+    "soft": 107,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "BIDOOF",
+     "SKWOVET",
+     "SPEAROW"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "GULPIN",
+    "lvl": 22,
+    "hard": 86,
+    "soft": 132,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "PIDGEY",
+     "BIDOOF",
+     "SKWOVET"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "MUNCHLAX",
+    "lvl": 22,
+    "hard": 42,
+    "soft": 83,
+    "hard_ex": [
+     "LECHONK",
+     "BIDOOF",
+     "SKWOVET",
+     "SPEAROW",
+     "YUNGOOS",
+     "TAILLOW"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [],
+  "status": [
+   [
+    "FUECOCO",
+    [
+     "YAWN"
+    ]
+   ],
+   [
+    "SCREAM_TAIL",
+    [
+     "SING"
+    ]
+   ],
+   [
+    "GULPIN",
+    [
+     "YAWN"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Brian (Gym 2)",
+  "seg": 2,
+  "kind": "gym",
+  "cap": 26,
+  "levels": [
+   22,
+   22,
+   23,
+   24
+  ],
+  "weather": null,
+  "pots": [
+   "Super Potion",
+   "Super Potion"
+  ],
+  "families": 148,
+  "prepared": 1.0,
+  "casual": 1.0,
+  "faint_prep": 0.10666666666666667,
+  "faint_strong": 0.4533333333333333,
+  "rnd": 0.97,
+  "left": 5.8933333333333335,
+  "best_team": [
+   "HAWLUCHA",
+   "DACHSBUN",
+   "DONPHAN",
+   "HITMONTOP",
+   "RIBOMBEE_TOTEM",
+   "SWELLOW"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "PRIMEAPE",
+    "lvl": 22,
+    "hard": 62,
+    "soft": 113,
+    "hard_ex": [
+     "PIDGEY",
+     "SPEAROW",
+     "TAILLOW",
+     "ODDISH",
+     "BUDEW",
+     "WINGULL"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "KUBFU",
+    "lvl": 22,
+    "hard": 38,
+    "soft": 103,
+    "hard_ex": [
+     "LECHONK",
+     "PIDGEY",
+     "SPEAROW",
+     "TAILLOW",
+     "BUDEW",
+     "WINGULL"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "HARIYAMA",
+    "lvl": 23,
+    "hard": 28,
+    "soft": 53,
+    "hard_ex": [
+     "TAILLOW",
+     "WINGULL",
+     "SURSKIT",
+     "AZURILL",
+     "GRUBBIN",
+     "TYROGUE"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "MACHOKE",
+    "lvl": 24,
+    "hard": 15,
+    "soft": 44,
+    "hard_ex": [
+     "TAILLOW",
+     "BUDEW",
+     "MURKROW",
+     "AZURILL",
+     "TYROGUE",
+     "MEDITITE"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [
+   [
+    "HARIYAMA",
+    [
+     "BULK_UP"
+    ]
+   ],
+   [
+    "MACHOKE",
+    [
+     "BULK_UP"
+    ]
+   ]
+  ],
+  "status": []
+ },
+ {
+  "label": "Rival 3 (Route 110)",
+  "seg": 3,
+  "kind": "rival",
+  "cap": 34,
+  "levels": [
+   27,
+   27,
+   27,
+   28
+  ],
+  "weather": null,
+  "pots": [],
+  "families": 194,
+  "prepared": 1.0,
+  "casual": 1.0,
+  "faint_prep": 0.0,
+  "faint_strong": 0.27666666666666667,
+  "rnd": 1.0,
+  "left": 6.0,
+  "best_team": [
+   "CLOYSTER",
+   "GYARADOS",
+   "BARRASKEWDA",
+   "HAWLUCHA",
+   "POLIWRATH",
+   "DACHSBUN"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "CUBONE",
+    "lvl": 27,
+    "hard": 120,
+    "soft": 172,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "PIDGEY",
+     "BIDOOF",
+     "FLETCHLING"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "PHANTUMP",
+    "lvl": 27,
+    "hard": 168,
+    "soft": 188,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "PIDGEY",
+     "BIDOOF",
+     "FLETCHLING"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "MUNCHLAX",
+    "lvl": 27,
+    "hard": 100,
+    "soft": 156,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "BIDOOF",
+     "SKWOVET",
+     "SPEAROW"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "CROCALOR",
+    "lvl": 28,
+    "hard": 83,
+    "soft": 136,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "BIDOOF",
+     "FLETCHLING",
+     "SKWOVET"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [],
+  "status": [
+   [
+    "PHANTUMP",
+    [
+     "LEECH_SEED",
+     "WILL_O_WISP"
+    ]
+   ],
+   [
+    "CROCALOR",
+    [
+     "YAWN"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Rival 4 (Mauville)",
+  "seg": 3,
+  "kind": "rival",
+  "cap": 34,
+  "levels": [
+   28,
+   28,
+   28,
+   29
+  ],
+  "weather": null,
+  "pots": [],
+  "families": 194,
+  "prepared": 1.0,
+  "casual": 1.0,
+  "faint_prep": 0.0,
+  "faint_strong": 0.24,
+  "rnd": 1.0,
+  "left": 6.0,
+  "best_team": [
+   "CLOYSTER",
+   "GYARADOS",
+   "LUXRAY",
+   "NINETALES",
+   "HAWLUCHA",
+   "POLIWRATH"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "MUNCHLAX",
+    "lvl": 28,
+    "hard": 56,
+    "soft": 123,
+    "hard_ex": [
+     "STARLY",
+     "LECHONK",
+     "SKWOVET",
+     "SEEDOT",
+     "POLIWAG",
+     "MAGIKARP"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "CROCALOR",
+    "lvl": 28,
+    "hard": 83,
+    "soft": 135,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "BIDOOF",
+     "SKWOVET",
+     "SHROODLE"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "ZORUA",
+    "lvl": 28,
+    "hard": 135,
+    "soft": 172,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "PIDGEY",
+     "BIDOOF",
+     "SKWOVET"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "DITTO",
+    "lvl": 29,
+    "hard": 193,
+    "soft": 193,
+    "hard_ex": [
+     "ZIGZAGOON",
+     "STARLY",
+     "LECHONK",
+     "PIDGEY",
+     "BIDOOF",
+     "SKWOVET"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [
+   [
+    "ZORUA",
+    [
+     "HONE_CLAWS"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "CROCALOR",
+    [
+     "YAWN"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Gandhar (Gym 3)",
+  "seg": 3,
+  "kind": "gym",
+  "cap": 34,
+  "levels": [
+   30,
+   30,
+   31,
+   31,
+   32
+  ],
+  "weather": null,
+  "pots": [
+   "Super Potion",
+   "Super Potion"
+  ],
+  "families": 194,
+  "prepared": 1.0,
+  "casual": 1.0,
+  "faint_prep": 0.17,
+  "faint_strong": 1.69,
+  "rnd": 0.93,
+  "left": 5.83,
+  "best_team": [
+   "GASTRODON_EAST",
+   "WHISCASH",
+   "QUAGSIRE",
+   "PALPITOAD",
+   "LUXRAY",
+   "NINETALES"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "MAGNETON",
+    "lvl": 30,
+    "hard": 18,
+    "soft": 59,
+    "hard_ex": [
+     "WOOPER",
+     "BARBOACH",
+     "GRUBBIN",
+     "MAREEP",
+     "MAGNEMITE",
+     "VULPIX"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "BELLIBOLT",
+    "lvl": 30,
+    "hard": 66,
+    "soft": 134,
+    "hard_ex": [
+     "LECHONK",
+     "SEEDOT",
+     "WOOPER",
+     "BARBOACH",
+     "GRUBBIN",
+     "ELECTRIKE"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "LUXIO",
+    "lvl": 31,
+    "hard": 75,
+    "soft": 150,
+    "hard_ex": [
+     "LECHONK",
+     "SEEDOT",
+     "WOOPER",
+     "BARBOACH",
+     "DIGLETT",
+     "GRUBBIN"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "TOXTRICITY_AMPED",
+    "lvl": 31,
+    "hard": 25,
+    "soft": 82,
+    "hard_ex": [
+     "WOOPER",
+     "BARBOACH",
+     "DIGLETT",
+     "GRUBBIN",
+     "WOOPER_PALDEA",
+     "VULPIX"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "MANECTRIC",
+    "lvl": 32,
+    "hard": 37,
+    "soft": 96,
+    "hard_ex": [
+     "LECHONK",
+     "SEEDOT",
+     "WOOPER",
+     "BARBOACH",
+     "DIGLETT",
+     "WOOPER_PALDEA"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [],
+  "status": [
+   [
+    "MAGNETON",
+    [
+     "THUNDER_WAVE"
+    ]
+   ],
+   [
+    "TOXTRICITY_AMPED",
+    [
+     "NUZZLE"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Tomas (Mt. Chimney)",
+  "seg": 4,
+  "kind": "evil",
+  "cap": 38,
+  "levels": [
+   34,
+   34,
+   34,
+   34,
+   35
+  ],
+  "weather": "sun",
+  "pots": [],
+  "families": 235,
+  "prepared": 1.0,
+  "casual": 1.0,
+  "faint_prep": 0.6833333333333333,
+  "faint_strong": 1.93,
+  "rnd": 0.97,
+  "left": 5.316666666666666,
+  "best_team": [
+   "ARCANINE",
+   "CROBAT",
+   "SWAMPERT",
+   "NINETALES",
+   "TORKOAL",
+   "STARAPTOR"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "TORKOAL",
+    "lvl": 34,
+    "hard": 56,
+    "soft": 153,
+    "hard_ex": [
+     "TORKOAL",
+     "MAKUHITA",
+     "GROWLITHE",
+     "NIDORAN_F",
+     "NIDORAN_M",
+     "POLIWAG"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "WEEZING",
+    "lvl": 34,
+    "hard": 55,
+    "soft": 151,
+    "hard_ex": [
+     "PIDGEY",
+     "ZUBAT",
+     "PIKIPEK",
+     "GROWLITHE",
+     "FLETCHLING",
+     "BARBOACH"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "TOXICROAK",
+    "lvl": 34,
+    "hard": 44,
+    "soft": 134,
+    "hard_ex": [
+     "STARLY",
+     "PIDGEY",
+     "TORKOAL",
+     "MEDITITE",
+     "PHANPY",
+     "MUDBRAY"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "KROOKODILE",
+    "lvl": 34,
+    "hard": 8,
+    "soft": 60,
+    "hard_ex": [
+     "STARLY",
+     "SEEDOT",
+     "TANGELA",
+     "HAWLUCHA",
+     "SMOLIV",
+     "ODDISH"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "HOUNDOOM",
+    "lvl": 35,
+    "hard": 17,
+    "soft": 103,
+    "hard_ex": [
+     "MAKUHITA",
+     "GROWLITHE",
+     "BARBOACH",
+     "TENTACOOL",
+     "VULPIX",
+     "NACLI"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [
+   [
+    "TOXICROAK",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "KROOKODILE",
+    [
+     "BULK_UP"
+    ]
+   ],
+   [
+    "HOUNDOOM",
+    [
+     "NASTY_PLOT"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "TORKOAL",
+    [
+     "STEALTH_ROCK",
+     "YAWN"
+    ]
+   ],
+   [
+    "WEEZING",
+    [
+     "WILL_O_WISP"
+    ]
+   ],
+   [
+    "HOUNDOOM",
+    [
+     "WILL_O_WISP"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Quoc (Mt. Chimney)",
+  "seg": 4,
+  "kind": "evil",
+  "cap": 38,
+  "levels": [
+   35,
+   35,
+   35,
+   35,
+   36
+  ],
+  "weather": null,
+  "pots": [
+   "Super Potion",
+   "Super Potion"
+  ],
+  "families": 235,
+  "prepared": 0.9933333333333333,
+  "casual": 0.9866666666666667,
+  "faint_prep": 0.36333333333333334,
+  "faint_strong": 2.223333333333333,
+  "rnd": 0.89,
+  "left": 5.674496644295302,
+  "best_team": [
+   "SWAMPERT",
+   "DREDNAW",
+   "SLAKING",
+   "GYARADOS",
+   "GIGALITH",
+   "CLAWITZER"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "CROBAT",
+    "lvl": 35,
+    "hard": 46,
+    "soft": 151,
+    "hard_ex": [
+     "GEODUDE",
+     "ARON",
+     "PHANPY",
+     "MUDBRAY",
+     "ROCKRUFF",
+     "ROGGENROLA"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "HONCHKROW",
+    "lvl": 35,
+    "hard": 31,
+    "soft": 131,
+    "hard_ex": [
+     "STARLY",
+     "MAGIKARP",
+     "GEODUDE",
+     "SLAKOTH",
+     "PHANPY",
+     "ROCKRUFF"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "ZWEILOUS",
+    "lvl": 35,
+    "hard": 79,
+    "soft": 184,
+    "hard_ex": [
+     "STARLY",
+     "POLIWAG",
+     "BARBOACH",
+     "MAGIKARP",
+     "KRABBY",
+     "DWEBBLE"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "CAMERUPT",
+    "lvl": 35,
+    "hard": 45,
+    "soft": 152,
+    "hard_ex": [
+     "BIDOOF",
+     "FLETCHLING",
+     "POLIWAG",
+     "BARBOACH",
+     "MAGIKARP",
+     "WINGULL"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "ENTEI",
+    "lvl": 36,
+    "hard": 14,
+    "soft": 62,
+    "hard_ex": [
+     "BUIZEL",
+     "TENTACOOL",
+     "REMORAID",
+     "CLAUNCHER",
+     "ROCKRUFF",
+     "ROGGENROLA"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [
+   [
+    "ZWEILOUS",
+    [
+     "WORK_UP"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "CROBAT",
+    [
+     "TAUNT"
+    ]
+   ],
+   [
+    "CAMERUPT",
+    [
+     "STEALTH_ROCK",
+     "YAWN"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Natalyn (Gym 4)",
+  "seg": 4,
+  "kind": "gym",
+  "cap": 38,
+  "levels": [
+   33,
+   33,
+   34,
+   34,
+   35
+  ],
+  "weather": null,
+  "pots": [
+   "Hyper Potion",
+   "Hyper Potion"
+  ],
+  "families": 235,
+  "prepared": 1.0,
+  "casual": 0.9966666666666667,
+  "faint_prep": 0.5733333333333334,
+  "faint_strong": 2.006666666666667,
+  "rnd": 0.95,
+  "left": 5.426666666666667,
+  "best_team": [
+   "GYARADOS",
+   "SHIFTRY",
+   "SLAKING",
+   "LUXRAY",
+   "SWAMPERT",
+   "TOEDSCRUEL"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "STARMIE",
+    "lvl": 33,
+    "hard": 28,
+    "soft": 131,
+    "hard_ex": [
+     "SEEDOT",
+     "HELIOPTILE",
+     "TOEDSCOOL",
+     "SLAKOTH",
+     "GRIMER_ALOLA",
+     "SKIDDO"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "MEOWSTIC_M",
+    "lvl": 33,
+    "hard": 140,
+    "soft": 209,
+    "hard_ex": [
+     "STARLY",
+     "LECHONK",
+     "SKWOVET",
+     "SPEAROW",
+     "TAILLOW",
+     "SEEDOT"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "MALAMAR",
+    "lvl": 34,
+    "hard": 51,
+    "soft": 167,
+    "hard_ex": [
+     "LECHONK",
+     "SEEDOT",
+     "ZIGZAGOON_GALAR",
+     "LITLEO",
+     "STUNKY",
+     "SHINX"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "ARMAROUGE",
+    "lvl": 34,
+    "hard": 13,
+    "soft": 113,
+    "hard_ex": [
+     "MAGIKARP",
+     "HOUNDOUR",
+     "CHEWTLE",
+     "TYMPOLE",
+     "MUDKIP",
+     "GLIMMET"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "GARDEVOIR",
+    "lvl": 35,
+    "hard": 8,
+    "soft": 98,
+    "hard_ex": [
+     "MAGIKARP",
+     "MAGNEMITE",
+     "DRILBUR",
+     "CUFANT",
+     "TOGEDEMARU",
+     "TINKATINK"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [
+   [
+    "GARDEVOIR",
+    [
+     "CALM_MIND"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "MALAMAR",
+    [
+     "HYPNOSIS"
+    ]
+   ],
+   [
+    "ARMAROUGE",
+    [
+     "WILL_O_WISP"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Max (Gym 5)",
+  "seg": 5,
+  "kind": "gym",
+  "cap": 48,
+  "levels": [
+   43,
+   43,
+   44,
+   44,
+   45
+  ],
+  "weather": null,
+  "pots": [
+   "Hyper Potion",
+   "Hyper Potion"
+  ],
+  "families": 243,
+  "prepared": 0.9966666666666667,
+  "casual": 0.99,
+  "faint_prep": 1.9033333333333333,
+  "faint_strong": 2.8766666666666665,
+  "rnd": 0.8966666666666666,
+  "left": 4.110367892976589,
+  "best_team": [
+   "ARCANINE",
+   "PAWMOT",
+   "METAGROSS",
+   "TINKATON",
+   "SKARMORY",
+   "STARAPTOR"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "URSARING",
+    "lvl": 43,
+    "hard": 62,
+    "soft": 196,
+    "hard_ex": [
+     "STARLY",
+     "TORKOAL",
+     "SKARMORY",
+     "DWEBBLE",
+     "PHANPY",
+     "MUDBRAY"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "DUDUNSPARCE_TWO_SEGMENT",
+    "lvl": 43,
+    "hard": 21,
+    "soft": 132,
+    "hard_ex": [
+     "STARLY",
+     "SKARMORY",
+     "STUFFUL",
+     "BELDUM",
+     "PAWMI",
+     "GROWLITHE"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "STARAPTOR",
+    "lvl": 44,
+    "hard": 4,
+    "soft": 69,
+    "hard_ex": [
+     "GROWLITHE",
+     "GLIMMET",
+     "VULPIX_ALOLA",
+     "HONEDGE"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "SLAKING",
+    "lvl": 44,
+    "hard": 94,
+    "soft": 215,
+    "hard_ex": [
+     "STARLY",
+     "ROGGENROLA",
+     "TORKOAL",
+     "SKARMORY",
+     "BERGMITE",
+     "DWEBBLE"
+    ],
+    "legend_hard": {}
+   },
+   {
+    "mon": "KANGASKHAN (Mega)",
+    "lvl": 45,
+    "hard": 4,
+    "soft": 34,
+    "hard_ex": [
+     "TINKATINK",
+     "PAWMI",
+     "GROWLITHE",
+     "MANKEY"
+    ],
+    "legend_hard": {}
+   }
+  ],
+  "setup": [
+   [
+    "URSARING",
+    [
+     "BULK_UP"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "DUDUNSPARCE_TWO_SEGMENT",
+    [
+     "GLARE"
+    ]
+   ],
+   [
+    "SLAKING",
+    [
+     "YAWN"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Tracey (Weather Inst.)",
+  "seg": 6,
+  "kind": "evil",
+  "cap": 53,
+  "levels": [
+   47,
+   47,
+   47,
+   48,
+   49
+  ],
+  "weather": "rain",
+  "pots": [],
+  "families": 257,
+  "prepared": 1.0,
+  "casual": 0.9966666666666667,
+  "faint_prep": 0.7866666666666666,
+  "faint_strong": 2.06,
+  "rnd": 0.9766666666666667,
+  "left": 5.213333333333333,
+  "best_team": [
+   "GYARADOS",
+   "BEWEAR",
+   "MAGNEZONE",
+   "NOIVERN",
+   "TOXTRICITY_AMPED",
+   "PELIPPER"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "PELIPPER",
+    "lvl": 47,
+    "hard": 73,
+    "soft": 200,
+    "hard_ex": [
+     "MAGIKARP",
+     "WINGULL",
+     "HORSEA",
+     "MAGNEMITE",
+     "VULPIX_ALOLA",
+     "SWABLU"
+    ],
+    "legend_hard": {
+     "A": 5
+    }
+   },
+   {
+    "mon": "BEWEAR",
+    "lvl": 47,
+    "hard": 31,
+    "soft": 140,
+    "hard_ex": [
+     "MAGIKARP",
+     "WINGULL",
+     "WAILMER",
+     "CLAUNCHER",
+     "NOIBAT",
+     "FRILLISH"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "SKUNTANK",
+    "lvl": 47,
+    "hard": 80,
+    "soft": 175,
+    "hard_ex": [
+     "STARLY",
+     "MAGIKARP",
+     "WAILMER",
+     "HORSEA",
+     "CLAUNCHER",
+     "MAGNEMITE"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "GOLISOPOD",
+    "lvl": 48,
+    "hard": 21,
+    "soft": 127,
+    "hard_ex": [
+     "STARLY",
+     "POLIWAG",
+     "MAGIKARP",
+     "WINGULL",
+     "MAREEP",
+     "MAGNEMITE"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "BARRASKEWDA",
+    "lvl": 49,
+    "hard": 8,
+    "soft": 96,
+    "hard_ex": [
+     "MAGIKARP",
+     "STUFFUL",
+     "APPLIN",
+     "TANGELA",
+     "TROPIUS",
+     "ODDISH"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   }
+  ],
+  "setup": [
+   [
+    "BEWEAR",
+    [
+     "SWORDS_DANCE"
+    ]
+   ]
+  ],
+  "status": []
+ },
+ {
+  "label": "Rival 5 (Route 119)",
+  "seg": 6,
+  "kind": "rival",
+  "cap": 53,
+  "levels": [
+   46,
+   46,
+   47,
+   47,
+   48
+  ],
+  "weather": null,
+  "pots": [],
+  "families": 257,
+  "prepared": 1.0,
+  "casual": 0.99,
+  "faint_prep": 0.8366666666666667,
+  "faint_strong": 2.933333333333333,
+  "rnd": 0.9166666666666666,
+  "left": 5.163333333333333,
+  "best_team": [
+   "ANNIHILAPE",
+   "GYARADOS",
+   "STARAPTOR-Mega",
+   "ARCANINE",
+   "HAXORUS",
+   "CROBAT"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "ANNIHILAPE",
+    "lvl": 46,
+    "hard": 30,
+    "soft": 139,
+    "hard_ex": [
+     "STARLY",
+     "MAGIKARP",
+     "MANKEY",
+     "ZUBAT",
+     "INKAY",
+     "GROWLITHE"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "TAUROS",
+    "lvl": 46,
+    "hard": 41,
+    "soft": 202,
+    "hard_ex": [
+     "STARLY",
+     "MAGIKARP",
+     "MANKEY",
+     "AXEW",
+     "GROWLITHE",
+     "SANDILE"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "SNORLAX",
+    "lvl": 47,
+    "hard": 20,
+    "soft": 84,
+    "hard_ex": [
+     "STARLY",
+     "MANKEY",
+     "MUDKIP",
+     "SANDILE",
+     "HIPPOPOTAS",
+     "TYROGUE"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "SKELEDIRGE",
+    "lvl": 47,
+    "hard": 14,
+    "soft": 122,
+    "hard_ex": [
+     "MAGIKARP",
+     "INKAY",
+     "MUDKIP",
+     "BINACLE",
+     "TENTACOOL",
+     "HORSEA"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "GYARADOS (Mega)",
+    "lvl": 48,
+    "hard": 13,
+    "soft": 92,
+    "hard_ex": [
+     "STARLY",
+     "MANKEY",
+     "TYROGUE",
+     "MEDITITE",
+     "TIMBURR",
+     "RIOLU"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   }
+  ],
+  "setup": [
+   [
+    "ANNIHILAPE",
+    [
+     "BULK_UP"
+    ]
+   ],
+   [
+    "SKELEDIRGE",
+    [
+     "TORCH_SONG"
+    ]
+   ],
+   [
+    "GYARADOS",
+    [
+     "DRAGON_DANCE"
+    ]
+   ]
+  ],
+  "status": []
+ },
+ {
+  "label": "Raiie (Gym 6)",
+  "seg": 6,
+  "kind": "gym",
+  "cap": 53,
+  "levels": [
+   48,
+   48,
+   49,
+   49,
+   49,
+   50
+  ],
+  "weather": null,
+  "pots": [
+   "Hyper Potion",
+   "Hyper Potion"
+  ],
+  "families": 257,
+  "prepared": 0.99,
+  "casual": 0.9733333333333334,
+  "faint_prep": 0.9533333333333334,
+  "faint_strong": 3.42,
+  "rnd": 0.84,
+  "left": 5.097643097643098,
+  "best_team": [
+   "GOODRA_HISUI",
+   "ARCANINE",
+   "WALREIN",
+   "DARMANITAN_STANDARD",
+   "ELECTIVIRE",
+   "PYROAR-Mega"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "AERODACTYL",
+    "lvl": 48,
+    "hard": 46,
+    "soft": 172,
+    "hard_ex": [
+     "SKWOVET",
+     "BUIZEL",
+     "POLIWAG",
+     "MAGIKARP",
+     "ZIGZAGOON_GALAR",
+     "WAILMER"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "TALONFLAME",
+    "lvl": 48,
+    "hard": 62,
+    "soft": 185,
+    "hard_ex": [
+     "MAREEP",
+     "STARYU",
+     "GOOMY",
+     "SPHEAL",
+     "NIDORAN_F",
+     "BUIZEL"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "CELESTEELA",
+    "lvl": 49,
+    "hard": 18,
+    "soft": 95,
+    "hard_ex": [
+     "GOOMY",
+     "GROWLITHE",
+     "DARUMAKA",
+     "MAGIKARP",
+     "HORSEA",
+     "TYNAMO"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "ARTICUNO",
+    "lvl": 49,
+    "hard": 44,
+    "soft": 139,
+    "hard_ex": [
+     "GOOMY",
+     "RIOLU",
+     "ELEKID",
+     "SPHEAL",
+     "GROWLITHE",
+     "DARUMAKA"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "DRIFBLIM",
+    "lvl": 49,
+    "hard": 86,
+    "soft": 206,
+    "hard_ex": [
+     "MAREEP",
+     "GOOMY",
+     "ELEKID",
+     "SPHEAL",
+     "WHISMUR",
+     "GROWLITHE"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "ALTARIA (Mega)",
+    "lvl": 50,
+    "hard": 9,
+    "soft": 103,
+    "hard_ex": [
+     "NIDORAN_F",
+     "LITLEO",
+     "GASTLY",
+     "TINKATINK",
+     "GLIMMET",
+     "TENTACOOL"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   }
+  ],
+  "setup": [
+   [
+    "TALONFLAME",
+    [
+     "SWORDS_DANCE"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "DRIFBLIM",
+    [
+     "WILL_O_WISP"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Rival 6 (Lilycove)",
+  "seg": 7,
+  "kind": "rival",
+  "cap": 68,
+  "levels": [
+   59,
+   59,
+   60,
+   60,
+   61
+  ],
+  "weather": null,
+  "pots": [],
+  "families": 313,
+  "prepared": 1.0,
+  "casual": 1.0,
+  "faint_prep": 0.22333333333333333,
+  "faint_strong": 2.1033333333333335,
+  "rnd": 0.9766666666666667,
+  "left": 5.776666666666666,
+  "best_team": [
+   "BAXCALIBUR",
+   "DONDOZO",
+   "SALAMENCE",
+   "URSALUNA_BLOODMOON",
+   "STARAPTOR",
+   "GARCHOMP"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "MIMIKYU_DISGUISED",
+    "lvl": 59,
+    "hard": 42,
+    "soft": 185,
+    "hard_ex": [
+     "STARLY",
+     "DONDOZO",
+     "ARON",
+     "STANTLER",
+     "TEDDIURSA",
+     "GROWLITHE"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "WAILORD",
+    "lvl": 59,
+    "hard": 119,
+    "soft": 268,
+    "hard_ex": [
+     "STARLY",
+     "ZIGZAGOON_GALAR",
+     "KRABBY",
+     "DONDOZO",
+     "CLAUNCHER",
+     "REMORAID"
+    ],
+    "legend_hard": {
+     "A": 6
+    }
+   },
+   {
+    "mon": "SNORLAX",
+    "lvl": 60,
+    "hard": 26,
+    "soft": 86,
+    "hard_ex": [
+     "STARLY",
+     "DONDOZO",
+     "MANKEY",
+     "ARON",
+     "BAGON",
+     "FRIGIBAX"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "SKELEDIRGE",
+    "lvl": 60,
+    "hard": 32,
+    "soft": 170,
+    "hard_ex": [
+     "GIBLE",
+     "BINACLE",
+     "BAGON",
+     "FRIGIBAX",
+     "TEDDIURSA",
+     "MUDKIP"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "ABSOL (Mega)",
+    "lvl": 61,
+    "hard": 93,
+    "soft": 240,
+    "hard_ex": [
+     "STARLY",
+     "ZIGZAGOON_GALAR",
+     "SANDILE",
+     "KRABBY",
+     "DONDOZO",
+     "DWEBBLE"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   }
+  ],
+  "setup": [
+   [
+    "MIMIKYU_DISGUISED",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "SNORLAX",
+    [
+     "CURSE"
+    ]
+   ],
+   [
+    "SKELEDIRGE",
+    [
+     "TORCH_SONG"
+    ]
+   ],
+   [
+    "ABSOL",
+    [
+     "SWORDS_DANCE"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "SKELEDIRGE",
+    [
+     "WILL_O_WISP"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Tomas (Magma Hideout)",
+  "seg": 7,
+  "kind": "evil",
+  "cap": 68,
+  "levels": [
+   62,
+   62,
+   62,
+   62,
+   62,
+   63
+  ],
+  "weather": "sun",
+  "pots": [],
+  "families": 313,
+  "prepared": 1.0,
+  "casual": 0.98,
+  "faint_prep": 0.9733333333333334,
+  "faint_strong": 2.4,
+  "rnd": 0.86,
+  "left": 5.026666666666666,
+  "best_team": [
+   "ARCANINE",
+   "FLYGON",
+   "SWAMPERT-Mega",
+   "KOMMO_O",
+   "HYDREIGON",
+   "SALAMENCE"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "TORKOAL",
+    "lvl": 62,
+    "hard": 117,
+    "soft": 242,
+    "hard_ex": [
+     "DRATINI",
+     "DONDOZO",
+     "TRAPINCH",
+     "MANKEY",
+     "MUDBRAY",
+     "NOIBAT"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "WEEZING_GALAR",
+    "lvl": 62,
+    "hard": 151,
+    "soft": 260,
+    "hard_ex": [
+     "SANDILE",
+     "TRAPINCH",
+     "PHANPY",
+     "MUDBRAY",
+     "ZUBAT",
+     "GROWLITHE_HISUI"
+    ],
+    "legend_hard": {
+     "A": 5
+    }
+   },
+   {
+    "mon": "TOXICROAK",
+    "lvl": 62,
+    "hard": 103,
+    "soft": 225,
+    "hard_ex": [
+     "DRATINI",
+     "SANDILE",
+     "DONDOZO",
+     "TRAPINCH",
+     "MANKEY",
+     "MEDITITE"
+    ],
+    "legend_hard": {
+     "A": 4
+    }
+   },
+   {
+    "mon": "INCINEROAR",
+    "lvl": 62,
+    "hard": 7,
+    "soft": 88,
+    "hard_ex": [
+     "DEINO",
+     "MUDKIP",
+     "STARLY",
+     "CRANIDOS",
+     "JANGMO_O",
+     "HAWLUCHA"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "KROOKODILE",
+    "lvl": 62,
+    "hard": 38,
+    "soft": 158,
+    "hard_ex": [
+     "TRAPINCH",
+     "MANKEY",
+     "DEINO",
+     "BAGON",
+     "TEDDIURSA",
+     "GROWLITHE"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "HOUNDOOM (Mega)",
+    "lvl": 63,
+    "hard": 7,
+    "soft": 90,
+    "hard_ex": [
+     "MUDKIP",
+     "STARLY",
+     "MAKUHITA",
+     "JANGMO_O",
+     "LARVITAR",
+     "HAWLUCHA"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   }
+  ],
+  "setup": [
+   [
+    "TOXICROAK",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "INCINEROAR",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "KROOKODILE",
+    [
+     "BULK_UP"
+    ]
+   ],
+   [
+    "HOUNDOOM",
+    [
+     "NASTY_PLOT"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "TORKOAL",
+    [
+     "STEALTH_ROCK",
+     "YAWN"
+    ]
+   ],
+   [
+    "WEEZING_GALAR",
+    [
+     "WILL_O_WISP"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Quoc (Magma Hideout)",
+  "seg": 7,
+  "kind": "evil",
+  "cap": 68,
+  "levels": [
+   63,
+   63,
+   63,
+   64,
+   64,
+   64
+  ],
+  "weather": null,
+  "pots": [
+   "Super Potion",
+   "Super Potion"
+  ],
+  "families": 313,
+  "prepared": 1.0,
+  "casual": 0.9133333333333333,
+  "faint_prep": 0.9566666666666667,
+  "faint_strong": 3.2133333333333334,
+  "rnd": 0.7766666666666666,
+  "left": 5.043333333333333,
+  "best_team": [
+   "HYDREIGON",
+   "TYRANITAR",
+   "BAXCALIBUR",
+   "SALAMENCE",
+   "URSALUNA",
+   "WALREIN"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "CROBAT",
+    "lvl": 63,
+    "hard": 54,
+    "soft": 169,
+    "hard_ex": [
+     "ARON",
+     "LARVITAR",
+     "FRIGIBAX",
+     "EEVEE",
+     "DONDOZO",
+     "MAREEP"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "HONCHKROW",
+    "lvl": 63,
+    "hard": 51,
+    "soft": 159,
+    "hard_ex": [
+     "SANDILE",
+     "ARON",
+     "DEINO",
+     "LARVITAR",
+     "AXEW",
+     "BAGON"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "PYROAR",
+    "lvl": 63,
+    "hard": 54,
+    "soft": 195,
+    "hard_ex": [
+     "STARLY",
+     "GIBLE",
+     "DEINO",
+     "LARVITAR",
+     "BAGON",
+     "TEDDIURSA"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "HYDREIGON",
+    "lvl": 64,
+    "hard": 24,
+    "soft": 128,
+    "hard_ex": [
+     "STARLY",
+     "RALTS",
+     "HATENNA",
+     "EEVEE",
+     "CARBINK",
+     "PAWMI"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "MOLTRES_GALAR",
+    "lvl": 64,
+    "hard": 17,
+    "soft": 152,
+    "hard_ex": [
+     "ZIGZAGOON_GALAR",
+     "DEINO",
+     "LARVITAR",
+     "FRIGIBAX",
+     "EEVEE",
+     "GROWLITHE_HISUI"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "CAMERUPT (Mega)",
+    "lvl": 64,
+    "hard": 39,
+    "soft": 134,
+    "hard_ex": [
+     "RALTS",
+     "DRATINI",
+     "SANDILE",
+     "MUDBRAY",
+     "DEINO",
+     "LAPRAS"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   }
+  ],
+  "setup": [
+   [
+    "MOLTRES_GALAR",
+    [
+     "NASTY_PLOT",
+     "AGILITY"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "CROBAT",
+    [
+     "TAUNT"
+    ]
+   ],
+   [
+    "PYROAR",
+    [
+     "WILL_O_WISP"
+    ]
+   ],
+   [
+    "CAMERUPT",
+    [
+     "YAWN"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Tracey (Aqua Hideout)",
+  "seg": 7,
+  "kind": "evil",
+  "cap": 68,
+  "levels": [
+   62,
+   62,
+   62,
+   62,
+   62,
+   63
+  ],
+  "weather": null,
+  "pots": [
+   "Super Potion"
+  ],
+  "families": 313,
+  "prepared": 1.0,
+  "casual": 0.99,
+  "faint_prep": 0.46,
+  "faint_strong": 2.3133333333333335,
+  "rnd": 0.9066666666666666,
+  "left": 5.54,
+  "best_team": [
+   "SALAMENCE",
+   "KOMMO_O",
+   "ARCANINE",
+   "URSALUNA_BLOODMOON",
+   "DRAGONITE",
+   "GARCHOMP"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "ARBOK",
+    "lvl": 62,
+    "hard": 59,
+    "soft": 195,
+    "hard_ex": [
+     "STARLY",
+     "DRATINI",
+     "DONDOZO",
+     "MANKEY",
+     "PHANPY",
+     "GIBLE"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "MUK_ALOLA",
+    "lvl": 62,
+    "hard": 95,
+    "soft": 198,
+    "hard_ex": [
+     "STARLY",
+     "DRATINI",
+     "DONDOZO",
+     "TYNAMO",
+     "GOOMY",
+     "MANKEY"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "MABOSSTIFF",
+    "lvl": 62,
+    "hard": 37,
+    "soft": 175,
+    "hard_ex": [
+     "STARLY",
+     "PAWNIARD",
+     "RIOLU",
+     "STUFFUL",
+     "LARVESTA",
+     "BAGON"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "REVAVROOM",
+    "lvl": 62,
+    "hard": 42,
+    "soft": 158,
+    "hard_ex": [
+     "DONDOZO",
+     "PHANPY",
+     "GIBLE",
+     "DEINO",
+     "MAGBY",
+     "LARVESTA"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "SCIZOR",
+    "lvl": 62,
+    "hard": 76,
+    "soft": 173,
+    "hard_ex": [
+     "STARLY",
+     "DRATINI",
+     "HORSEA",
+     "DONDOZO",
+     "CLAUNCHER",
+     "TYNAMO"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "CRAWDAUNT",
+    "lvl": 63,
+    "hard": 57,
+    "soft": 197,
+    "hard_ex": [
+     "STARLY",
+     "DRATINI",
+     "CLAUNCHER",
+     "TYNAMO",
+     "GOOMY",
+     "MANKEY"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   }
+  ],
+  "setup": [
+   [
+    "ARBOK",
+    [
+     "COIL"
+    ]
+   ],
+   [
+    "MUK_ALOLA",
+    [
+     "CURSE"
+    ]
+   ],
+   [
+    "REVAVROOM",
+    [
+     "SHIFT_GEAR"
+    ]
+   ],
+   [
+    "SCIZOR",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "CRAWDAUNT",
+    [
+     "SWORDS_DANCE"
+    ]
+   ]
+  ],
+  "status": []
+ },
+ {
+  "label": "Myko & Tiff (Gym 7)",
+  "seg": 7,
+  "kind": "gym",
+  "cap": 68,
+  "levels": [
+   62,
+   62,
+   63,
+   63,
+   64,
+   64
+  ],
+  "weather": null,
+  "pots": [
+   "Hyper Potion",
+   "Hyper Potion",
+   "Hyper Potion",
+   "Hyper Potion"
+  ],
+  "families": 313,
+  "prepared": 1.0,
+  "casual": 0.9566666666666667,
+  "faint_prep": 0.9866666666666667,
+  "faint_strong": 2.9433333333333334,
+  "rnd": 0.8433333333333334,
+  "left": 5.013333333333334,
+  "best_team": [
+   "AGGRON-Mega",
+   "KINGAMBIT",
+   "COPPERAJAH",
+   "METAGROSS",
+   "MAGNEZONE",
+   "ARCANINE"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "GRIMMSNARL",
+    "lvl": 62,
+    "hard": 81,
+    "soft": 246,
+    "hard_ex": [
+     "STARLY",
+     "MAGIKARP",
+     "MAGNEMITE",
+     "SLAKOTH",
+     "ARON",
+     "CUFANT"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "SYLVEON",
+    "lvl": 62,
+    "hard": 72,
+    "soft": 225,
+    "hard_ex": [
+     "MAGIKARP",
+     "MAGNEMITE",
+     "SLAKOTH",
+     "ARON",
+     "CUFANT",
+     "PAWNIARD"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "HATTERENE",
+    "lvl": 63,
+    "hard": 18,
+    "soft": 192,
+    "hard_ex": [
+     "ARON",
+     "CUFANT",
+     "PAWNIARD",
+     "RALTS",
+     "EEVEE",
+     "LITWICK"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "TOGEKISS",
+    "lvl": 63,
+    "hard": 51,
+    "soft": 206,
+    "hard_ex": [
+     "MAGIKARP",
+     "MAGNEMITE",
+     "ARON",
+     "CUFANT",
+     "CHEWTLE",
+     "GROWLITHE"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "MAUSHOLD_THREE",
+    "lvl": 64,
+    "hard": 40,
+    "soft": 142,
+    "hard_ex": [
+     "STARLY",
+     "MANKEY",
+     "ARON",
+     "PAWNIARD",
+     "GEODUDE",
+     "ROGGENROLA"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "GYARADOS (Mega)",
+    "lvl": 64,
+    "hard": 17,
+    "soft": 92,
+    "hard_ex": [
+     "STARLY",
+     "MANKEY",
+     "ARON",
+     "RALTS",
+     "BINACLE",
+     "PASSIMIAN"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   }
+  ],
+  "setup": [
+   [
+    "GYARADOS",
+    [
+     "DRAGON_DANCE"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "SYLVEON",
+    [
+     "PROTECT"
+    ]
+   ],
+   [
+    "HATTERENE",
+    [
+     "PROTECT"
+    ]
+   ],
+   [
+    "TOGEKISS",
+    [
+     "PROTECT"
+    ]
+   ],
+   [
+    "MAUSHOLD_THREE",
+    [
+     "PROTECT"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Quoc + Tomas (Space Center)",
+  "seg": 8,
+  "kind": "evil",
+  "cap": 74,
+  "levels": [
+   69,
+   69,
+   70,
+   68,
+   68,
+   69
+  ],
+  "weather": "sun",
+  "pots": [],
+  "families": 326,
+  "prepared": 1.0,
+  "casual": 0.96,
+  "faint_prep": 0.44333333333333336,
+  "faint_strong": 2.453333333333333,
+  "rnd": 0.88,
+  "left": 5.556666666666667,
+  "best_team": [
+   "KOMMO_O",
+   "GARCHOMP",
+   "ANNIHILAPE",
+   "HYDREIGON",
+   "SALAMENCE",
+   "HARIYAMA"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "HYDREIGON",
+    "lvl": 69,
+    "hard": 16,
+    "soft": 133,
+    "hard_ex": [
+     "RALTS",
+     "STARLY",
+     "EEVEE",
+     "MIENFOO",
+     "SNEASEL_HISUI",
+     "BUNEARY"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "HEATRAN",
+    "lvl": 69,
+    "hard": 18,
+    "soft": 69,
+    "hard_ex": [
+     "RALTS",
+     "MANKEY",
+     "MAKUHITA",
+     "GIBLE",
+     "JANGMO_O",
+     "SAWK"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "CAMERUPT (Mega)",
+    "lvl": 70,
+    "hard": 8,
+    "soft": 97,
+    "hard_ex": [
+     "STARYU",
+     "GIBLE",
+     "MAGIKARP",
+     "HORSEA",
+     "DONDOZO",
+     "WAILMER"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "TORKOAL",
+    "lvl": 68,
+    "hard": 84,
+    "soft": 246,
+    "hard_ex": [
+     "RALTS",
+     "POLIWAG",
+     "DRATINI",
+     "STARYU",
+     "MANKEY",
+     "MAKUHITA"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "KROOKODILE",
+    "lvl": 68,
+    "hard": 38,
+    "soft": 177,
+    "hard_ex": [
+     "RALTS",
+     "MANKEY",
+     "DEINO",
+     "JANGMO_O",
+     "BAGON",
+     "SAWK"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "HOUNDOOM",
+    "lvl": 69,
+    "hard": 53,
+    "soft": 188,
+    "hard_ex": [
+     "RALTS",
+     "POLIWAG",
+     "DRATINI",
+     "STARYU",
+     "MANKEY",
+     "MAKUHITA"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   }
+  ],
+  "setup": [
+   [
+    "HOUNDOOM",
+    [
+     "NASTY_PLOT"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "HEATRAN",
+    [
+     "PROTECT"
+    ]
+   ],
+   [
+    "TORKOAL",
+    [
+     "STEALTH_ROCK",
+     "YAWN"
+    ]
+   ],
+   [
+    "KROOKODILE",
+    [
+     "PROTECT"
+    ]
+   ],
+   [
+    "HOUNDOOM",
+    [
+     "PROTECT"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Tracey (Seafloor)",
+  "seg": 8,
+  "kind": "evil",
+  "cap": 74,
+  "levels": [
+   68,
+   68,
+   68,
+   68,
+   68,
+   69
+  ],
+  "weather": "rain",
+  "pots": [],
+  "families": 326,
+  "prepared": 0.9966666666666667,
+  "casual": 0.96,
+  "faint_prep": 1.4533333333333334,
+  "faint_strong": 2.9133333333333336,
+  "rnd": 0.9166666666666666,
+  "left": 4.561872909698996,
+  "best_team": [
+   "DRAGONITE",
+   "GYARADOS",
+   "KOMMO_O",
+   "GOODRA_HISUI",
+   "SALAMENCE",
+   "LAPRAS"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "PELIPPER",
+    "lvl": 68,
+    "hard": 94,
+    "soft": 248,
+    "hard_ex": [
+     "MAGIKARP",
+     "DRATINI",
+     "EEVEE",
+     "MAREEP",
+     "GOOMY",
+     "FRILLISH"
+    ],
+    "legend_hard": {
+     "A": 5
+    }
+   },
+   {
+    "mon": "BEWEAR",
+    "lvl": 68,
+    "hard": 32,
+    "soft": 180,
+    "hard_ex": [
+     "MAGIKARP",
+     "DRATINI",
+     "EEVEE",
+     "CLAUNCHER",
+     "RUFFLET",
+     "FRILLISH"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "SKUNTANK",
+    "lvl": 68,
+    "hard": 92,
+    "soft": 212,
+    "hard_ex": [
+     "MAGIKARP",
+     "DRATINI",
+     "HORSEA",
+     "RUFFLET",
+     "GIBLE",
+     "JANGMO_O"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "GOLISOPOD",
+    "lvl": 68,
+    "hard": 33,
+    "soft": 162,
+    "hard_ex": [
+     "MAGIKARP",
+     "DRATINI",
+     "MAREEP",
+     "GOOMY",
+     "RUFFLET",
+     "JANGMO_O"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "KINGDRA",
+    "lvl": 68,
+    "hard": 3,
+    "soft": 89,
+    "hard_ex": [
+     "GOOMY",
+     "LAPRAS",
+     "CLEFFA"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "BARRASKEWDA",
+    "lvl": 69,
+    "hard": 18,
+    "soft": 136,
+    "hard_ex": [
+     "MAGIKARP",
+     "DRATINI",
+     "EEVEE",
+     "MAREEP",
+     "BAGON",
+     "SWABLU"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   }
+  ],
+  "setup": [
+   [
+    "BEWEAR",
+    [
+     "SWORDS_DANCE"
+    ]
+   ]
+  ],
+  "status": []
+ },
+ {
+  "label": "Shana (Seafloor)",
+  "seg": 8,
+  "kind": "evil",
+  "cap": 74,
+  "levels": [
+   70,
+   69,
+   69,
+   69,
+   70,
+   70
+  ],
+  "weather": "rain",
+  "pots": [
+   "Super Potion",
+   "Super Potion"
+  ],
+  "families": 326,
+  "prepared": 0.9733333333333334,
+  "casual": 0.5433333333333333,
+  "faint_prep": 1.59,
+  "faint_strong": 4.806666666666667,
+  "rnd": 0.31333333333333335,
+  "left": 4.530821917808219,
+  "best_team": [
+   "BAXCALIBUR",
+   "LUDICOLO",
+   "KINGDRA",
+   "GYARADOS",
+   "KOMMO_O",
+   "SHIFTRY"
+  ],
+  "best_result": [
+   true,
+   4,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "KYOGRE",
+    "lvl": 70,
+    "hard": 0,
+    "soft": 20,
+    "hard_ex": [],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "WEAVILE",
+    "lvl": 69,
+    "hard": 129,
+    "soft": 243,
+    "hard_ex": [
+     "LOTAD",
+     "HORSEA",
+     "SAWK",
+     "FRIGIBAX",
+     "MAGIKARP",
+     "EEVEE"
+    ],
+    "legend_hard": {
+     "A": 2
+    }
+   },
+   {
+    "mon": "MILOTIC",
+    "lvl": 69,
+    "hard": 20,
+    "soft": 150,
+    "hard_ex": [
+     "SEEDOT",
+     "LOTAD",
+     "FRIGIBAX",
+     "MAGIKARP",
+     "HELIOPTILE",
+     "SNOVER"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "GYARADOS",
+    "lvl": 69,
+    "hard": 24,
+    "soft": 122,
+    "hard_ex": [
+     "LOTAD",
+     "JANGMO_O",
+     "FRIGIBAX",
+     "MAGIKARP",
+     "ELECTRIKE",
+     "SNOVER"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "SUICUNE",
+    "lvl": 70,
+    "hard": 12,
+    "soft": 80,
+    "hard_ex": [
+     "LOTAD",
+     "HORSEA",
+     "FRIGIBAX",
+     "MAGIKARP",
+     "HELIOPTILE",
+     "SNOVER"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "SHARPEDO (Mega)",
+    "lvl": 70,
+    "hard": 13,
+    "soft": 133,
+    "hard_ex": [
+     "ELECTRIKE",
+     "PICHU",
+     "STARLY",
+     "RALTS",
+     "HAWLUCHA",
+     "BUNEARY"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   }
+  ],
+  "setup": [
+   [
+    "KYOGRE",
+    [
+     "CALM_MIND"
+    ]
+   ],
+   [
+    "WEAVILE",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "GYARADOS",
+    [
+     "DRAGON_DANCE"
+    ]
+   ],
+   [
+    "SUICUNE",
+    [
+     "CALM_MIND"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "SHARPEDO",
+    [
+     "PROTECT"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Quoc (Sky Pillar)",
+  "seg": 8,
+  "kind": "evil",
+  "cap": 74,
+  "levels": [
+   69,
+   69,
+   69,
+   69,
+   70,
+   70
+  ],
+  "weather": "sand",
+  "pots": [],
+  "families": 326,
+  "prepared": 0.9733333333333334,
+  "casual": 0.6933333333333334,
+  "faint_prep": 1.1666666666666667,
+  "faint_strong": 3.97,
+  "rnd": 0.4533333333333333,
+  "left": 4.965753424657534,
+  "best_team": [
+   "ANNIHILAPE",
+   "URSALUNA",
+   "KOMMO_O",
+   "SLAKING",
+   "GARCHOMP",
+   "STARAPTOR-Mega"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "LANDORUS_THERIAN",
+    "lvl": 69,
+    "hard": 7,
+    "soft": 103,
+    "hard_ex": [
+     "STARLY",
+     "GLIGAR",
+     "STARYU",
+     "SKARMORY",
+     "ORTHWORM",
+     "SNORUNT"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "ROARING_MOON",
+    "lvl": 69,
+    "hard": 19,
+    "soft": 132,
+    "hard_ex": [
+     "GIBLE",
+     "BAGON",
+     "TEDDIURSA",
+     "DONDOZO",
+     "CRABRAWLER",
+     "PHANPY"
+    ],
+    "legend_hard": {
+     "A": 0
+    }
+   },
+   {
+    "mon": "MOLTRES_GALAR",
+    "lvl": 69,
+    "hard": 27,
+    "soft": 166,
+    "hard_ex": [
+     "ZIGZAGOON_GALAR",
+     "GIBLE",
+     "DEINO",
+     "FRIGIBAX",
+     "RALTS",
+     "MAGIKARP"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "HYDREIGON",
+    "lvl": 69,
+    "hard": 30,
+    "soft": 147,
+    "hard_ex": [
+     "STARLY",
+     "MANKEY",
+     "SLAKOTH",
+     "TEDDIURSA",
+     "MIENFOO",
+     "HAWLUCHA"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   },
+   {
+    "mon": "HEATRAN",
+    "lvl": 70,
+    "hard": 34,
+    "soft": 110,
+    "hard_ex": [
+     "STARLY",
+     "MANKEY",
+     "JANGMO_O",
+     "SAWK",
+     "MUDKIP",
+     "FINIZEN"
+    ],
+    "legend_hard": {
+     "A": 1
+    }
+   },
+   {
+    "mon": "TYRANITAR (Mega)",
+    "lvl": 70,
+    "hard": 26,
+    "soft": 83,
+    "hard_ex": [
+     "STARLY",
+     "SANDILE",
+     "MANKEY",
+     "SLAKOTH",
+     "JANGMO_O",
+     "SAWK"
+    ],
+    "legend_hard": {
+     "A": 3
+    }
+   }
+  ],
+  "setup": [
+   [
+    "ROARING_MOON",
+    [
+     "DRAGON_DANCE"
+    ]
+   ],
+   [
+    "MOLTRES_GALAR",
+    [
+     "NASTY_PLOT",
+     "AGILITY"
+    ]
+   ],
+   [
+    "TYRANITAR",
+    [
+     "DRAGON_DANCE"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "LANDORUS_THERIAN",
+    [
+     "STEALTH_ROCK"
+    ]
+   ],
+   [
+    "HEATRAN",
+    [
+     "TAUNT"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Meggie (Gym 8)",
+  "seg": 8,
+  "kind": "gym",
+  "cap": 74,
+  "levels": [
+   68,
+   68,
+   69,
+   69,
+   69,
+   70
+  ],
+  "weather": "rain",
+  "pots": [
+   "Hyper Potion",
+   "Hyper Potion"
+  ],
+  "families": 326,
+  "prepared": 0.9933333333333333,
+  "casual": 0.82,
+  "faint_prep": 1.11,
+  "faint_strong": 3.6466666666666665,
+  "rnd": 0.5766666666666667,
+  "left": 4.922818791946309,
+  "best_team": [
+   "LUDICOLO",
+   "BAXCALIBUR",
+   "KINGDRA",
+   "LAPRAS",
+   "ABOMASNOW",
+   "GALLADE-Mega"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "PELIPPER",
+    "lvl": 68,
+    "hard": 86,
+    "soft": 242,
+    "hard_ex": [
+     "EEVEE",
+     "LAPRAS",
+     "FRIGIBAX",
+     "RALTS",
+     "DRATINI",
+     "VULPIX_ALOLA"
+    ],
+    "legend_hard": {
+     "A": 4,
+     "B": 9
+    }
+   },
+   {
+    "mon": "KINGDRA",
+    "lvl": 68,
+    "hard": 8,
+    "soft": 100,
+    "hard_ex": [
+     "EEVEE",
+     "HORSEA",
+     "LAPRAS",
+     "GOOMY",
+     "CRYOGONAL",
+     "MAGIKARP"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 1
+    }
+   },
+   {
+    "mon": "LANTURN",
+    "lvl": 69,
+    "hard": 15,
+    "soft": 148,
+    "hard_ex": [
+     "LOTAD",
+     "SNOVER",
+     "BOUNSWEET",
+     "FRIGIBAX",
+     "RALTS",
+     "GOOMY"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 3
+    }
+   },
+   {
+    "mon": "SEISMITOAD",
+    "lvl": 69,
+    "hard": 33,
+    "soft": 147,
+    "hard_ex": [
+     "LOTAD",
+     "BUDEW",
+     "EEVEE",
+     "HORSEA",
+     "SNOVER",
+     "LAPRAS"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 3
+    }
+   },
+   {
+    "mon": "STARMIE",
+    "lvl": 69,
+    "hard": 26,
+    "soft": 142,
+    "hard_ex": [
+     "SEEDOT",
+     "LOTAD",
+     "EEVEE",
+     "HORSEA",
+     "SNOVER",
+     "BOUNSWEET"
+    ],
+    "legend_hard": {
+     "A": 2,
+     "B": 5
+    }
+   },
+   {
+    "mon": "SWAMPERT (Mega)",
+    "lvl": 70,
+    "hard": 3,
+    "soft": 50,
+    "hard_ex": [
+     "LOTAD",
+     "SNOVER",
+     "WIMPOD"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0
+    }
+   }
+  ],
+  "setup": [],
+  "status": [
+   [
+    "LANTURN",
+    [
+     "THUNDER_WAVE"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Rival 7 (Victory Road)",
+  "seg": 9,
+  "kind": "rival",
+  "cap": 94,
+  "levels": [
+   87,
+   87,
+   88,
+   88,
+   88,
+   89
+  ],
+  "weather": null,
+  "pots": [
+   "Full Restore",
+   "Full Restore"
+  ],
+  "families": 328,
+  "prepared": 0.9766666666666667,
+  "casual": 0.42,
+  "faint_prep": 1.54,
+  "faint_strong": 5.173333333333333,
+  "rnd": 0.28,
+  "left": 4.566552901023891,
+  "best_team": [
+   "ANNIHILAPE",
+   "URSALUNA",
+   "SAWK",
+   "KOMMO_O",
+   "GARCHOMP",
+   "GALLADE-Mega"
+  ],
+  "best_result": [
+   true,
+   5,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "SNORLAX",
+    "lvl": 87,
+    "hard": 13,
+    "soft": 53,
+    "hard_ex": [
+     "MANKEY",
+     "RALTS",
+     "HERACROSS",
+     "TEDDIURSA",
+     "SCRAGGY",
+     "CRABRAWLER"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 0
+    }
+   },
+   {
+    "mon": "SKELEDIRGE",
+    "lvl": 87,
+    "hard": 19,
+    "soft": 138,
+    "hard_ex": [
+     "MAGIKARP",
+     "GIBLE",
+     "DEINO",
+     "JANGMO_O",
+     "BAGON",
+     "FRIGIBAX"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 1,
+     "B2": 1,
+     "C": 2
+    }
+   },
+   {
+    "mon": "MILOTIC",
+    "lvl": 88,
+    "hard": 29,
+    "soft": 182,
+    "hard_ex": [
+     "MANKEY",
+     "RALTS",
+     "MAGIKARP",
+     "HERACROSS",
+     "FRIGIBAX",
+     "SEEDOT"
+    ],
+    "legend_hard": {
+     "A": 3,
+     "B": 5,
+     "B2": 5,
+     "C": 8
+    }
+   },
+   {
+    "mon": "KINGAMBIT",
+    "lvl": 88,
+    "hard": 49,
+    "soft": 127,
+    "hard_ex": [
+     "MANKEY",
+     "SAWK",
+     "RALTS",
+     "MAGIKARP",
+     "ZIGZAGOON_GALAR",
+     "SANDILE"
+    ],
+    "legend_hard": {
+     "A": 3,
+     "B": 2,
+     "B2": 2,
+     "C": 5
+    }
+   },
+   {
+    "mon": "GHOLDENGO",
+    "lvl": 88,
+    "hard": 20,
+    "soft": 133,
+    "hard_ex": [
+     "MAGIKARP",
+     "SANDILE",
+     "GIBLE",
+     "DRATINI",
+     "EEVEE",
+     "WIMPOD"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 3,
+     "B2": 3,
+     "C": 3
+    }
+   },
+   {
+    "mon": "GARCHOMP (Mega)",
+    "lvl": 89,
+    "hard": 11,
+    "soft": 76,
+    "hard_ex": [
+     "RALTS",
+     "GIBLE",
+     "FRIGIBAX",
+     "DRATINI",
+     "PORYGON",
+     "STARYU"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 1,
+     "B2": 1,
+     "C": 2
+    }
+   }
+  ],
+  "setup": [
+   [
+    "SNORLAX",
+    [
+     "CURSE"
+    ]
+   ],
+   [
+    "SKELEDIRGE",
+    [
+     "TORCH_SONG"
+    ]
+   ],
+   [
+    "KINGAMBIT",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "GHOLDENGO",
+    [
+     "NASTY_PLOT"
+    ]
+   ],
+   [
+    "GARCHOMP",
+    [
+     "SWORDS_DANCE"
+    ]
+   ]
+  ],
+  "status": []
+ },
+ {
+  "label": "G. Sandy (E4)",
+  "seg": 9,
+  "kind": "e4",
+  "cap": 94,
+  "levels": [
+   87,
+   87,
+   87,
+   88,
+   88,
+   89
+  ],
+  "weather": null,
+  "pots": [
+   "Full Restore",
+   "Full Restore"
+  ],
+  "families": 328,
+  "prepared": 0.9466666666666667,
+  "casual": 0.54,
+  "faint_prep": 1.99,
+  "faint_strong": 4.773333333333333,
+  "rnd": 0.26,
+  "left": 4.235915492957746,
+  "best_team": [
+   "GARCHOMP",
+   "GLISCOR",
+   "KROOKODILE",
+   "DRAGONITE-Mega",
+   "SALAMENCE",
+   "GOLISOPOD"
+  ],
+  "best_result": [
+   true,
+   5,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "MARSHADOW",
+    "lvl": 87,
+    "hard": 9,
+    "soft": 74,
+    "hard_ex": [
+     "ZORUA_HISUI",
+     "BAGON",
+     "WIMPOD",
+     "FLETCHLING",
+     "STARLY",
+     "ZUBAT"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 2
+    }
+   },
+   {
+    "mon": "CERULEDGE",
+    "lvl": 87,
+    "hard": 93,
+    "soft": 209,
+    "hard_ex": [
+     "DRATINI",
+     "PHANPY",
+     "GIBLE",
+     "BAGON",
+     "GLIGAR",
+     "WIMPOD"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 4,
+     "B2": 4,
+     "C": 7
+    }
+   },
+   {
+    "mon": "GHOLDENGO",
+    "lvl": 87,
+    "hard": 24,
+    "soft": 152,
+    "hard_ex": [
+     "DRATINI",
+     "GIBLE",
+     "WIMPOD",
+     "MAGIKARP",
+     "SANDILE",
+     "EEVEE"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 3,
+     "B2": 3,
+     "C": 3
+    }
+   },
+   {
+    "mon": "CHANDELURE",
+    "lvl": 88,
+    "hard": 31,
+    "soft": 181,
+    "hard_ex": [
+     "DRATINI",
+     "GIBLE",
+     "BAGON",
+     "GLIGAR",
+     "MAGIKARP",
+     "SANDILE"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 2,
+     "B2": 2,
+     "C": 4
+    }
+   },
+   {
+    "mon": "DRAGAPULT",
+    "lvl": 88,
+    "hard": 32,
+    "soft": 143,
+    "hard_ex": [
+     "WIMPOD",
+     "SANDILE",
+     "EEVEE",
+     "DRILBUR",
+     "TOGEPI",
+     "ARON"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 3,
+     "B2": 3,
+     "C": 2
+    }
+   },
+   {
+    "mon": "GENGAR (Mega)",
+    "lvl": 89,
+    "hard": 5,
+    "soft": 110,
+    "hard_ex": [
+     "GIBLE",
+     "WIMPOD",
+     "GRIMER_ALOLA",
+     "MUDKIP",
+     "HAPPINY"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 1
+    }
+   }
+  ],
+  "setup": [
+   [
+    "MARSHADOW",
+    [
+     "BULK_UP"
+    ]
+   ],
+   [
+    "CERULEDGE",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "GHOLDENGO",
+    [
+     "NASTY_PLOT"
+    ]
+   ],
+   [
+    "CHANDELURE",
+    [
+     "CALM_MIND"
+    ]
+   ],
+   [
+    "DRAGAPULT",
+    [
+     "DRAGON_DANCE"
+    ]
+   ]
+  ],
+  "status": []
+ },
+ {
+  "label": "Ariz (E4)",
+  "seg": 9,
+  "kind": "e4",
+  "cap": 94,
+  "levels": [
+   88,
+   88,
+   88,
+   89,
+   89,
+   90
+  ],
+  "weather": "snow",
+  "pots": [
+   "Full Restore",
+   "Full Restore"
+  ],
+  "families": 328,
+  "prepared": 0.9833333333333333,
+  "casual": 0.5433333333333333,
+  "faint_prep": 1.9766666666666666,
+  "faint_strong": 4.903333333333333,
+  "rnd": 0.30333333333333334,
+  "left": 4.091525423728814,
+  "best_team": [
+   "ARCHALUDON",
+   "VOLCARONA",
+   "ARCANINE",
+   "ORTHWORM",
+   "SAWK",
+   "CRABOMINABLE-Mega"
+  ],
+  "best_result": [
+   true,
+   5,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "NINETALES_ALOLA",
+    "lvl": 88,
+    "hard": 65,
+    "soft": 175,
+    "hard_ex": [
+     "TYNAMO",
+     "ORTHWORM",
+     "SCYTHER",
+     "LARVESTA",
+     "WIMPOD",
+     "BELDUM"
+    ],
+    "legend_hard": {
+     "A": 2,
+     "B": 2,
+     "B2": 2,
+     "C": 6
+    }
+   },
+   {
+    "mon": "WEAVILE",
+    "lvl": 88,
+    "hard": 107,
+    "soft": 207,
+    "hard_ex": [
+     "SAWK",
+     "DURALUDON",
+     "GRUBBIN",
+     "CLAUNCHER",
+     "TYNAMO",
+     "ORTHWORM"
+    ],
+    "legend_hard": {
+     "A": 2,
+     "B": 4,
+     "B2": 4,
+     "C": 8
+    }
+   },
+   {
+    "mon": "GLASTRIER",
+    "lvl": 88,
+    "hard": 3,
+    "soft": 55,
+    "hard_ex": [
+     "SLOWPOKE",
+     "SIZZLIPEDE",
+     "HERACROSS"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 1
+    }
+   },
+   {
+    "mon": "MAMOSWINE",
+    "lvl": 89,
+    "hard": 13,
+    "soft": 86,
+    "hard_ex": [
+     "ORTHWORM",
+     "WIMPOD",
+     "SLOWPOKE",
+     "CRABRAWLER",
+     "HERACROSS",
+     "RALTS"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 1
+    }
+   },
+   {
+    "mon": "BAXCALIBUR",
+    "lvl": 89,
+    "hard": 11,
+    "soft": 42,
+    "hard_ex": [
+     "BELDUM",
+     "ARON",
+     "TINKATINK",
+     "RIOLU",
+     "KLEFKI",
+     "RALTS"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 1,
+     "B2": 1,
+     "C": 2
+    }
+   },
+   {
+    "mon": "ABOMASNOW (Mega)",
+    "lvl": 90,
+    "hard": 31,
+    "soft": 122,
+    "hard_ex": [
+     "TYNAMO",
+     "SCYTHER",
+     "LARVESTA",
+     "WIMPOD",
+     "GROWLITHE",
+     "FLETCHLING"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 1,
+     "B2": 1,
+     "C": 4
+    }
+   }
+  ],
+  "setup": [
+   [
+    "WEAVILE",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "GLASTRIER",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "BAXCALIBUR",
+    [
+     "DRAGON_DANCE"
+    ]
+   ]
+  ],
+  "status": []
+ },
+ {
+  "label": "Tate (E4)",
+  "seg": 9,
+  "kind": "e4",
+  "cap": 94,
+  "levels": [
+   89,
+   89,
+   90,
+   90,
+   91,
+   89
+  ],
+  "weather": "sand",
+  "pots": [
+   "Full Restore",
+   "Full Restore"
+  ],
+  "families": 328,
+  "prepared": 1.0,
+  "casual": 0.7133333333333334,
+  "faint_prep": 1.3533333333333333,
+  "faint_strong": 3.7933333333333334,
+  "rnd": 0.5166666666666667,
+  "left": 4.6466666666666665,
+  "best_team": [
+   "HYDRAPPLE",
+   "HYDREIGON",
+   "URSALUNA_BLOODMOON",
+   "FLYGON",
+   "DONDOZO",
+   "SALAMENCE"
+  ],
+  "best_result": [
+   true,
+   5,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "HIPPOWDON",
+    "lvl": 89,
+    "hard": 108,
+    "soft": 213,
+    "hard_ex": [
+     "SMOLIV",
+     "DONDOZO",
+     "TRAPINCH",
+     "APPLIN",
+     "TANGELA",
+     "GIBLE"
+    ],
+    "legend_hard": {
+     "A": 4,
+     "B": 10,
+     "B2": 10,
+     "C": 8
+    }
+   },
+   {
+    "mon": "GLISCOR",
+    "lvl": 89,
+    "hard": 104,
+    "soft": 239,
+    "hard_ex": [
+     "SMOLIV",
+     "BUIZEL",
+     "HORSEA",
+     "DONDOZO",
+     "TRAPINCH",
+     "APPLIN"
+    ],
+    "legend_hard": {
+     "A": 3,
+     "B": 11,
+     "B2": 11,
+     "C": 8
+    }
+   },
+   {
+    "mon": "EXCADRILL",
+    "lvl": 90,
+    "hard": 13,
+    "soft": 116,
+    "hard_ex": [
+     "DONDOZO",
+     "GLIGAR",
+     "TEDDIURSA",
+     "STARLY",
+     "MAGIKARP",
+     "TYNAMO"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 1,
+     "B2": 1,
+     "C": 0
+    }
+   },
+   {
+    "mon": "KROOKODILE",
+    "lvl": 90,
+    "hard": 24,
+    "soft": 140,
+    "hard_ex": [
+     "APPLIN",
+     "GIBLE",
+     "DEINO",
+     "BAGON",
+     "PETILIL",
+     "STARLY"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 3,
+     "B2": 3,
+     "C": 4
+    }
+   },
+   {
+    "mon": "STEELIX (Mega)",
+    "lvl": 91,
+    "hard": 21,
+    "soft": 120,
+    "hard_ex": [
+     "SMOLIV",
+     "DONDOZO",
+     "TRAPINCH",
+     "APPLIN",
+     "TANGELA",
+     "GIBLE"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 2,
+     "B2": 2,
+     "C": 0
+    }
+   },
+   {
+    "mon": "GROUDON",
+    "lvl": 89,
+    "hard": 4,
+    "soft": 63,
+    "hard_ex": [
+     "TRAPINCH",
+     "APPLIN",
+     "GIBLE",
+     "TREECKO"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 2,
+     "B2": 2,
+     "C": 0
+    }
+   }
+  ],
+  "setup": [
+   [
+    "EXCADRILL",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "KROOKODILE",
+    [
+     "BULK_UP"
+    ]
+   ],
+   [
+    "STEELIX",
+    [
+     "CURSE"
+    ]
+   ],
+   [
+    "GROUDON",
+    [
+     "SWORDS_DANCE"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "HIPPOWDON",
+    [
+     "STEALTH_ROCK",
+     "YAWN"
+    ]
+   ],
+   [
+    "GLISCOR",
+    [
+     "TOXIC",
+     "PROTECT"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Kip (E4)",
+  "seg": 9,
+  "kind": "e4",
+  "cap": 94,
+  "levels": [
+   90,
+   90,
+   90,
+   91,
+   91,
+   92
+  ],
+  "weather": null,
+  "pots": [
+   "Full Restore",
+   "Full Restore"
+  ],
+  "families": 328,
+  "prepared": 0.98,
+  "casual": 0.7466666666666667,
+  "faint_prep": 1.2466666666666666,
+  "faint_strong": 3.526666666666667,
+  "rnd": 0.44,
+  "left": 4.850340136054422,
+  "best_team": [
+   "ARMAROUGE",
+   "TURTONATOR",
+   "ARCANINE",
+   "ANNIHILAPE",
+   "PAWMOT",
+   "SWAMPERT-Mega"
+  ],
+  "best_result": [
+   true,
+   6,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "MELMETAL",
+    "lvl": 90,
+    "hard": 25,
+    "soft": 86,
+    "hard_ex": [
+     "CHARCADET",
+     "TURTONATOR",
+     "NUMEL",
+     "ONIX",
+     "GROWLITHE",
+     "TORCHIC"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 0,
+     "B2": 0,
+     "C": 2
+    }
+   },
+   {
+    "mon": "MAGNEZONE",
+    "lvl": 90,
+    "hard": 22,
+    "soft": 118,
+    "hard_ex": [
+     "NUMEL",
+     "GIBLE",
+     "ONIX",
+     "PAWMI",
+     "DRATINI",
+     "GOOMY"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 1,
+     "B2": 1,
+     "C": 4
+    }
+   },
+   {
+    "mon": "FALINKS",
+    "lvl": 90,
+    "hard": 75,
+    "soft": 197,
+    "hard_ex": [
+     "CHARCADET",
+     "NIDORAN_F",
+     "RALTS",
+     "MANKEY",
+     "MEDITITE",
+     "HERACROSS"
+    ],
+    "legend_hard": {
+     "A": 3,
+     "B": 11,
+     "B2": 11,
+     "C": 10
+    }
+   },
+   {
+    "mon": "SCIZOR",
+    "lvl": 91,
+    "hard": 54,
+    "soft": 140,
+    "hard_ex": [
+     "CHARCADET",
+     "TURTONATOR",
+     "NIDORAN_F",
+     "RALTS",
+     "MANKEY",
+     "MEDITITE"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 2,
+     "B2": 2,
+     "C": 6
+    }
+   },
+   {
+    "mon": "KINGAMBIT",
+    "lvl": 91,
+    "hard": 40,
+    "soft": 107,
+    "hard_ex": [
+     "SANDILE",
+     "MANKEY",
+     "GIBLE",
+     "STUFFUL",
+     "HERACROSS",
+     "ONIX"
+    ],
+    "legend_hard": {
+     "A": 2,
+     "B": 2,
+     "B2": 2,
+     "C": 5
+    }
+   },
+   {
+    "mon": "METAGROSS (Mega)",
+    "lvl": 92,
+    "hard": 2,
+    "soft": 39,
+    "hard_ex": [
+     "WIMPOD",
+     "SLOWPOKE"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 0
+    }
+   }
+  ],
+  "setup": [
+   [
+    "FALINKS",
+    [
+     "NO_RETREAT"
+    ]
+   ],
+   [
+    "SCIZOR",
+    [
+     "SWORDS_DANCE"
+    ]
+   ],
+   [
+    "KINGAMBIT",
+    [
+     "SWORDS_DANCE"
+    ]
+   ]
+  ],
+  "status": [
+   [
+    "MAGNEZONE",
+    [
+     "THUNDER_WAVE"
+    ]
+   ]
+  ]
+ },
+ {
+  "label": "Champion Heston",
+  "seg": 9,
+  "kind": "champ",
+  "cap": 94,
+  "levels": [
+   91,
+   91,
+   92,
+   92,
+   93,
+   93
+  ],
+  "weather": null,
+  "pots": [
+   "Full Restore",
+   "Full Restore",
+   "Full Restore",
+   "Full Restore"
+  ],
+  "families": 328,
+  "prepared": 0.58,
+  "casual": 0.0033333333333333335,
+  "faint_prep": 4.55,
+  "faint_strong": 5.996666666666667,
+  "rnd": 0.0,
+  "left": 2.5,
+  "best_team": [
+   "GOLISOPOD",
+   "KROOKODILE",
+   "URSALUNA",
+   "BAXCALIBUR",
+   "SALAMENCE",
+   "SKARMORY-Mega"
+  ],
+  "best_result": [
+   true,
+   1,
+   0
+  ],
+  "permon": [
+   {
+    "mon": "SKELEDIRGE",
+    "lvl": 91,
+    "hard": 9,
+    "soft": 117,
+    "hard_ex": [
+     "BAGON",
+     "FRIGIBAX",
+     "TEDDIURSA",
+     "MAGIKARP",
+     "GIBLE",
+     "DRATINI"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 1,
+     "B2": 1,
+     "C": 2
+    }
+   },
+   {
+    "mon": "SNORLAX",
+    "lvl": 91,
+    "hard": 28,
+    "soft": 67,
+    "hard_ex": [
+     "WIMPOD",
+     "BAGON",
+     "FRIGIBAX",
+     "TEDDIURSA",
+     "STARLY",
+     "TYROGUE"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 3
+    }
+   },
+   {
+    "mon": "GREAT_TUSK",
+    "lvl": 92,
+    "hard": 1,
+    "soft": 71,
+    "hard_ex": [
+     "CUTIEFLY"
+    ],
+    "legend_hard": {
+     "A": 1,
+     "B": 1,
+     "B2": 1,
+     "C": 3
+    }
+   },
+   {
+    "mon": "DIALGA",
+    "lvl": 92,
+    "hard": 1,
+    "soft": 20,
+    "hard_ex": [
+     "RALTS"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 0
+    }
+   },
+   {
+    "mon": "ALAKAZAM (Mega)",
+    "lvl": 93,
+    "hard": 3,
+    "soft": 72,
+    "hard_ex": [
+     "WIMPOD",
+     "GRIMER_ALOLA",
+     "ABSOL"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 0
+    }
+   },
+   {
+    "mon": "RAYQUAZA",
+    "lvl": 93,
+    "hard": 7,
+    "soft": 69,
+    "hard_ex": [
+     "WIMPOD",
+     "SKARMORY",
+     "BERGMITE",
+     "BELDUM",
+     "CLEFFA",
+     "SLOWPOKE"
+    ],
+    "legend_hard": {
+     "A": 0,
+     "B": 0,
+     "B2": 0,
+     "C": 2
+    }
+   }
+  ],
+  "setup": [
+   [
+    "SKELEDIRGE",
+    [
+     "TORCH_SONG"
+    ]
+   ],
+   [
+    "SNORLAX",
+    [
+     "CURSE"
+    ]
+   ],
+   [
+    "ALAKAZAM",
+    [
+     "CALM_MIND"
+    ]
+   ],
+   [
+    "RAYQUAZA",
+    [
+     "DRAGON_DANCE"
+    ]
+   ]
+  ],
+  "status": []
+ }
+]

@@ -9,8 +9,8 @@ Route110_OnResume:
 	end
 
 Route110_OnTransition:
-	call Common_EventScript_SetupRivalGfxId
-	call Common_EventScript_SetupRivalOnBikeGfxId
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_SADNESS
+	setvar VAR_OBJ_GFX_ID_3, OBJ_EVENT_GFX_RIVAL_SADNESS
 	call_if_eq VAR_CYCLING_CHALLENGE_STATE, 1, Route110_EventScript_SaveCyclingMusic
 	end
 
@@ -166,7 +166,7 @@ Route110_EventScript_Edward::
 	end
 
 Route110_EventScript_Jaclyn::
-	trainerbattle_single TRAINER_JACLYN, Route110_Text_JaclynIntro, Route110_Text_JaclynDefeated
+	trainerbattle_single TRAINER_JACLYN, Route110_Text_JaclynIntro, Route110_Text_JaclynDefeated, Route110_EventScript_JaclynReward
 	msgbox Route110_Text_JaclynPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -241,6 +241,7 @@ Route110_EventScript_Abigail::
 	end
 
 Route110_EventScript_AbigailRegisterMatchCallAfterBattle::
+	giveitem ITEM_ABILITY_CAPSULE
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route110_Text_AbigailRegister, MSGBOX_DEFAULT
@@ -390,14 +391,16 @@ Route110_EventScript_RivalScene::
 	end
 
 Route110_EventScript_PlayMayMusic::
-	playbgm MUS_ENCOUNTER_MAY, TRUE
+	playbgm MUS_NOCTURNE20, TRUE
 	return
 
 Route110_EventScript_PlayBrendanMusic::
-	playbgm MUS_ENCOUNTER_BRENDAN, TRUE
+	playbgm MUS_NOCTURNE20, TRUE
 	return
 
 Route110_EventScript_MayBattle::
+	setweather WEATHER_RAIN
+	doweather
 	msgbox Route110_Text_MayLetsBattle, MSGBOX_DEFAULT
 	switch VAR_STARTER_MON
 	case 0, Route110_EventScript_MayBattleTreecko
@@ -424,10 +427,14 @@ Route110_EventScript_MayDefeated::
 	msgbox Route110_Text_MayTakeThis, MSGBOX_DEFAULT
 	call Route110_EventScript_GiveItemfinder
 	msgbox Route110_Text_MayExplainItemfinder, MSGBOX_DEFAULT
+	resetweather
+	doweather
 	goto Route110_EventScript_RivalExit
 	end
 
 Route110_EventScript_BrendanBattle::
+	setweather WEATHER_RAIN
+	doweather
 	msgbox Route110_Text_BrendanLetsBattle, MSGBOX_DEFAULT
 	switch VAR_STARTER_MON
 	case 0, Route110_EventScript_BrendanBattleTreecko
@@ -454,6 +461,8 @@ Route110_EventScript_BrendanDefeated::
 	msgbox Route110_Text_BrendanTakeThis, MSGBOX_DEFAULT
 	call Route110_EventScript_GiveItemfinder
 	msgbox Route110_Text_BrendanExplainItemfinder, MSGBOX_DEFAULT
+	resetweather
+	doweather
 	goto Route110_EventScript_RivalExit
 	end
 
@@ -755,65 +764,73 @@ Route110_Text_AquaActionsBringSmiles:
 	.string "smiles to people's faces!$"
 
 Route110_Text_MayLetsBattle:
-	.string "MAY: Hi, {PLAYER}{KUN}, long time no see!\p"
-	.string "While I was searching for other\n"
-	.string "POKéMON, my POKéMON grew stronger.\p"
-	.string "So…\n"
-	.string "How about a little battle?$"
+	.string "…\p"
+	.string "-A wind blows as you hear\n"
+	.string "whimpers…-\p"
+	.string "???: …you know, it's unfair…\p"
+	.string "…why do I have to be the\n"
+	.string "strong one?…\p"
+	.string "…why can't I just say good bye\n"
+	.string "like the rest of you?$"
 
 Route110_Text_MayDefeated:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "…Sniff. I'm fine.\n"
+	.string "I'm always fine.$"
 
 Route110_Text_MayTakeThis:
-	.string "MAY: {PLAYER}{KUN}, you've been busy\n"
-	.string "training, too, haven't you?\p"
-	.string "I think you deserve a reward!\n"
-	.string "This is from me!$"
+	.string "???: …Here. Someone left this\n"
+	.string "behind for you.$"
 
 Route110_Text_MayExplainItemfinder:
-	.string "MAY: That's an ITEMFINDER.\p"
-	.string "Try it out. If there is an item that's\n"
-	.string "not visible, it emits a sound.\p"
-	.string "Okay, {PLAYER}{KUN}, let's meet again!\p"
-	.string "I know it's a little silly coming from\n"
-	.string "me, but I think you should train a lot\l"
-	.string "harder for the next time.$"
+	.string "It finds things that are hidden.\n"
+	.string "It makes a sound when it's close.\p"
+	.string "…Keep looking, {PLAYER}.\n"
+	.string "Things get lost so easily…\p"
+	.string "-The whimpers fade into the\n"
+	.string "wind…-$"
 
 Route110_Text_BrendanLetsBattle:
-	.string "BRENDAN: Hey, {PLAYER}.\n"
-	.string "So this is where you were.\l"
-	.string "How's it going?\p"
-	.string "Have you been raising your POKéMON?\n"
-	.string "I'll check for you.$"
+	.string "…\p"
+	.string "-A wind blows as you hear\n"
+	.string "whimpers…-\p"
+	.string "???: …you know, it's unfair…\p"
+	.string "…why do I have to be the\n"
+	.string "strong one?…\p"
+	.string "…why can't I just say good bye\n"
+	.string "like the rest of you?$"
 
 Route110_Text_BrendanDefeated:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "…Sniff. I'm fine.\n"
+	.string "I'm always fine.$"
 
 Route110_Text_BrendanTakeThis:
-	.string "BRENDAN: {PLAYER}, you've trained\n"
-	.string "without me noticing…\p"
-	.string "Good enough!\n"
-	.string "Here, take this.$"
+	.string "???: …Here. Someone left this\n"
+	.string "behind for you.$"
 
 Route110_Text_BrendanExplainItemfinder:
-	.string "BRENDAN: That's an ITEMFINDER.\p"
-	.string "Use it to root around for items that\n"
-	.string "aren't visible.\p"
-	.string "If it senses something, it emits\n"
-	.string "a sound.\p"
-	.string "Anyway, I'm off to look for new\n"
-	.string "POKéMON.$"
+	.string "It finds things that are hidden.\n"
+	.string "It makes a sound when it's close.\p"
+	.string "…Keep looking, {PLAYER}.\n"
+	.string "Things get lost so easily…\p"
+	.string "-The whimpers fade into the\n"
+	.string "wind…-$"
 
 Route110_Text_RideBikeAtFullSpeed:
-	.string "Wouldn't it be great to ride a BIKE\n"
-	.string "at full speed on CYCLING ROAD?$"
+	.string "Wouldn't it be great to ride a\n"
+	.string "BIKE at full speed on CYCLING\l"
+	.string "ROAD?\p"
+	.string "When I'm down, I ride. It doesn't\n"
+	.string "fix anything. But this too shall\l"
+	.string "pass.$"
 
 Route110_Text_HairStreamsBehindMe:
-	.string "How do you like the way my raven-\n"
-	.string "colored hair streams behind me?\p"
-	.string "I grew my hair out just for that.$"
+	.string "How do you like the way my\n"
+	.string "raven-colored hair streams behind\l"
+	.string "me?\p"
+	.string "I grew my hair out just for that.\p"
+	.string "Into each life some rain must\n"
+	.string "fall. At least my hair looks good\l"
+	.string "in the wind.$"
 
 Route110_Text_YouGotBikeFromRydel:
 	.string "Oh, hey, you got that BIKE from RYDEL!\p"
@@ -833,25 +850,41 @@ Route110_Text_YouGotBikeFromRydel:
 	.string "the place--it's good advertising!$"
 
 Route110_Text_TwoRoads:
-	.string "The two roads, one above, one below…\p"
-	.string "A road each for people and POKéMON.\n"
-	.string "Perhaps that is right and fair.$"
+	.string "The two roads, one above, one\n"
+	.string "below…\p"
+	.string "A road each for people and\n"
+	.string "POKéMON. Perhaps that is right and\l"
+	.string "fair.\p"
+	.string "The low road is darker. But the\n"
+	.string "darkest hour is just before the\l"
+	.string "dawn.$"
 
 Route110_Text_WalkOnTheLowRoad:
 	.string "I don't have a BIKE, so I'll take\n"
-	.string "a leisurely walk on the low road.$"
+	.string "the low road.\p"
+	.string "Slow is fine. Some days, slow is\n"
+	.string "all you've got in you.\p"
+	.string "That's okay. You still get there.$"
 
 Route110_Text_BikeTechniques:
 	.string "Learning techniques will make BIKE\n"
 	.string "riding even more fun.\p"
 	.string "There are some places that you can\n"
-	.string "reach only by using a BIKE technique.$"
+	.string "reach only by using a BIKE\l"
+	.string "technique.\p"
+	.string "My old riding partner taught me\n"
+	.string "those. I miss him.\p"
+	.string "Grief is the price we pay for\n"
+	.string "love. I'd pay it again.$"
 
 Route110_Text_WhichShouldIChoose:
 	.string "Which should I choose?\p"
 	.string "Make a beeline for MAUVILLE on\n"
 	.string "CYCLING ROAD, or take the low road\l"
-	.string "and look for POKéMON?$"
+	.string "and look for POKéMON?\p"
+	.string "Even the darkest night will end,\n"
+	.string "and the sun will rise. I'll go\l"
+	.string "whichever way gets me there.$"
 
 Route110_Text_CyclingChallengeResultSummary:
 	.string "Number of collisions:\n"
@@ -961,13 +994,9 @@ Route110_Text_ThereIsNoRecord:
 
 Route110_Text_ImagineSeeingYouHere:
 	.string "PROF. BIRCH: Oh, {PLAYER}{KUN}!\n"
-	.string "Imagine seeing you here!\p"
-	.string "And where might my {RIVAL} be?$"
+	.string "Imagine seeing you here!$"
 
 Route110_Text_HeardYouInstallMatchCall:
-	.string "Oh, I see!\n"
-	.string "You two are running separately.\l"
-	.string "Well, that's fine.\p"
 	.string "Oh, yes, I heard that your POKéNAV\n"
 	.string "had the MATCH CALL system installed.\p"
 	.string "Well, then, I should register you in\n"
@@ -982,8 +1011,13 @@ Route110_Text_RegisteredBirchInPokenav:
 
 Route110_Text_KeepAnEyeOutForRival:
 	.string "PROF. BIRCH: {PLAYER}{KUN}…\p"
-	.string "Please keep an eye out for my {RIVAL}.\n"
-	.string "… … … … … …\p"
+	.string "Take good care of your POKéMON\n"
+	.string "out there.\p"
 	.string "Well, I had better get going.\n"
 	.string "See you again, {PLAYER}{KUN}!$"
 
+
+Route110_EventScript_JaclynReward::
+	giveitem ITEM_CHOICE_SCARF
+	release
+	end

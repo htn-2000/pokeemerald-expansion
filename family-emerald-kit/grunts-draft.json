@@ -1,0 +1,2450 @@
+{
+  "TRAINER_GRUNT_PETALBURG_WOODS": [
+    "Grunt, Petalburg Woods",
+    "Team Aqua",
+    [
+      [
+        "Zubat",
+        14,
+        "Oran Berry",
+        "Inner Focus",
+        [
+          "Absorb",
+          "Supersonic",
+          "Astonish",
+          "Mean Look"
+        ]
+      ],
+      [
+        "Grimer",
+        14,
+        "Oran Berry",
+        "Stench",
+        [
+          "Pound",
+          "Mud-Slap",
+          "Disable",
+          "Harden"
+        ]
+      ],
+      [
+        "Koffing",
+        14,
+        "Oran Berry",
+        "Levitate",
+        [
+          "Clear Smog",
+          "Smog",
+          "Tackle",
+          "Smokescreen"
+        ]
+      ],
+      [
+        "Carvanha",
+        14,
+        "Oran Berry",
+        "Rough Skin",
+        [
+          "Aqua Jet",
+          "Poison Fang",
+          "Scary Face",
+          "Focus Energy"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_RUSTURF_TUNNEL": [
+    "Grunt, Rusturf Tunnel",
+    "Team Aqua",
+    [
+      [
+        "Mightyena",
+        21,
+        null,
+        "Intimidate",
+        [
+          "Bite",
+          "Snarl",
+          "Howl",
+          "Fire Fang"
+        ]
+      ],
+      [
+        "Carvanha",
+        21,
+        null,
+        "Rough Skin",
+        [
+          "Aqua Jet",
+          "Bite",
+          "Ice Fang",
+          "Poison Fang"
+        ]
+      ],
+      [
+        "Mareanie",
+        21,
+        "Black Sludge",
+        "Merciless",
+        [
+          "Toxic",
+          "Recover",
+          "Protect",
+          "Venoshock"
+        ]
+      ],
+      [
+        "Tentacool",
+        21,
+        "Oran Berry",
+        "Clear Body",
+        [
+          "Water Pulse",
+          "Acid",
+          "Wrap",
+          "Supersonic"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MUSEUM_1": [
+    "Grunt, Slateport Museum",
+    "Team Aqua",
+    [
+      [
+        "Carvanha",
+        27,
+        null,
+        "Rough Skin",
+        [
+          "Focus Energy",
+          "Scary Face",
+          "Bite",
+          "Ice Fang"
+        ]
+      ],
+      [
+        "Zubat",
+        27,
+        null,
+        "Inner Focus",
+        [
+          "Supersonic",
+          "Astonish",
+          "Poison Fang",
+          "Quick Guard"
+        ]
+      ],
+      [
+        "Corphish",
+        28,
+        "Oran Berry",
+        "Hyper Cutter",
+        [
+          "Taunt",
+          "Bubble Beam",
+          "Knock Off",
+          "Double Hit"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MUSEUM_2": [
+    "Grunt, Slateport Museum",
+    "Team Aqua",
+    [
+      [
+        "Mareanie",
+        27,
+        null,
+        "Merciless",
+        [
+          "Wide Guard",
+          "Bite",
+          "Venoshock",
+          "Recover"
+        ]
+      ],
+      [
+        "Grimer",
+        27,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Disable",
+          "Sludge",
+          "Mud Shot"
+        ]
+      ],
+      [
+        "Mightyena",
+        28,
+        "Oran Berry",
+        "Intimidate",
+        [
+          "Howl",
+          "Leer",
+          "Roar",
+          "Swagger"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MT_CHIMNEY_2": [
+    "Grunt, Mt. Chimney",
+    "Team Magma",
+    [
+      [
+        "Houndour",
+        37,
+        null,
+        "Early Bird",
+        [
+          "Roar",
+          "Bite",
+          "Incinerate",
+          "Beat Up"
+        ]
+      ],
+      [
+        "Koffing",
+        37,
+        null,
+        "Levitate",
+        [
+          "Self Destruct",
+          "Assurance",
+          "Sludge",
+          "Haze"
+        ]
+      ],
+      [
+        "Salandit",
+        39,
+        "Charcoal",
+        "Corrosion",
+        [
+          "Ember",
+          "Poison Fang",
+          "Sweet Scent",
+          "Nasty Plot"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MT_CHIMNEY_1": [
+    "Grunt, Mt. Chimney",
+    "Team Magma",
+    [
+      [
+        "Slugma",
+        37,
+        null,
+        "Magma Armor",
+        [
+          "Rock Throw",
+          "Harden",
+          "Clear Smog",
+          "Ancient Power"
+        ]
+      ],
+      [
+        "Numel",
+        37,
+        null,
+        "Oblivious",
+        [
+          "Incinerate",
+          "Amnesia",
+          "Lava Plume",
+          "Earth Power"
+        ]
+      ],
+      [
+        "Koffing",
+        39,
+        "Charcoal",
+        "Levitate",
+        [
+          "Clear Smog",
+          "Assurance",
+          "Sludge",
+          "Haze"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_JAGGED_PASS": [
+    "Grunt, Jagged Pass",
+    "Team Magma",
+    [
+      [
+        "Hippopotas",
+        38,
+        null,
+        "Sand Stream",
+        [
+          "Dig",
+          "Crunch",
+          "Sandstorm",
+          "Take Down"
+        ]
+      ],
+      [
+        "Sandile",
+        38,
+        null,
+        "Intimidate",
+        [
+          "Torment",
+          "Dig",
+          "Swagger",
+          "Crunch"
+        ]
+      ],
+      [
+        "Numel",
+        38,
+        "Oran Berry",
+        "Oblivious",
+        [
+          "Incinerate",
+          "Amnesia",
+          "Lava Plume",
+          "Earth Power"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_WEATHER_INST_1": [
+    "Grunt, Weather Institute",
+    "Team Aqua",
+    [
+      [
+        "Toxapex",
+        46,
+        null,
+        "Merciless",
+        [
+          "Recover",
+          "Pin Missile",
+          "Toxic Spikes",
+          "Liquidation"
+        ]
+      ],
+      [
+        "Mightyena",
+        46,
+        null,
+        "Intimidate",
+        [
+          "Swagger",
+          "Assurance",
+          "Scary Face",
+          "Taunt"
+        ]
+      ],
+      [
+        "Crawdaunt",
+        48,
+        "Mystic Water",
+        "Hyper Cutter",
+        [
+          "Protect",
+          "Night Slash",
+          "Razor Shell",
+          "Swords Dance"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_WEATHER_INST_4": [
+    "Grunt, Weather Institute",
+    "Team Aqua",
+    [
+      [
+        "Crawdaunt",
+        46,
+        null,
+        "Hyper Cutter",
+        [
+          "Protect",
+          "Night Slash",
+          "Razor Shell",
+          "Swords Dance"
+        ]
+      ],
+      [
+        "Muk",
+        47,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Sludge Wave",
+          "Screech",
+          "Gunk Shot"
+        ]
+      ],
+      [
+        "Toxapex",
+        48,
+        "Poison Barb",
+        "Merciless",
+        [
+          "Pin Missile",
+          "Toxic Spikes",
+          "Liquidation",
+          "Acid Spray"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_WEATHER_INST_5": [
+    "Grunt, Weather Institute",
+    "Team Aqua",
+    [
+      [
+        "Muk",
+        47,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Sludge Wave",
+          "Screech",
+          "Gunk Shot"
+        ]
+      ],
+      [
+        "Toxicroak",
+        48,
+        null,
+        "Anticipation",
+        [
+          "Swagger",
+          "Poison Jab",
+          "Toxic",
+          "Nasty Plot"
+        ]
+      ],
+      [
+        "Sharpedo",
+        48,
+        "Poison Barb",
+        "Rough Skin",
+        [
+          "Screech",
+          "Swagger",
+          "Crunch",
+          "Agility"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_WEATHER_INST_2": [
+    "Grunt, Weather Institute",
+    "Team Aqua",
+    [
+      [
+        "Mightyena",
+        46,
+        null,
+        "Intimidate",
+        [
+          "Swagger",
+          "Assurance",
+          "Scary Face",
+          "Taunt"
+        ]
+      ],
+      [
+        "Toxicroak",
+        46,
+        null,
+        "Anticipation",
+        [
+          "Sucker Punch",
+          "Swagger",
+          "Poison Jab",
+          "Toxic"
+        ]
+      ],
+      [
+        "Golbat",
+        48,
+        "Sitrus Berry",
+        "Inner Focus",
+        [
+          "Quick Guard",
+          "Air Cutter",
+          "Bite",
+          "Haze"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_WEATHER_INST_3": [
+    "Grunt, Weather Institute",
+    "Team Aqua",
+    [
+      [
+        "Muk",
+        46,
+        null,
+        "Stench",
+        [
+          "Sludge Bomb",
+          "Sludge Wave",
+          "Screech",
+          "Gunk Shot"
+        ]
+      ],
+      [
+        "Crawdaunt",
+        46,
+        null,
+        "Hyper Cutter",
+        [
+          "Protect",
+          "Night Slash",
+          "Razor Shell",
+          "Swords Dance"
+        ]
+      ],
+      [
+        "Toxicroak",
+        48,
+        "Sitrus Berry",
+        "Anticipation",
+        [
+          "Swagger",
+          "Poison Jab",
+          "Toxic",
+          "Nasty Plot"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MT_PYRE_1": [
+    "Grunt, Mt. Pyre",
+    "Team Aqua",
+    [
+      [
+        "Crobat",
+        56,
+        null,
+        "Inner Focus",
+        [
+          "Air Cutter",
+          "Bite",
+          "Haze",
+          "Venoshock"
+        ]
+      ],
+      [
+        "Mightyena",
+        58,
+        null,
+        "Intimidate",
+        [
+          "Taunt",
+          "Yawn",
+          "Take Down",
+          "Sucker Punch"
+        ]
+      ],
+      [
+        "Toxapex",
+        58,
+        "Black Glasses",
+        "Merciless",
+        [
+          "Toxic Spikes",
+          "Liquidation",
+          "Acid Spray",
+          "Poison Jab"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MT_PYRE_2": [
+    "Grunt, Mt. Pyre",
+    "Team Aqua",
+    [
+      [
+        "Weavile",
+        57,
+        null,
+        "Pressure",
+        [
+          "Icy Wind",
+          "Fury Swipes",
+          "Hone Claws",
+          "Nasty Plot"
+        ]
+      ],
+      [
+        "Sharpedo",
+        57,
+        null,
+        "Rough Skin",
+        [
+          "Crunch",
+          "Agility",
+          "Liquidation",
+          "Take Down"
+        ]
+      ],
+      [
+        "Toxicroak",
+        58,
+        "Black Glasses",
+        "Anticipation",
+        [
+          "Poison Jab",
+          "Toxic",
+          "Nasty Plot",
+          "Sludge Bomb"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MT_PYRE_3": [
+    "Grunt, Mt. Pyre",
+    "Team Aqua",
+    [
+      [
+        "Muk",
+        56,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Toxicroak",
+        56,
+        null,
+        "Anticipation",
+        [
+          "Poison Jab",
+          "Toxic",
+          "Nasty Plot",
+          "Sludge Bomb"
+        ]
+      ],
+      [
+        "Sharpedo",
+        58,
+        "Poison Barb",
+        "Rough Skin",
+        [
+          "Crunch",
+          "Agility",
+          "Liquidation",
+          "Take Down"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MT_PYRE_4": [
+    "Grunt, Mt. Pyre",
+    "Team Aqua",
+    [
+      [
+        "Crawdaunt",
+        57,
+        null,
+        "Hyper Cutter",
+        [
+          "Razor Shell",
+          "Swords Dance",
+          "Crunch",
+          "Crabhammer"
+        ]
+      ],
+      [
+        "Crobat",
+        58,
+        null,
+        "Inner Focus",
+        [
+          "Air Cutter",
+          "Bite",
+          "Haze",
+          "Venoshock"
+        ]
+      ],
+      [
+        "Sharpedo",
+        58,
+        "Black Glasses",
+        "Rough Skin",
+        [
+          "Crunch",
+          "Agility",
+          "Liquidation",
+          "Take Down"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_1": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Weezing",
+        54,
+        null,
+        "Levitate",
+        [
+          "Explosion",
+          "Haze",
+          "Sludge Bomb",
+          "Toxic"
+        ]
+      ],
+      [
+        "Golem",
+        56,
+        null,
+        "Rock Head",
+        [
+          "Rock Blast",
+          "Earthquake",
+          "Double Edge",
+          "Stone Edge"
+        ]
+      ],
+      [
+        "Magcargo",
+        56,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Crobat",
+        58,
+        "Charcoal",
+        "Inner Focus",
+        [
+          "Bite",
+          "Haze",
+          "Venoshock",
+          "Confuse Ray"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_2": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Claydol",
+        56,
+        null,
+        "Levitate",
+        [
+          "Earth Power",
+          "Guard Split",
+          "Power Split",
+          "Sandstorm"
+        ]
+      ],
+      [
+        "Houndoom",
+        56,
+        null,
+        "Early Bird",
+        [
+          "Comeuppance",
+          "Foul Play",
+          "Flamethrower",
+          "Crunch"
+        ]
+      ],
+      [
+        "Golem",
+        57,
+        null,
+        "Rock Head",
+        [
+          "Rock Blast",
+          "Earthquake",
+          "Double Edge",
+          "Stone Edge"
+        ]
+      ],
+      [
+        "Magcargo",
+        58,
+        "Sitrus Berry",
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_14": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Camerupt",
+        54,
+        null,
+        "Magma Armor",
+        [
+          "Curse",
+          "Take Down",
+          "Yawn",
+          "Earthquake"
+        ]
+      ],
+      [
+        "Crobat",
+        55,
+        null,
+        "Inner Focus",
+        [
+          "Bite",
+          "Haze",
+          "Venoshock",
+          "Confuse Ray"
+        ]
+      ],
+      [
+        "Krookodile",
+        58,
+        null,
+        "Intimidate",
+        [
+          "Foul Play",
+          "Earthquake",
+          "Thrash",
+          "Outrage"
+        ]
+      ],
+      [
+        "Houndoom",
+        58,
+        "Sitrus Berry",
+        "Early Bird",
+        [
+          "Comeuppance",
+          "Foul Play",
+          "Flamethrower",
+          "Crunch"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_3": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Salazzle",
+        54,
+        null,
+        "Corrosion",
+        [
+          "Incinerate",
+          "Venoshock",
+          "Dragon Pulse",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Camerupt",
+        55,
+        null,
+        "Magma Armor",
+        [
+          "Curse",
+          "Take Down",
+          "Yawn",
+          "Earthquake"
+        ]
+      ],
+      [
+        "Crobat",
+        58,
+        "Hard Stone",
+        "Inner Focus",
+        [
+          "Bite",
+          "Haze",
+          "Venoshock",
+          "Confuse Ray"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_4": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Magcargo",
+        54,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Camerupt",
+        54,
+        null,
+        "Magma Armor",
+        [
+          "Curse",
+          "Take Down",
+          "Yawn",
+          "Earthquake"
+        ]
+      ],
+      [
+        "Claydol",
+        58,
+        "Hard Stone",
+        "Levitate",
+        [
+          "Earth Power",
+          "Guard Split",
+          "Power Split",
+          "Sandstorm"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_5": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Houndoom",
+        54,
+        null,
+        "Early Bird",
+        [
+          "Torment",
+          "Comeuppance",
+          "Foul Play",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Golem",
+        54,
+        null,
+        "Rock Head",
+        [
+          "Explosion",
+          "Earthquake",
+          "Double Edge",
+          "Stone Edge"
+        ]
+      ],
+      [
+        "Camerupt",
+        58,
+        "Charcoal",
+        "Magma Armor",
+        [
+          "Curse",
+          "Take Down",
+          "Yawn",
+          "Earthquake"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_15": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Magcargo",
+        54,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Salazzle",
+        54,
+        null,
+        "Corrosion",
+        [
+          "Incinerate",
+          "Venoshock",
+          "Dragon Pulse",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Crobat",
+        58,
+        "Hard Stone",
+        "Inner Focus",
+        [
+          "Bite",
+          "Haze",
+          "Venoshock",
+          "Confuse Ray"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_6": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Crobat",
+        56,
+        null,
+        "Inner Focus",
+        [
+          "Bite",
+          "Haze",
+          "Venoshock",
+          "Confuse Ray"
+        ]
+      ],
+      [
+        "Houndoom",
+        56,
+        null,
+        "Early Bird",
+        [
+          "Comeuppance",
+          "Foul Play",
+          "Flamethrower",
+          "Crunch"
+        ]
+      ],
+      [
+        "Weezing",
+        58,
+        "Charcoal",
+        "Levitate",
+        [
+          "Sludge",
+          "Haze",
+          "Sludge Bomb",
+          "Toxic"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_7": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Houndoom",
+        55,
+        null,
+        "Early Bird",
+        [
+          "Torment",
+          "Comeuppance",
+          "Foul Play",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Golem",
+        57,
+        null,
+        "Rock Head",
+        [
+          "Rock Blast",
+          "Earthquake",
+          "Double Edge",
+          "Stone Edge"
+        ]
+      ],
+      [
+        "Krookodile",
+        58,
+        "Sitrus Berry",
+        "Intimidate",
+        [
+          "Foul Play",
+          "Earthquake",
+          "Thrash",
+          "Outrage"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_8": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Salazzle",
+        55,
+        null,
+        "Corrosion",
+        [
+          "Incinerate",
+          "Venoshock",
+          "Dragon Pulse",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Magcargo",
+        57,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Claydol",
+        58,
+        "Black Glasses",
+        "Levitate",
+        [
+          "Earth Power",
+          "Guard Split",
+          "Power Split",
+          "Sandstorm"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_9": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Magcargo",
+        55,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Claydol",
+        56,
+        null,
+        "Levitate",
+        [
+          "Earth Power",
+          "Guard Split",
+          "Power Split",
+          "Sandstorm"
+        ]
+      ],
+      [
+        "Weezing",
+        58,
+        "Hard Stone",
+        "Levitate",
+        [
+          "Sludge",
+          "Haze",
+          "Sludge Bomb",
+          "Toxic"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_16": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Magcargo",
+        54,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Houndoom",
+        56,
+        null,
+        "Early Bird",
+        [
+          "Comeuppance",
+          "Foul Play",
+          "Flamethrower",
+          "Crunch"
+        ]
+      ],
+      [
+        "Weezing",
+        57,
+        null,
+        "Levitate",
+        [
+          "Explosion",
+          "Haze",
+          "Sludge Bomb",
+          "Toxic"
+        ]
+      ],
+      [
+        "Claydol",
+        58,
+        "Black Glasses",
+        "Levitate",
+        [
+          "Earth Power",
+          "Guard Split",
+          "Power Split",
+          "Sandstorm"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_10": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Mightyena",
+        57,
+        null,
+        "Intimidate",
+        [
+          "Yawn",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ]
+      ],
+      [
+        "Magcargo",
+        58,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Golem",
+        58,
+        "Hard Stone",
+        "Rock Head",
+        [
+          "Rock Blast",
+          "Earthquake",
+          "Double Edge",
+          "Stone Edge"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_11": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Houndoom",
+        55,
+        null,
+        "Early Bird",
+        [
+          "Torment",
+          "Comeuppance",
+          "Foul Play",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Krookodile",
+        57,
+        null,
+        "Intimidate",
+        [
+          "Sandstorm",
+          "Foul Play",
+          "Earthquake",
+          "Thrash"
+        ]
+      ],
+      [
+        "Claydol",
+        58,
+        "Hard Stone",
+        "Levitate",
+        [
+          "Earth Power",
+          "Guard Split",
+          "Power Split",
+          "Sandstorm"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_12": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Salazzle",
+        56,
+        null,
+        "Corrosion",
+        [
+          "Incinerate",
+          "Venoshock",
+          "Dragon Pulse",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Magcargo",
+        57,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Mightyena",
+        57,
+        null,
+        "Intimidate",
+        [
+          "Yawn",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ]
+      ],
+      [
+        "Krookodile",
+        58,
+        "Sitrus Berry",
+        "Intimidate",
+        [
+          "Foul Play",
+          "Earthquake",
+          "Thrash",
+          "Outrage"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_MAGMA_HIDEOUT_13": [
+    "Grunt, Magma Hideout",
+    "Team Magma",
+    [
+      [
+        "Golem",
+        54,
+        null,
+        "Rock Head",
+        [
+          "Rock Blast",
+          "Earthquake",
+          "Double Edge",
+          "Stone Edge"
+        ]
+      ],
+      [
+        "Claydol",
+        56,
+        null,
+        "Levitate",
+        [
+          "Earth Power",
+          "Guard Split",
+          "Power Split",
+          "Sandstorm"
+        ]
+      ],
+      [
+        "Krookodile",
+        58,
+        "Black Glasses",
+        "Intimidate",
+        [
+          "Foul Play",
+          "Earthquake",
+          "Thrash",
+          "Outrage"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_AQUA_HIDEOUT_1": [
+    "Grunt, Aqua Hideout",
+    "Team Aqua",
+    [
+      [
+        "Sharpedo",
+        54,
+        null,
+        "Rough Skin",
+        [
+          "Crunch",
+          "Agility",
+          "Liquidation",
+          "Take Down"
+        ]
+      ],
+      [
+        "Muk",
+        56,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Crobat",
+        58,
+        "Black Glasses",
+        "Inner Focus",
+        [
+          "Bite",
+          "Haze",
+          "Venoshock",
+          "Confuse Ray"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_AQUA_HIDEOUT_2": [
+    "Grunt, Aqua Hideout",
+    "Team Aqua",
+    [
+      [
+        "Crobat",
+        54,
+        null,
+        "Inner Focus",
+        [
+          "Air Cutter",
+          "Bite",
+          "Haze",
+          "Venoshock"
+        ]
+      ],
+      [
+        "Muk",
+        57,
+        null,
+        "Stench",
+        [
+          "Sludge Wave",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Crawdaunt",
+        58,
+        "Poison Barb",
+        "Hyper Cutter",
+        [
+          "Swords Dance",
+          "Crunch",
+          "Crabhammer",
+          "Endeavor"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_AQUA_HIDEOUT_3": [
+    "Grunt, Aqua Hideout",
+    "Team Aqua",
+    [
+      [
+        "Muk",
+        54,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Mightyena",
+        54,
+        null,
+        "Intimidate",
+        [
+          "Taunt",
+          "Yawn",
+          "Take Down",
+          "Sucker Punch"
+        ]
+      ],
+      [
+        "Toxicroak",
+        58,
+        "Black Glasses",
+        "Anticipation",
+        [
+          "Poison Jab",
+          "Toxic",
+          "Nasty Plot",
+          "Sludge Bomb"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_AQUA_HIDEOUT_5": [
+    "Grunt, Aqua Hideout",
+    "Team Aqua",
+    [
+      [
+        "Toxicroak",
+        55,
+        null,
+        "Anticipation",
+        [
+          "Poison Jab",
+          "Toxic",
+          "Nasty Plot",
+          "Sludge Bomb"
+        ]
+      ],
+      [
+        "Tentacruel",
+        56,
+        null,
+        "Clear Body",
+        [
+          "Acid Armor",
+          "Poison Jab",
+          "Surf",
+          "Sludge Wave"
+        ]
+      ],
+      [
+        "Muk",
+        58,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Toxapex",
+        58,
+        "Sitrus Berry",
+        "Merciless",
+        [
+          "Liquidation",
+          "Acid Spray",
+          "Poison Jab",
+          "Toxic"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_AQUA_HIDEOUT_7": [
+    "Grunt, Aqua Hideout",
+    "Team Aqua",
+    [
+      [
+        "Crobat",
+        54,
+        null,
+        "Inner Focus",
+        [
+          "Air Cutter",
+          "Bite",
+          "Haze",
+          "Venoshock"
+        ]
+      ],
+      [
+        "Toxapex",
+        56,
+        null,
+        "Merciless",
+        [
+          "Liquidation",
+          "Acid Spray",
+          "Poison Jab",
+          "Toxic"
+        ]
+      ],
+      [
+        "Pelipper",
+        58,
+        "Sitrus Berry",
+        "Keen Eye",
+        [
+          "Water Pulse",
+          "Mist",
+          "Roost",
+          "Hurricane"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_AQUA_HIDEOUT_4": [
+    "Grunt, Aqua Hideout",
+    "Team Aqua",
+    [
+      [
+        "Muk",
+        54,
+        null,
+        "Stench",
+        [
+          "Sludge Wave",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Toxicroak",
+        57,
+        null,
+        "Anticipation",
+        [
+          "Poison Jab",
+          "Toxic",
+          "Nasty Plot",
+          "Sludge Bomb"
+        ]
+      ],
+      [
+        "Toxapex",
+        58,
+        "Poison Barb",
+        "Merciless",
+        [
+          "Liquidation",
+          "Acid Spray",
+          "Poison Jab",
+          "Toxic"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_AQUA_HIDEOUT_6": [
+    "Grunt, Aqua Hideout",
+    "Team Aqua",
+    [
+      [
+        "Muk",
+        56,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Toxicroak",
+        56,
+        null,
+        "Anticipation",
+        [
+          "Poison Jab",
+          "Toxic",
+          "Nasty Plot",
+          "Sludge Bomb"
+        ]
+      ],
+      [
+        "Sharpedo",
+        56,
+        null,
+        "Rough Skin",
+        [
+          "Crunch",
+          "Agility",
+          "Liquidation",
+          "Take Down"
+        ]
+      ],
+      [
+        "Crobat",
+        58,
+        "Black Glasses",
+        "Inner Focus",
+        [
+          "Bite",
+          "Haze",
+          "Venoshock",
+          "Confuse Ray"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_AQUA_HIDEOUT_8": [
+    "Grunt, Aqua Hideout",
+    "Team Aqua",
+    [
+      [
+        "Muk",
+        54,
+        null,
+        "Stench",
+        [
+          "Sludge Wave",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Weavile",
+        55,
+        null,
+        "Pressure",
+        [
+          "Fury Swipes",
+          "Hone Claws",
+          "Nasty Plot",
+          "Screech"
+        ]
+      ],
+      [
+        "Pelipper",
+        58,
+        null,
+        "Keen Eye",
+        [
+          "Water Pulse",
+          "Mist",
+          "Roost",
+          "Hurricane"
+        ]
+      ],
+      [
+        "Crawdaunt",
+        58,
+        "Sitrus Berry",
+        "Hyper Cutter",
+        [
+          "Swords Dance",
+          "Crunch",
+          "Crabhammer",
+          "Endeavor"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SPACE_CENTER_3": [
+    "Grunt, Mossdeep Space Center",
+    "Team Magma",
+    [
+      [
+        "Camerupt",
+        67,
+        null,
+        "Magma Armor",
+        [
+          "Curse",
+          "Take Down",
+          "Yawn",
+          "Earthquake"
+        ]
+      ],
+      [
+        "Weezing",
+        68,
+        null,
+        "Levitate",
+        [
+          "Explosion",
+          "Haze",
+          "Sludge Bomb",
+          "Toxic"
+        ]
+      ],
+      [
+        "Golem",
+        68,
+        null,
+        "Rock Head",
+        [
+          "Rock Blast",
+          "Earthquake",
+          "Double Edge",
+          "Stone Edge"
+        ]
+      ],
+      [
+        "Salazzle",
+        69,
+        "Sitrus Berry",
+        "Corrosion",
+        [
+          "Venoshock",
+          "Dragon Pulse",
+          "Flamethrower",
+          "Toxic"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SPACE_CENTER_1": [
+    "Grunt, Mossdeep Space Center",
+    "Team Magma",
+    [
+      [
+        "Claydol",
+        67,
+        null,
+        "Levitate",
+        [
+          "Earth Power",
+          "Guard Split",
+          "Power Split",
+          "Sandstorm"
+        ]
+      ],
+      [
+        "Houndoom",
+        67,
+        null,
+        "Early Bird",
+        [
+          "Foul Play",
+          "Flamethrower",
+          "Crunch",
+          "Inferno"
+        ]
+      ],
+      [
+        "Krookodile",
+        68,
+        null,
+        "Intimidate",
+        [
+          "Foul Play",
+          "Earthquake",
+          "Thrash",
+          "Outrage"
+        ]
+      ],
+      [
+        "Camerupt",
+        69,
+        "Sitrus Berry",
+        "Magma Armor",
+        [
+          "Curse",
+          "Take Down",
+          "Yawn",
+          "Earthquake"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SPACE_CENTER_4": [
+    "Grunt, Mossdeep Space Center",
+    "Team Magma",
+    [
+      [
+        "Mightyena",
+        68,
+        null,
+        "Intimidate",
+        [
+          "Yawn",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ]
+      ],
+      [
+        "Crobat",
+        68,
+        null,
+        "Inner Focus",
+        [
+          "Haze",
+          "Venoshock",
+          "Confuse Ray",
+          "Air Slash"
+        ]
+      ],
+      [
+        "Salazzle",
+        68,
+        null,
+        "Corrosion",
+        [
+          "Venoshock",
+          "Dragon Pulse",
+          "Flamethrower",
+          "Toxic"
+        ]
+      ],
+      [
+        "Krookodile",
+        69,
+        "Black Glasses",
+        "Intimidate",
+        [
+          "Foul Play",
+          "Earthquake",
+          "Thrash",
+          "Outrage"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SPACE_CENTER_2": [
+    "Grunt, Mossdeep Space Center",
+    "Team Magma",
+    [
+      [
+        "Magcargo",
+        67,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Golem",
+        67,
+        null,
+        "Rock Head",
+        [
+          "Explosion",
+          "Earthquake",
+          "Double Edge",
+          "Stone Edge"
+        ]
+      ],
+      [
+        "Camerupt",
+        68,
+        null,
+        "Magma Armor",
+        [
+          "Curse",
+          "Take Down",
+          "Yawn",
+          "Earthquake"
+        ]
+      ],
+      [
+        "Salazzle",
+        69,
+        "Charcoal",
+        "Corrosion",
+        [
+          "Venoshock",
+          "Dragon Pulse",
+          "Flamethrower",
+          "Toxic"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SPACE_CENTER_5": [
+    "Grunt, Mossdeep Space Center",
+    "Team Magma",
+    [
+      [
+        "Camerupt",
+        67,
+        null,
+        "Magma Armor",
+        [
+          "Curse",
+          "Take Down",
+          "Yawn",
+          "Earthquake"
+        ]
+      ],
+      [
+        "Crobat",
+        68,
+        null,
+        "Inner Focus",
+        [
+          "Haze",
+          "Venoshock",
+          "Confuse Ray",
+          "Air Slash"
+        ]
+      ],
+      [
+        "Magcargo",
+        69,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Golem",
+        69,
+        "Charcoal",
+        "Rock Head",
+        [
+          "Rock Blast",
+          "Earthquake",
+          "Double Edge",
+          "Stone Edge"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SPACE_CENTER_6": [
+    "Grunt, Mossdeep Space Center",
+    "Team Magma",
+    [
+      [
+        "Crobat",
+        67,
+        null,
+        "Inner Focus",
+        [
+          "Haze",
+          "Venoshock",
+          "Confuse Ray",
+          "Air Slash"
+        ]
+      ],
+      [
+        "Magcargo",
+        68,
+        null,
+        "Magma Armor",
+        [
+          "Amnesia",
+          "Body Slam",
+          "Recover",
+          "Flamethrower"
+        ]
+      ],
+      [
+        "Krookodile",
+        68,
+        null,
+        "Intimidate",
+        [
+          "Foul Play",
+          "Earthquake",
+          "Thrash",
+          "Outrage"
+        ]
+      ],
+      [
+        "Weezing",
+        69,
+        "Black Glasses",
+        "Levitate",
+        [
+          "Sludge",
+          "Haze",
+          "Sludge Bomb",
+          "Toxic"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SPACE_CENTER_7": [
+    "Grunt, Mossdeep Space Center",
+    "Team Magma",
+    [
+      [
+        "Krookodile",
+        67,
+        null,
+        "Intimidate",
+        [
+          "Foul Play",
+          "Earthquake",
+          "Thrash",
+          "Outrage"
+        ]
+      ],
+      [
+        "Houndoom",
+        67,
+        null,
+        "Early Bird",
+        [
+          "Foul Play",
+          "Flamethrower",
+          "Crunch",
+          "Inferno"
+        ]
+      ],
+      [
+        "Crobat",
+        69,
+        null,
+        "Inner Focus",
+        [
+          "Haze",
+          "Venoshock",
+          "Confuse Ray",
+          "Air Slash"
+        ]
+      ],
+      [
+        "Claydol",
+        69,
+        "Black Glasses",
+        "Levitate",
+        [
+          "Earth Power",
+          "Guard Split",
+          "Power Split",
+          "Sandstorm"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SEAFLOOR_CAVERN_1": [
+    "Grunt, Seafloor Cavern",
+    "Team Aqua",
+    [
+      [
+        "Muk",
+        67,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Pelipper",
+        68,
+        null,
+        "Keen Eye",
+        [
+          "Mist",
+          "Roost",
+          "Hurricane",
+          "Hydro Pump"
+        ]
+      ],
+      [
+        "Weavile",
+        68,
+        null,
+        "Pressure",
+        [
+          "Hone Claws",
+          "Nasty Plot",
+          "Screech",
+          "Night Slash"
+        ]
+      ],
+      [
+        "Sharpedo",
+        69,
+        "Poison Barb",
+        "Rough Skin",
+        [
+          "Crunch",
+          "Agility",
+          "Liquidation",
+          "Take Down"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SEAFLOOR_CAVERN_2": [
+    "Grunt, Seafloor Cavern",
+    "Team Aqua",
+    [
+      [
+        "Muk",
+        67,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Tentacruel",
+        67,
+        null,
+        "Clear Body",
+        [
+          "Poison Jab",
+          "Surf",
+          "Sludge Wave",
+          "Hydro Pump"
+        ]
+      ],
+      [
+        "Crawdaunt",
+        69,
+        null,
+        "Hyper Cutter",
+        [
+          "Crunch",
+          "Crabhammer",
+          "Endeavor",
+          "Swords Dance"
+        ]
+      ],
+      [
+        "Mightyena",
+        69,
+        "Black Glasses",
+        "Intimidate",
+        [
+          "Yawn",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SEAFLOOR_CAVERN_5": [
+    "Grunt, Seafloor Cavern",
+    "Team Aqua",
+    [
+      [
+        "Sharpedo",
+        67,
+        null,
+        "Rough Skin",
+        [
+          "Crunch",
+          "Agility",
+          "Liquidation",
+          "Take Down"
+        ]
+      ],
+      [
+        "Muk",
+        68,
+        null,
+        "Stench",
+        [
+          "Self Destruct",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Tentacruel",
+        69,
+        null,
+        "Clear Body",
+        [
+          "Poison Jab",
+          "Surf",
+          "Sludge Wave",
+          "Hydro Pump"
+        ]
+      ],
+      [
+        "Toxapex",
+        69,
+        "Mystic Water",
+        "Merciless",
+        [
+          "Liquidation",
+          "Acid Spray",
+          "Poison Jab",
+          "Toxic"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SEAFLOOR_CAVERN_3": [
+    "Grunt, Seafloor Cavern",
+    "Team Aqua",
+    [
+      [
+        "Crawdaunt",
+        67,
+        null,
+        "Hyper Cutter",
+        [
+          "Swords Dance",
+          "Crunch",
+          "Crabhammer",
+          "Endeavor"
+        ]
+      ],
+      [
+        "Weavile",
+        67,
+        null,
+        "Pressure",
+        [
+          "Hone Claws",
+          "Nasty Plot",
+          "Screech",
+          "Night Slash"
+        ]
+      ],
+      [
+        "Muk",
+        68,
+        null,
+        "Stench",
+        [
+          "Sludge Wave",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Mightyena",
+        69,
+        "Sitrus Berry",
+        "Intimidate",
+        [
+          "Yawn",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ]
+      ]
+    ]
+  ],
+  "TRAINER_GRUNT_SEAFLOOR_CAVERN_4": [
+    "Grunt, Seafloor Cavern",
+    "Team Aqua",
+    [
+      [
+        "Toxapex",
+        67,
+        null,
+        "Merciless",
+        [
+          "Liquidation",
+          "Acid Spray",
+          "Poison Jab",
+          "Toxic"
+        ]
+      ],
+      [
+        "Muk",
+        67,
+        null,
+        "Stench",
+        [
+          "Sludge Wave",
+          "Screech",
+          "Gunk Shot",
+          "Acid Armor"
+        ]
+      ],
+      [
+        "Crobat",
+        68,
+        null,
+        "Inner Focus",
+        [
+          "Haze",
+          "Venoshock",
+          "Confuse Ray",
+          "Air Slash"
+        ]
+      ],
+      [
+        "Sharpedo",
+        69,
+        "Sitrus Berry",
+        "Rough Skin",
+        [
+          "Crunch",
+          "Agility",
+          "Liquidation",
+          "Take Down"
+        ]
+      ]
+    ]
+  ]
+}

@@ -36,7 +36,10 @@ VictoryRoad_B1F_Text_SamuelDefeat:
 
 VictoryRoad_B1F_Text_SamuelPostBattle:
 	.string "The POKéMON LEAGUE became distant\n"
-	.string "again… What a letdown…$"
+	.string "again… What a letdown…\p"
+	.string "It's not the mountain we conquer,\n"
+	.string "but ourselves. Guess I've got more\l"
+	.string "climbing to do.$"
 
 VictoryRoad_B1F_Text_ShannonIntro:
 	.string "To win your way through the POKéMON\n"
@@ -52,15 +55,26 @@ VictoryRoad_B1F_Text_ShannonPostBattle:
 	.string "grows between POKéMON and TRAINERS.$"
 
 VictoryRoad_B1F_Text_MichelleIntro:
-	.string "This isn't the goal. It's only a place\n"
-	.string "on the way to the POKéMON LEAGUE.$"
+	.string "…\p"
+	.string "Yes, there are two other MICHELLES\n"
+	.string "in this game.\p"
+	.string "No, I am not tied to a real\n"
+	.string "person.\p"
+	.string "Just… let's just get this over\n"
+	.string "with.$"
 
 VictoryRoad_B1F_Text_MichelleDefeat:
-	.string "That's the way!$"
+	.string "…Of course.\p"
+	.string "The other two lost to you too,\n"
+	.string "didn't they?$"
 
 VictoryRoad_B1F_Text_MichellePostBattle:
-	.string "You'll do fine, for sure!\n"
-	.string "Your POKéMON are all eager to go!$"
+	.string "…Don't look at me like that.\p"
+	.string "Nobody remembers the third\n"
+	.string "MICHELLE.\p"
+	.string "Not even the person who made this\n"
+	.string "game.\p"
+	.string "…The LEAGUE's that way. Go.$"
 
 VictoryRoad_B1F_Text_MitchellIntro:
 	.string "My POKéMON are cosmically\n"
@@ -84,8 +98,8 @@ VictoryRoad_B1F_Text_HalleDefeat:
 
 VictoryRoad_B1F_Text_HallePostBattle:
 	.string "Sure, this is VICTORY ROAD.\p"
-	.string "But it's not all that different from\n"
-	.string "the path you've taken so far.\p"
-	.string "Try to enjoy things the rest of\n"
-	.string "the way!$"
+	.string "But it's not all that different\n"
+	.string "from the path you've taken so far.\p"
+	.string "The journey is the reward. Try to\n"
+	.string "enjoy things the rest of the way!$"
 

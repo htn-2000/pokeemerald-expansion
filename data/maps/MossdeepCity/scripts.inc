@@ -304,19 +304,22 @@ MossdeepCity_Movement_ScottExitEast:
 	step_end
 
 MossdeepCity_Text_WantKingsRockStevenGaveMe:
-	.string "I got this from STEVEN, but I don't\n"
+	.string "I got this from TATE, the guy in\n"
+	.string "the house over there, but I don't\l"
 	.string "know what it's good for.\p"
 	.string "I think it's called KING'S ROCK.\n"
 	.string "Do you want it?$"
 
 MossdeepCity_Text_YouCanKeepIt:
-	.string "Why would you want it?\n"
-	.string "You're weird.\p"
-	.string "You can keep it, but keep it a secret\n"
-	.string "from STEVEN.$"
+	.string "Why would you want it? You're\n"
+	.string "weird.\p"
+	.string "You can keep it, but keep it a\n"
+	.string "secret from TATE.$"
 
 MossdeepCity_Text_StevensHouseOverThere:
-	.string "STEVEN's house is right over there!$"
+	.string "TATE's place is right over there!\n"
+	.string "He calls it his “hideout.”\l"
+	.string "Everybody knows it's there.$"
 
 MossdeepCity_Text_WhatToDoWithWeirdRock:
 	.string "Yeah, you think so, too! What are you\n"
@@ -362,13 +365,12 @@ MossdeepCity_Text_NiceIfWorldCoveredByFlowers:
 	.string "plants and flowers like this island?$"
 
 MossdeepCity_Text_LifeNeedsSeaToLive:
-	.string "All life needs the sea to live, even\n"
-	.string "though it makes its home on the land.\p"
-	.string "Life, having run its course, becomes\n"
-	.string "soil and returns to the land.\p"
-	.string "And the sea is always connected to\n"
-	.string "the land.\p"
-	.string "Yes, like the very shoreline here.$"
+	.string "All life needs the sea, even\n"
+	.string "though it lives on the land.\p"
+	.string "Land and sea, fighting over which\n"
+	.string "one matters more…\p"
+	.string "Like a kid asked to pick one\n"
+	.string "parent. You need both.$"
 
 MossdeepCity_Text_SurfExhilarating:
 	.string "A voyage on a ship is fine.\p"
@@ -392,7 +394,7 @@ MossdeepCity_Text_ItsAWhiteRock:
 
 MossdeepCity_Text_GymSign:
 	.string "MOSSDEEP CITY POKéMON GYM\n"
-	.string "LEADERS: LIZA & TATE\p"
+	.string "LEADERS: TIFF & MYKO\p"
 	.string "“The mystic combination!”$"
 
 MossdeepCity_Text_CitySign:
@@ -417,12 +419,11 @@ MossdeepCity_Text_ScottSomethingWrongWithTown:
 	.string "way, though.$"
 
 MossdeepCity_Text_SootopolisNewGymLeader:
-	.string "Ahh… It feels great letting the waves\n"
-	.string "wash over my feet…\p"
-	.string "Speaking of the waves, you know that\n"
-	.string "island city SOOTOPOLIS?\p"
-	.string "I think the GYM there had a new\n"
-	.string "LEADER come in.\p"
-	.string "People tell me the new LEADER once\n"
-	.string "mentored WALLACE.$"
+	.string "Ahh… The waves feel great on my\n"
+	.string "feet.\p"
+	.string "Speaking of waves, SOOTOPOLIS has\n"
+	.string "a GYM LEADER named MEGGIE.\p"
+	.string "I hear she grew up with a tight\n"
+	.string "group of friends on the mainland.\p"
+	.string "Wonder where they all ended up.$"
 

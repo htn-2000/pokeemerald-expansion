@@ -1,0 +1,15 @@
+{
+  "title": "Rachmaninoff, Piano Concerto No. 2, II. Adagio sostenuto, bars 1-24",
+  "source": "rach2-adagio-source.mid",
+  "tempo_bpm": 52, "beats_per_bar": 4,
+  "start_beat": 0, "end_beat": 86, "loop_start_beat": 0,
+  "tracks": [
+    {"name": "piano_arp",  "from": [1], "program": 1, "pick": "top", "max_poly": 1, "volume": 96, "pan": 6},
+    {"name": "piano_bass", "from": [2], "program": 1, "pick": "bottom", "max_poly": 1, "volume": 84, "pan": -4},
+    {"name": "flute",      "from": [3], "program": 73, "max_poly": 1, "volume": 100, "pan": 12},
+    {"name": "clarinet",   "from": [4], "program": 69, "max_poly": 1, "volume": 108, "pan": -10},
+    {"name": "violins",    "from": [5], "program": 49, "pick": "top", "max_poly": 1, "volume": 84, "pan": 16},
+    {"name": "inner",      "from": [6], "program": 49, "pick": "top", "max_poly": 1, "volume": 64, "pan": -16},
+    {"name": "cello",      "from": [7], "program": 42, "pick": "bottom", "max_poly": 1, "volume": 82}
+  ]
+}

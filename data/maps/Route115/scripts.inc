@@ -120,7 +120,7 @@ Route115_EventScript_Alix::
 	end
 
 Route115_EventScript_Helene::
-	trainerbattle_single TRAINER_HELENE, Route115_Text_HeleneIntro, Route115_Text_HeleneDefeat
+	trainerbattle_single TRAINER_HELENE, Route115_Text_HeleneIntro, Route115_Text_HeleneDefeat, Route115_EventScript_HeleneReward
 	msgbox Route115_Text_HelenePostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -143,3 +143,8 @@ Route115_Text_MeteorFallsSign:
 	.string "METEOR FALLS\n"
 	.string "FALLARBOR TOWN THROUGH HERE$"
 
+
+Route115_EventScript_HeleneReward::
+	giveitem ITEM_CHOICE_BAND
+	release
+	end

@@ -52,9 +52,13 @@ MossdeepCity_House2_Movement_WingullExitEast:
 	step_end
 
 MossdeepCity_House2_Text_SisterMailsBoyfriendInFortree:
-	.string "My little sister exchanges MAIL with\n"
-	.string "her boyfriend in FORTREE.\p"
-	.string "I don't envy her one bit at all.$"
+	.string "My little sister exchanges MAIL\n"
+	.string "with her boyfriend in FORTREE.\p"
+	.string "I don't envy her one bit at all.\p"
+	.string "…Okay, a little. The best way to\n"
+	.string "cheer yourself up is to cheer\l"
+	.string "someone else up. So I write to\l"
+	.string "HER.$"
 
 MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth:
 	.string "Even though I can't see my friend in\n"

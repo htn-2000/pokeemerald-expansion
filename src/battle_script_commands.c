@@ -4056,6 +4056,7 @@ static u32 GetTrainerMoneyToGive(u16 trainerId)
             moneyReward = 4 * lastMonLevel * gBattleStruct->moneyMultiplier * trainerMoney;
     }
 
+    moneyReward *= 2; // DOUBLE_PRIZE_MONEY (balance-fixes #46)
     return moneyReward;
 }
 

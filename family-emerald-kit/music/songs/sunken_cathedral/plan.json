@@ -1,0 +1,78 @@
+{
+  "title": "Debussy, La cathedrale engloutie (Aqua Hideout)",
+  "source": "cathedral-source.mid",
+  "tempo_bpm": 54,
+  "beats_per_bar": 6,
+  "start_beat": 0,
+  "end_beat": 72,
+  "loop_start_beat": 0,
+  "tracks": [
+    {
+      "name": "top",
+      "from": [
+        1
+      ],
+      "program": 1,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 120,
+      "pan": 8
+    },
+    {
+      "name": "inner",
+      "from": [
+        1
+      ],
+      "program": 1,
+      "pick": "below_top",
+      "max_poly": 2,
+      "volume": 91,
+      "pan": -8
+    },
+    {
+      "name": "choir",
+      "from": [
+        1
+      ],
+      "program": 48,
+      "pick": "below_top",
+      "max_poly": 1,
+      "volume": 57,
+      "min_len": 1.0,
+      "pan": 16
+    },
+    {
+      "name": "pedal",
+      "from": [
+        2
+      ],
+      "program": 87,
+      "pick": "bottom",
+      "max_poly": 1,
+      "volume": 81
+    },
+    {
+      "name": "bell",
+      "from": [
+        2
+      ],
+      "program": 47,
+      "pick": "bottom",
+      "max_poly": 1,
+      "volume": 52,
+      "octave": 1
+    },
+    {
+      "name": "glow",
+      "from": [
+        1
+      ],
+      "program": 81,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 16,
+      "octave": 1,
+      "pan": -22
+    }
+  ]
+}

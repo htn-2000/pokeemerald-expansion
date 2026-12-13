@@ -302,9 +302,12 @@ FallarborTown_BattleTentLobby_EventScript_ExitRules::
 FallarborTown_BattleTentLobby_Text_MakeThinkImJustKid:
 	.string "Fufufufufu.\p"
 	.string "I'm going to make everyone think\n"
-	.string "I'm just a kid and let them play down.\p"
-	.string "Then, I'll shock them and grab\n"
-	.string "the title!$"
+	.string "I'm just a kid and let them play\l"
+	.string "down.\p"
+	.string "Then, I'll shock them and grab the\n"
+	.string "title!\p"
+	.string "Envy is ignorance. Imitation is\n"
+	.string "suicide. I'm doing it MY way!$"
 
 FallarborTown_BattleTentLobby_Text_FallarborTentMyFavorite:
 	.string "You know how BATTLE TENTS offer\n"

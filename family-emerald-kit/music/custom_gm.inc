@@ -1,0 +1,133 @@
+@ custom_gm: a General-MIDI-style voicegroup built only from Emerald's own instrument samples.
+@ Program N in a MIDI picks entry N here, so a GM MIDI sounds roughly right with no remapping.
+@ Emerald convention kept: program 0 = drum kit (GM drum notes 36-64). Program 0 piano in a source MIDI
+@ is remapped to 1 by midi_tool.py. CGB voices (square/wave/noise) can only play 1 note at a time each.
+voice_group custom_gm
+	voice_keysplit_all voicegroup_rs_drumset                                                     @ 0 drum kit
+	voice_keysplit voicegroup_piano_keysplit, keysplit_piano                                     @ 1 bright piano
+	voice_keysplit voicegroup_piano_keysplit, keysplit_piano                                     @ 2 electric grand
+	voice_keysplit voicegroup_piano_keysplit, keysplit_piano                                     @ 3 honky-tonk
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_detuned_ep1_low, 255, 188, 128, 226  @ 4 e.piano 1
+	voice_directsound 60, 65, DirectSoundWaveData_sd90_classical_detuned_ep1_high, 255, 204, 77, 246 @ 5 e.piano 2
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_1, 0, 7, 15, 0                       @ 6 harpsichord (wave)
+	voice_square_1 60, 0, 0, 3, 0, 1, 7, 1                                                       @ 7 clavinet (square)
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 165, 51, 242         @ 8 celesta
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 165, 51, 242         @ 9 glockenspiel
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 165, 72, 249         @ 10 music box
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 216, 90, 242         @ 11 vibraphone
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_xylophone, 255, 235, 0, 204             @ 12 marimba
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_xylophone, 255, 235, 0, 204             @ 13 xylophone
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_tubular_bell, 255, 165, 90, 216         @ 14 tubular bells
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_harp, 255, 242, 51, 242                 @ 15 dulcimer
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_organ2, 255, 0, 255, 210                @ 16 drawbar organ
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_organ2, 255, 0, 255, 210                @ 17 percussive organ
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_organ2, 255, 0, 255, 210                @ 18 rock organ
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_church_organ3_low, 255, 76, 154, 188    @ 19 church organ
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_accordion, 255, 0, 255, 165             @ 20 reed organ
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_accordion, 255, 0, 255, 165             @ 21 accordion
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_accordion, 255, 0, 255, 165             @ 22 harmonica
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_accordion, 255, 0, 255, 165             @ 23 tango accordion
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_nylon_str_guitar, 255, 249, 25, 76      @ 24 nylon guitar
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_nylon_str_guitar, 255, 165, 128, 204    @ 25 steel guitar
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_nylon_str_guitar, 255, 165, 128, 204    @ 26 jazz guitar
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_nylon_str_guitar, 255, 165, 128, 204    @ 27 clean guitar
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_nylon_str_guitar, 255, 226, 0, 38       @ 28 muted guitar
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_overdrive_guitar, 255, 0, 255, 127 @ 29 overdrive guitar
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_distortion_guitar_high, 255, 0, 255, 127 @ 30 distortion guitar
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_overdrive_guitar, 255, 0, 255, 127 @ 31 guitar harmonics
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fretless_bass, 255, 253, 0, 149         @ 32 acoustic bass
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fingered_bass, 255, 253, 0, 149         @ 33 fingered bass
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fingered_bass, 255, 253, 0, 149         @ 34 picked bass
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_fretless_bass, 255, 253, 0, 188         @ 35 fretless bass
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_slap_bass, 255, 235, 128, 99            @ 36 slap bass 1
+	voice_directsound 60, 0, DirectSoundWaveData_trinity_30303_mega_bass, 255, 242, 0, 0         @ 37 slap bass 2
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_synth_bass, 255, 252, 0, 115            @ 38 synth bass 1
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_square_wave, 255, 0, 255, 127           @ 39 synth bass 2
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 40 violin
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 41 viola
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 42 cello
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 43 contrabass
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 44 tremolo strings
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_pizzicato_strings, 255, 216, 0, 165     @ 45 pizzicato
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_harp, 255, 242, 51, 242                 @ 46 harp
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_timpani, 255, 246, 0, 226               @ 47 timpani
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 48 strings
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 49 slow strings
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 50 synth strings 1
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 51 synth strings 2
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 128, 165, 128, 188  @ 52 choir aahs
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 255, 0, 255, 0      @ 53 voice oohs
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 85, 0, 154, 165     @ 54 synth voice
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 55 orchestra hit
+	voice_keysplit voicegroup_trumpet_keysplit, keysplit_trumpet                                 @ 56 trumpet
+	voice_keysplit voicegroup_french_horn_keysplit, keysplit_french_horn                         @ 57 trombone
+	voice_keysplit voicegroup_tuba_keysplit, keysplit_tuba                                       @ 58 tuba
+	voice_keysplit voicegroup_trumpet_keysplit, keysplit_trumpet                                 @ 59 muted trumpet
+	voice_keysplit voicegroup_french_horn_keysplit, keysplit_french_horn                         @ 60 french horn
+	voice_keysplit voicegroup_trumpet_keysplit, keysplit_trumpet                                 @ 61 brass section
+	voice_keysplit voicegroup_trumpet_keysplit, keysplit_trumpet                                 @ 62 synth brass 1
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_distortion_guitar_low, 255, 0, 255, 127 @ 63 synth brass 2
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127         @ 64 soprano sax
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127         @ 65 alto sax
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127         @ 66 tenor sax
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127         @ 67 baritone sax
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127         @ 68 oboe
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127         @ 69 english horn
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127         @ 70 bassoon
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 0, 255, 165                 @ 71 clarinet
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 0, 255, 165                 @ 72 piccolo
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 0, 255, 165                 @ 73 flute
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 127, 231, 127               @ 74 recorder
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_enhanced_delay_shaku, 255, 191, 97, 165    @ 75 pan flute
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 127, 231, 127               @ 76 blown bottle
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_shakuhachi, 255, 0, 255, 204     @ 77 shakuhachi
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_whistle, 255, 0, 255, 127        @ 78 whistle
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_whistle, 255, 0, 255, 127        @ 79 ocarina
+	voice_square_1_alt 60, 0, 0, 2, 0, 1, 4, 1                                                   @ 80 square lead (chip)
+	voice_square_2_alt 60, 0, 1, 0, 1, 4, 1                                                      @ 81 saw lead (chip square 2)
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_6, 0, 7, 15, 0                       @ 82 calliope (wave)
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_2, 0, 7, 15, 0                       @ 83 chiff (wave)
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_6, 0, 7, 15, 0                       @ 84 charang (wave)
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 85, 0, 154, 165     @ 85 voice lead
+	voice_square_2_alt 60, 0, 3, 0, 1, 4, 1                                                      @ 86 fifths (chip square 2)
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_5, 0, 7, 15, 0                       @ 87 bass + lead (wave)
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_7, 0, 7, 15, 2                       @ 88 new age pad (wave)
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_15, 0, 1, 9, 2                       @ 89 warm pad (wave)
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_7, 0, 7, 15, 2                       @ 90 polysynth (wave)
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 128, 165, 128, 188  @ 91 choir pad
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_5, 0, 7, 15, 0                       @ 92 bowed pad (wave)
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_1, 0, 7, 15, 0                       @ 93 metallic pad (wave)
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 128, 165, 128, 188  @ 94 halo pad
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 95 sweep pad
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 165, 72, 249         @ 96 fx rain
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 97 fx soundtrack
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 165, 51, 242         @ 98 fx crystal
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 128, 165, 128, 188  @ 99 fx atmosphere
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_tubular_bell, 255, 165, 90, 216         @ 100 fx brightness
+	voice_directsound 60, 0, DirectSoundWaveData_classical_choir_voice_ahhs, 128, 165, 128, 188  @ 101 fx goblins
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_tubular_bell, 255, 165, 90, 216         @ 102 fx echoes
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 103 fx sci-fi
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_nylon_str_guitar, 255, 249, 25, 76      @ 104 sitar
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_nylon_str_guitar, 255, 249, 25, 76      @ 105 banjo
+	voice_directsound 60, 0, DirectSoundWaveData_unknown_koto_low, 255, 0, 206, 242              @ 106 shamisen
+	voice_directsound 60, 0, DirectSoundWaveData_unknown_koto_low, 255, 0, 206, 242              @ 107 koto
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_glockenspiel, 255, 165, 72, 249         @ 108 kalimba
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_accordion, 255, 0, 255, 165             @ 109 bagpipe
+	voice_keysplit voicegroup_strings_keysplit, keysplit_strings                                 @ 110 fiddle
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_classical_oboe, 255, 165, 154, 127         @ 111 shanai
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_jingle_bell, 255, 0, 255, 127           @ 112 tinkle bell
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_cowbell, 255, 0, 255, 127                  @ 113 agogo
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_tubular_bell, 255, 165, 90, 216         @ 114 steel drums
+	voice_directsound 60, 0, DirectSoundWaveData_ethnic_flavours_hyoushigi, 255, 0, 255, 0       @ 115 woodblock
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_taiko, 255, 0, 255, 0                   @ 116 taiko
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_ambient_tom, 255, 0, 255, 226              @ 117 melodic tom
+	voice_directsound 60, 0, DirectSoundWaveData_sd90_ambient_tom, 255, 0, 255, 226              @ 118 synth drum
+	voice_noise 60, 0, 0, 0, 7, 15, 0                                                            @ 119 reverse cymbal (noise)
+	voice_noise 60, 0, 0, 2, 7, 15, 0                                                            @ 120 guitar fret noise (noise)
+	voice_noise_alt 60, 0, 0, 2, 0, 15, 0                                                        @ 121 breath (noise)
+	voice_noise_alt 60, 0, 1, 0, 0, 15, 0                                                        @ 122 seashore (noise)
+	voice_noise_alt 60, 0, 0, 0, 0, 15, 0                                                        @ 123 bird (noise)
+	voice_noise_alt 60, 0, 0, 0, 3, 0, 0                                                         @ 124 telephone (noise)
+	voice_noise_alt 60, 0, 0, 0, 0, 15, 0                                                        @ 125 helicopter (noise)
+	voice_noise_alt 60, 0, 0, 0, 1, 7, 1                                                         @ 126 applause / hi-hat (noise)
+	voice_noise_alt 60, 0, 0, 0, 1, 0, 0                                                         @ 127 gunshot / short hat (noise)

@@ -698,17 +698,18 @@ PetalburgCity_EventScript_GymBoy::
 	end
 
 PetalburgCity_Text_WhereIsWally:
-	.string "Where has our WALLY gone?\p"
-	.string "We have to leave for VERDANTURF TOWN\n"
-	.string "very soon…$"
+	.string "Where has our JODY gone?\p"
+	.string "She ran off talking about getting\n"
+	.string "a POKéMON again…$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
-	.string "Hiya! Are you maybe…\n"
-	.string "A rookie TRAINER?\p"
-	.string "Do you know what POKéMON TRAINERS\n"
-	.string "do when they reach a new town?\p"
-	.string "They first check what kind of GYM\n"
-	.string "is in the town.$"
+	.string "Hiya! Hey… you've got a familiar\n"
+	.string "face.\p"
+	.string "Weren't you one of those kids who\n"
+	.string "used to tag along with MAX?\p"
+	.string "There were four of you. Always\n"
+	.string "together. Haven't seen that in a\l"
+	.string "long time.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
 	.string "See? This is PETALBURG CITY's GYM.$"
@@ -732,7 +733,7 @@ PetalburgCity_Text_FullPartyExplanation:
 
 PetalburgCity_Text_GymSign:
 	.string "PETALBURG CITY POKéMON GYM\n"
-	.string "LEADER: NORMAN\l"
+	.string "LEADER: MAX\l"
 	.string "“A man in pursuit of power!”$"
 
 PetalburgCity_Text_CitySign:
@@ -740,7 +741,7 @@ PetalburgCity_Text_CitySign:
 	.string "“Where people mingle with nature.”$"
 
 PetalburgCity_Text_WallyHouseSign:
-	.string "WALLY'S HOUSE$"
+	.string "JODY'S HOUSE$"
 
 PetalburgCity_Text_AreYouATrainer:
 	.string "Excuse me!\p"

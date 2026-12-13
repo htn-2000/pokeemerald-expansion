@@ -315,8 +315,12 @@ LilycoveCity_LilycoveMuseum_2F_Text_ItsPaintingOfPokemon:
 LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsSurprisedMe:
 	.string "I've been away awhile, so the new\n"
 	.string "paintings up here surprised me.\p"
-	.string "I wish someone would paint my POKéMON\n"
-	.string "this pretty.$"
+	.string "I wish someone would paint my\n"
+	.string "POKéMON this pretty.\p"
+	.string "Loneliness is the pain of being\n"
+	.string "alone. Solitude is the glory of\l"
+	.string "it. Painters seem to know the\l"
+	.string "difference.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsRatherAmusing:
 	.string "Well… So this is where they show\n"

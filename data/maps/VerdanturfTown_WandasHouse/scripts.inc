@@ -123,25 +123,25 @@ VerdanturfTown_WandasHouse_Text_WallyGoneThatFar:
 	.string "my little brother's son.$"
 
 VerdanturfTown_WandasHouse_Text_MeetWanda:
-	.string "WANDA: You are?\n"
-	.string "Oh, right, I get it!\p"
-	.string "You're the {PLAYER} who WALLY was\n"
-	.string "telling me about.\p"
-	.string "I'm WALLY's cousin.\n"
-	.string "Glad to meet you!\p"
-	.string "I think WALLY's become a lot more lively\n"
-	.string "and healthy since he came here.$"
+	.string "WANDA: Oh, hi! You must be a\n"
+	.string "TRAINER passing through.\p"
+	.string "I'm WANDA. My boyfriend's digging\n"
+	.string "a tunnel all the way from RUSTBORO\l"
+	.string "just to see me!\p"
+	.string "Isn't that sweet?\n"
+	.string "A little crazy, but sweet.$"
 
 VerdanturfTown_WandasHouse_Text_DontWorryAboutWally:
-	.string "WANDA: Don't worry about WALLY.\n"
-	.string "He'll be just fine.\p"
-	.string "I know my little cousin, and he has\n"
-	.string "POKéMON with him, too.$"
+	.string "WANDA: Love finds a way, huh?\n"
+	.string "Even through solid rock!$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay:
-	.string "Thanks to you, I can see my girlfriend\n"
-	.string "every day.\l"
-	.string "Happy? You bet I am!$"
+	.string "Thanks to you, I can see my\n"
+	.string "girlfriend every day. Happy? You\l"
+	.string "bet I am!\p"
+	.string "Rejoice with those who rejoice,\n"
+	.string "they say. Thanks for being happy\l"
+	.string "for me!$"
 
 VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendDriven:
 	.string "My daughter's boyfriend is a very\n"
@@ -157,12 +157,12 @@ VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging:
 	.string "It's so incredible!$"
 
 VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally:
-	.string "If anything were to happen to WALLY,\n"
-	.string "I would never be able to look his\l"
-	.string "parents in PETALBURG in the eye…$"
+	.string "My daughter and her boyfriend are\n"
+	.string "inseparable now.\p"
+	.string "Young love… It reminds me of when\n"
+	.string "I was her age.$"
 
 VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande:
-	.string "WALLY was in EVER GRANDE?\p"
-	.string "His parents in PETALBURG would be\n"
-	.string "astonished to hear that!$"
+	.string "I heard you made it all the way to\n"
+	.string "VICTORY ROAD! My, my!$"
 

@@ -540,13 +540,18 @@ Route109_Text_WereGoingToMakeBigCastle:
 	.string "We'll let you be a servant.$"
 
 Route109_Text_ZigzagoonPicksUpLitter:
-	.string "The water around these parts is clean.\p"
-	.string "But, I get my ZIGZAGOON to pick up\n"
-	.string "litter from the shoreline at times.\p"
-	.string "Dirty water becomes rain and joins our\n"
-	.string "rivers, which we drink from…\p"
-	.string "If we pollute the sea, it all comes\n"
-	.string "back to haunt us eventually.$"
+	.string "The water around these parts is\n"
+	.string "clean.\p"
+	.string "But I get my ZIGZAGOON to pick up\n"
+	.string "litter from the shoreline at\l"
+	.string "times.\p"
+	.string "Dirty water becomes rain and joins\n"
+	.string "our rivers, which we drink from…\p"
+	.string "If we pollute the sea, it all\n"
+	.string "comes back to haunt us eventually.\p"
+	.string "The world has enough for\n"
+	.string "everyone's need. Just not for\l"
+	.string "everyone's greed.$"
 
 Route109_Text_ZigzagoonCry:
 	.string "ZIGZAGOON: Guguu?$"

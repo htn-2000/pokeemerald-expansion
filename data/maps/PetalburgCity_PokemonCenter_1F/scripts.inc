@@ -59,8 +59,13 @@ PetalburgCity_PokemonCenter_1F_Text_PCStorageSystem:
 	.string "of a scientific wizard!$"
 
 PetalburgCity_PokemonCenter_1F_Text_OranBerryRegainedHP:
-	.string "When my POKéMON ate an\n"
-	.string "ORAN BERRY, it regained HP!$"
+	.string "MAX doesn't come in here much\n"
+	.string "anymore.\p"
+	.string "He used to bring a whole crew of\n"
+	.string "kids along. You were one of them,\l"
+	.string "weren't you?\p"
+	.string "…People grow up. That's all.\n"
+	.string "Nobody's fault.$"
 
 PetalburgCity_PokemonCenter_1F_Text_ManyTypesOfPokemon:
 	.string "There are many types of POKéMON.\p"

@@ -1,0 +1,17 @@
+{
+  "title": "Stephen Foster, Oh! Susanna (1848)",
+  "source": "susanna-source.mid",
+  "tempo_bpm": 104,
+  "beats_per_bar": 2,
+  "start_beat": 0,
+  "end_beat": 100,
+  "loop_start_beat": 4,
+  "tracks": [
+    {"name": "fiddle", "from": [1], "program": 110, "max_poly": 1, "volume": 104, "pan": 8},
+    {"name": "accordion","from": [2], "program": 21, "max_poly": 1, "volume": 60, "pan": -16},
+    {"name": "guitar",  "from": [3], "program": 24, "max_poly": 2, "volume": 62, "pan": -6, "staccato": 0.3},
+    {"name": "bass",    "from": [4], "program": 87, "max_poly": 1, "volume": 66},
+    {"name": "chip",    "from": [5], "program": 80, "max_poly": 1, "volume": 22, "pan": 20},
+    {"name": "brush",   "from": [6], "program": 0,  "max_poly": 1, "volume": 34}
+  ]
+}

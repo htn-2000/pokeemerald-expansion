@@ -1,0 +1,15 @@
+{
+  "title": "Dvorak, New World Symphony, Largo bars 5-18, 'Goin' Home' (Littleroot Town)",
+  "source": "goin-home-source.mid",
+  "tempo_bpm": 58, "beats_per_bar": 4,
+  "start_beat": 0, "end_beat": 104, "loop_start_beat": 0,
+  "tracks": [
+    {"name": "english_horn", "from": [1], "program": 69, "max_poly": 1, "volume": 110, "pan": 4},
+    {"name": "violin1", "from": [2], "program": 49, "max_poly": 1, "volume": 64, "pan": -16},
+    {"name": "violin2", "from": [3], "program": 49, "max_poly": 1, "volume": 56, "pan": 16},
+    {"name": "viola",   "from": [4], "program": 41, "max_poly": 1, "volume": 52, "pan": -6},
+    {"name": "cello",   "from": [5], "program": 42, "max_poly": 1, "volume": 62, "pan": 8},
+    {"name": "bass",    "from": [6], "program": 87, "max_poly": 1, "volume": 44},
+    {"name": "pad",     "from": [5], "program": 89, "max_poly": 1, "volume": 18, "octave": 1}
+  ]
+}

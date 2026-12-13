@@ -1,0 +1,16 @@
+{
+  "title": "Vivaldi, The Four Seasons: Winter RV 297, mvt 1 Allegro non molto (Elite Four Ariz)",
+  "source": "winter-score.mid",
+  "tempo_bpm": 144, "beats_per_bar": 4,
+  "start_beat": 0, "end_beat": 248, "loop_start_beat": 12,
+  "tracks": [
+    {"name": "solo",     "from": [1], "program": 40, "pick": "top", "max_poly": 1, "volume": 106, "pan": 6},
+    {"name": "solo_chip","from": [1], "program": 80, "pick": "top", "max_poly": 1, "volume": 12, "pan": -8},
+    {"name": "vln1",     "from": [2], "program": 48, "max_poly": 1, "volume": 76, "pan": -16, "staccato": 0.4},
+    {"name": "vln2",     "from": [3], "program": 81, "max_poly": 1, "volume": 20, "pan": 18, "staccato": 0.3},
+    {"name": "viola",    "from": [4], "program": 41, "max_poly": 1, "volume": 66, "pan": 12, "staccato": 0.4},
+    {"name": "cello",    "from": [5], "program": 42, "max_poly": 1, "volume": 76, "pan": -4, "staccato": 0.4},
+    {"name": "bass",     "from": [5], "program": 87, "max_poly": 1, "volume": 52, "octave": -1, "staccato": 0.35},
+    {"name": "hats", "generate": "hats", "program": 127, "hat_note": 84, "volume": 30}
+  ]
+}

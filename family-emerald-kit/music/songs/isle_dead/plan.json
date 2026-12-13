@@ -1,0 +1,165 @@
+{
+  "title": "Rachmaninoff, Isle of the Dead Op. 29, bars 1-74",
+  "source": "isle-source.mid",
+  "tempo_bpm": 55,
+  "beats_per_bar": 5,
+  "start_beat": 0,
+  "end_beat": 185,
+  "loop_start_beat": 10,
+  "tempo_map": [
+    [
+      135,
+      60
+    ],
+    [
+      150,
+      55
+    ]
+  ],
+  "tracks": [
+    {
+      "name": "cello",
+      "from": [
+        22
+      ],
+      "program": 42,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 92,
+      "pan": -12
+    },
+    {
+      "name": "bass",
+      "from": [
+        24,
+        25
+      ],
+      "program": 87,
+      "pick": "bottom",
+      "max_poly": 1,
+      "volume": 64
+    },
+    {
+      "name": "timp",
+      "from": [
+        16
+      ],
+      "program": 47,
+      "pick": "bottom",
+      "max_poly": 1,
+      "volume": 78
+    },
+    {
+      "name": "harp",
+      "from": [
+        17,
+        18
+      ],
+      "program": 81,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 30,
+      "pan": 18
+    },
+    {
+      "name": "reeds",
+      "from": [
+        6,
+        7,
+        5
+      ],
+      "program": 70,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 84,
+      "pan": 10
+    },
+    {
+      "name": "brass",
+      "from": [
+        11,
+        9,
+        10,
+        12,
+        14
+      ],
+      "program": 60,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 88,
+      "pan": -6
+    },
+    {
+      "name": "violins",
+      "from": [
+        19,
+        20,
+        3,
+        1,
+        4
+      ],
+      "program": 48,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 90,
+      "pan": 6
+    },
+    {
+      "name": "viola",
+      "from": [
+        21
+      ],
+      "program": 80,
+      "pick": "top",
+      "max_poly": 1,
+      "volume": 24,
+      "pan": -20
+    }
+  ],
+  "dynamics": [
+    [
+      0,
+      52
+    ],
+    [
+      10,
+      56
+    ],
+    [
+      40,
+      64
+    ],
+    [
+      80,
+      72
+    ],
+    [
+      110,
+      86
+    ],
+    [
+      117,
+      108
+    ],
+    [
+      140,
+      100
+    ],
+    [
+      147,
+      72
+    ],
+    [
+      165,
+      60
+    ],
+    [
+      180,
+      54
+    ],
+    [
+      185,
+      54
+    ]
+  ]
+}

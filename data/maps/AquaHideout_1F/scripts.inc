@@ -53,10 +53,10 @@ AquaHideout_1F_EventScript_Grunt1Defeated::
 AquaHideout_1F_Text_OurBossIsSnatchingSomething:
 	.string "What? What? What do you want with \n"
 	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here! He's gone off to\n"
+	.string "Our BOSS isn't here! She's gone off to\n"
 	.string "snatch something important!\p"
 	.string "… …\n"
-	.string "Where did he go?\p"
+	.string "Where did she go?\p"
 	.string "Wahaha! Do you really think I'd tell\n"
 	.string "you something that crucial?$"
 
@@ -72,19 +72,19 @@ AquaHideout_1F_Text_BossWentToJackASubmarine:
 	.string "What? What? What do you want with \n"
 	.string "TEAM AQUA?\p"
 	.string "Our BOSS isn't here!\n"
-	.string "He's gone off to jack a submarine!\p"
+	.string "She's gone off to jack a submarine!\p"
 	.string "… …\n"
-	.string "Where did he go?\p"
+	.string "Where did she go?\p"
 	.string "Wahaha! Do you really think I'd tell\n"
 	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_BossIsOnRoute122:
 	.string "What? What? What do you want with \n"
 	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here! He's on his way to\n"
+	.string "Our BOSS isn't here! She's on her way to\n"
 	.string "MT. PYRE on ROUTE 122!\p"
 	.string "… …\n"
-	.string "Why did he go?\p"
+	.string "Why did she go?\p"
 	.string "Wahaha! Do you really think I'd tell\n"
 	.string "you something that crucial?$"
 
@@ -99,21 +99,24 @@ AquaHideout_1F_Text_BossIsInSlateportCity:
 	.string "What? What? What do you want with\n"
 	.string "TEAM AQUA?\p"
 	.string "Our BOSS isn't here!\n"
-	.string "He's on his way to SLATEPORT CITY!\p"
+	.string "She's on her way to SLATEPORT CITY!\p"
 	.string "… …\n"
-	.string "Why did he go?\p"
+	.string "Why did she go?\p"
 	.string "Wahaha! Do you really think I'd tell\n"
 	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_Grunt1Intro:
-	.string "Ayiyiyi!\n"
-	.string "Suspicious character spotted!$"
+	.string "Ayiyiyi! Suspicious character\n"
+	.string "spotted! …Wait, is that the BOSS's\l"
+	.string "kid?!$"
 
 AquaHideout_1F_Text_Grunt1Defeat:
 	.string "Grrrrr…\n"
 	.string "I lost it!$"
 
 AquaHideout_1F_Text_Grunt1PostBattle:
-	.string "I took the loss for the TEAM,\n"
-	.string "but I did my job…$"
+	.string "I took the loss for the TEAM. The\n"
+	.string "BOSS will understand.\p"
+	.string "She always understands. It's\n"
+	.string "honestly a little scary.$"
 

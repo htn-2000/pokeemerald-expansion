@@ -1,0 +1,16 @@
+{
+  "title": "Rachmaninoff, Prelude in C-sharp minor Op. 3 No. 2 'Bells of Moscow', opening + climax (Magma encounter)",
+  "source": "bells-splice.mid",
+  "tempo_bpm": 66, "beats_per_bar": 4,
+  "start_beat": 0, "end_beat": 40, "loop_start_beat": 4,
+  "tempo_map": [[4,76]],
+  "tracks": [
+    {"name":"bells_top","from":[1,2],"program":48,"pick":"top","max_poly":1,"volume":96,"pan":8},
+    {"name":"brass","from":[1,2],"program":60,"pick":"below_top","max_poly":1,"volume":76,"pan":-8},
+    {"name":"piano","from":[3,4],"program":1,"pick":"below_top","max_poly":2,"volume":80},
+    {"name":"timp","from":[3,4],"program":47,"pick":"bottom","max_poly":1,"volume":70},
+    {"name":"bass","from":[3,4],"program":87,"pick":"bottom","max_poly":1,"volume":70},
+    {"name":"bell_chip","from":[1,2],"program":81,"pick":"top","max_poly":1,"volume":22,"pan":-20}
+  ],
+  "dynamics": [[0,112],[4,100],[36,108],[40,108]]
+}

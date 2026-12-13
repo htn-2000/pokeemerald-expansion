@@ -1,0 +1,13 @@
+{
+  "title": "Holst, Neptune the Mystic, in Neptune's style (Sky Pillar candidate)",
+  "source": "neptune-source.mid",
+  "tempo_bpm": 60, "beats_per_bar": 5,
+  "start_beat": 0, "end_beat": 130, "loop_start_beat": 0,
+  "tracks": [
+    {"name": "flute",   "from": [1], "program": 73, "max_poly": 1, "volume": 96, "pan": 10},
+    {"name": "harp",    "from": [2], "program": 46, "max_poly": 1, "volume": 80, "pan": -14},
+    {"name": "strings", "from": [3], "program": 49, "pick": "top", "max_poly": 2, "volume": 78, "pan": 6},
+    {"name": "low",     "from": [4], "program": 42, "max_poly": 1, "volume": 66},
+    {"name": "choir",   "from": [5], "program": 52, "pick": "top", "max_poly": 2, "volume": 96, "pan": -4}
+  ]
+}

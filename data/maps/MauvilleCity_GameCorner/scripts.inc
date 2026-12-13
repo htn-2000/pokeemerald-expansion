@@ -746,9 +746,12 @@ MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay:
 	.string "in the GAME CORNER.$"
 
 MauvilleCity_GameCorner_Text_RouletteOnlyLuck:
-	.string "This ROULETTE thing…\n"
-	.string "It's rather demanding.\p"
-	.string "Win or lose, it's only by luck.$"
+	.string "This ROULETTE thing… It's rather\n"
+	.string "demanding.\p"
+	.string "Win or lose, it's only by luck.\p"
+	.string "Envy is counting the other\n"
+	.string "fellow's blessings instead of your\l"
+	.string "own. Same with his COINS.$"
 
 MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed:
 	.string "Up to three COINS can be used to play\n"
@@ -776,3 +779,98 @@ MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
 	.string "You can't play if you don't have\n"
 	.string "a COIN CASE.$"
 
+
+@ ---- Family Emerald: prize POKEMON claim (casino-claim.py) ----
+MauvilleCity_GameCorner_EventScript_PrizeMonClerk::
+	lock
+	faceplayer
+	goto_if_ne VAR_UNUSED_0x40FD, 0, MauvilleCity_GameCorner_EventScript_PrizeMonAlreadyClaimed
+	special FamilyCasinoRoll
+	buffernumberstring STR_VAR_1, VAR_0x8006
+	msgbox MauvilleCity_GameCorner_Text_PrizeMonIntro, MSGBOX_DEFAULT
+	msgbox MauvilleCity_GameCorner_Text_PrizeMonAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_GameCorner_EventScript_PrizeMonWait
+	msgbox MauvilleCity_GameCorner_Text_PrizeMonSure, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_GameCorner_EventScript_PrizeMonWait
+	special FamilyCasinoRoll
+	bufferspeciesname STR_VAR_1, VAR_0x8004
+	copyvar VAR_TEMP_TRANSFERRED_SPECIES, VAR_0x8004
+	givemon VAR_0x8004, VAR_0x8005
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, MauvilleCity_GameCorner_EventScript_PrizeMonParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, MauvilleCity_GameCorner_EventScript_PrizeMonPC
+	goto Common_EventScript_NoMoreRoomForPokemon
+	end
+
+MauvilleCity_GameCorner_EventScript_PrizeMonParty::
+	call MauvilleCity_GameCorner_EventScript_PrizeMonFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_GameCorner_EventScript_PrizeMonDone
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+	goto MauvilleCity_GameCorner_EventScript_PrizeMonDone
+	end
+
+MauvilleCity_GameCorner_EventScript_PrizeMonPC::
+	call MauvilleCity_GameCorner_EventScript_PrizeMonFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_GameCorner_EventScript_PrizeMonToPC
+	call Common_EventScript_NameReceivedBoxMon
+MauvilleCity_GameCorner_EventScript_PrizeMonToPC::
+	call Common_EventScript_TransferredToPC
+	goto MauvilleCity_GameCorner_EventScript_PrizeMonDone
+	end
+
+MauvilleCity_GameCorner_EventScript_PrizeMonFanfare::
+	setvar VAR_UNUSED_0x40FD, 1
+	playfanfare MUS_OBTAIN_ITEM
+	message MauvilleCity_GameCorner_Text_PrizeMonReceived
+	waitmessage
+	waitfanfare
+	bufferspeciesname STR_VAR_1, VAR_0x8004
+	return
+
+MauvilleCity_GameCorner_EventScript_PrizeMonDone::
+	msgbox MauvilleCity_GameCorner_Text_PrizeMonEnjoy, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_PrizeMonWait::
+	msgbox MauvilleCity_GameCorner_Text_PrizeMonLater, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_PrizeMonAlreadyClaimed::
+	msgbox MauvilleCity_GameCorner_Text_PrizeMonClaimed, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_GameCorner_Text_PrizeMonIntro:
+	.string "Welcome to the PRIZE POKéMON counter!\p"
+	.string "Every TRAINER may claim one POKéMON\n"
+	.string "from us, free. But only once, ever!\p"
+	.string "The more BADGES you have, the better\n"
+	.string "the POKéMON we keep in the back.\p"
+	.string "You have {STR_VAR_1} BADGES right now.$"
+
+MauvilleCity_GameCorner_Text_PrizeMonAsk:
+	.string "Will you claim your POKéMON now?\n"
+	.string "Or wait for a better prize?$"
+
+MauvilleCity_GameCorner_Text_PrizeMonSure:
+	.string "You can only claim once.\n"
+	.string "Are you sure you want it now?$"
+
+MauvilleCity_GameCorner_Text_PrizeMonReceived:
+	.string "{PLAYER} received {STR_VAR_1}!$"
+
+MauvilleCity_GameCorner_Text_PrizeMonEnjoy:
+	.string "That one was waiting just for you.\n"
+	.string "Take good care of it!$"
+
+MauvilleCity_GameCorner_Text_PrizeMonLater:
+	.string "Patience pays! Come back after\n"
+	.string "another BADGE or two.$"
+
+MauvilleCity_GameCorner_Text_PrizeMonClaimed:
+	.string "You already claimed your prize\n"
+	.string "POKéMON. I hope it's doing well!$"

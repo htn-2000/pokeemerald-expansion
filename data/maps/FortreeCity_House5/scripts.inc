@@ -28,7 +28,10 @@ FortreeCity_House5_Text_AdaptedToNature:
 	.string "POKéMON and people have adapted to\n"
 	.string "nature for survival.\p"
 	.string "There's no need to make nature\n"
-	.string "conform to the way we want to live.$"
+	.string "conform to the way we want to\l"
+	.string "live.\p"
+	.string "Same with people. Whoever makes\n"
+	.string "you angry, conquers you.$"
 
 FortreeCity_House5_Text_Zigzagoon:
 	.string "ZIGZAGOON: Bufuu!$"

@@ -12,25 +12,26 @@ SeafloorCavern_Room4_EventScript_Grunt4::
 	end
 
 SeafloorCavern_Room4_Text_Grunt3Intro:
-	.string "Who are you?\n"
-	.string "Where did you come in from?$"
+	.string "Who are you? …Oh. Oh no. The BOSS\n"
+	.string "is going to be upset.$"
 
 SeafloorCavern_Room4_Text_Grunt3Defeat:
 	.string "Lost it…$"
 
 SeafloorCavern_Room4_Text_Grunt3PostBattle:
-	.string "I can't find the way out!\p"
-	.string "I'm not afraid. Don't get me wrong!$"
+	.string "I can't find the way out! I'm not\n"
+	.string "afraid. Don't get me wrong!$"
 
 SeafloorCavern_Room4_Text_Grunt4Intro:
-	.string "Who are you?\n"
-	.string "Where do you think you're going?$"
+	.string "Where do you think you're going?\n"
+	.string "She's not ready to see you!$"
 
 SeafloorCavern_Room4_Text_Grunt4Defeat:
 	.string "I failed to win!$"
 
 SeafloorCavern_Room4_Text_Grunt4PostBattle:
-	.string "My partner forgot the map in that\n"
-	.string "submarine!\p"
-	.string "How's that for being useless?$"
+	.string "Go easy on her. Whatever happens\n"
+	.string "in there…\p"
+	.string "She did all of this thinking of\n"
+	.string "you.$"
 

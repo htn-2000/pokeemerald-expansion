@@ -64,6 +64,7 @@ Route127_EventScript_Koji::
 	end
 
 Route127_EventScript_RegisterKoji::
+	giveitem ITEM_BLACK_BELT
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route127_Text_KojiRegister, MSGBOX_DEFAULT

@@ -46,8 +46,11 @@ OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC:
 OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat:
 	.string "POKéMON CENTERS are great!\p"
 	.string "You can use their services as much\n"
-	.string "as you like, and it's all for free.\l"
-	.string "You never have to worry!$"
+	.string "as you like, and it's all for\l"
+	.string "free. You never have to worry!\p"
+	.string "A journey of a thousand miles\n"
+	.string "begins with a single step. And a\l"
+	.string "free heal!$"
 
 OldaleTown_PokemonCenter_1F_Text_WirelessClubNotAvailable:
 	.string "The POKéMON WIRELESS CLUB on\n"

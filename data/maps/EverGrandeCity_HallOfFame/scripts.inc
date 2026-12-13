@@ -80,16 +80,15 @@ EverGrandeCity_HallOfFame_Movement_WalkIntoHallOfFame2:
 	step_end
 
 EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions:
-	.string "WALLACE: This room…\p"
-	.string "This is where we keep records of\n"
-	.string "POKéMON that prevailed through\l"
-	.string "harsh battles.\p"
-	.string "It is here that the LEAGUE CHAMPIONS\n"
-	.string "are honored.$"
+	.string "-This room…-\p"
+	.string "-Here, the POKéMON that endured\n"
+	.string "the hardest battles are kept…-\p"
+	.string "-…and the CHAMPIONS are\n"
+	.string "remembered.-$"
 
 EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:
-	.string "WALLACE: Come on, let's record your\n"
-	.string "name as a TRAINER who triumphed over\l"
-	.string "the POKéMON LEAGUE, and the names of\l"
-	.string "the partners who battled with you.$"
+	.string "-Come… Let your name be written\n"
+	.string "here…-\p"
+	.string "-…yours, and the names of the\n"
+	.string "partners who carried you.-$"
 

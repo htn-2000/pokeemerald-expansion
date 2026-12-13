@@ -204,64 +204,70 @@ Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
 	end
 
 Route119_WeatherInstitute_2F_Text_Grunt2Intro:
-	.string "The INSTITUTE created a type of\n"
-	.string "POKéMON that has something to do with\l"
-	.string "the weather. We're here to take them!$"
+	.string "The INSTITUTE made a POKéMON that\n"
+	.string "can change the weather. The BOSS\l"
+	.string "wants it!\p"
+	.string "Not even her kid is going to stop\n"
+	.string "us!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2Defeat:
 	.string "Our plan's being spoiled by a kid?$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2PostBattle:
-	.string "If the POKéMON they made here can\n"
-	.string "control the weather freely, then we of\l"
-	.string "TEAM AQUA definitely need it!$"
+	.string "The BOSS told us your name before\n"
+	.string "this mission.\p"
+	.string "She said, “If you see {PLAYER}, be\n"
+	.string "gentle.” …Guess you didn't need\l"
+	.string "it.$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Intro:
-	.string "We're TEAM AQUA!\n"
-	.string "We appear wherever anything rare is\l"
-	.string "found!$"
+	.string "We're TEAM AQUA! We go wherever\n"
+	.string "the BOSS needs us!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Defeat:
 	.string "You got me!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3PostBattle:
-	.string "You don't have any idea what we of\n"
-	.string "TEAM AQUA are working towards!\l"
-	.string "You stay out of our way!$"
+	.string "You've got her eyes, you know.\n"
+	.string "That same calm, stubborn look.$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Intro:
-	.string "Don't tell me you're looking for that\n"
+	.string "Don't tell me you're here for the\n"
 	.string "weather POKéMON, too?\p"
-	.string "That's a no-no!\n"
-	.string "We were here to get it first!$"
+	.string "Go home, kid! Your mom's worried\n"
+	.string "sick!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Defeat:
 	.string "Oh, will you look at my POKéMON?$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5PostBattle:
-	.string "Humph, so what?\n"
-	.string "What we want…\p"
-	.string "What we really want isn't here…\n"
-	.string "Ihihihihi…$"
+	.string "What we really want isn't here,\n"
+	.string "anyway… Ihihihi…\p"
+	.string "…She really does worry about you,\n"
+	.string "though.$"
 
 Route119_WeatherInstitute_2F_Text_ShellyIntro:
-	.string "Ahahahaha!\p"
-	.string "You're going to meddle in TEAM AQUA's\n"
-	.string "affairs?\p"
-	.string "You're either absolutely fearless,\n"
-	.string "simply ignorant, or both!\p"
-	.string "You're so cute, you're disgusting!\n"
-	.string "I'll put you down, kiddy!$"
+	.string "Ahahahaha! Look at you! LOOK AT\n"
+	.string "YOU! Last time I saw you, you were\l"
+	.string "in diapers!\p"
+	.string "It's your AUNTIE TRACEY! Your\n"
+	.string "mother and I go back forever!\p"
+	.string "She told us to send you home if we\n"
+	.string "ever saw you…\p"
+	.string "…but I think I'll send you home\n"
+	.string "crying instead, kiddy!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyDefeat:
-	.string "Ahahahaha!\n"
-	.string "You're disgustingly strong!$"
+	.string "Ahahahaha! You're disgustingly\n"
+	.string "strong! Just like your mother!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyPostBattle:
-	.string "It's bad enough to have TEAM MAGMA\n"
-	.string "blunder about, but now there's you!\p"
-	.string "What makes you want to sniff around\n"
-	.string "in our business, anyway?$"
+	.string "Your mother never says it out\n"
+	.string "loud, you know. She never did.\p"
+	.string "That's what she has me for!\n"
+	.string "Ahahaha!\p"
+	.string "…Go home, kiddy. She has enough to\n"
+	.string "worry about.$"
 
 Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy:
 	.string "We have a situation here!\p"

@@ -343,7 +343,7 @@ PlayersHouse_1F_EventScript_TryGiveAmuletCoin::
 	end
 
 PlayersHouse_1F_EventScript_MomHealsParty::
-	msgbox PlayersHouse_1F_Text_YouShouldRestABit, MSGBOX_DEFAULT
+	call Story_EventScript_NeryBadgeLine
 	goto PlayersHouse_1F_EventScript_HealParty
 	end
 

@@ -43,12 +43,12 @@ Route123_EventScript_BerryMastersHouseSign::
 	end
 
 Route123_EventScript_Wendy::
-	trainerbattle_single TRAINER_WENDY, Route123_Text_WendyIntro, Route123_Text_WendyDefeat
+	trainerbattle_single TRAINER_WENDY, Route123_Text_WendyIntro, Route123_Text_WendyDefeat, Route123_EventScript_WendyReward
 	msgbox Route123_Text_WendyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route123_EventScript_Braxton::
-	trainerbattle_single TRAINER_BRAXTON, Route123_Text_BraxtonIntro, Route123_Text_BraxtonDefeat
+	trainerbattle_single TRAINER_BRAXTON, Route123_Text_BraxtonIntro, Route123_Text_BraxtonDefeat, Route123_EventScript_BraxtonReward
 	msgbox Route123_Text_BraxtonPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -66,6 +66,7 @@ Route123_EventScript_Cameron::
 	end
 
 Route123_EventScript_RegisterCameron::
+	giveitem ITEM_METRONOME
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
 	msgbox Route123_Text_CameronRegister, MSGBOX_DEFAULT
@@ -196,3 +197,13 @@ Route123_Text_RouteSignMtPyre:
 Route123_Text_BerryMastersHouse:
 	.string "BERRY MASTER'S HOUSE$"
 
+
+Route123_EventScript_WendyReward::
+	giveitem ITEM_ASSAULT_VEST
+	release
+	end
+
+Route123_EventScript_BraxtonReward::
+	giveitem ITEM_ABILITY_PATCH
+	release
+	end

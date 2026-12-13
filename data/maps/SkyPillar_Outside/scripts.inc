@@ -5,6 +5,7 @@ SkyPillar_Outside_MapScripts::
 	.byte 0
 
 SkyPillar_Outside_OnTransition:
+	call SkyPillar_EventScript_MagmaStandVisibility
 	call_if_eq VAR_SOOTOPOLIS_CITY_STATE, 3, SkyPillar_Outside_EventScript_HideMapNamePopup
 	call_if_ge VAR_SOOTOPOLIS_CITY_STATE, 4, SkyPillar_Outside_EventScript_CheckSetAbnormalWeather
 	end
@@ -140,30 +141,136 @@ SkyPillar_Outside_Text_DoorIsClosed:
 	.string "The door is closed.$"
 
 SkyPillar_Outside_Text_OpenedDoorToSkyPillar:
-	.string "WALLACE: Oh, my, I'm terribly sorry!\p"
-	.string "In my haste, I didn't notice that\n"
-	.string "I'd left you behind!\p"
-	.string "I've opened the locked door of\n"
-	.string "the SKY PILLAR.\p"
-	.string "{PLAYER}{KUN}, let's be on our way!$"
+	.string "ARIZ: …Sorry. Left you behind.\p"
+	.string "…Old habit.\p"
+	.string "…The door's open. Let's go.$"
 
 SkyPillar_Outside_Text_EarthquakeNotMomentToWaste:
-	.string "WALLACE: It's an earthquake!\p"
-	.string "There's not a moment to waste!\n"
-	.string "We've got to hurry!$"
+	.string "ARIZ: …Earthquake.\p"
+	.string "…Hurry.$"
 
 SkyPillar_Outside_Text_SituationGettingWorse:
-	.string "WALLACE: Hmm…\n"
-	.string "The situation is getting worse…$"
+	.string "ARIZ: …It's getting worse.$"
 
 SkyPillar_Outside_Text_GotToGoBackForSootopolis:
-	.string "WALLACE: This isn't good…\p"
-	.string "The weather distortion is spreading\n"
-	.string "even here…\p"
-	.string "{PLAYER}{KUN}.\p"
-	.string "RAYQUAZA should be farther up\n"
-	.string "from here.\p"
-	.string "I'm worried about SOOTOPOLIS.\n"
-	.string "I've got to go back.\p"
-	.string "Everything is in your hands now.\n"
-	.string "Don't fail us!$"
+	.string "ARIZ: …They're already inside.\n"
+	.string "MAGMA.\p"
+	.string "…I'll go ahead.\p"
+	.string "…Catch up.$"
+
+SkyPillar_Outside_EventScript_MagmaGrunt3::
+	trainerbattle_single TRAINER_GRUNT_SKY_PILLAR_2, SkyPillar_Outside_Text_MagmaGrunt3Intro, SkyPillar_Outside_Text_MagmaGrunt3Defeat
+	msgbox SkyPillar_Outside_Text_MagmaGrunt3PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+SkyPillar_Outside_Text_MagmaGrunt3Intro:
+	.string "Nobody goes through this door!\n"
+	.string "BOSS's orders!$"
+
+SkyPillar_Outside_Text_MagmaGrunt3Defeat:
+	.string "The door… is yours…$"
+
+SkyPillar_Outside_Text_MagmaGrunt3PostBattle:
+	.string "Your dad's been up there for\n"
+	.string "hours. Just staring at the sky.$"
+
+SkyPillar_Outside_EventScript_DestineeGrunt::
+	lock
+	msgbox SkyPillar_Outside_Text_DestineeGrunt, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Outside_Text_DestineeGrunt:
+	.string "Out of my way, kid! Can't you see\n"
+	.string "I'm busy?!\p"
+	.string "Why is she so LOUD?! I can't even\n"
+	.string "hear my own POKéMON!$"
+
+SkyPillar_Outside_EventScript_Destinee::
+	lock
+	msgbox SkyPillar_Outside_Text_Destinee, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Outside_Text_Destinee:
+	.string "DESTINEE: WOOO! Is THIS what you\n"
+	.string "do on weekends?!\p"
+	.string "Go, go, GO! I've got this one!$"
+
+SkyPillar_Outside_EventScript_PaoloGrunt::
+	lock
+	msgbox SkyPillar_Outside_Text_PaoloGrunt, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Outside_Text_PaoloGrunt:
+	.string "Out of my way, kid! Can't you see\n"
+	.string "I'm busy?!\p"
+	.string "He keeps saying he's a teacher. Is\n"
+	.string "this a field trip?!$"
+
+SkyPillar_Outside_EventScript_Paolo::
+	lock
+	msgbox SkyPillar_Outside_Text_Paolo, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Outside_Text_Paolo:
+	.string "PAOLO: MONEY MAN! A tower climb\n"
+	.string "AND a fight? Best field trip ever.\p"
+	.string "Go, we've got the door!$"
+
+SkyPillar_Outside_EventScript_LinhGrunt::
+	lock
+	msgbox SkyPillar_Outside_Text_LinhGrunt, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Outside_Text_LinhGrunt:
+	.string "Out of my way, kid! Can't you see\n"
+	.string "I'm busy?!\p"
+	.string "She asked if my POKéMON wanted a\n"
+	.string "snack. …It kind of does.$"
+
+SkyPillar_Outside_EventScript_Linh::
+	lock
+	faceplayer
+	msgbox SkyPillar_Outside_Text_Linh, MSGBOX_DEFAULT
+	call SkyPillar_EventScript_FriendHeal
+	msgbox SkyPillar_Outside_Text_LinhAfter, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Outside_Text_Linh:
+	.string "LINH: Oh! Hi! Your POKéMON look so\n"
+	.string "tired. Let me fix that!$"
+
+SkyPillar_Outside_Text_LinhAfter:
+	.string "LINH: Okay! Now go be a hero.\p"
+	.string "PAOLO, don't climb anything!$"
+
+SkyPillar_Outside_EventScript_AudreyGrunt::
+	lock
+	msgbox SkyPillar_Outside_Text_AudreyGrunt, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Outside_Text_AudreyGrunt:
+	.string "Out of my way, kid! Can't you see\n"
+	.string "I'm busy?!\p"
+	.string "She's been complaining about her\n"
+	.string "boss this whole fight. …Honestly?\l"
+	.string "Same.$"
+
+SkyPillar_Outside_EventScript_Audrey::
+	lock
+	msgbox SkyPillar_Outside_Text_Audrey, MSGBOX_DEFAULT
+	release
+	end
+
+SkyPillar_Outside_Text_Audrey:
+	.string "AUDREY: I took a sick day for\n"
+	.string "this. If HR asks, I was never\l"
+	.string "here.\p"
+	.string "…Go!$"
+

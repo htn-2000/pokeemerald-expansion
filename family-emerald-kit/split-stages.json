@@ -1,0 +1,1422 @@
+{
+ "TRAINER_ISABELLE": [
+  6,
+  0
+ ],
+ "TRAINER_PETE": [
+  6,
+  0
+ ],
+ "TRAINER_ALAN": [
+  5,
+  1
+ ],
+ "TRAINER_JUSTIN": [
+  5,
+  1
+ ],
+ "TRAINER_MARTHA": [
+  5,
+  1
+ ],
+ "TRAINER_BEAU": [
+  5,
+  1
+ ],
+ "TRAINER_BECKY": [
+  5,
+  1
+ ],
+ "TRAINER_BRANDEN": [
+  5,
+  1
+ ],
+ "TRAINER_BRYAN": [
+  5,
+  1
+ ],
+ "TRAINER_CELIA": [
+  5,
+  1
+ ],
+ "TRAINER_DREW": [
+  5,
+  1
+ ],
+ "TRAINER_DUSTY_1": [
+  5,
+  1
+ ],
+ "TRAINER_HEIDI": [
+  5,
+  1
+ ],
+ "TRAINER_CHARLIE": [
+  6,
+  0
+ ],
+ "TRAINER_DUNCAN": [
+  6,
+  0
+ ],
+ "TRAINER_GARRISON": [
+  6,
+  0
+ ],
+ "TRAINER_JANI": [
+  6,
+  0
+ ],
+ "TRAINER_KIRA_AND_DAN_1": [
+  6,
+  0
+ ],
+ "TRAINER_DEMETRIUS": [
+  6,
+  0
+ ],
+ "TRAINER_THALIA_1": [
+  6,
+  0
+ ],
+ "TRAINER_ANDRES_1": [
+  6,
+  0
+ ],
+ "TRAINER_BEVERLY": [
+  6,
+  0
+ ],
+ "TRAINER_DOMINIK": [
+  6,
+  0
+ ],
+ "TRAINER_FOSTER": [
+  6,
+  0
+ ],
+ "TRAINER_IMANI": [
+  6,
+  0
+ ],
+ "TRAINER_JOSUE": [
+  6,
+  0
+ ],
+ "TRAINER_LUIS": [
+  6,
+  0
+ ],
+ "TRAINER_DOUGLAS": [
+  6,
+  0
+ ],
+ "TRAINER_KYLA": [
+  6,
+  0
+ ],
+ "TRAINER_BETH": [
+  6,
+  0
+ ],
+ "TRAINER_CAMRON": [
+  6,
+  0
+ ],
+ "TRAINER_DARRIN": [
+  6,
+  0
+ ],
+ "TRAINER_DENISE": [
+  6,
+  0
+ ],
+ "TRAINER_LISA_AND_RAY": [
+  6,
+  0
+ ],
+ "TRAINER_TONY_1": [
+  6,
+  0
+ ],
+ "TRAINER_CAROLINA": [
+  6,
+  0
+ ],
+ "TRAINER_CORY_1": [
+  6,
+  0
+ ],
+ "TRAINER_JEROME": [
+  6,
+  0
+ ],
+ "TRAINER_MATTHEW": [
+  6,
+  0
+ ],
+ "TRAINER_MISSY": [
+  6,
+  0
+ ],
+ "TRAINER_TARA": [
+  6,
+  0
+ ],
+ "TRAINER_ALICE": [
+  6,
+  0
+ ],
+ "TRAINER_AUSTINA": [
+  6,
+  0
+ ],
+ "TRAINER_CARTER": [
+  6,
+  0
+ ],
+ "TRAINER_DAVID": [
+  6,
+  0
+ ],
+ "TRAINER_ELIJAH": [
+  6,
+  0
+ ],
+ "TRAINER_GWEN": [
+  6,
+  0
+ ],
+ "TRAINER_MEL_AND_PAUL": [
+  6,
+  0
+ ],
+ "TRAINER_CORA": [
+  6,
+  0
+ ],
+ "TRAINER_PAULA": [
+  6,
+  0
+ ],
+ "TRAINER_YUJI": [
+  6,
+  0
+ ],
+ "TRAINER_ALIX": [
+  6,
+  0
+ ],
+ "TRAINER_HELENE": [
+  6,
+  0
+ ],
+ "TRAINER_JAIDEN": [
+  6,
+  0
+ ],
+ "TRAINER_KOICHI": [
+  6,
+  0
+ ],
+ "TRAINER_KYRA": [
+  6,
+  0
+ ],
+ "TRAINER_TIMOTHY_1": [
+  6,
+  0
+ ],
+ "TRAINER_BARNY": [
+  6,
+  0
+ ],
+ "TRAINER_PERRY": [
+  6,
+  0
+ ],
+ "TRAINER_BRENT": [
+  6,
+  1
+ ],
+ "TRAINER_CATHERINE_1": [
+  6,
+  1
+ ],
+ "TRAINER_CHRIS": [
+  6,
+  1
+ ],
+ "TRAINER_DAYTON": [
+  6,
+  1
+ ],
+ "TRAINER_DONALD": [
+  6,
+  1
+ ],
+ "TRAINER_DOUG": [
+  6,
+  1
+ ],
+ "TRAINER_FABIAN": [
+  6,
+  1
+ ],
+ "TRAINER_GREG": [
+  6,
+  1
+ ],
+ "TRAINER_HIDEO": [
+  6,
+  1
+ ],
+ "TRAINER_HUGH": [
+  6,
+  1
+ ],
+ "TRAINER_JACKSON_1": [
+  6,
+  1
+ ],
+ "TRAINER_KENT": [
+  6,
+  1
+ ],
+ "TRAINER_PHIL": [
+  6,
+  1
+ ],
+ "TRAINER_RACHEL": [
+  6,
+  1
+ ],
+ "TRAINER_TAKASHI": [
+  6,
+  1
+ ],
+ "TRAINER_TAYLOR": [
+  6,
+  1
+ ],
+ "TRAINER_YASU": [
+  6,
+  1
+ ],
+ "TRAINER_ANGELICA": [
+  7,
+  0
+ ],
+ "TRAINER_CALLIE": [
+  7,
+  0
+ ],
+ "TRAINER_CHIP": [
+  7,
+  0
+ ],
+ "TRAINER_CLARISSA": [
+  6,
+  2
+ ],
+ "TRAINER_COLIN": [
+  7,
+  0
+ ],
+ "TRAINER_JEFFREY_1": [
+  7,
+  0
+ ],
+ "TRAINER_JENNA": [
+  7,
+  0
+ ],
+ "TRAINER_JENNIFER": [
+  7,
+  0
+ ],
+ "TRAINER_KEIGO": [
+  7,
+  0
+ ],
+ "TRAINER_LEONEL": [
+  7,
+  0
+ ],
+ "TRAINER_LORENZO": [
+  7,
+  0
+ ],
+ "TRAINER_RILEY": [
+  7,
+  0
+ ],
+ "TRAINER_ROBERT_1": [
+  6,
+  2
+ ],
+ "TRAINER_DEZ_AND_LUKE": [
+  7,
+  0
+ ],
+ "TRAINER_LEAH": [
+  7,
+  0
+ ],
+ "TRAINER_MARK": [
+  7,
+  0
+ ],
+ "TRAINER_ZANDER": [
+  7,
+  0
+ ],
+ "TRAINER_GABRIELLE_1": [
+  7,
+  0
+ ],
+ "TRAINER_KAYLA": [
+  7,
+  0
+ ],
+ "TRAINER_WILLIAM": [
+  7,
+  0
+ ],
+ "TRAINER_ATSUSHI": [
+  7,
+  0
+ ],
+ "TRAINER_TASHA": [
+  7,
+  0
+ ],
+ "TRAINER_CEDRIC": [
+  7,
+  0
+ ],
+ "TRAINER_VALERIE_1": [
+  7,
+  0
+ ],
+ "TRAINER_BENNY": [
+  7,
+  1
+ ],
+ "TRAINER_SEBASTIAN": [
+  7,
+  1
+ ],
+ "TRAINER_SOPHIA": [
+  7,
+  1
+ ],
+ "TRAINER_CALE": [
+  7,
+  0
+ ],
+ "TRAINER_CRISTIN_1": [
+  7,
+  0
+ ],
+ "TRAINER_JESSICA_1": [
+  7,
+  0
+ ],
+ "TRAINER_KATE_AND_JOY": [
+  7,
+  0
+ ],
+ "TRAINER_MARCEL": [
+  7,
+  0
+ ],
+ "TRAINER_MYLES": [
+  7,
+  0
+ ],
+ "TRAINER_PAT": [
+  7,
+  0
+ ],
+ "TRAINER_TAMMY": [
+  7,
+  0
+ ],
+ "TRAINER_WALTER_1": [
+  7,
+  0
+ ],
+ "TRAINER_ALBERTO": [
+  7,
+  0
+ ],
+ "TRAINER_BRAXTON": [
+  7,
+  0
+ ],
+ "TRAINER_CAMERON_1": [
+  7,
+  0
+ ],
+ "TRAINER_DAVIS": [
+  6,
+  1
+ ],
+ "TRAINER_ED": [
+  7,
+  0
+ ],
+ "TRAINER_FERNANDO_1": [
+  7,
+  0
+ ],
+ "TRAINER_FREDRICK": [
+  7,
+  0
+ ],
+ "TRAINER_JACKI_1": [
+  7,
+  0
+ ],
+ "TRAINER_JAZMYN": [
+  6,
+  1
+ ],
+ "TRAINER_JONAS": [
+  7,
+  0
+ ],
+ "TRAINER_KAYLEY": [
+  7,
+  0
+ ],
+ "TRAINER_KINDRA": [
+  7,
+  0
+ ],
+ "TRAINER_MIU_AND_YUKI": [
+  6,
+  1
+ ],
+ "TRAINER_VIOLET": [
+  6,
+  1
+ ],
+ "TRAINER_CHAD": [
+  7,
+  2
+ ],
+ "TRAINER_DECLAN": [
+  7,
+  2
+ ],
+ "TRAINER_GRACE": [
+  7,
+  2
+ ],
+ "TRAINER_ISABELLA": [
+  7,
+  2
+ ],
+ "TRAINER_JENNY_1": [
+  7,
+  2
+ ],
+ "TRAINER_LILA_AND_ROY_1": [
+  7,
+  2
+ ],
+ "TRAINER_ROLAND": [
+  7,
+  2
+ ],
+ "TRAINER_SPENCER": [
+  7,
+  2
+ ],
+ "TRAINER_AURON": [
+  7,
+  2
+ ],
+ "TRAINER_ERNEST_1": [
+  7,
+  2
+ ],
+ "TRAINER_KIM_AND_IRIS": [
+  7,
+  2
+ ],
+ "TRAINER_NOLEN": [
+  7,
+  2
+ ],
+ "TRAINER_PRESLEY": [
+  7,
+  2
+ ],
+ "TRAINER_SHARON": [
+  7,
+  2
+ ],
+ "TRAINER_STAN": [
+  7,
+  2
+ ],
+ "TRAINER_TANYA": [
+  7,
+  2
+ ],
+ "TRAINER_BARRY": [
+  7,
+  2
+ ],
+ "TRAINER_BRENDA": [
+  8,
+  1
+ ],
+ "TRAINER_DEAN": [
+  7,
+  2
+ ],
+ "TRAINER_ISOBEL": [
+  7,
+  2
+ ],
+ "TRAINER_LEONARDO": [
+  7,
+  2
+ ],
+ "TRAINER_NIKKI": [
+  7,
+  2
+ ],
+ "TRAINER_PABLO_1": [
+  7,
+  2
+ ],
+ "TRAINER_SIENNA": [
+  7,
+  2
+ ],
+ "TRAINER_AIDAN": [
+  7,
+  2
+ ],
+ "TRAINER_ATHENA": [
+  7,
+  2
+ ],
+ "TRAINER_CAMDEN": [
+  7,
+  2
+ ],
+ "TRAINER_DONNY": [
+  7,
+  2
+ ],
+ "TRAINER_HENRY": [
+  7,
+  2
+ ],
+ "TRAINER_JONAH": [
+  7,
+  2
+ ],
+ "TRAINER_KOJI_1": [
+  7,
+  2
+ ],
+ "TRAINER_ROGER": [
+  7,
+  2
+ ],
+ "TRAINER_ALEXIS": [
+  8,
+  2
+ ],
+ "TRAINER_ALVARO": [
+  8,
+  2
+ ],
+ "TRAINER_EVERETT": [
+  8,
+  2
+ ],
+ "TRAINER_JOSHUA": [
+  8,
+  2
+ ],
+ "TRAINER_MARIELA": [
+  8,
+  2
+ ],
+ "TRAINER_PATRICIA": [
+  8,
+  2
+ ],
+ "TRAINER_ALEXA": [
+  7,
+  2
+ ],
+ "TRAINER_CARLEE": [
+  7,
+  2
+ ],
+ "TRAINER_HARRISON": [
+  7,
+  2
+ ],
+ "TRAINER_ISAIAH_1": [
+  7,
+  2
+ ],
+ "TRAINER_KATELYN_1": [
+  7,
+  2
+ ],
+ "TRAINER_WAYNE": [
+  7,
+  2
+ ],
+ "TRAINER_ALLISON": [
+  7,
+  2
+ ],
+ "TRAINER_CHASE": [
+  7,
+  2
+ ],
+ "TRAINER_CLARENCE": [
+  7,
+  2
+ ],
+ "TRAINER_REED": [
+  7,
+  2
+ ],
+ "TRAINER_TISHA": [
+  7,
+  2
+ ],
+ "TRAINER_KATIE": [
+  7,
+  2
+ ],
+ "TRAINER_RODNEY": [
+  7,
+  2
+ ],
+ "TRAINER_SANTIAGO": [
+  7,
+  2
+ ],
+ "TRAINER_HERMAN": [
+  7,
+  2
+ ],
+ "TRAINER_KARA": [
+  7,
+  2
+ ],
+ "TRAINER_KEVIN": [
+  7,
+  2
+ ],
+ "TRAINER_RELI_AND_IAN": [
+  7,
+  2
+ ],
+ "TRAINER_RICHARD": [
+  7,
+  2
+ ],
+ "TRAINER_SUSIE": [
+  7,
+  2
+ ],
+ "TRAINER_TALIA": [
+  7,
+  2
+ ],
+ "TRAINER_DANA": [
+  7,
+  2
+ ],
+ "TRAINER_DARCY": [
+  7,
+  2
+ ],
+ "TRAINER_GILBERT": [
+  7,
+  2
+ ],
+ "TRAINER_JONATHAN": [
+  7,
+  2
+ ],
+ "TRAINER_KIYO": [
+  7,
+  2
+ ],
+ "TRAINER_MAKAYLA": [
+  7,
+  2
+ ],
+ "TRAINER_PAXTON": [
+  7,
+  2
+ ],
+ "TRAINER_RONALD": [
+  7,
+  2
+ ],
+ "TRAINER_BECK": [
+  7,
+  2
+ ],
+ "TRAINER_CONOR": [
+  7,
+  2
+ ],
+ "TRAINER_DEBRA": [
+  7,
+  2
+ ],
+ "TRAINER_FRANKLIN": [
+  7,
+  2
+ ],
+ "TRAINER_LINDA": [
+  7,
+  2
+ ],
+ "TRAINER_MOLLIE": [
+  7,
+  2
+ ],
+ "TRAINER_WARREN": [
+  7,
+  2
+ ],
+ "TRAINER_AARON": [
+  7,
+  2
+ ],
+ "TRAINER_ALEX": [
+  7,
+  2
+ ],
+ "TRAINER_HITOSHI": [
+  7,
+  2
+ ],
+ "TRAINER_HUDSON": [
+  7,
+  2
+ ],
+ "TRAINER_JACK": [
+  7,
+  2
+ ],
+ "TRAINER_KELVIN": [
+  7,
+  2
+ ],
+ "TRAINER_LAUREL": [
+  7,
+  2
+ ],
+ "TRAINER_MARLEY": [
+  7,
+  2
+ ],
+ "TRAINER_REYNA": [
+  7,
+  2
+ ],
+ "TRAINER_JOHN_AND_JAY_1": [
+  9,
+  1
+ ],
+ "TRAINER_NICOLAS_1": [
+  9,
+  1
+ ],
+ "TRAINER_KEIRA": [
+  9,
+  1
+ ],
+ "TRAINER_LEROY": [
+  9,
+  1
+ ],
+ "TRAINER_VINCENT": [
+  9,
+  1
+ ],
+ "TRAINER_GRUNT_WEATHER_INST_1": [
+  6,
+  2
+ ],
+ "TRAINER_GRUNT_WEATHER_INST_4": [
+  6,
+  2
+ ],
+ "TRAINER_GRUNT_WEATHER_INST_5": [
+  6,
+  2
+ ],
+ "TRAINER_GRUNT_WEATHER_INST_2": [
+  6,
+  2
+ ],
+ "TRAINER_GRUNT_WEATHER_INST_3": [
+  6,
+  2
+ ],
+ "TRAINER_GRUNT_MT_PYRE_1": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MT_PYRE_2": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MT_PYRE_3": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MT_PYRE_4": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_1": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_2": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_14": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_3": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_4": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_5": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_15": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_6": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_7": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_8": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_9": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_16": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_10": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_11": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_12": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_MAGMA_HIDEOUT_13": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_AQUA_HIDEOUT_1": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_AQUA_HIDEOUT_2": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_AQUA_HIDEOUT_3": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_AQUA_HIDEOUT_5": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_AQUA_HIDEOUT_7": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_AQUA_HIDEOUT_4": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_AQUA_HIDEOUT_6": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_AQUA_HIDEOUT_8": [
+  7,
+  1
+ ],
+ "TRAINER_GRUNT_SPACE_CENTER_3": [
+  8,
+  0
+ ],
+ "TRAINER_GRUNT_SPACE_CENTER_1": [
+  8,
+  0
+ ],
+ "TRAINER_GRUNT_SPACE_CENTER_4": [
+  8,
+  0
+ ],
+ "TRAINER_GRUNT_SPACE_CENTER_2": [
+  8,
+  0
+ ],
+ "TRAINER_GRUNT_SPACE_CENTER_5": [
+  8,
+  0
+ ],
+ "TRAINER_GRUNT_SPACE_CENTER_6": [
+  8,
+  0
+ ],
+ "TRAINER_GRUNT_SPACE_CENTER_7": [
+  8,
+  0
+ ],
+ "TRAINER_GRUNT_SEAFLOOR_CAVERN_1": [
+  8,
+  1
+ ],
+ "TRAINER_GRUNT_SEAFLOOR_CAVERN_2": [
+  8,
+  1
+ ],
+ "TRAINER_GRUNT_SEAFLOOR_CAVERN_5": [
+  8,
+  1
+ ],
+ "TRAINER_GRUNT_SEAFLOOR_CAVERN_3": [
+  8,
+  1
+ ],
+ "TRAINER_GRUNT_SEAFLOOR_CAVERN_4": [
+  8,
+  1
+ ],
+ "TRAINER_COLE": [
+  4,
+  "gym"
+ ],
+ "TRAINER_AXLE": [
+  4,
+  "gym"
+ ],
+ "TRAINER_KEEGAN": [
+  4,
+  "gym"
+ ],
+ "TRAINER_DANIELLE": [
+  4,
+  "gym"
+ ],
+ "TRAINER_GERALD": [
+  4,
+  "gym"
+ ],
+ "TRAINER_JACE": [
+  4,
+  "gym"
+ ],
+ "TRAINER_JEFF": [
+  4,
+  "gym"
+ ],
+ "TRAINER_ELI": [
+  4,
+  "gym"
+ ],
+ "TRAINER_RANDALL": [
+  5,
+  "gym"
+ ],
+ "TRAINER_PARKER": [
+  5,
+  "gym"
+ ],
+ "TRAINER_GEORGE": [
+  5,
+  "gym"
+ ],
+ "TRAINER_BERKE": [
+  5,
+  "gym"
+ ],
+ "TRAINER_MARY": [
+  5,
+  "gym"
+ ],
+ "TRAINER_ALEXIA": [
+  5,
+  "gym"
+ ],
+ "TRAINER_JODY": [
+  5,
+  "gym"
+ ],
+ "TRAINER_HUMBERTO": [
+  6,
+  "gym"
+ ],
+ "TRAINER_ASHLEY": [
+  6,
+  "gym"
+ ],
+ "TRAINER_JARED": [
+  6,
+  "gym"
+ ],
+ "TRAINER_FLINT": [
+  6,
+  "gym"
+ ],
+ "TRAINER_DARIUS": [
+  6,
+  "gym"
+ ],
+ "TRAINER_EDWARDO": [
+  6,
+  "gym"
+ ],
+ "TRAINER_PRESTON": [
+  7,
+  "gym"
+ ],
+ "TRAINER_VIRGIL": [
+  7,
+  "gym"
+ ],
+ "TRAINER_BLAKE": [
+  7,
+  "gym"
+ ],
+ "TRAINER_HANNAH": [
+  7,
+  "gym"
+ ],
+ "TRAINER_SAMANTHA": [
+  7,
+  "gym"
+ ],
+ "TRAINER_MAURA": [
+  7,
+  "gym"
+ ],
+ "TRAINER_SYLVIA": [
+  7,
+  "gym"
+ ],
+ "TRAINER_NATE": [
+  7,
+  "gym"
+ ],
+ "TRAINER_MACEY": [
+  7,
+  "gym"
+ ],
+ "TRAINER_CLIFFORD": [
+  7,
+  "gym"
+ ],
+ "TRAINER_NICHOLAS": [
+  7,
+  "gym"
+ ],
+ "TRAINER_KATHLEEN": [
+  7,
+  "gym"
+ ],
+ "TRAINER_ANDREA": [
+  8,
+  "gym"
+ ],
+ "TRAINER_CRISSY": [
+  8,
+  "gym"
+ ],
+ "TRAINER_BRIANNA": [
+  8,
+  "gym"
+ ],
+ "TRAINER_CONNIE": [
+  8,
+  "gym"
+ ],
+ "TRAINER_BRIDGET": [
+  8,
+  "gym"
+ ],
+ "TRAINER_OLIVIA": [
+  8,
+  "gym"
+ ],
+ "TRAINER_TIFFANY": [
+  8,
+  "gym"
+ ],
+ "TRAINER_BETHANY": [
+  8,
+  "gym"
+ ],
+ "TRAINER_ANNIKA": [
+  8,
+  "gym"
+ ],
+ "TRAINER_DAPHNE": [
+  8,
+  "gym"
+ ],
+ "TRAINER_SHELLY_WEATHER_INSTITUTE": [
+  6,
+  2
+ ],
+ "TRAINER_TABITHA_MAGMA_HIDEOUT": [
+  7,
+  1
+ ],
+ "TRAINER_MAXIE_MAGMA_HIDEOUT": [
+  7,
+  1
+ ],
+ "TRAINER_MATT": [
+  7,
+  1
+ ],
+ "TRAINER_MAXIE_MOSSDEEP": [
+  8,
+  0
+ ],
+ "TRAINER_TABITHA_MOSSDEEP": [
+  8,
+  0
+ ],
+ "TRAINER_SHELLY_SEAFLOOR_CAVERN": [
+  8,
+  1
+ ],
+ "TRAINER_ARCHIE": [
+  8,
+  1
+ ],
+ "TRAINER_WALLY_VR_2": [
+  9,
+  "keep"
+ ],
+ "TRAINER_BRENDAN_ROUTE_119_MUDKIP": [
+  6,
+  2
+ ],
+ "TRAINER_BRENDAN_ROUTE_119_TREECKO": [
+  6,
+  2
+ ],
+ "TRAINER_BRENDAN_ROUTE_119_TORCHIC": [
+  6,
+  2
+ ],
+ "TRAINER_MAY_ROUTE_119_MUDKIP": [
+  6,
+  2
+ ],
+ "TRAINER_MAY_ROUTE_119_TREECKO": [
+  6,
+  2
+ ],
+ "TRAINER_MAY_ROUTE_119_TORCHIC": [
+  6,
+  2
+ ],
+ "TRAINER_BRENDAN_LILYCOVE_MUDKIP": [
+  7,
+  1
+ ],
+ "TRAINER_BRENDAN_LILYCOVE_TREECKO": [
+  7,
+  1
+ ],
+ "TRAINER_BRENDAN_LILYCOVE_TORCHIC": [
+  7,
+  1
+ ],
+ "TRAINER_MAY_LILYCOVE_MUDKIP": [
+  7,
+  1
+ ],
+ "TRAINER_MAY_LILYCOVE_TREECKO": [
+  7,
+  1
+ ],
+ "TRAINER_MAY_LILYCOVE_TORCHIC": [
+  7,
+  1
+ ],
+ "TRAINER_WALLY_VR_1": [
+  9,
+  "keep"
+ ],
+ "TRAINER_CHESTER": [
+  6,
+  0
+ ],
+ "TRAINER_ROSE_1": [
+  6,
+  0
+ ],
+ "TRAINER_VANESSA": [
+  7,
+  0
+ ],
+ "TRAINER_WENDY": [
+  7,
+  0
+ ],
+ "TRAINER_RUBEN": [
+  7,
+  2
+ ],
+ "TRAINER_EDGAR": [
+  9,
+  1
+ ],
+ "TRAINER_ALBERT": [
+  9,
+  1
+ ],
+ "TRAINER_HOPE": [
+  9,
+  1
+ ],
+ "TRAINER_QUINCY": [
+  9,
+  1
+ ],
+ "TRAINER_KATELYNN": [
+  9,
+  1
+ ],
+ "TRAINER_SAMUEL": [
+  9,
+  1
+ ],
+ "TRAINER_SHANNON": [
+  9,
+  1
+ ],
+ "TRAINER_MICHELLE": [
+  9,
+  1
+ ],
+ "TRAINER_MITCHELL": [
+  9,
+  1
+ ],
+ "TRAINER_HALLE": [
+  9,
+  1
+ ],
+ "TRAINER_VITO": [
+  9,
+  1
+ ],
+ "TRAINER_OWEN": [
+  9,
+  1
+ ],
+ "TRAINER_CAROLINE": [
+  9,
+  1
+ ],
+ "TRAINER_JULIE": [
+  9,
+  1
+ ],
+ "TRAINER_FELIX": [
+  9,
+  1
+ ],
+ "TRAINER_DIANNE": [
+  9,
+  1
+ ],
+ "TRAINER_FLANNERY_1": [
+  4,
+  "leader"
+ ],
+ "TRAINER_NORMAN_1": [
+  5,
+  "leader"
+ ],
+ "TRAINER_WINONA_1": [
+  6,
+  "leader"
+ ],
+ "TRAINER_TATE_AND_LIZA_1": [
+  7,
+  "leader"
+ ],
+ "TRAINER_JUAN_1": [
+  8,
+  "leader"
+ ],
+ "TRAINER_SIDNEY": [
+  9,
+  "leader"
+ ],
+ "TRAINER_PHOEBE": [
+  9,
+  "leader"
+ ],
+ "TRAINER_GLACIA": [
+  9,
+  "leader"
+ ],
+ "TRAINER_DRAKE": [
+  9,
+  "leader"
+ ],
+ "TRAINER_WALLACE": [
+  9,
+  "leader"
+ ]
+}

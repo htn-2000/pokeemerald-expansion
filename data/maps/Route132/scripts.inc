@@ -32,7 +32,7 @@ Route132_EventScript_Darcy::
 	end
 
 Route132_EventScript_Jonathan::
-	trainerbattle_single TRAINER_JONATHAN, Route132_Text_JonathanIntro, Route132_Text_JonathanDefeat
+	trainerbattle_single TRAINER_JONATHAN, Route132_Text_JonathanIntro, Route132_Text_JonathanDefeat, Route132_EventScript_JonathanReward
 	msgbox Route132_Text_JonathanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -41,3 +41,8 @@ Route132_EventScript_Makayla::
 	msgbox Route132_Text_MakaylaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+
+Route132_EventScript_JonathanReward::
+	giveitem ITEM_ABILITY_PATCH
+	release
+	end

@@ -3,7 +3,7 @@ OldaleTown_MapScripts::
 	.byte 0
 
 OldaleTown_OnTransition:
-	call Common_EventScript_SetupRivalGfxId
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_ADVENTURE
 	setflag FLAG_VISITED_OLDALE_TOWN
 	call_if_unset FLAG_ADVENTURE_STARTED, OldaleTown_EventScript_BlockWestEntrance
 	call_if_unset FLAG_RECEIVED_POTION_OLDALE, OldaleTown_EventScript_MoveMartEmployee
@@ -382,16 +382,48 @@ OldaleTown_Text_FinishedSketchingFootprints:
 	.string "own footprints…$"
 
 OldaleTown_Text_MayLetsGoBack:
-	.string "MAY: {PLAYER}{KUN}!\n"
-	.string "Over here!\l"
-	.string "Let's hurry home!$"
+	.string "-A whisper brushes past your ear…-\p"
+	.string "???: …This way.\p"
+	.string "-You feel an urge to head back\n"
+	.string "to the lab…-$"
 
 OldaleTown_Text_BrendanLetsGoBack:
-	.string "BRENDAN: I'm heading back to my dad's\n"
-	.string "LAB now.\l"
-	.string "{PLAYER}, you should hustle back, too.$"
+	.string "-A whisper brushes past your ear…-\p"
+	.string "???: …This way.\p"
+	.string "-You feel an urge to head back\n"
+	.string "to the lab…-$"
 
 OldaleTown_Text_TownSign:
 	.string "OLDALE TOWN\n"
 	.string "“Where things start off scarce.”$"
 
+
+OldaleTown_EventScript_OldRodFisherman::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_OLD_ROD, OldaleTown_EventScript_FisherAfter
+	msgbox OldaleTown_Text_FisherGive, MSGBOX_DEFAULT
+	giveitem ITEM_OLD_ROD
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_OLD_ROD
+	msgbox OldaleTown_Text_FisherAdvice, MSGBOX_DEFAULT
+	release
+	end
+
+OldaleTown_EventScript_FisherAfter::
+	msgbox OldaleTown_Text_FisherAfter, MSGBOX_DEFAULT
+	release
+	end
+
+OldaleTown_Text_FisherGive:
+	.string "Heading out with your first POKéMON?\n"
+	.string "Then you'll want one of these!$"
+
+OldaleTown_Text_FisherAdvice:
+	.string "Face any water and use the OLD ROD.\p"
+	.string "Every pond and beach has its own\n"
+	.string "POKéMON biting. Try them all!$"
+
+OldaleTown_Text_FisherAfter:
+	.string "Caught anything good yet?\n"
+	.string "Keep casting!$"

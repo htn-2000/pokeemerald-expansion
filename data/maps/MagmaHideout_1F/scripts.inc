@@ -1,5 +1,6 @@
 MagmaHideout_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, MagmaHideout_1F_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, Story_MagmaHideout_1F_OnFrame
 	.byte 0
 
 MagmaHideout_1F_OnTransition:
@@ -17,11 +18,10 @@ MagmaHideout_1F_EventScript_Grunt2::
 	end
 
 MagmaHideout_1F_Text_Grunt1Intro:
-	.string "When TEAM MAGMA has roll call, we get\n"
-	.string "important guarding assignments in\l"
-	.string "the order that we line up.\p"
-	.string "That's why I'm stuck off in this corner.\n"
-	.string "I'm always late to roll call!$"
+	.string "I'm always late to roll call, so I\n"
+	.string "always get this corner.\p"
+	.string "…Hey! You're the BOSS's kid! He's\n"
+	.string "going to be SO mad you got in!$"
 
 MagmaHideout_1F_Text_Grunt1Defeat:
 	.string "I'm always late for training sessions,\n"
@@ -29,25 +29,29 @@ MagmaHideout_1F_Text_Grunt1Defeat:
 	.string "I hate to say it, but I'm wimpy…$"
 
 MagmaHideout_1F_Text_Grunt1PostBattle:
-	.string "Okay, I'll try to put a little more\n"
-	.string "effort into things from now on…$"
+	.string "The BOSS is tough on everyone.\n"
+	.string "Says it's because he cares.\p"
+	.string "Probably tougher on you, huh?$"
 
 MagmaHideout_1F_Text_Grunt2Intro:
-	.string "Our leader told us to dig into\n"
-	.string "MT. CHIMNEY, so we dug and dug.\p"
-	.string "And in the course of digging, we came\n"
-	.string "across something that blew our minds!\p"
-	.string "What did we find?\p"
-	.string "Fuhahaha!\n"
-	.string "I'll tell you if you beat me!$"
+	.string "Our leader told us to dig into MT.\n"
+	.string "CHIMNEY, and we found something\l"
+	.string "huge!\p"
+	.string "I'll tell you if you beat me!\n"
+	.string "…Wait, the BOSS said not to tell\l"
+	.string "YOU anything.$"
 
 MagmaHideout_1F_Text_Grunt2Defeat:
 	.string "Arrgh!\n"
 	.string "Taken down!$"
 
 MagmaHideout_1F_Text_Grunt2PostBattle:
-	.string "I won't tell you after all.\n"
-	.string "You'll find out when you get there!\p"
-	.string "It'd be better if you saved surprises\n"
-	.string "to the end, don't you think?$"
+	.string "I'm not telling. You'll find out\n"
+	.string "when you get there.\p"
+	.string "Your dad likes his surprises. Must\n"
+	.string "run in the family.$"
 
+
+Story_MagmaHideout_1F_OnFrame:
+	map_script_2 VAR_UNUSED_0x40F9, 0, Story_Hideout_Intro
+	.2byte 0

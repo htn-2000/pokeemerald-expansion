@@ -60,6 +60,7 @@ Route124_EventScript_Lila::
 	end
 
 Route124_EventScript_RegisterLila::
+	giveitem ITEM_NEVER_MELT_ICE
 	msgbox Route124_Text_LilaRoyRegister, MSGBOX_DEFAULT
 	register_matchcall TRAINER_LILA_AND_ROY_1
 	release
@@ -79,6 +80,7 @@ Route124_EventScript_Roy::
 	end
 
 Route124_EventScript_RegisterRoy::
+	giveitem ITEM_NEVER_MELT_ICE
 	msgbox Route124_Text_LilaRoyRegister, MSGBOX_DEFAULT
 	register_matchcall TRAINER_LILA_AND_ROY_1
 	release

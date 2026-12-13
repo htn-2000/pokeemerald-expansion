@@ -1,0 +1,63 @@
+Test_Setup::
+	givemon SPECIES_MEWTWO, 100, item=ITEM_MEWTWONITE_Y, move1=MOVE_AURA_SPHERE, move2=MOVE_SHADOW_BALL, move3=MOVE_EARTH_POWER, move4=MOVE_FLAMETHROWER
+	givemon SPECIES_RAYQUAZA, 100
+	setflag FLAG_SYS_POKEMON_GET
+	setflag FLAG_SYS_POKEDEX_GET
+	setflag FLAG_SYS_POKENAV_GET
+	setflag FLAG_SYS_B_DASH
+	setflag FLAG_RECEIVED_RUNNING_SHOES
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	end
+
+Test_BoatCall::
+	lockall
+	pokenavcall Route104_Text_DadPokenavCall
+	waitmessage
+	delay 30
+	msgbox Route104_Text_RegisteredDadInPokenav, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+Test_MegaMons::
+	givemon SPECIES_VENUSAUR, 60
+	givemon SPECIES_LUCARIO, 60
+	end
+
+Test_Surfer::
+	givemon SPECIES_LAPRAS, 60, move1=MOVE_SURF, move2=MOVE_ICE_BEAM
+	setflag FLAG_BADGE05_GET
+	end
+
+Test_RockSmash::
+	lockall
+	special RockSmashWildEncounter
+	goto_if_eq VAR_RESULT, FALSE, Test_RockSmashEnd
+	waitstate
+Test_RockSmashEnd::
+	releaseall
+	end
+
+Test_BuffA::
+	givemon SPECIES_SHIFTRY, 60, move1=MOVE_LEAF_BLADE, move2=MOVE_NIGHT_SLASH, move3=MOVE_AIR_SLASH, move4=MOVE_SACRED_SWORD
+	givemon SPECIES_FARFETCHD, 60, item=ITEM_LEEK, move1=MOVE_LEAF_BLADE, move2=MOVE_NIGHT_SLASH, move3=MOVE_BRAVE_BIRD, move4=MOVE_SWORDS_DANCE
+	givemon SPECIES_MIENSHAO, 60, move1=MOVE_HIGH_JUMP_KICK, move2=MOVE_KNOCK_OFF, move3=MOVE_UPPER_HAND, move4=MOVE_BULK_UP
+	givemon SPECIES_SKELEDIRGE, 60, move1=MOVE_TORCH_SONG, move2=MOVE_SHADOW_BALL, move3=MOVE_SLACK_OFF, move4=MOVE_WILL_O_WISP
+	end
+
+Test_BuffB::
+	givemon SPECIES_DRIFBLIM, 60, item=ITEM_FLYING_GEM, move1=MOVE_ACROBATICS, move2=MOVE_SHADOW_BALL, move3=MOVE_WILL_O_WISP, move4=MOVE_STRENGTH_SAP
+	givemon SPECIES_MAROWAK, 60, item=ITEM_THICK_CLUB, move1=MOVE_BONEMERANG, move2=MOVE_DOUBLE_EDGE, move3=MOVE_SWORDS_DANCE, move4=MOVE_ROCK_SLIDE
+	givemon SPECIES_SNORLAX, 60, move1=MOVE_BODY_SLAM, move2=MOVE_CRUNCH, move3=MOVE_REST, move4=MOVE_EARTHQUAKE
+	givemon SPECIES_HATTERENE, 60, move1=MOVE_PSYCHIC, move2=MOVE_DAZZLING_GLEAM, move3=MOVE_CALM_MIND, move4=MOVE_MYSTICAL_FIRE
+	end
+
+Test_BuffC::
+	givemon SPECIES_NUZLEAF, 30, move1=MOVE_RAZOR_LEAF, move2=MOVE_NIGHT_SLASH, move3=MOVE_AIR_SLASH, move4=MOVE_FAKE_OUT
+	givemon SPECIES_MIENFOO, 30, move1=MOVE_DRAIN_PUNCH, move2=MOVE_BULK_UP, move3=MOVE_FAKE_OUT, move4=MOVE_U_TURN
+	givemon SPECIES_CINCCINO, 30
+	givemon SPECIES_SNOM, 30
+	end

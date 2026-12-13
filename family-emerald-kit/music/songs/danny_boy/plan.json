@@ -1,0 +1,18 @@
+{
+  "title": "The Londonderry Air (Danny Boy), traditional Irish (Petrie, 1855)",
+  "source": "dannyboy-source.mid",
+  "tempo_bpm": 56,
+  "beats_per_bar": 4,
+  "start_beat": 0,
+  "end_beat": 136,
+  "loop_start_beat": 8,
+  "transpose": 3,
+  "tempo_map": [[8, 56], [128, 52], [131, 48], [134, 44]],
+  "tracks": [
+    {"name": "melody", "from": [1], "program": 48, "max_poly": 1, "volume": 110, "pan": 6},
+    {"name": "horn",   "from": [2], "program": 60, "max_poly": 1, "volume": 64,  "pan": -14},
+    {"name": "harp",   "from": [3], "program": 46, "max_poly": 2, "volume": 72,  "pan": -6},
+    {"name": "pad",    "from": [4], "program": 81, "max_poly": 1, "volume": 16,  "pan": 18},
+    {"name": "bass",   "from": [5], "program": 87, "max_poly": 1, "volume": 60}
+  ]
+}

@@ -174,8 +174,10 @@ Route121_Text_OkayMoveOutToMtPyre:
 
 Route121_Text_AheadLoomsMtPyre:
 	.string "Ahead looms MT. PYRE…\p"
-	.string "It is a natural monument to the spirits \n"
-	.string "of departed POKéMON…$"
+	.string "It is a natural monument to the\n"
+	.string "spirits of departed POKéMON…\p"
+	.string "Many who climb it carry words they\n"
+	.string "never said. Never go to bed angry.$"
 
 Route121_Text_MtPyrePierSign:
 	.string "MT. PYRE PIER\p"

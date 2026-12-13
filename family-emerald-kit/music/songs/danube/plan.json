@@ -1,0 +1,18 @@
+{
+  "title": "Ivanovici, Waves of the Danube (Valurile Dunarii), first waltz, bars 1-64",
+  "source": "donauwellen-wima.mid",
+  "tempo_bpm": 138,
+  "beats_per_bar": 3,
+  "start_beat": 3,
+  "end_beat": 194,
+  "loop_start_beat": 4.9,
+  "tempo_map": [[4.9, 138], [185, 132], [188, 124], [191, 112]],
+  "_loudness_note": "2026-12-05 final sweep: track volumes x1.17 and velocity_scale 1.35, the theme measured 6 dB under vanilla town music",
+  "tracks": [
+    {"name": "melody", "velocity_scale": 1.35,  "from": [1], "program": 48, "pick": "top",       "max_poly": 1, "volume": 127, "pan": 6},
+    {"name": "inner", "velocity_scale": 1.35,   "from": [1], "program": 60, "pick": "below_top", "max_poly": 1, "volume": 68,  "pan": -14, "min_len": 0.9},
+    {"name": "harp", "velocity_scale": 1.35,    "from": [2], "program": 46, "pick": "top",       "max_poly": 2, "volume": 82,  "pan": -8},
+    {"name": "bass", "velocity_scale": 1.35,    "from": [3], "program": 87, "pick": "bottom",    "max_poly": 1, "volume": 78},
+    {"name": "shimmer", "velocity_scale": 1.35, "from": [1], "program": 81, "pick": "top",       "max_poly": 1, "volume": 21,  "pan": 22, "octave": 1, "min_len": 1.5}
+  ]
+}

@@ -229,7 +229,7 @@ Route118_EventScript_RematchDalton::
 	end
 
 Route118_EventScript_Perry::
-	trainerbattle_single TRAINER_PERRY, Route118_Text_PerryIntro, Route118_Text_PerryDefeat
+	trainerbattle_single TRAINER_PERRY, Route118_Text_PerryIntro, Route118_Text_PerryDefeat, Route118_EventScript_PerryReward
 	msgbox Route118_Text_PerryPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -244,22 +244,19 @@ Route118_EventScript_Deandre::
 	end
 
 Route118_Text_StevenQuestions:
-	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
-	.string "It's me, STEVEN!\n"
-	.string "We met in the cave near DEWFORD.\p"
+	.string "SALMAN: {PLAYER}! Ahlan!\p"
+	.string "We meet again! Not in a cave this\n"
+	.string "time, alhamdulillah.\p"
 	.string "Have you met many kinds of POKéMON\n"
-	.string "since I last saw you?\p"
-	.string "There are many, many kinds of POKéMON\n"
-	.string "in this wide world of ours.\p"
-	.string "If you wanted to raise only your\n"
-	.string "favorites, that's fine.\p"
-	.string "Perhaps you find it more fun to raise\n"
-	.string "all sorts of POKéMON.\p"
-	.string "As a TRAINER of POKéMON,\n"
-	.string "what do you think?\p"
-	.string "Of course, it's not any of my business.\p"
-	.string "It would be nice if we were to meet\n"
-	.string "again somewhere.$"
+	.string "since GRANITE CAVE?\p"
+	.string "Back home, a falconer trusts one\n"
+	.string "bird with everything.\p"
+	.string "Here, I see TRAINERS raise all sorts\n"
+	.string "of POKéMON. Both ways are good.\p"
+	.string "As a TRAINER, what do you think?\p"
+	.string "Ha, take your time. MR. STONE is\n"
+	.string "waiting for my report, so I must go.\p"
+	.string "Ma'a salama, my friend!$"
 
 Route118_Text_YouAgreeGoodRodIsGood:
 	.string "Hmm!\n"
@@ -298,3 +295,8 @@ Route118_Text_RouteSign119:
 	.string "ROUTE 118\n"
 	.string "{UP_ARROW} ROUTE 119$"
 
+
+Route118_EventScript_PerryReward::
+	giveitem ITEM_SHARP_BEAK
+	release
+	end

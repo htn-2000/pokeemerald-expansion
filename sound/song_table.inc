@@ -565,6 +565,35 @@ gSongTable::
 	song mus_rg_trainer_tower, MUSIC_PLAYER_BGM, 0
 	song mus_rg_slow_pallet, MUSIC_PLAYER_BGM, 0
 	song mus_rg_teachy_tv_menu, MUSIC_PLAYER_BGM, 0
+	song mus_nimrod, MUSIC_PLAYER_BGM, 0
+	song mus_rach2, MUSIC_PLAYER_BGM, 0
+	song mus_passacaglia, MUSIC_PLAYER_BGM, 0
+	song mus_nocturne20, MUSIC_PLAYER_BGM, 0
+	song mus_saturday_waltz, MUSIC_PLAYER_BGM, 0
+	song mus_isle_of_the_dead, MUSIC_PLAYER_BGM, 0
+	song mus_waves_of_the_danube, MUSIC_PLAYER_BGM, 0
+	song mus_oh_susanna, MUSIC_PLAYER_BGM, 0
+	song mus_danny_boy, MUSIC_PLAYER_BGM, 0
+	song mus_vs_magma, MUSIC_PLAYER_BGM, 0
+	song mus_vs_aqua, MUSIC_PLAYER_BGM, 0
+	song mus_vs_tomas, MUSIC_PLAYER_BGM, 0
+	song mus_vs_tracey, MUSIC_PLAYER_BGM, 0
+	song mus_sunken_cathedral, MUSIC_PLAYER_BGM, 0
+	song mus_vs_gsandy, MUSIC_PLAYER_BGM, 0
+	song mus_vs_ariz, MUSIC_PLAYER_BGM, 0
+	song mus_vs_tate, MUSIC_PLAYER_BGM, 0
+	song mus_vs_kip, MUSIC_PLAYER_BGM, 0
+	song mus_city_rhapsody, MUSIC_PLAYER_BGM, 0
+	song mus_littleroot_goin_home, MUSIC_PLAYER_BGM, 0
+	song mus_mauville_entertainer, MUSIC_PLAYER_BGM, 0
+	song mus_fortree_morning, MUSIC_PLAYER_BGM, 0
+	song mus_mossdeep_clair, MUSIC_PLAYER_BGM, 0
+	song mus_ever_grande_pomp, MUSIC_PLAYER_BGM, 0
+	song mus_rach2_adagio, MUSIC_PLAYER_BGM, 0
+	song mus_cave_of_origin_toccata, MUSIC_PLAYER_BGM, 0
+	song mus_shoal_cave_neptune, MUSIC_PLAYER_BGM, 0
+	song mus_victory_road_zarathustra, MUSIC_PLAYER_BGM, 0
+	song mus_league_hungarian5, MUSIC_PLAYER_BGM, 0
 	song ph_trap_blend, MUSIC_PLAYER_SE2, 2
 	song ph_trap_held, MUSIC_PLAYER_SE2, 2
 	song ph_trap_solo, MUSIC_PLAYER_SE2, 2

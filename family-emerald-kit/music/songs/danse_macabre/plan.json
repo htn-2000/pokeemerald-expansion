@@ -1,0 +1,15 @@
+{
+  "title": "Saint-Saens, Danse macabre Op. 40 (Elite Four G. Sandy)",
+  "source": "danse-source.mid",
+  "tempo_bpm": 176, "beats_per_bar": 3,
+  "start_beat": 0, "end_beat": 180, "loop_start_beat": 24,
+  "tracks": [
+    {"name": "violin",   "from": [1], "program": 40, "max_poly": 1, "volume": 104, "pan": 8},
+    {"name": "vln_chip", "from": [1], "program": 80, "max_poly": 1, "volume": 12, "pan": -10},
+    {"name": "xylo",     "from": [2], "program": 13, "max_poly": 1, "volume": 72, "pan": -20},
+    {"name": "pizz",     "from": [3], "program": 45, "pick": "top", "max_poly": 2, "volume": 74, "pan": 16},
+    {"name": "bass",     "from": [4], "program": 87, "max_poly": 1, "volume": 66},
+    {"name": "timp",     "from": [5], "program": 47, "max_poly": 1, "volume": 80},
+    {"name": "hats", "generate": "hats", "program": 127, "hat_note": 84, "volume": 28}
+  ]
+}

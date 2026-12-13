@@ -1,0 +1,115 @@
+{
+ "title": "Brahms, Hungarian Dance No. 5 (Pokemon League halls and Elite Four rooms)",
+ "source": "hungarian5-source.mid",
+ "tempo_bpm": 126,
+ "beats_per_bar": 2,
+ "start_beat": 0,
+ "end_beat": 160,
+ "loop_start_beat": 0,
+ "tempo_map": [
+  [
+   0,
+   126
+  ],
+  [
+   12,
+   100
+  ],
+  [
+   14,
+   126
+  ],
+  [
+   28,
+   100
+  ],
+  [
+   30,
+   126
+  ],
+  [
+   76,
+   100
+  ],
+  [
+   78,
+   126
+  ],
+  [
+   92,
+   100
+  ],
+  [
+   94,
+   126
+  ],
+  [
+   140,
+   100
+  ],
+  [
+   142,
+   126
+  ],
+  [
+   156,
+   100
+  ],
+  [
+   158,
+   126
+  ]
+ ],
+ "tracks": [
+  {
+   "name": "violin",
+   "from": [
+    1
+   ],
+   "program": 40,
+   "max_poly": 1,
+   "volume": 108,
+   "pan": -8
+  },
+  {
+   "name": "flute",
+   "from": [
+    2
+   ],
+   "program": 73,
+   "max_poly": 1,
+   "volume": 92,
+   "pan": 12
+  },
+  {
+   "name": "comp",
+   "from": [
+    3
+   ],
+   "program": 45,
+   "pick": "top",
+   "max_poly": 2,
+   "volume": 76,
+   "pan": 14
+  },
+  {
+   "name": "bass",
+   "from": [
+    4
+   ],
+   "program": 42,
+   "max_poly": 1,
+   "volume": 96,
+   "pan": -4
+  },
+  {
+   "name": "timpani",
+   "from": [
+    5
+   ],
+   "program": 47,
+   "max_poly": 1,
+   "volume": 100
+  }
+ ]
+}

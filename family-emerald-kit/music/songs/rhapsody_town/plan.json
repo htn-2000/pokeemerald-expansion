@@ -1,0 +1,95 @@
+{
+ "title": "Gershwin, Rhapsody in Blue, relaxed town version",
+ "source": "rhapsody-town-source.mid",
+ "tempo_bpm": 104,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 156,
+ "loop_start_beat": 8,
+ "tracks": [
+  {
+   "name": "piano",
+   "from": [
+    1
+   ],
+   "program": 1,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 114,
+   "pan": 6
+  },
+  {
+   "name": "trumpet",
+   "from": [
+    2
+   ],
+   "program": 59,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 105,
+   "pan": -8
+  },
+  {
+   "name": "sax",
+   "from": [
+    3
+   ],
+   "program": 65,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 105,
+   "pan": -8
+  },
+  {
+   "name": "strings",
+   "from": [
+    4
+   ],
+   "program": 49,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 73,
+   "pan": 18
+  },
+  {
+   "name": "comp",
+   "from": [
+    5
+   ],
+   "program": 1,
+   "pick": "top",
+   "max_poly": 1,
+   "volume": 69,
+   "pan": -16,
+   "staccato": 0.5
+  },
+  {
+   "name": "comp2",
+   "from": [
+    5
+   ],
+   "program": 81,
+   "pick": "below_top",
+   "max_poly": 1,
+   "volume": 18,
+   "pan": 16,
+   "staccato": 0.4
+  },
+  {
+   "name": "bass",
+   "from": [
+    6
+   ],
+   "program": 87,
+   "max_poly": 1,
+   "volume": 73
+  },
+  {
+   "name": "hats",
+   "generate": "hats",
+   "program": 127,
+   "hat_note": 84,
+   "volume": 22
+  }
+ ]
+}

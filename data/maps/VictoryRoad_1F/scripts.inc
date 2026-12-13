@@ -38,6 +38,7 @@ VictoryRoad_1F_EventScript_WallyBattleTrigger2::
 VictoryRoad_1F_EventScript_WallyEntranceBattle::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
+	playbgm MUS_NOCTURNE20, FALSE
 	msgbox VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_WALLY_VR_1, VictoryRoad_1F_Text_WallyEntranceDefeat
 	msgbox VictoryRoad_1F_Text_WallyPostEntranceBattle, MSGBOX_DEFAULT
@@ -119,41 +120,51 @@ VictoryRoad_1F_EventScript_Katelynn::
 	end
 
 VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore:
-	.string "WALLY: Hi! {PLAYER}!\p"
-	.string "I bet you're surprised to see me here!\p"
-	.string "I made it all the way here, and it's\n"
-	.string "all thanks to you!\p"
-	.string "{PLAYER}, losing to you that time\n"
-	.string "made me stronger!\p"
-	.string "But I'm not going to lose anymore!\p"
-	.string "I'm going to win! For the POKéMON who\n"
-	.string "gave me courage and strength!\p"
-	.string "Okay… Here I come!$"
+	.string "…\p"
+	.string "…\p"
+	.string "…\p"
+	.string "???: …When it's all said and\n"
+	.string "done…\p"
+	.string "It will be MY name on the wall.\p"
+	.string "It will be MY generation that\n"
+	.string "stretches.\p"
+	.string "For every adventure…\n"
+	.string "and every desire to consume…\p"
+	.string "For every tear…\n"
+	.string "For every yearn…\p"
+	.string "For every snap…\n"
+	.string "And for every second alone.\p"
+	.string "Nothing will get in the way.\p"
+	.string "I will WIN.$"
 
 VictoryRoad_1F_Text_WallyEntranceDefeat:
-	.string "Wow!\n"
-	.string "{PLAYER}, you are strong, after all!$"
+	.string "…How?\n"
+	.string "…Why do you feel so familiar?$"
 
 VictoryRoad_1F_Text_WallyPostEntranceBattle:
-	.string "WALLY: I couldn't beat you today,\n"
-	.string "{PLAYER}, but one of these days, I'll\l"
-	.string "catch up to you!$"
+	.string "???: …Go on. The LEAGUE is\n"
+	.string "waiting.\p"
+	.string "…And so am I.$"
 
 VictoryRoad_1F_Text_WallyIntro:
-	.string "WALLY: Hi! {PLAYER}!\p"
-	.string "I've gotten stronger since that last\n"
-	.string "time! I wanted to show you, {PLAYER}!\p"
-	.string "Okay… Here I come!$"
+	.string "STEVEN: So you're the CHAMPION\n"
+	.string "of this HOENN.\p"
+	.string "Where I come from, that title\n"
+	.string "belongs to me.\p"
+	.string "I crossed a long way to see who\n"
+	.string "stands in my place here.\p"
+	.string "Show me what kind of CHAMPION\n"
+	.string "you are!$"
 
 VictoryRoad_1F_Text_WallyDefeat:
-	.string "Wow!\n"
-	.string "{PLAYER}, you are strong, after all!$"
+	.string "I see…\n"
+	.string "This world chose well.$"
 
 VictoryRoad_1F_Text_WallyPostBattle:
-	.string "WALLY: I couldn't beat you this time,\n"
-	.string "too… But one of these days, {PLAYER},\l"
-	.string "I'm going to catch up to you…\p"
-	.string "And challenge the POKéMON LEAGUE!$"
+	.string "STEVEN: In my world, I stand where\n"
+	.string "you stand now.\p"
+	.string "Here, it belongs to you.\n"
+	.string "Take good care of it, CHAMPION.$"
 
 VictoryRoad_1F_Text_EdgarIntro:
 	.string "I've made it this far a couple times,\n"
@@ -177,8 +188,12 @@ VictoryRoad_1F_Text_AlbertDefeat:
 
 VictoryRoad_1F_Text_AlbertPostBattle:
 	.string "I lost here…\p"
-	.string "That means I lack the qualifications\n"
-	.string "to become the CHAMPION…$"
+	.string "That means I lack the\n"
+	.string "qualifications to become the\l"
+	.string "CHAMPION…\p"
+	.string "Vaulting ambition, which o'erleaps\n"
+	.string "itself… and falls on the other\l"
+	.string "side. That's me.$"
 
 VictoryRoad_1F_Text_HopeIntro:
 	.string "This seemingly infinite and harsh road\n"
@@ -200,11 +215,15 @@ VictoryRoad_1F_Text_QuincyDefeat:
 	.string "Well done!$"
 
 VictoryRoad_1F_Text_QuincyPostBattle:
-	.string "Getting through here safely--that's\n"
-	.string "the final test for any TRAINER aiming\l"
-	.string "to become the POKéMON CHAMPION.\p"
+	.string "Getting through here\n"
+	.string "safely--that's the final test for\l"
+	.string "any TRAINER aiming to become the\l"
+	.string "POKéMON CHAMPION.\p"
 	.string "That's why it's called the VICTORY\n"
-	.string "ROAD.$"
+	.string "ROAD.\p"
+	.string "Success isn't final. Failure isn't\n"
+	.string "fatal. It's the courage to\l"
+	.string "continue that counts.$"
 
 VictoryRoad_1F_Text_KatelynnIntro:
 	.string "I have nothing to say to anyone\n"
@@ -214,5 +233,8 @@ VictoryRoad_1F_Text_KatelynnDefeat:
 	.string "This is a disgrace…$"
 
 VictoryRoad_1F_Text_KatelynnPostBattle:
-	.string "Humph, go right on ahead.\n"
-	.string "See if I care.$"
+	.string "Humph, go right on ahead. See if I\n"
+	.string "care.\p"
+	.string "Ambition is the last refuge of the\n"
+	.string "failure. …I read that. I didn't\l"
+	.string "like it.$"

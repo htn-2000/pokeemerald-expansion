@@ -64,6 +64,72 @@ static void HealPlayerBoxes(void)
     }
 }
 
+
+// ---- Family Emerald: gift Pokemon bonuses (gift-ivs-metloc.py) ----
+struct GiftMetLoc { u16 species; u8 mapsec; };
+static const struct GiftMetLoc sGiftMetLocs[] = {
+    {SPECIES_TREECKO, MAPSEC_GIFT_BIRCHS_BAG},
+    {SPECIES_TORCHIC, MAPSEC_GIFT_BIRCHS_BAG},
+    {SPECIES_MUDKIP, MAPSEC_GIFT_BIRCHS_BAG},
+    {SPECIES_PAWNIARD, MAPSEC_GIFT_KIPS_GIFT},
+    {SPECIES_ONIX, MAPSEC_GIFT_TATES_GIFT},
+    {SPECIES_LILEEP, MAPSEC_GIFT_DEVON_LAB},
+    {SPECIES_ANORITH, MAPSEC_GIFT_DEVON_LAB},
+    {SPECIES_CASTFORM_NORMAL, MAPSEC_GIFT_WEATHER_LAB},
+    {SPECIES_CASTFORM, MAPSEC_GIFT_WEATHER_LAB},
+    {SPECIES_BELDUM, MAPSEC_GIFT_TATES_LETTER},
+    {SPECIES_CHIKORITA, MAPSEC_GIFT_BIRCHS_LAB},
+    {SPECIES_CYNDAQUIL, MAPSEC_GIFT_BIRCHS_LAB},
+    {SPECIES_TOTODILE, MAPSEC_GIFT_BIRCHS_LAB},
+    {SPECIES_SMOOCHUM, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_ELEKID, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_MAGBY, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_HAPPINY, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_TAUROS, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_MILTANK, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_PINSIR, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_HERACROSS, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_DRUDDIGON, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_HAWLUCHA, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_ROTOM, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_TOXEL, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_LARVITAR, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_BAGON, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_AXEW, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_FRIGIBAX, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_DRATINI, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_DEINO, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_GOOMY, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_GIBLE, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_JANGMO_O, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_DREEPY, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_CELEBI, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_VICTINI, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_SHAYMIN, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_KELDEO, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_MAGEARNA, MAPSEC_GIFT_GAME_CORNER},
+    {SPECIES_HOOPA, MAPSEC_GIFT_GAME_CORNER},
+};
+
+static void FamilyGiftBonuses(struct Pokemon *mon)
+{
+    u32 i;
+    u8 iv = MAX_PER_STAT_IVS;
+    u16 species = GetMonData(mon, MON_DATA_SPECIES);
+    for (i = 0; i < NUM_STATS; i++)
+        SetMonData(mon, MON_DATA_HP_IV + i, &iv);
+    for (i = 0; i < ARRAY_COUNT(sGiftMetLocs); i++)
+    {
+        if (sGiftMetLocs[i].species == species)
+        {
+            metloc_u8_t loc = sGiftMetLocs[i].mapsec;
+            SetMonData(mon, MON_DATA_MET_LOCATION, &loc);
+            break;
+        }
+    }
+    CalculateMonStats(mon);
+}
+
 u8 ScriptGiveEgg(enum Species species)
 {
     struct Pokemon mon;
@@ -72,6 +138,14 @@ u8 ScriptGiveEgg(enum Species species)
     CreateEgg(&mon, species, TRUE);
     isEgg = TRUE;
     SetMonData(&mon, MON_DATA_IS_EGG, &isEgg);
+    {
+        u32 i;
+        u8 iv = MAX_PER_STAT_IVS;
+        metloc_u8_t loc = MAPSEC_GIFT_HOT_SPRINGS;
+        for (i = 0; i < NUM_STATS; i++)
+            SetMonData(&mon, MON_DATA_HP_IV + i, &iv);
+        SetMonData(&mon, MON_DATA_MET_LOCATION, &loc);
+    }
 
     return GiveCapturedMonToPlayer(&mon);
 }
@@ -372,7 +446,10 @@ u32 ScriptGiveMonParameterized(u8 side, u8 slot, struct PokemonTemplate *monTemp
     CreateMonFromTemplate(&mon, monTemplate);
 
     if (side == B_SIDE_PLAYER)
+    {
+        FamilyGiftBonuses(&mon);
         return GiveScriptedMonToPlayer(&mon, slot);
+    }
 
     assertf(slot < PARTY_SIZE, "invalid slot: %d", slot)
     {
@@ -394,6 +471,7 @@ u32 ScriptGiveMon(enum Species species, u8 level, enum Item item)
         heldItem[1] = item >> 8;
         SetMonData(&mon, MON_DATA_HELD_ITEM, heldItem);
     }
+    FamilyGiftBonuses(&mon);
 
     return GiveScriptedMonToPlayer(&mon, PARTY_SIZE);
 }
@@ -542,4 +620,45 @@ void Script_GiveRandomBerry(struct ScriptContext *ctx)
     enum BerryId hiBerry = ScriptReadByte(ctx);
 
     gSpecialVar_Result = BerryTypeToItemId(RandomUniform(RNG_RANDOM_BERRY, loBerry, hiBerry));
+}
+
+// ---- Family Emerald: Mauville Game Corner prize claim (casino-claim.py) ----
+#include "caps.h"
+static const u16 sCasinoTier2[] = { SPECIES_SMOOCHUM, SPECIES_ELEKID, SPECIES_MAGBY, SPECIES_HAPPINY };
+static const u16 sCasinoTier3[] = { SPECIES_TAUROS, SPECIES_MILTANK, SPECIES_PINSIR, SPECIES_HERACROSS };
+static const u16 sCasinoTier4[] = { SPECIES_DRUDDIGON, SPECIES_HAWLUCHA, SPECIES_ROTOM, SPECIES_TOXEL };
+static const u16 sCasinoTier5[] = { SPECIES_LARVITAR, SPECIES_BAGON, SPECIES_AXEW, SPECIES_FRIGIBAX };
+static const u16 sCasinoTier6[] = { SPECIES_DRATINI, SPECIES_DEINO, SPECIES_GOOMY };
+static const u16 sCasinoTier7[] = { SPECIES_GIBLE, SPECIES_JANGMO_O, SPECIES_DREEPY };
+static const u16 sCasinoTier8[] = { SPECIES_CELEBI, SPECIES_VICTINI, SPECIES_SHAYMIN, SPECIES_KELDEO, SPECIES_MAGEARNA, SPECIES_HOOPA };
+static const struct { const u16 *list; u8 count; } sCasinoTiers[] = {
+    {sCasinoTier2, ARRAY_COUNT(sCasinoTier2)},
+    {sCasinoTier3, ARRAY_COUNT(sCasinoTier3)},
+    {sCasinoTier4, ARRAY_COUNT(sCasinoTier4)},
+    {sCasinoTier5, ARRAY_COUNT(sCasinoTier5)},
+    {sCasinoTier6, ARRAY_COUNT(sCasinoTier6)},
+    {sCasinoTier7, ARRAY_COUNT(sCasinoTier7)},
+    {sCasinoTier8, ARRAY_COUNT(sCasinoTier8)},
+};
+
+// Out: VAR_0x8004 = species, VAR_0x8005 = level, VAR_0x8006 = badge count.
+void FamilyCasinoRoll(void)
+{
+    u32 i, badges = 0, tier, idx, otId, level;
+    for (i = FLAG_BADGE01_GET; i <= FLAG_BADGE08_GET; i++)
+        if (FlagGet(i))
+            badges++;
+    tier = (badges < 2) ? 0 : badges - 2;
+    if (tier >= ARRAY_COUNT(sCasinoTiers))
+        tier = ARRAY_COUNT(sCasinoTiers) - 1;
+    otId = READ_OTID_FROM_SAVE;
+    idx = ((otId ^ (otId >> 16)) * 2654435761u + badges * 40503u) >> 8;
+    idx %= sCasinoTiers[tier].count;
+    level = GetCurrentLevelCap();
+    level = (level > 5 + 5) ? level - 5 : 5;
+    if (level > MAX_LEVEL)
+        level = MAX_LEVEL;
+    gSpecialVar_0x8004 = sCasinoTiers[tier].list[idx];
+    gSpecialVar_0x8005 = level;
+    gSpecialVar_0x8006 = badges;
 }

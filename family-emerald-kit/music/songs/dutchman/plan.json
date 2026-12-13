@@ -1,0 +1,15 @@
+{
+  "title": "Wagner, Der fliegende Hollaender Overture, storm and horn call (Team Aqua battle)",
+  "source": "dutchman-source.mid",
+  "tempo_bpm": 189, "beats_per_bar": 3,
+  "start_beat": 0, "end_beat": 84, "loop_start_beat": 0,
+  "tracks": [
+    {"name": "tremolo", "from": [1], "program": 48, "max_poly": 1, "volume": 88, "pan": 10},
+    {"name": "horn",    "from": [2], "program": 60, "max_poly": 1, "volume": 112, "pan": -8},
+    {"name": "brass",   "from": [3], "program": 60, "pick": "bottom", "max_poly": 1, "volume": 74, "pan": -18},
+    {"name": "low",     "from": [4], "program": 42, "max_poly": 1, "volume": 84, "pan": 4},
+    {"name": "bass",    "from": [5], "program": 87, "max_poly": 1, "volume": 66},
+    {"name": "timp",    "from": [6], "program": 47, "max_poly": 1, "volume": 76},
+    {"name": "trem_chip","from": [1], "program": 80, "max_poly": 1, "volume": 14, "pan": 24}
+  ]
+}

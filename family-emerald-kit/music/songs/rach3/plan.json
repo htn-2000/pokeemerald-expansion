@@ -1,0 +1,15 @@
+{
+  "title": "Rachmaninoff, Piano Concerto No. 3 Op. 30, finale theme (Tomas battle)",
+  "source": "rach3-source.mid",
+  "tempo_bpm": 168, "beats_per_bar": 4,
+  "start_beat": 0, "end_beat": 60, "loop_start_beat": 16,
+  "tracks": [
+    {"name": "melody", "from": [1], "program": 1,  "max_poly": 1, "volume": 110, "pan": 6},
+    {"name": "mel_str","from": [1], "program": 80, "max_poly": 1, "volume": 16, "octave": 1, "pan": -6},
+    {"name": "chords", "from": [2], "program": 1,  "max_poly": 2, "volume": 74,  "pan": 12, "staccato": 0.45},
+    {"name": "horn",   "from": [3], "program": 60, "max_poly": 1, "volume": 72,  "pan": -16},
+    {"name": "pulse",  "from": [4], "program": 81, "max_poly": 1, "volume": 22,  "pan": -22, "staccato": 0.3},
+    {"name": "bass",   "from": [5], "program": 87, "max_poly": 1, "volume": 66},
+    {"name": "timp",   "from": [6], "program": 47, "max_poly": 1, "volume": 74}
+  ]
+}

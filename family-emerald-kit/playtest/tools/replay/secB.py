@@ -1,0 +1,11 @@
+import g
+G=g.G('A1.ss'); G.nosee()
+print('== boat call')
+G.warp('MAP_ROUTE104',13,51)
+G.script('Route104_EventScript_SailToDewfordDadCalls'); print(G.mash(6000,'B')); print(G.pos()); G.shot('boat')
+G.trainer('MAP_ROUTE110',10,76,'michelle')
+G.trainer('MAP_ROUTE117',8,10,'audrey')
+G.trainer('MAP_ROUTE118',17,11,'brett')
+G.save('B1')
+G.trainer('MAP_ROUTE111',13,114,'winstrates')
+G.save('B2')

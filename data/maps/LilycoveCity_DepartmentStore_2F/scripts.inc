@@ -68,7 +68,11 @@ LilycoveCity_DepartmentStore_2F_Text_LearnToUseItemsProperly:
 
 LilycoveCity_DepartmentStore_2F_Text_GoodGiftForHusband:
 	.string "My husband is waiting at home.\n"
-	.string "What would make a good gift for him?$"
+	.string "What would make a good gift for\l"
+	.string "him?\p"
+	.string "He says we're all just walking\n"
+	.string "each other home. Maybe I'll just\l"
+	.string "get him slippers.$"
 
 LilycoveCity_DepartmentStore_2F_Text_StockUpOnItems:
 	.string "I'm leaving on a long journey soon.\n"

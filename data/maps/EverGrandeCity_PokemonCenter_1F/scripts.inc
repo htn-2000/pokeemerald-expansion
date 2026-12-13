@@ -74,17 +74,22 @@ EverGrandeCity_PokemonCenter_1F_Movement_ScottExit:
 	step_end
 
 EverGrandeCity_PokemonCenter_1F_Text_LeagueAfterVictoryRoad:
-	.string "The POKéMON LEAGUE is only a short\n"
-	.string "distance after the VICTORY ROAD.\p"
-	.string "If you've come this far, what choice\n"
-	.string "do you have but to keep going?$"
+	.string "The POKéMON LEAGUE is just past\n"
+	.string "VICTORY ROAD.\p"
+	.string "If you've come this far, what\n"
+	.string "choice do you have but to keep\l"
+	.string "going?\p"
+	.string "…That's what I always told myself.\n"
+	.string "I never asked if I wanted to.$"
 
 EverGrandeCity_PokemonCenter_1F_Text_BelieveInYourPokemon:
-	.string "The long and harrowing VICTORY ROAD…\p"
-	.string "It's like reliving the path one has\n"
-	.string "traveled in life…\p"
-	.string "Believe in your POKéMON and give it\n"
-	.string "your very best!$"
+	.string "Everyone who walks through here\n"
+	.string "wants to be the best.\p"
+	.string "Ask them what they'll do the day\n"
+	.string "after they win…\p"
+	.string "Most of them go quiet.\p"
+	.string "Make sure you're climbing for\n"
+	.string "something, not just climbing.$"
 
 EverGrandeCity_PokemonCenter_1F_Text_ScottHappyForYou:
 	.string "SCOTT: {PLAYER}{KUN}, you've clawed your\n"

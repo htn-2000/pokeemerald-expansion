@@ -113,6 +113,11 @@ EventScript_ResetAllBerries::
 	return
 
 EventScript_ResetAllMapFlags::
+	setflag FLAG_UNUSED_0x030
+	setflag FLAG_UNUSED_0x031
+	setflag FLAG_UNUSED_0x032
+	setflag FLAG_UNUSED_0x033
+	setflag FLAG_UNUSED_0x035
 	setflag FLAG_HIDE_CONTEST_POKE_BALL
 	setflag FLAG_HIDE_ROUTE_111_VICTORIA_WINSTRATE
 	setflag FLAG_HIDE_ROUTE_111_VIVI_WINSTRATE

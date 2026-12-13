@@ -1,0 +1,301 @@
+@ Legendary portals (added by legendary-portals.py)
+LegendaryPortal_EventScript_SlabPortal::
+	lock
+	msgbox LegendaryPortal_Text_Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LegendaryPortal_EventScript_Decline
+	goto_if_ne VAR_UNUSED_0x404E, 0, LegendaryPortal_SlabPortal_Fight
+LegendaryPortal_SlabPortal_Roll:
+	random 8
+	addvar VAR_RESULT, 1
+	copyvar VAR_UNUSED_0x404E, VAR_RESULT
+LegendaryPortal_SlabPortal_Fight:
+	setflag FLAG_UNUSED_0x020
+	msgbox LegendaryPortal_Text_Enter, MSGBOX_DEFAULT
+	closemessage
+	switch VAR_UNUSED_0x404E
+	case 1, LegendaryPortal_SlabPortal_RAIKOU
+	case 2, LegendaryPortal_SlabPortal_UXIE
+	case 3, LegendaryPortal_SlabPortal_MESPRIT
+	case 4, LegendaryPortal_SlabPortal_AZELF
+	case 5, LegendaryPortal_SlabPortal_COBALION
+	case 6, LegendaryPortal_SlabPortal_TERRAKION
+	case 7, LegendaryPortal_SlabPortal_VIRIZION
+	case 8, LegendaryPortal_SlabPortal_REGIELEKI
+	goto LegendaryPortal_SlabPortal_RAIKOU
+LegendaryPortal_SlabPortal_RAIKOU:
+	setwildbattle SPECIES_RAIKOU, 50
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_SlabPortal_UXIE:
+	setwildbattle SPECIES_UXIE, 50
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_SlabPortal_MESPRIT:
+	setwildbattle SPECIES_MESPRIT, 50
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_SlabPortal_AZELF:
+	setwildbattle SPECIES_AZELF, 50
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_SlabPortal_COBALION:
+	setwildbattle SPECIES_COBALION, 50
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_SlabPortal_TERRAKION:
+	setwildbattle SPECIES_TERRAKION, 50
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_SlabPortal_VIRIZION:
+	setwildbattle SPECIES_VIRIZION, 50
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_SlabPortal_REGIELEKI:
+	setwildbattle SPECIES_REGIELEKI, 50
+	goto LegendaryPortal_EventScript_Battle
+
+LegendaryPortal_EventScript_OriginPortal::
+	lock
+	msgbox LegendaryPortal_Text_Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LegendaryPortal_EventScript_Decline
+	goto_if_ne VAR_UNUSED_0x4083, 0, LegendaryPortal_OriginPortal_Fight
+LegendaryPortal_OriginPortal_Roll:
+	random 16
+	addvar VAR_RESULT, 1
+	goto_if_eq VAR_RESULT, VAR_UNUSED_0x408B, LegendaryPortal_OriginPortal_Roll
+	copyvar VAR_UNUSED_0x4083, VAR_RESULT
+LegendaryPortal_OriginPortal_Fight:
+	setflag FLAG_UNUSED_0x021
+	msgbox LegendaryPortal_Text_Enter, MSGBOX_DEFAULT
+	closemessage
+	switch VAR_UNUSED_0x4083
+	case 1, LegendaryPortal_OriginPortal_LATIAS
+	case 2, LegendaryPortal_OriginPortal_LATIOS
+	case 3, LegendaryPortal_OriginPortal_ZAPDOS
+	case 4, LegendaryPortal_OriginPortal_CRESSELIA
+	case 5, LegendaryPortal_OriginPortal_TORNADUS_INCARNATE
+	case 6, LegendaryPortal_OriginPortal_THUNDURUS_INCARNATE
+	case 7, LegendaryPortal_OriginPortal_LANDORUS_INCARNATE
+	case 8, LegendaryPortal_OriginPortal_TAPU_KOKO
+	case 9, LegendaryPortal_OriginPortal_TAPU_LELE
+	case 10, LegendaryPortal_OriginPortal_TAPU_BULU
+	case 11, LegendaryPortal_OriginPortal_TAPU_FINI
+	case 12, LegendaryPortal_OriginPortal_JIRACHI
+	case 13, LegendaryPortal_OriginPortal_WO_CHIEN
+	case 14, LegendaryPortal_OriginPortal_CHIEN_PAO
+	case 15, LegendaryPortal_OriginPortal_TING_LU
+	case 16, LegendaryPortal_OriginPortal_CHI_YU
+	goto LegendaryPortal_OriginPortal_LATIAS
+LegendaryPortal_OriginPortal_LATIAS:
+	setwildbattle SPECIES_LATIAS, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_LATIOS:
+	setwildbattle SPECIES_LATIOS, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_ZAPDOS:
+	setwildbattle SPECIES_ZAPDOS, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_CRESSELIA:
+	setwildbattle SPECIES_CRESSELIA, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_TORNADUS_INCARNATE:
+	setwildbattle SPECIES_TORNADUS_INCARNATE, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_THUNDURUS_INCARNATE:
+	setwildbattle SPECIES_THUNDURUS_INCARNATE, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_LANDORUS_INCARNATE:
+	setwildbattle SPECIES_LANDORUS_INCARNATE, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_TAPU_KOKO:
+	setwildbattle SPECIES_TAPU_KOKO, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_TAPU_LELE:
+	setwildbattle SPECIES_TAPU_LELE, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_TAPU_BULU:
+	setwildbattle SPECIES_TAPU_BULU, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_TAPU_FINI:
+	setwildbattle SPECIES_TAPU_FINI, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_JIRACHI:
+	setwildbattle SPECIES_JIRACHI, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_WO_CHIEN:
+	setwildbattle SPECIES_WO_CHIEN, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_CHIEN_PAO:
+	setwildbattle SPECIES_CHIEN_PAO, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_TING_LU:
+	setwildbattle SPECIES_TING_LU, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_OriginPortal_CHI_YU:
+	setwildbattle SPECIES_CHI_YU, 65
+	goto LegendaryPortal_EventScript_Battle
+
+LegendaryPortal_EventScript_PillarPortal::
+	lock
+	msgbox LegendaryPortal_Text_Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LegendaryPortal_EventScript_Decline
+	goto_if_ne VAR_UNUSED_0x408B, 0, LegendaryPortal_PillarPortal_Fight
+LegendaryPortal_PillarPortal_Roll:
+	random 16
+	addvar VAR_RESULT, 1
+	goto_if_eq VAR_RESULT, VAR_UNUSED_0x4083, LegendaryPortal_PillarPortal_Roll
+	copyvar VAR_UNUSED_0x408B, VAR_RESULT
+LegendaryPortal_PillarPortal_Fight:
+	setflag FLAG_UNUSED_0x022
+	msgbox LegendaryPortal_Text_Enter, MSGBOX_DEFAULT
+	closemessage
+	switch VAR_UNUSED_0x408B
+	case 1, LegendaryPortal_PillarPortal_LATIAS
+	case 2, LegendaryPortal_PillarPortal_LATIOS
+	case 3, LegendaryPortal_PillarPortal_ZAPDOS
+	case 4, LegendaryPortal_PillarPortal_CRESSELIA
+	case 5, LegendaryPortal_PillarPortal_TORNADUS_INCARNATE
+	case 6, LegendaryPortal_PillarPortal_THUNDURUS_INCARNATE
+	case 7, LegendaryPortal_PillarPortal_LANDORUS_INCARNATE
+	case 8, LegendaryPortal_PillarPortal_TAPU_KOKO
+	case 9, LegendaryPortal_PillarPortal_TAPU_LELE
+	case 10, LegendaryPortal_PillarPortal_TAPU_BULU
+	case 11, LegendaryPortal_PillarPortal_TAPU_FINI
+	case 12, LegendaryPortal_PillarPortal_JIRACHI
+	case 13, LegendaryPortal_PillarPortal_WO_CHIEN
+	case 14, LegendaryPortal_PillarPortal_CHIEN_PAO
+	case 15, LegendaryPortal_PillarPortal_TING_LU
+	case 16, LegendaryPortal_PillarPortal_CHI_YU
+	goto LegendaryPortal_PillarPortal_LATIAS
+LegendaryPortal_PillarPortal_LATIAS:
+	setwildbattle SPECIES_LATIAS, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_LATIOS:
+	setwildbattle SPECIES_LATIOS, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_ZAPDOS:
+	setwildbattle SPECIES_ZAPDOS, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_CRESSELIA:
+	setwildbattle SPECIES_CRESSELIA, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_TORNADUS_INCARNATE:
+	setwildbattle SPECIES_TORNADUS_INCARNATE, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_THUNDURUS_INCARNATE:
+	setwildbattle SPECIES_THUNDURUS_INCARNATE, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_LANDORUS_INCARNATE:
+	setwildbattle SPECIES_LANDORUS_INCARNATE, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_TAPU_KOKO:
+	setwildbattle SPECIES_TAPU_KOKO, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_TAPU_LELE:
+	setwildbattle SPECIES_TAPU_LELE, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_TAPU_BULU:
+	setwildbattle SPECIES_TAPU_BULU, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_TAPU_FINI:
+	setwildbattle SPECIES_TAPU_FINI, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_JIRACHI:
+	setwildbattle SPECIES_JIRACHI, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_WO_CHIEN:
+	setwildbattle SPECIES_WO_CHIEN, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_CHIEN_PAO:
+	setwildbattle SPECIES_CHIEN_PAO, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_TING_LU:
+	setwildbattle SPECIES_TING_LU, 65
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_PillarPortal_CHI_YU:
+	setwildbattle SPECIES_CHI_YU, 65
+	goto LegendaryPortal_EventScript_Battle
+
+LegendaryPortal_EventScript_VictoryPortal::
+	lock
+	msgbox LegendaryPortal_Text_Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LegendaryPortal_EventScript_Decline
+	goto_if_ne VAR_UNUSED_0x4091, 0, LegendaryPortal_VictoryPortal_Fight
+LegendaryPortal_VictoryPortal_Roll:
+	random 12
+	addvar VAR_RESULT, 1
+	copyvar VAR_UNUSED_0x4091, VAR_RESULT
+LegendaryPortal_VictoryPortal_Fight:
+	setflag FLAG_UNUSED_0x023
+	msgbox LegendaryPortal_Text_Enter, MSGBOX_DEFAULT
+	closemessage
+	switch VAR_UNUSED_0x4091
+	case 1, LegendaryPortal_VictoryPortal_MEWTWO
+	case 2, LegendaryPortal_VictoryPortal_LUGIA
+	case 3, LegendaryPortal_VictoryPortal_HO_OH
+	case 4, LegendaryPortal_VictoryPortal_GIRATINA_ALTERED
+	case 5, LegendaryPortal_VictoryPortal_RESHIRAM
+	case 6, LegendaryPortal_VictoryPortal_ZEKROM
+	case 7, LegendaryPortal_VictoryPortal_XERNEAS_NEUTRAL
+	case 8, LegendaryPortal_VictoryPortal_YVELTAL
+	case 9, LegendaryPortal_VictoryPortal_SOLGALEO
+	case 10, LegendaryPortal_VictoryPortal_LUNALA
+	case 11, LegendaryPortal_VictoryPortal_ZACIAN_HERO
+	case 12, LegendaryPortal_VictoryPortal_KORAIDON
+	goto LegendaryPortal_VictoryPortal_MEWTWO
+LegendaryPortal_VictoryPortal_MEWTWO:
+	setwildbattle SPECIES_MEWTWO, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_LUGIA:
+	setwildbattle SPECIES_LUGIA, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_HO_OH:
+	setwildbattle SPECIES_HO_OH, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_GIRATINA_ALTERED:
+	setwildbattle SPECIES_GIRATINA_ALTERED, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_RESHIRAM:
+	setwildbattle SPECIES_RESHIRAM, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_ZEKROM:
+	setwildbattle SPECIES_ZEKROM, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_XERNEAS_NEUTRAL:
+	setwildbattle SPECIES_XERNEAS_NEUTRAL, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_YVELTAL:
+	setwildbattle SPECIES_YVELTAL, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_SOLGALEO:
+	setwildbattle SPECIES_SOLGALEO, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_LUNALA:
+	setwildbattle SPECIES_LUNALA, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_ZACIAN_HERO:
+	setwildbattle SPECIES_ZACIAN_HERO, 75
+	goto LegendaryPortal_EventScript_Battle
+LegendaryPortal_VictoryPortal_KORAIDON:
+	setwildbattle SPECIES_KORAIDON, 75
+	goto LegendaryPortal_EventScript_Battle
+
+LegendaryPortal_EventScript_Battle::
+	dowildbattle
+	removeobject VAR_LAST_TALKED
+	msgbox LegendaryPortal_Text_Gone, MSGBOX_DEFAULT
+	release
+	end
+
+LegendaryPortal_EventScript_Decline::
+	msgbox LegendaryPortal_Text_Decline, MSGBOX_DEFAULT
+	release
+	end
+
+LegendaryPortal_Text_Intro:
+	.string "An intense power emanates from\n"
+	.string "inside the portal…\p"
+	.string "Would you like to engage\n"
+	.string "what's inside?$"
+
+LegendaryPortal_Text_Enter:
+	.string "Something is coming through!$"
+
+LegendaryPortal_Text_Gone:
+	.string "The portal faded into nothing…$"
+
+LegendaryPortal_Text_Decline:
+	.string "You stepped back from the portal.$"

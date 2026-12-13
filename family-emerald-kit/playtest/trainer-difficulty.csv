@@ -1,0 +1,471 @@
+Segment,Level cap,Map,Trainer (in game),Class,Slot (vanilla name),Mandatory or optional,Pokemon,Levels,Held items,Pokemon lost (strongest six),Win % (strongest six),Mandatory average for segment,Verdict,Reward item,Pokemon lost before the optional rule
+1,18,PetalburgWoods,LYLE,Bug Catcher,Lyle,mandatory,Wurmple / Wurmple / Wurmple / Wurmple,12-13,2,0.0,100,0.03,,,0.0
+1,18,PetalburgWoods,JAMES,Bug Catcher,James,mandatory,Bounsweet / Nincada / Nincada,12-13,1,0.0,100,0.03,,,0.0
+1,18,PetalburgWoods,GRUNT,Team Aqua,DevonResearcherLeft,mandatory,Zubat / Grimer / Koffing / Carvanha,14-14,4,0.1,100,0.03,,,0.17
+1,18,Route102,CALVIN,Youngster,Calvin,mandatory,Poochyena / Lotad,10-10,1,0.0,100,0.03,,,0.0
+1,18,Route102,RICK,Bug Catcher,Rick,mandatory,Silcoon / Silcoon,10-10,1,0.0,100,0.03,,,0.0
+1,18,Route102,TIANA,Lass,Tiana,mandatory,Zigzagoon / Shroomish,10-10,1,0.0,100,0.03,,,0.0
+1,18,Route102,ALLEN,Youngster,Allen,mandatory,Zigzagoon / Taillow,10-10,1,0.0,100,0.03,,,0.0
+1,18,Route104,HALEY,Lass,Haley,mandatory,Lotad / Shroomish,11-12,1,0.0,100,0.03,,,0.0
+1,18,Route104,GINA & MIA,Twins,Gina,mandatory,Seedot / Lotad,11-12,1,0.0,100,0.03,,,0.0
+1,18,Route104,WINSTON,Rich Boy,Winston,mandatory,Zigzagoon / Rowlet,11-12,1,0.0,100,0.03,,,0.0
+1,18,Route104,IVAN,Fisherman,Ivan,optional,Magikarp / Goldeen / Totodile,11-12,3,0.02,100,0.03,below mandatory average,,0.02
+1,18,Route104,TIFF,Cooltrainer,Cindy,optional,Tandemaus / Togepi / Hatenna,11-12,3,0.0,100,0.03,below mandatory average,Silk Scarf,0.0
+1,18,Route104,TOMMY,Youngster,Billy,optional,Magikarp / Magikarp,11-11,2,0.0,100,0.03,below mandatory average,Oran Berry,0.0
+1,18,Route104,MYKO,Fisherman,Darian,optional,Magikarp / Magikarp / Magikarp,11-12,3,0.0,100,0.03,below mandatory average,Mystic Water,0.0
+1,18,RustboroCity_Gym,JOSH,Youngster,Josh,mandatory,Dwebble / Carbink / Rockruff,13-14,1,0.0,100,0.03,,,0.0
+1,18,RustboroCity_Gym,TOMMY,Youngster,Tommy,mandatory,Shuckle / Cranidos / Omanyte,13-14,1,0.22,100,0.03,,,0.22
+1,18,RustboroCity_Gym,MARC,Hiker,Marc,mandatory,Roggenrola / Rolycoly / Tyrunt,14-15,1,0.02,100,0.03,,,0.02
+2,26,DewfordTown_Gym,TAKAO,Black Belt,Takao,mandatory,Monferno / Machop / Hawlucha,19-22,1,0.05,100,0.14,,,0.05
+2,26,DewfordTown_Gym,JOCELYN,Battle Girl,Jocelyn,mandatory,Makuhita / Tauros Paldea Aqua / Passimian,20-23,1,0.65,100,0.14,,,0.65
+2,26,DewfordTown_Gym,LAURA,Battle Girl,Laura,mandatory,Scraggy / Sneasel Hisui / Pawmo,20-22,1,0.02,100,0.14,,,0.02
+2,26,DewfordTown_Gym,CRISTIAN,Black Belt,Cristian,mandatory,Riolu / Lilligant Hisui / Tyrogue,20-23,1,0.42,100,0.14,,,0.42
+2,26,DewfordTown_Gym,LILITH,Battle Girl,Lilith,mandatory,Mienfoo / Farfetchd Galar / Hitmonchan,21-23,1,0.25,100,0.14,,,0.25
+2,26,DewfordTown_Gym,BRENDEN,Sailor,Brenden,mandatory,Heracross / Stufful / Croagunk,21-22,2,0.03,100,0.14,,,0.03
+2,26,Route106,ELLIOT,Fisherman,Elliot,mandatory,Magikarp / Tentacool / Gyarados,19-20,1,0.2,100,0.14,,,0.2
+2,26,Route106,NED,Fisherman,Ned,mandatory,Chinchou / Tentacool / Toxtricity Amped,20-21,1,0.12,100,0.14,,,0.12
+2,26,Route116,JOEY,Youngster,Joey,mandatory,Pancham / Machop / Tandemaus,19-20,1,0.0,100,0.14,,,0.0
+2,26,Route116,JOSE,Bug Catcher,Jose,mandatory,Dustox / Beautifly / Ninjask,19-20,1,0.03,100,0.14,,,0.03
+2,26,Route116,CLARK,Hiker,Clark,mandatory,Machop / Geodude / Honedge,19-20,1,0.13,100,0.14,,,0.13
+2,26,Route116,KAREN,Lady,Karen,mandatory,Cutiefly / Clefairy / Maushold Three,18-20,3,0.03,100,0.14,,,0.03
+2,26,Route116,JOHNSON,Youngster,Johnson,mandatory,Mankey / Shroomish / Lombre,19-20,1,0.0,100,0.14,,,0.0
+2,26,Route116,DEVAN,Hiker,Devan,mandatory,Tyrogue / Geodude / Geodude,19-20,1,0.18,100,0.14,,,0.18
+2,26,Route116,DESTINEE,Battle Girl,Janice,optional,Psyduck / Meowth / Squirtle / Bulbasaur / Charmander,22-23,5,0.18,100,0.14,ok,,0.07
+2,26,Route116,JERRY,School Kid,Jerry,optional,Meditite / Kadabra / Monferno,22-23,3,0.39,100,0.14,ok,Quick Claw,0.0
+2,26,Route116,SARAH,Lady,Sarah,optional,Litleo / Lombre / Linoone,22-23,3,0.33,100,0.14,ok,,0.03
+2,26,Route116,DAWSON,Rich Boy,Dawson,optional,Vulpix / Linoone / Mightyena,22-23,3,0.31,100,0.14,ok,Rocky Helmet,0.02
+2,26,RusturfTunnel,GRUNT,Team Aqua,Grunt,mandatory,Mightyena / Carvanha / Mareanie / Tentacool,21-21,2,0.13,100,0.14,,,0.13
+2,26,RusturfTunnel,MIKE,Hiker,Mike,mandatory,Geodude / Geodude / Machop,21-22,1,0.02,100,0.14,,,0.02
+3,34,JaggedPass,GRUNT,Team Magma,MagmaHideoutGuard,mandatory,Hippopotas / Sandile / Numel,34-34,1,0.28,100,0.45,,,0.28
+3,34,LavaridgeTown_Gym_1F,COLE,Kindler,Cole,mandatory,Kirlia / Sigilyph / Bronzong / Flittle,30-33,2,1.1,100,0.45,,,1.1
+3,34,LavaridgeTown_Gym_1F,GERALD,Cooltrainer,Gerald,mandatory,Solrock / Gothita / Slowking / Slowpoke Galar,31-34,2,0.92,100,0.45,,,0.92
+3,34,LavaridgeTown_Gym_1F,AXLE,Kindler,Axle,mandatory,Drowzee / Oranguru / Raichu Alola / Ponyta Galar,30-33,2,0.95,100,0.45,,,0.95
+3,34,LavaridgeTown_Gym_1F,DANIELLE,Battle Girl,Danielle,mandatory,Hypno / Girafarig / Solosis / Meditite,30-33,2,0.77,100,0.45,,,0.75
+3,34,LavaridgeTown_Gym_1F,KEEGAN,Kindler,Keegan,mandatory,Mr Mime Galar / Munna / Bronzor / Hatenna,30-33,2,0.22,100,0.45,,,0.22
+3,34,LavaridgeTown_Gym_1F,JACE,Kindler,Jace,mandatory,Metang / Swoobat / Lunatone / Kadabra,31-34,2,1.12,100,0.45,,,1.1
+3,34,LavaridgeTown_Gym_1F,JEFF,Kindler,Jeff,mandatory,Inkay / Baltoy / Slowking Galar / Elgyem,31-34,2,0.92,100,0.45,,,0.88
+3,34,LavaridgeTown_Gym_1F,ELI,Hiker,Eli,mandatory,Spoink / Mr Mime / Hattrem / Exeggcute,31-34,2,0.47,100,0.45,,,0.42
+3,34,MauvilleCity_Gym,SHAWN,Guitarist,Shawn,mandatory,Electrike / Togedemaru / Voltorb / Electabuzz,28-31,2,0.6,100,0.45,,,0.6
+3,34,MauvilleCity_Gym,VIVIAN,Battle Girl,Vivian,mandatory,Dedenne / Chinchou / Charjabug / Blitzle,27-30,2,0.17,100,0.45,,,0.15
+3,34,MauvilleCity_Gym,BEN,Youngster,Ben,mandatory,Graveler Alola / Emolga / Zebstrika / Heliolisk,27-30,2,1.08,100,0.45,,,1.08
+3,34,MauvilleCity_Gym,KIRK,Guitarist,Kirk,mandatory,Minun / Magnemite / Arctozolt / Helioptile,27-30,2,0.12,100,0.45,,,0.1
+3,34,MauvilleCity_Gym,ANGELO,Bug Maniac,Angelo,mandatory,Flaaffy / Pikachu / Pachirisu / Pawmo,28-31,2,0.13,100,0.45,,,0.13
+3,34,Route103,DAISY,Aroma Lady,Daisy,optional,Breloom / Roselia / Linoone,30-31,3,0.37,100,0.45,below mandatory average,,0.1
+3,34,Route103,AMY & LIV,Twins,Liv,optional,Plusle / Minun / Flaaffy,30-31,3,0.12,100,0.45,below mandatory average,,0.08
+3,34,Route103,ANDREW,Fisherman,Andrew,optional,Gyarados / Tentacool / Gyarados,30-31,3,0.15,100,0.45,below mandatory average,,0.08
+3,34,Route103,MIGUEL,Pokefan,Miguel,optional,Skitty / Staravia / Linoone,30-31,3,0.38,100,0.45,below mandatory average,,0.18
+3,34,Route103,RHETT,Black Belt,Rhett,optional,Hariyama / Staravia / Linoone,30-31,3,0.75,100,0.45,ok,Scope Lens,0.48
+3,34,Route103,MARCOS,Guitarist,Marcos,optional,Electrode / Staravia / Toucannon,30-31,3,0.65,100,0.45,ok,,0.42
+3,34,Route103,ISABELLE,Swimmer F,Isabelle,optional,Azumarill / Flaaffy / Linoone,30-31,3,0.57,100,0.45,ok,,0.32
+3,34,Route103,PETE,Swimmer M,Pete,optional,Tentacruel / Pelipper / Flaaffy,30-31,3,0.55,100,0.45,ok,,0.33
+3,34,Route109,HUEY,Sailor,Huey,optional,Pelipper / Machoke / Throh,30-31,3,1.07,100,0.45,ok,,0.47
+3,34,Route109,EDMOND,Sailor,Edmond,optional,Pelipper / Scyther / Tranquill,30-31,3,0.3,100,0.45,below mandatory average,,0.07
+3,34,Route109,RICKY,Tuber M,Ricky,optional,Linoone / Wyrdeer / Drampa,30-31,3,1.2,100,0.45,ok,,0.68
+3,34,Route109,LOLA,Tuber F,Lola,optional,Azumarill / Azumarill / Loudred,30-31,3,0.27,100,0.45,below mandatory average,,0.0
+3,34,Route109,HAILEY,Tuber F,Hailey,optional,Azumarill / Hatterene / Lapras,30-31,3,0.97,100,0.45,ok,,0.65
+3,34,Route109,CHANDLER,Tuber M,Chandler,optional,Tentacool / Tentacool / Pelipper,30-31,3,0.22,100,0.45,below mandatory average,,0.03
+3,34,Route109_SeashoreHouse,DWAYNE,Sailor,Dwayne,optional,Pelipper / Machop / Tentacool,30-31,3,0.08,100,0.45,below mandatory average,,0.0
+3,34,Route109_SeashoreHouse,SIMON,Tuber M,Simon,optional,Azumarill / Azumarill / Walrein,30-31,3,0.42,100,0.45,below mandatory average,,0.03
+3,34,Route109_SeashoreHouse,JOHANNA,Beauty,Johanna,optional,Goldeen / Clawitzer / Slowbro,30-31,3,0.5,100,0.45,ok,,0.17
+3,34,Route110,JASMINE,Triathlete,Jasmine,mandatory,Magnemite / Magnemite / Voltorb,28-29,1,0.17,100,0.45,,,0.17
+3,34,Route110,EDWARD,Psychic,Edward,mandatory,Kadabra / Manectric / Zebstrika,29-30,1,0.43,100,0.45,,,0.43
+3,34,Route110,EDWIN,Collector,Edwin,mandatory,Lombre / Nuzleaf / Flaaffy,28-29,1,0.0,100,0.45,,,0.0
+3,34,Route110,DALE,Fisherman,Dale,mandatory,Tentacool / Wailmer / Tentacool / Wailmer,27-29,2,0.03,100,0.45,,,0.03
+3,34,Route110,TIMMY,Youngster,Timmy,mandatory,Aron / Manectric / Zebstrika,29-30,1,0.65,100,0.45,,,0.65
+3,34,Route110,MICHELLE,Pokefan,Isabel,mandatory,Clefairy / Marill / Servine,28-30,3,0.05,100,0.45,,,0.05
+3,34,Route110,KALEB,Pokefan,Kaleb,mandatory,Minun / Plusle / Swalot,28-29,1,0.03,100,0.45,,,0.03
+3,34,Route110,ALYSSA,Triathlete,Alyssa,mandatory,Magnezone / Flaaffy / Manectric,29-30,1,0.48,100,0.45,,,0.5
+3,34,Route110,ANTHONY,Triathlete,Anthony,optional,Magnemite / Magnemite / Swalot,30-31,3,0.17,100,0.45,below mandatory average,,0.17
+3,34,Route110,ABIGAIL,Triathlete,Abigail,optional,Magnezone / Minun / Zebstrika,30-31,3,0.77,100,0.45,ok,,0.5
+3,34,Route110,BENJAMIN,Triathlete,Benjamin,optional,Magnezone / Helioptile / Manectric,30-31,3,0.55,100,0.45,ok,,0.43
+3,34,Route110,JACLYN,Psychic,Jaclyn,optional,Kadabra / Flaaffy / Manectric,30-31,3,0.6,100,0.45,ok,Choice Scarf,0.33
+3,34,Route110,JACOB,Triathlete,Jacob,optional,Voltorb / Voltorb / Magnemite,30-31,3,0.08,100,0.45,below mandatory average,,0.03
+3,34,Route110,JOSEPH,Guitarist,Joseph,optional,Manectric / Voltorb / Togedemaru,30-31,3,0.35,100,0.45,below mandatory average,,0.02
+3,34,Route110_TrickHousePuzzle1,SALLY,Lass,Sally,optional,Gloom / Skiddo / Meganium,30-31,3,0.3,100,0.45,below mandatory average,,0.13
+3,34,Route110_TrickHousePuzzle1,EDDIE,Youngster,Eddie,optional,Linoone / Linoone / Pyroar,30-31,3,0.4,100,0.45,below mandatory average,,0.47
+3,34,Route110_TrickHousePuzzle1,ROBIN,Lass,Robin,optional,Skitty / Breloom / Azumarill,30-31,3,0.6,100,0.45,ok,,0.42
+3,34,Route111,JACOB,Winstrate,BattleWinstrates,optional,Krookodile,35-35,1,0.0,100,0.45,below mandatory average,,0.07
+3,34,Route111,SAMI,Winstrate,Winstrates,optional,Wigglytuff / Scrafty,34-35,2,0.53,100,0.45,ok,,1.07
+3,34,SlateportCity_OceanicMuseum_2F,GRUNT,Team Aqua,CaptStern,mandatory,Carvanha / Zubat / Corphish,27-28,1,0.0,100,0.45,,,0.0
+3,34,SlateportCity_OceanicMuseum_2F,GRUNT,Team Aqua,CaptStern,mandatory,Mareanie / Grimer / Mightyena,27-28,1,0.0,100,0.45,,,0.0
+4,38,JaggedPass,ETHAN,Camper,Ethan,mandatory,Linoone / Swellow / Bouffalant,35-36,1,0.75,100,0.46,,,0.75
+4,38,JaggedPass,ERIC,Hiker,Eric,optional,Golem / Claydol / Lycanroc Midnight,35-36,3,0.33,100,0.46,below mandatory average,,0.32
+4,38,JaggedPass,DIANA,Picnicker,Diana,optional,Breloom / Vileplume / Altaria,35-36,3,0.62,100,0.46,ok,,0.62
+4,38,JaggedPass,AUTUMN,Picnicker,Autumn,optional,Breloom / Scovillain / Toedscruel,35-36,3,0.42,100,0.46,below mandatory average,,0.42
+4,38,JaggedPass,JULIO,Triathlete,Julio,optional,Magnezone / Pawmot / Kilowattrel,35-36,3,0.65,100,0.46,ok,Air Balloon,0.65
+4,38,MtChimney,GRUNT,Team Magma,Grunt2,mandatory,Houndour / Koffing / Salandit,33-35,1,0.0,100,0.46,,,0.0
+4,38,MtChimney,SHELBY,Expert,Shelby,mandatory,Meditite / Hariyama / Wyrdeer,35-36,1,0.75,100,0.46,,,0.75
+4,38,MtChimney,MELISSA,Beauty,Melissa,mandatory,Azumarill / Mawile / Gastrodon East,35-36,1,0.37,100,0.46,,,0.37
+4,38,MtChimney,SHEILA,Beauty,Sheila,mandatory,Breloom / Parasect / Shiftry,35-36,1,0.17,100,0.46,,,0.17
+4,38,MtChimney,SHIRLEY,Beauty,Shirley,mandatory,Camerupt / Vibrava / Gliscor,35-36,1,0.17,100,0.46,,,0.17
+4,38,MtChimney,GRUNT,Team Magma,Grunt1,mandatory,Slugma / Numel / Koffing,33-35,1,0.05,100,0.46,,,0.05
+4,38,MtChimney,SAWYER,Hiker,Sawyer,mandatory,Golem / Gliscor / Krokorok,35-36,1,0.17,100,0.46,,,0.17
+4,38,Route110_TrickHousePuzzle2,TED,School Kid,Ted,optional,Gardevoir / Farigiraf / Wigglytuff,34-35,3,0.68,100,0.46,ok,,0.67
+4,38,Route110_TrickHousePuzzle2,PAUL,School Kid,Paul,optional,Camerupt / Vileplume / Pelipper,34-35,3,0.92,100,0.46,ok,,0.9
+4,38,Route110_TrickHousePuzzle2,GEORGIA,School Kid,Georgia,optional,Breloom / Beautifly / Frosmoth,34-35,3,0.08,100,0.46,below mandatory average,,0.08
+4,38,Route111,IRENE,Picnicker,Irene,mandatory,Breloom / Azumarill / Hippowdon,34-35,1,0.7,100,0.46,,,0.7
+4,38,Route111,TRAVIS,Camper,Travis,mandatory,Sandslash / Trapinch / Sandygast,34-35,1,0.03,100,0.46,,,0.03
+4,38,Route111,BROOKE,Cooltrainer,Brooke,mandatory,Pelipper / Camerupt / Roserade,34-35,1,1.05,100,0.46,,,1.05
+4,38,Route111,WILTON,Cooltrainer,Wilton,mandatory,Manectric / Wailmer / Hariyama,34-35,1,0.57,100,0.46,,,0.58
+4,38,Route111,TYRON,Camper,Tyron,mandatory,Sandslash / Maractus / Vibrava,35-36,1,0.33,100,0.46,,,0.33
+4,38,Route111,CELINA,Aroma Lady,Celina,mandatory,Roserade / Trapinch / Silicobra,34-35,1,0.2,100,0.46,,,0.2
+4,38,Route111,BIANCA,Picnicker,Bianca,mandatory,Breloom / Trapinch / Silicobra,34-35,1,0.03,100,0.46,,,0.03
+4,38,Route111,HAYDEN,Kindler,Hayden,mandatory,Camerupt / Trapinch / Cacturne,34-35,1,0.08,100,0.46,,,0.08
+4,38,Route111,DAISUKE,Black Belt,Daisuke,optional,Machamp / Sandygast / Silicobra,35-36,3,0.48,100,0.46,ok,,0.48
+4,38,Route111,HOA,Winstrate,Winstrates,optional,Pichu / Pikachu / Raichu Alola,34-35,3,0.13,100,0.46,below mandatory average,,0.13
+4,38,Route111,MICHELLE,Winstrate,Winstrates,optional,Pelipper / Swampert,35-37,2,0.8,100,0.46,ok,,0.8
+4,38,Route112,JIMMY,Camper,Larry,mandatory,Gengar / Banette / Shiftry / Greninja,34-35,4,1.45,100,0.46,,,1.45
+4,38,Route112,IRENE,Picnicker,Carol,mandatory,Ninetales / Politoed / Ninetales Alola / Castform Normal,34-35,4,1.63,100,0.46,,,1.63
+4,38,Route112,TRENT,Hiker,Trent,mandatory,Golem / Golem / Golem,34-35,1,0.02,100,0.46,,,0.02
+4,38,Route112,BRYANT,Kindler,Bryant,mandatory,Camerupt / Slugma / Litwick,34-35,1,0.0,100,0.46,,,0.0
+4,38,Route112,SHAYLA,Aroma Lady,Shayla,mandatory,Breloom / Roserade / Houndoom,34-35,1,0.37,100,0.46,,,0.37
+4,38,Route112,BRICE,Hiker,Brice,optional,Camerupt / Machamp / Armarouge,34-35,3,0.72,100,0.46,ok,Hard Stone,0.67
+4,38,Route113,JAYLEN,Youngster,Jaylen,mandatory,Vibrava / Ninetales Alola / Skarmory,35-36,1,1.1,100,0.46,,,1.05
+4,38,Route113,DILLON,Youngster,Dillon,mandatory,Lairon / Frosmoth / Sandslash Alola,35-36,1,0.07,100,0.46,,,0.07
+4,38,Route113,MADELINE,Parasol Lady,Madeline,mandatory,Camerupt / Spinda / Snover,35-36,1,0.1,100,0.46,,,0.08
+4,38,Route113,TORI & TIA,Twins,Tori,mandatory,Spinda / Spinda / Sandslash Alola,35-36,1,0.05,100,0.46,,,0.05
+4,38,Route113,EVELYN,Battle Girl,Sophie,mandatory,Eevee / Sylveon / Crocalor,34-36,3,0.57,100,0.46,,,0.57
+4,38,Route113,COBY,Bird Keeper,Coby,mandatory,Skarmory / Swellow / Bergmite,35-36,1,0.58,100,0.46,,,0.55
+4,38,Route113,LAO,Ninja Boy,Lao,optional,Koffing / Koffing / Weezing,34-35,3,0.0,100,0.46,below mandatory average,,0.0
+4,38,Route113,LUNG,Ninja Boy,Lung,optional,Shedinja / Frogadier / Crobat / Ninjask,34-35,4,0.66,100,0.46,ok,Wide Lens,0.1
+4,38,Route113,WYATT,Pokemaniac,Wyatt,optional,Lairon / Lairon / Ninetales Alola,34-35,3,0.65,100,0.46,ok,,0.7
+4,38,Route113,LAWRENCE,Camper,Lawrence,optional,Baltoy / Sandslash / Skarmory,34-35,3,0.35,100,0.46,below mandatory average,,0.35
+4,38,Route114,LENNY,Hiker,Lenny,mandatory,Golem / Machamp / Ludicolo,34-35,1,0.83,100,0.46,,,0.83
+4,38,Route114,LUCAS,Hiker,Lucas,mandatory,Golem / Camerupt / Croagunk,34-35,1,0.38,100,0.46,,,0.38
+4,38,Route114,SHANE,Camper,Shane,mandatory,Sandslash / Shiftry / Zangoose,34-35,1,0.57,100,0.46,,,0.57
+4,38,Route114,NANCY,Picnicker,Nancy,mandatory,Azumarill / Ludicolo / Toedscruel,34-35,1,0.47,100,0.46,,,0.45
+4,38,Route114,BERNIE,Kindler,Bernie,mandatory,Slugma / Pelipper / Swablu,34-35,1,0.07,100,0.46,,,0.07
+4,38,Route114,ANGELINA,Picnicker,Angelina,mandatory,Ludicolo / Azumarill / Zangoose,34-35,1,0.67,100,0.46,,,0.67
+4,38,Route114,STEVE,Pokemaniac,Steve,optional,Lairon / Seviper / Ludicolo,35-36,3,0.9,100,0.46,ok,,0.9
+4,38,Route114,NOLAN,Fisherman,Nolan,optional,Whiscash / Goomy / Ludicolo,35-36,3,0.27,100,0.46,below mandatory average,,0.27
+4,38,Route114,CLAUDE,Fisherman,Claude,optional,Gyarados / Seaking / Whiscash,34-35,3,0.5,100,0.46,ok,,0.55
+4,38,Route114,TYRA & IVY,Sr And Jr,Ivy,optional,Roserade / Golem / Seviper,35-36,3,1.07,100,0.46,ok,,0.88
+4,38,Route114,CHARLOTTE,Picnicker,Charlotte,optional,Shiinotic / Seviper / Ludicolo / Altaria,34-35,4,0.68,100,0.46,ok,Wise Glasses,0.33
+4,38,Route114,KAI,Fisherman,Kai,optional,Whiscash / Ludicolo / Altaria,35-36,3,0.85,100,0.46,ok,Muscle Band,0.85
+4,38,Route115,NOB,Black Belt,Nob,optional,Machamp / Primarina / Altaria,35-36,3,1.02,100,0.46,ok,,0.9
+4,38,Route115,CYNDY,Battle Girl,Cyndy,optional,Meditite / Hariyama / Primarina,34-35,3,0.3,100,0.46,below mandatory average,,0.3
+4,38,Route115,HECTOR,Collector,Hector,optional,Zangoose / Seviper / Snorlax,34-35,3,0.4,100,0.46,below mandatory average,,0.4
+4,38,Route115,MARLENE,Psychic,Marlene,optional,Meditite / Grumpig / Swablu,34-35,3,0.1,100,0.46,below mandatory average,,0.08
+4,38,Route117,DYLAN,Triathlete,Dylan,optional,Dodrio / Azumarill / Volbeat,34-35,3,0.63,100,0.46,ok,,0.53
+4,38,Route117,AUDREY,Expert,Lydia,optional,Eevee / Appletun / Flareon,34-36,3,0.77,100,0.46,ok,Expert Belt,0.73
+4,38,Route117,ISAAC,Pkmn Breeder,Isaac,optional,Loudred / Linoone / Lairon / Mightyena / Swellow / Hariyama,34-36,6,1.95,100,0.46,ok,Lucky Egg,1.92
+4,38,Route117,MARIA,Triathlete,Maria,optional,Dodrio / Tangrowth / Volbeat,34-35,3,0.68,100,0.46,ok,,0.73
+4,38,Route117,DEREK,Bug Maniac,Derek,optional,Dustox / Beautifly / Flapple,34-35,3,0.08,100,0.46,below mandatory average,,0.05
+4,38,Route117,ANNA & MEG,Sr And Jr,Meg,optional,Linoone / Hariyama / Azumarill,34-35,3,0.75,100,0.46,ok,,0.75
+4,38,Route117,BRANDI,Psychic,Brandi,optional,Gardevoir / Roserade / Illumise,34-35,3,0.53,100,0.46,ok,,0.53
+4,38,Route117,AISHA,Battle Girl,Aisha,optional,Meditite / Flapple / Tangrowth,34-35,3,0.33,100,0.46,below mandatory average,,0.28
+4,38,Route117,MELINA,Triathlete,Melina,optional,Dodrio / Florges Red / Roserade,34-35,3,0.28,100,0.46,below mandatory average,,0.23
+4,38,Route118,BRETT,Guitarist,Dalton,mandatory,Tinkatuff / Wartortle / Braviary,34-36,3,0.8,100,0.46,,,0.8
+4,38,Route118,DEANDRE,Youngster,Deandre,mandatory,Linoone / Lairon / Manectric,34-35,1,0.82,100,0.46,,,0.8
+4,38,Route118,WADE,Fisherman,Wade,optional,Tentacruel / Linoone / Furret,34-35,3,0.75,100,0.46,ok,,0.75
+5,48,FortreeCity_Gym,JARED,Bird Keeper,Jared,mandatory,Pelipper / Ledian / Aerodactyl / Noctowl / Oricorio Baile,45-48,2,1.27,100,0.6,,,1.25
+5,48,FortreeCity_Gym,ASHLEY,Picnicker,Ashley,mandatory,Mantine / Gligar / Pidgeot / Butterfree / Gyarados,45-48,2,1.6,100,0.6,,,1.6
+5,48,FortreeCity_Gym,HUMBERTO,Bird Keeper,Humberto,mandatory,Vullaby / Crobat / Cramorant / Rufflet / Toucannon,45-48,2,0.77,100,0.6,,,0.77
+5,48,PetalburgCity_Gym,MARY,Cooltrainer,Mary,mandatory,Toucannon / Noctowl / Heliolisk / Porygon2,40-44,2,0.28,100,0.6,,,0.28
+5,48,PetalburgCity_Gym,RANDALL,Cooltrainer,Randall,mandatory,Braviary / Ambipom / Cyclizar / Cinccino,40-43,2,0.6,100,0.6,,,0.62
+5,48,PetalburgCity_Gym,PARKER,Cooltrainer,Parker,mandatory,Spinda / Stantler / Exploud / Chatot,40-44,2,0.57,100,0.6,,,0.57
+5,48,PetalburgCity_Gym,ALEXIA,Cooltrainer,Alexia,mandatory,Dunsparce / Audino / Chansey / Miltank,40-44,2,0.35,100,0.6,,,0.33
+5,48,PetalburgCity_Gym,GEORGE,Cooltrainer,George,mandatory,Delcatty / Kecleon / Vigoroth / Greedent,40-44,2,0.2,100,0.6,,,0.2
+5,48,PetalburgCity_Gym,JODY,Cooltrainer,Jody,mandatory,Glameow / Persian / Farfetchd / Fearow,41-44,2,0.3,100,0.6,,,0.3
+5,48,PetalburgCity_Gym,BERKE,Cooltrainer,Berke,mandatory,Lickilicky / Tauros / Linoone / Bouffalant,41-44,2,0.68,100,0.6,,,0.68
+5,48,Route110_TrickHousePuzzle3,JUSTIN,Camper,Justin,optional,Kecleon / Squawkabilly Green / Farigiraf,44-45,3,0.88,100,0.6,ok,,0.75
+5,48,Route110_TrickHousePuzzle3,MARTHA,Picnicker,Martha,optional,Delcatty / Altaria / Skarmory,44-45,3,0.78,100,0.6,ok,,0.68
+5,48,Route110_TrickHousePuzzle3,ALAN,Hiker,Alan,optional,Golem / Probopass / Golem,44-45,3,0.25,100,0.6,below mandatory average,,0.13
+5,48,Route111,HEIDI,Picnicker,Heidi,optional,Sandslash / Claydol / Maractus,44-45,3,0.35,100,0.6,below mandatory average,,0.3
+5,48,Route111,DREW,Camper,Drew,optional,Sandslash / Vibrava / Palossand,44-45,3,0.22,100,0.6,below mandatory average,,0.02
+5,48,Route111,DUSTY,Ruin Maniac,Dusty,optional,Sandslash / Maractus / Krookodile,44-45,3,0.63,100,0.6,ok,Safety Goggles,0.43
+5,48,Route111,BEAU,Camper,Beau,optional,Claydol / Sandslash / Claydol,44-45,3,0.47,100,0.6,below mandatory average,,0.02
+5,48,Route111,BECKY,Picnicker,Becky,optional,Hippowdon / Sandslash / Cacturne / Flygon,44-45,4,1.37,99,0.6,ok,Smooth Rock,0.0
+5,48,Route111,BRYAN,Ruin Maniac,Bryan,optional,Sandslash / Sandslash / Hippowdon,44-45,3,0.42,100,0.6,below mandatory average,,0.02
+5,48,Route111,THAO,Aroma Lady,Celia,optional,Eevee / Leafeon / Sinistcha Unremarkable,44-45,3,0.98,100,0.6,ok,Big Root,0.68
+5,48,Route111,BRANDEN,Camper,Branden,optional,Swellow / Shiftry / Vibrava,44-45,3,0.68,100,0.6,ok,,0.25
+5,48,Route119_WeatherInstitute_1F,GRUNT,Team Aqua,Grunt1,mandatory,Toxapex / Mightyena / Crawdaunt,46-48,1,0.32,100,0.6,,,0.32
+5,48,Route119_WeatherInstitute_1F,GRUNT,Team Aqua,Grunt4,mandatory,Crawdaunt / Muk / Toxapex,46-48,1,0.8,100,0.6,,,0.8
+5,48,Route119_WeatherInstitute_2F,GRUNT,Team Aqua,Grunt2,mandatory,Mightyena / Toxicroak / Golbat,46-48,1,0.58,100,0.6,,,0.6
+5,48,Route119_WeatherInstitute_2F,GRUNT,Team Aqua,Grunt3,mandatory,Muk / Crawdaunt / Toxicroak,46-48,1,0.47,100,0.6,,,0.47
+5,48,Route119_WeatherInstitute_2F,GRUNT,Team Aqua,Grunt5,mandatory,Muk / Toxicroak / Sharpedo,47-48,1,0.22,100,0.6,,,0.23
+6,53,AbandonedShip_Corridors_1F,CHARLIE,Tuber M,Charlie,optional,Azumarill / Clawitzer / Shiinotic,49-50,3,0.53,100,0.46,ok,,0.38
+6,53,AbandonedShip_Corridors_B1F,DUNCAN,Sailor,Duncan,optional,Walrein / Machamp / Hariyama,49-50,3,0.92,100,0.46,ok,Choice Specs,0.87
+6,53,AbandonedShip_Rooms2_1F,KIRA & DAN,Young Couple,Dan,optional,Volbeat / Illumise / Centiskorch,49-50,3,0.17,100,0.46,below mandatory average,,0.12
+6,53,AbandonedShip_Rooms2_1F,GARRISON,Ruin Maniac,Garrison,optional,Sandslash / Gliscor / Garchomp,49-50,3,0.93,98,0.46,ok,,0.8
+6,53,AbandonedShip_Rooms2_1F,JANI,Tuber F,Jani,optional,Azumarill / Wigglytuff / Golduck,49-50,3,0.55,100,0.46,ok,,0.43
+6,53,AbandonedShip_Rooms_1F,THALIA,Beauty,Thalia,optional,Wailord / Kingdra / Clawitzer,49-50,3,0.6,100,0.46,ok,,0.47
+6,53,AbandonedShip_Rooms_1F,DEMETRIUS,Youngster,Demetrius,optional,Linoone / Manectric / Unfezant,49-50,3,0.9,100,0.46,ok,,0.87
+6,53,FortreeCity_Gym,FLINT,Camper,Flint,mandatory,Hawlucha / Flamigo / Delibird / Beautifly / Farfetchd,46-49,2,0.25,100,0.46,,,0.23
+6,53,FortreeCity_Gym,EDWARDO,Bird Keeper,Edwardo,mandatory,Corviknight / Xatu / Jumpluff / Yanmega / Gliscor,46-49,2,0.82,100,0.46,,,0.78
+6,53,FortreeCity_Gym,DARIUS,Bird Keeper,Darius,mandatory,Bombirdier / Charizard / Unfezant / Swanna / Fearow,46-49,2,0.97,100,0.46,,,1.02
+6,53,Route105,LUIS,Swimmer M,Luis,optional,Sharpedo / Zoroark / Lapras,49-50,3,0.9,100,0.46,ok,,0.77
+6,53,Route105,DOMINIK,Swimmer M,Dominik,optional,Tentacruel / Toxtricity Amped / Ludicolo,49-50,3,0.83,100,0.46,ok,Mystic Water,0.73
+6,53,Route105,BEVERLY,Swimmer F,Beverly,optional,Pelipper / Wailord / Walrein,49-50,3,0.78,100,0.46,ok,,0.78
+6,53,Route105,IMANI,Swimmer F,Imani,optional,Azumarill / Lapras / Walrein,49-50,3,0.85,100,0.46,ok,,0.83
+6,53,Route105,FOSTER,Ruin Maniac,Foster,optional,Sandslash / Sandslash / Ninjask,49-50,3,0.47,100,0.46,ok,,0.13
+6,53,Route105,JOSUE,Bird Keeper,Josue,optional,Swellow / Pelipper / Spinda,49-50,3,0.47,100,0.46,ok,,0.47
+6,53,Route105,ANDRES,Ruin Maniac,Andres,optional,Sandslash / Sandslash / Krookodile,49-50,3,0.57,100,0.46,ok,,0.55
+6,53,Route106,DOUGLAS,Swimmer M,Douglas,optional,Tentacruel / Tentacruel / Barbaracle,49-50,3,0.98,100,0.46,ok,,1.0
+6,53,Route106,KYLA,Swimmer F,Kyla,optional,Wailord / Golduck / Clawitzer,49-50,3,0.62,100,0.46,ok,,0.48
+6,53,Route107,DARRIN,Swimmer M,Darrin,optional,Pelipper / Tentacruel / Floatzel / Gyarados,49-50,4,1.69,100,0.46,ok,Sea Incense,0.37
+6,53,Route107,TONY,Swimmer M,Tony,optional,Sharpedo / Barbaracle / Mightyena,49-50,3,0.68,100,0.46,ok,,0.47
+6,53,Route107,DENISE,Swimmer F,Denise,optional,Pelipper / Seaking / Staraptor,49-50,3,0.58,100,0.46,ok,,0.5
+6,53,Route107,BETH,Swimmer F,Beth,optional,Seaking / Carracosta / Ludicolo,49-50,3,0.68,100,0.46,ok,,0.68
+6,53,Route107,LISA & RAY,Sis And Bro,Lisa,optional,Seaking / Tentacruel / Skuntank,49-50,3,1.05,100,0.46,ok,,1.05
+6,53,Route107,CAMRON,Triathlete,Camron,optional,Starmie / Lapras / Ludicolo,49-50,3,0.95,100,0.46,ok,,0.97
+6,53,Route108,JEROME,Swimmer M,Jerome,optional,Tentacruel / Seviper / Lapras,49-50,3,0.55,100,0.46,ok,Wave Incense,0.55
+6,53,Route108,TARA,Swimmer F,Tara,optional,Kingdra / Azumarill / Clawitzer,49-50,3,0.9,100,0.46,ok,,0.8
+6,53,Route108,MATTHEW,Swimmer M,Matthew,optional,Sharpedo / Spiritomb / Kingambit,49-50,3,0.82,100,0.46,ok,,0.73
+6,53,Route108,MISSY,Swimmer F,Missy,optional,Seaking / Primarina / Barbaracle,49-50,3,0.85,100,0.46,ok,,0.83
+6,53,Route108,CAROLINA,Cooltrainer,Carolina,optional,Manectric / Swellow / Manectric,49-50,3,1.02,100,0.46,ok,,0.93
+6,53,Route108,CORY,Sailor,Cory,optional,Pelipper / Machamp / Tentacruel,49-50,3,0.83,100,0.46,ok,,0.8
+6,53,Route109,DAVID,Swimmer M,David,optional,Tentacruel / Sharpedo / Absol,49-50,3,0.77,100,0.46,ok,,0.72
+6,53,Route109,ALICE,Swimmer F,Alice,optional,Seaking / Pelipper / Seaking,49-50,3,0.37,100,0.46,below mandatory average,,0.32
+6,53,Route109,GWEN,Tuber F,Gwen,optional,Azumarill / Gastrodon East / Wigglytuff,49-50,3,0.7,100,0.46,ok,,0.73
+6,53,Route109,AUSTINA,Tuber F,Austina,optional,Azumarill / Shiinotic / Mawile,49-50,3,0.4,100,0.46,below mandatory average,,0.35
+6,53,Route109,CARTER,Fisherman,Carter,optional,Wailord / Tentacruel / Salazzle,49-50,3,0.9,100,0.46,ok,,0.85
+6,53,Route109,MEL & PAUL,Young Couple,Mel,optional,Dustox / Beautifly / Seviper,49-50,3,0.07,100,0.46,below mandatory average,,0.07
+6,53,Route109,ELIJAH,Bird Keeper,Elijah,optional,Skarmory / Skarmory / Vespiquen,49-50,3,0.12,100,0.46,below mandatory average,,0.12
+6,53,Route110_TrickHousePuzzle4,CORA,Battle Girl,Cora,optional,Medicham / Pawmot / Chimecho,49-50,3,0.85,100,0.46,ok,,0.75
+6,53,Route110_TrickHousePuzzle4,PAULA,Battle Girl,Paula,optional,Breloom / Lurantis / Meowscarada,49-50,3,0.47,100,0.46,ok,,0.28
+6,53,Route110_TrickHousePuzzle4,YUJI,Black Belt,Yuji,optional,Hariyama / Machamp / Bewear,49-50,3,0.48,100,0.46,ok,,0.5
+6,53,Route115,TIMOTHY,Expert,Timothy,optional,Hariyama / Altaria / Farfetchd,49-50,3,0.52,100,0.46,ok,,0.53
+6,53,Route115,KOICHI,Black Belt,Koichi,optional,Machamp / Machamp / Hawlucha,49-50,3,0.55,100,0.46,ok,,0.52
+6,53,Route115,KYRA,Triathlete,Kyra,optional,Dodrio / Dodrio / Hawlucha,49-50,3,0.85,100,0.46,ok,,0.87
+6,53,Route115,JAIDEN,Ninja Boy,Jaiden,optional,Ninjask / Swalot / Swellow,49-50,3,0.8,100,0.46,ok,,0.68
+6,53,Route115,HELENE,Battle Girl,Helene,optional,Medicham / Hariyama / Squawkabilly Green,49-50,3,0.58,100,0.46,ok,Choice Band,0.55
+6,53,Route115,ALIX,Psychic,Alix,optional,Alakazam / Gardevoir / Wigglytuff,49-50,3,0.83,100,0.46,ok,,0.72
+6,53,Route118,LINH,Parasol Lady,Rose,mandatory,Jigglypuff / Kirlia / Clefable,48-50,3,0.13,100,0.46,,,0.1
+6,53,Route118,PAOLO,Pkmn Ranger,Chester,mandatory,Cyndaquil / Croconaw / Blaziken,1-49,3,0.68,100,0.46,,,0.68
+6,53,Route118,BARNY,Fisherman,Barny,mandatory,Tentacruel / Sharpedo / Talonflame,49-50,1,0.53,100,0.46,,,0.55
+6,53,Route118,PERRY,Bird Keeper,Perry,optional,Pelipper / Linoone / Furret,49-50,3,0.62,100,0.46,ok,Sharp Beak,0.48
+6,53,Route119,TAYLOR,Bug Maniac,Taylor,mandatory,Beautifly / Dustox / Dustox,49-50,1,0.08,100,0.46,,,0.08
+6,53,Route119,JACKSON,Pkmn Ranger,Jackson,mandatory,Breloom / Gogoat / Linoone,49-50,1,0.3,100,0.46,,,0.3
+6,53,Route119,BRENT,Bug Maniac,Brent,mandatory,Masquerain / Lurantis / Kecleon,49-50,1,0.12,100,0.46,,,0.08
+6,53,Route119,CATHERINE,Pkmn Ranger,Catherine,mandatory,Vileplume / Roserade / Breloom,49-50,1,0.22,100,0.46,,,0.27
+6,53,Route119,DOUG,Bug Catcher,Doug,mandatory,Ninjask / Ninjask / Linoone,49-50,1,0.18,100,0.46,,,0.17
+6,53,Route119,KENT,Bug Catcher,Kent,mandatory,Ninjask / Breloom / Lurantis,49-50,1,0.48,100,0.46,,,0.45
+6,53,Route119,YASU,Ninja Boy,Yasu,mandatory,Ninjask / Lurantis / Tropius,49-50,1,0.3,100,0.46,,,0.27
+6,53,Route119,HUGH,Bird Keeper,Hugh,mandatory,Pelipper / Tropius / Vileplume,49-50,1,0.03,100,0.46,,,0.03
+6,53,Route119,PHIL,Bird Keeper,Phil,mandatory,Swellow / Lurantis / Linoone,49-50,1,0.53,100,0.46,,,0.53
+6,53,Route119,HIDEO,Ninja Boy,Hideo,mandatory,Weezing / Weezing / Kecleon,49-50,1,0.2,100,0.46,,,0.2
+6,53,Route119,RACHEL,Parasol Lady,Rachel,mandatory,Seaking / Breloom / Vileplume,49-50,1,0.67,100,0.46,,,0.67
+6,53,Route119,FABIAN,Guitarist,Fabian,mandatory,Manectric / Amoonguss / Gogoat,49-50,1,0.72,100,0.46,,,0.75
+6,53,Route119,GREG,Bug Catcher,Greg,optional,Volbeat / Illumise / Vikavolt,49-50,3,0.28,100,0.46,below mandatory average,,0.27
+6,53,Route119,DONALD,Bug Maniac,Donald,optional,Beautifly / Galvantula / Heracross / Scizor,49-50,4,1.16,100,0.46,ok,Silver Powder,0.0
+6,53,Route119,TAKASHI,Ninja Boy,Takashi,optional,Ninjask / Weezing / Lurantis,49-50,3,0.58,100,0.46,ok,Heavy Duty Boots,0.6
+6,53,Route119,CHRIS,Fisherman,Chris,optional,Gyarados / Tentacruel / Milotic / Sharpedo,49-50,4,1.97,97,0.46,ok,,1.47
+6,53,Route119,DAYTON,Kindler,Dayton,optional,Magcargo / Camerupt / Gogoat,49-50,3,0.63,100,0.46,ok,,0.62
+6,53,Route120,ROBERT,Bird Keeper,Robert,mandatory,Altaria / Zoroark / Skuntank,49-50,1,0.57,100,0.46,,,0.62
+6,53,Route120,LORENZO,Pkmn Ranger,Lorenzo,mandatory,Shiftry / Shiftry / Ludicolo,49-50,1,0.07,100,0.46,,,0.05
+6,53,Route120,JENNA,Pkmn Ranger,Jenna,mandatory,Ludicolo / Ludicolo / Shiftry,49-50,1,0.18,100,0.46,,,0.25
+6,53,Route120,JEFFREY,Bug Maniac,Jeffrey,mandatory,Masquerain / Masquerain / Masquerain,49-50,1,0.35,100,0.46,,,0.08
+6,53,Route120,JENNIFER,Cooltrainer,Jennifer,mandatory,Sableye / Honchkrow / Boltund,49-50,1,0.92,100,0.46,,,0.92
+6,53,Route120,CLARISSA,Parasol Lady,Clarissa,mandatory,Roserade / Wailord / Honchkrow,49-50,1,0.92,100,0.46,,,0.95
+6,53,Route120,ANGELICA,Parasol Lady,Angelica,mandatory,Castform Normal / Honchkrow / Mightyena,49-50,1,0.45,100,0.46,,,0.48
+6,53,Route120,RILEY,Ninja Boy,Riley,mandatory,Ninjask / Weezing / Shiftry,49-50,1,0.67,100,0.46,,,0.68
+6,53,Route120,CALLIE,Battle Girl,Callie,mandatory,Medicham / Hariyama / Grafaiai,49-50,1,0.52,100,0.46,,,0.52
+6,53,Route120,LEONEL,Cooltrainer,Leonel,mandatory,Manectric / Mightyena / Skuntank,49-50,1,0.98,100,0.46,,,0.98
+6,53,Route120,COLIN,Bird Keeper,Colin,optional,Pelipper / Xatu / Zoroark,49-50,3,0.95,100,0.46,ok,,0.92
+6,53,Route120,CHIP,Ruin Maniac,Chip,optional,Claydol / Sigilyph / Golurk / Cofagrigus,49-50,4,1.24,100,0.46,ok,Weakness Policy,0.25
+6,53,Route120,KEIGO,Ninja Boy,Keigo,optional,Weezing / Ninjask / Honchkrow,49-50,3,0.6,100,0.46,ok,,0.45
+7,68,AquaHideout_1F,GRUNT,Team Aqua,Grunt1,mandatory,Sharpedo / Muk / Crobat,54-58,1,0.22,100,0.26,,,0.18
+7,68,AquaHideout_B1F,GRUNT,Team Aqua,Grunt2,mandatory,Crobat / Muk / Crawdaunt,54-58,1,0.18,100,0.26,,,0.17
+7,68,AquaHideout_B1F,GRUNT,Team Aqua,Grunt3,mandatory,Muk / Mightyena / Toxicroak,54-58,1,0.02,100,0.26,,,0.02
+7,68,AquaHideout_B1F,GRUNT,Team Aqua,Grunt5,mandatory,Toxicroak / Tentacruel / Muk / Toxapex,55-58,1,0.43,100,0.26,,,0.43
+7,68,AquaHideout_B1F,GRUNT,Team Aqua,Grunt7,mandatory,Crobat / Toxapex / Pelipper,54-58,1,0.05,100,0.26,,,0.05
+7,68,AquaHideout_B2F,GRUNT,Team Aqua,Grunt4,mandatory,Muk / Toxicroak / Toxapex,54-58,1,0.0,100,0.26,,,0.0
+7,68,AquaHideout_B2F,GRUNT,Team Aqua,Grunt6,mandatory,Muk / Toxicroak / Sharpedo / Crobat,56-58,1,0.07,100,0.26,,,0.05
+7,68,AquaHideout_B2F,GRUNT,Team Aqua,Grunt8,mandatory,Muk / Weavile / Pelipper / Crawdaunt,54-58,1,0.18,100,0.26,,,0.18
+7,68,MagmaHideout_1F,GRUNT,Team Magma,Grunt1,mandatory,Weezing / Golem / Magcargo / Crobat,54-58,1,0.17,100,0.26,,,0.18
+7,68,MagmaHideout_1F,GRUNT,Team Magma,Grunt2,mandatory,Claydol / Houndoom / Golem / Magcargo,56-58,1,0.43,100,0.26,,,0.45
+7,68,MagmaHideout_2F_1R,GRUNT,Team Magma,Grunt4,mandatory,Magcargo / Camerupt / Claydol,54-58,1,0.08,100,0.26,,,0.08
+7,68,MagmaHideout_2F_1R,GRUNT,Team Magma,Grunt5,mandatory,Houndoom / Golem / Camerupt,54-58,1,0.07,100,0.26,,,0.07
+7,68,MagmaHideout_2F_1R,GRUNT,Team Magma,Grunt14,mandatory,Camerupt / Crobat / Krookodile / Houndoom,54-58,1,0.5,100,0.26,,,0.5
+7,68,MagmaHideout_2F_1R,GRUNT,Team Magma,Grunt3,mandatory,Salazzle / Camerupt / Crobat,54-58,1,0.02,100,0.26,,,0.02
+7,68,MagmaHideout_2F_2R,GRUNT,Team Magma,Grunt8,mandatory,Salazzle / Magcargo / Claydol,55-58,1,0.02,100,0.26,,,0.02
+7,68,MagmaHideout_2F_2R,GRUNT,Team Magma,Grunt7,mandatory,Houndoom / Golem / Krookodile,55-58,1,0.12,100,0.26,,,0.12
+7,68,MagmaHideout_2F_2R,GRUNT,Team Magma,Grunt6,mandatory,Crobat / Houndoom / Weezing,56-58,1,0.17,100,0.26,,,0.17
+7,68,MagmaHideout_2F_2R,GRUNT,Team Magma,Grunt15,mandatory,Magcargo / Salazzle / Crobat,54-58,1,0.07,100,0.26,,,0.08
+7,68,MagmaHideout_3F_1R,GRUNT,Team Magma,Grunt9,mandatory,Magcargo / Claydol / Weezing,55-58,1,0.13,100,0.26,,,0.13
+7,68,MagmaHideout_3F_1R,GRUNT,Team Magma,Grunt16,mandatory,Magcargo / Houndoom / Weezing / Claydol,54-58,1,0.18,100,0.26,,,0.22
+7,68,MagmaHideout_3F_2R,GRUNT,Team Magma,Grunt10,optional,Mightyena / Magcargo / Golem,64-65,3,0.22,100,0.26,below mandatory average,,0.07
+7,68,MagmaHideout_4F,GRUNT,Team Magma,Grunt11,mandatory,Houndoom / Krookodile / Claydol,55-58,1,0.33,100,0.26,,,0.33
+7,68,MagmaHideout_4F,GRUNT,Team Magma,Grunt12,mandatory,Salazzle / Magcargo / Mightyena / Krookodile,56-58,1,0.62,100,0.26,,,0.62
+7,68,MagmaHideout_4F,GRUNT,Team Magma,Grunt13,mandatory,Golem / Claydol / Krookodile,54-58,1,0.35,100,0.26,,,0.35
+7,68,MossdeepCity_Gym,PRESTON,Psychic,Preston,optional,Mimikyu Disguised / Mawile / Azumarill / Whimsicott / Slurpuff,61-62,5,0.85,100,0.26,ok,,0.85
+7,68,MossdeepCity_Gym,BLAKE,Psychic,Blake,optional,Granbull / Mr Mime / Wigglytuff / Dachsbun / Aromatisse,61-62,5,1.03,100,0.26,ok,,1.03
+7,68,MossdeepCity_Gym,MAURA,Psychic,Maura,optional,Klefki / Aromatisse / Ninetales Alola / Rapidash Galar / Whimsicott,61-62,5,0.87,100,0.26,ok,,0.87
+7,68,MossdeepCity_Gym,SAMANTHA,Psychic,Samantha,optional,Clefable / Ribombee / Weezing Galar / Dachsbun / Slurpuff,61-62,5,0.85,100,0.26,ok,,0.83
+7,68,MossdeepCity_Gym,VIRGIL,Psychic,Virgil,optional,Gardevoir / Rapidash Galar / Tinkaton / Shiinotic / Klefki,61-62,5,0.73,100,0.26,ok,,0.73
+7,68,MossdeepCity_Gym,HANNAH,Psychic,Hannah,optional,Comfey / Ninetales Alola / Dedenne / Primarina / Carbink,61-62,5,1.07,100,0.26,ok,,1.07
+7,68,MossdeepCity_Gym,NATE,Gentleman,Nate,optional,Whimsicott / Wigglytuff / Ninetales Alola / Aromatisse / Rapidash Galar,61-63,5,1.32,100,0.26,ok,,1.28
+7,68,MossdeepCity_Gym,SYLVIA,Hex Maniac,Sylvia,optional,Klefki / Gardevoir / Azumarill / Primarina / Carbink,61-63,5,1.22,100,0.26,ok,,1.2
+7,68,MossdeepCity_Gym,CLIFFORD,Gentleman,Clifford,optional,Gardevoir / Granbull / Weezing Galar / Ninetales Alola / Mr Mime,61-63,5,1.18,100,0.26,ok,,1.18
+7,68,MossdeepCity_Gym,MACEY,Psychic,Macey,optional,Mimikyu Disguised / Shiinotic / Clefable / Mr Mime / Carbink,61-63,5,0.93,100,0.26,ok,,0.93
+7,68,MossdeepCity_Gym,KATHLEEN,Hex Maniac,Kathleen,optional,Klefki / Shiinotic / Ninetales Alola / Azumarill / Mawile,61-63,5,0.93,100,0.26,ok,,0.92
+7,68,MossdeepCity_Gym,NICHOLAS,Psychic,Nicholas,optional,Wigglytuff / Tinkaton / Granbull / Gardevoir / Shiinotic,61-63,5,0.85,100,0.26,ok,,0.85
+7,68,MtPyre_2F,MARK,Pokemaniac,Mark,optional,Rhyperior / Drednaw / Ninjask,64-65,3,0.37,100,0.26,ok,,0.02
+7,68,MtPyre_2F,DEZ & LUKE,Young Couple,Dez,optional,Delcatty / Manectric / Snorlax,64-65,3,0.98,100,0.26,ok,,0.23
+7,68,MtPyre_2F,ZANDER,Black Belt,Zander,optional,Hariyama / Passimian / Falinks,64-65,3,0.88,100,0.26,ok,,0.3
+7,68,MtPyre_2F,LEAH,Hex Maniac,Leah,optional,Grumpig / Espathra / Solrock,64-65,3,0.6,100,0.26,ok,,0.15
+7,68,MtPyre_3F,WILLIAM,Psychic,William,optional,Gardevoir / Gardevoir / Gardevoir,64-65,3,0.92,100,0.26,ok,,0.0
+7,68,MtPyre_3F,KAYLA,Psychic,Kayla,optional,Wobbuffet / Xatu / Alakazam,64-65,3,0.63,100,0.26,ok,,0.07
+7,68,MtPyre_3F,GABRIELLE,Pkmn Breeder,Gabrielle,optional,Delcatty / Mightyena / Linoone / Ludicolo / Shiftry / Swellow,64-65,6,1.83,100,0.26,ok,,0.58
+7,68,MtPyre_4F,ATSUSHI,Black Belt,Atsushi,optional,Hariyama / Annihilape / Grapploct,64-65,3,1.48,100,0.26,ok,,0.75
+7,68,MtPyre_5F,TASHA,Hex Maniac,Tasha,optional,Banette / Ceruledge / Gourgeist Average,64-65,3,0.43,100,0.26,ok,,0.22
+7,68,MtPyre_6F,VALERIE,Hex Maniac,Valerie,optional,Sableye / Dusknoir / Chandelure,64-65,3,0.8,100,0.26,ok,Spell Tag,0.5
+7,68,MtPyre_6F,CEDRIC,Psychic,Cedric,optional,Wobbuffet / Alakazam / Wobbuffet,64-65,3,0.22,100,0.26,below mandatory average,,0.02
+7,68,MtPyre_Summit,GRUNT,Team Aqua,Grunt1,mandatory,Crobat / Mightyena / Toxapex,56-58,1,0.12,100,0.26,,,0.13
+7,68,MtPyre_Summit,GRUNT,Team Aqua,Grunt2,mandatory,Weavile / Sharpedo / Toxicroak,57-58,1,0.02,100,0.26,,,0.03
+7,68,MtPyre_Summit,GRUNT,Team Aqua,Grunt3,mandatory,Muk / Toxicroak / Sharpedo,56-58,1,0.03,100,0.26,,,0.03
+7,68,MtPyre_Summit,GRUNT,Team Aqua,Grunt4,mandatory,Crawdaunt / Crobat / Sharpedo,57-58,1,0.0,100,0.26,,,0.0
+7,68,Route110_TrickHousePuzzle6,SOPHIA,Pkmn Ranger,Sophia,optional,Altaria / Roserade / Skuntank,64-65,3,0.75,100,0.26,ok,,0.65
+7,68,Route110_TrickHousePuzzle6,BENNY,Bird Keeper,Benny,optional,Swellow / Pelipper / Xatu,64-65,3,0.85,100,0.26,ok,,0.65
+7,68,Route110_TrickHousePuzzle6,SEBASTIAN,Pkmn Ranger,Sebastian,optional,Cacturne / Absol / Breloom,64-65,3,0.42,100,0.26,ok,,0.42
+7,68,Route121,KATE & JOY,Sr And Jr,Kate,mandatory,Spinda / Slaking / Wyrdeer,59-60,1,0.7,100,0.26,,,0.7
+7,68,Route121,HOLLY,Psychic,Vanessa,mandatory,Eevee / Mismagius / Umbreon / Blissey,59-61,4,0.47,100,0.26,,,0.47
+7,68,Route121,TAMMY,Hex Maniac,Tammy,mandatory,Dusknoir / Banette / Passimian,57-58,1,0.43,100,0.26,,,0.4
+7,68,Route121,JESSICA,Beauty,Jessica,mandatory,Kecleon / Seviper / Linoone,57-58,1,0.1,100,0.26,,,0.1
+7,68,Route121,CALE,Bug Maniac,Cale,mandatory,Dustox / Beautifly / Kecleon,57-58,1,0.05,100,0.26,,,0.05
+7,68,Route121,MYLES,Pkmn Breeder,Myles,mandatory,Hariyama / Pelipper / Tropius / Linoone / Manectric / Camerupt,53-55,3,0.83,100,0.26,,,0.83
+7,68,Route121,PAT,Pkmn Breeder,Pat,mandatory,Mightyena / Breloom / Manectric / Azumarill / Sandslash / Swalot,53-55,3,0.73,100,0.26,,,0.73
+7,68,Route121,MARCEL,Cooltrainer,Marcel,mandatory,Manectric / Shiftry / Vileplume,57-58,1,0.28,100,0.26,,,0.28
+7,68,Route121,CRISTIN,Cooltrainer,Cristin,mandatory,Exploud / Slaking / Vileplume,57-58,1,0.52,100,0.26,,,0.52
+7,68,Route121,WALTER,Gentleman,Walter,optional,Manectric / Wyrdeer / Linoone,64-65,3,0.9,100,0.26,ok,,0.48
+7,68,Route123,BROOKLYNN,Pokefan,Wendy,optional,Rotom Wash / Corviknight / Volcarona / Kingambit / Garchomp,64-65,5,2.78,97,0.26,ok,Assault Vest,2.6
+7,68,Route123,BRAXTON,Cooltrainer,Braxton,optional,Swellow / Flygon / Wailord / Magnezone / Shiftry,64-65,5,2.08,98,0.26,ok,,0.85
+7,68,Route123,VIOLET,Aroma Lady,Violet,optional,Roserade / Vileplume / Gumshoos,64-65,3,0.7,100,0.26,ok,,0.08
+7,68,Route123,MIU & YUKI,Twins,Yuki,optional,Beautifly / Dustox / Vileplume,64-65,3,0.3,100,0.26,ok,,0.17
+7,68,Route123,CAMERON,Psychic,Cameron,optional,Solrock / Staraptor / Mightyena,64-65,3,1.47,100,0.26,ok,Metronome,0.8
+7,68,Route123,JACKI,Psychic,Jacki,optional,Alakazam / Lunatone / Vileplume,64-65,3,0.88,100,0.26,ok,,0.42
+7,68,Route123,KINDRA,Hex Maniac,Kindra,optional,Dusknoir / Banette / Kecleon,64-65,3,0.43,100,0.26,ok,,0.08
+7,68,Route123,JONAS,Ninja Boy,Jonas,optional,Weezing / Lokix / Kecleon,64-65,3,0.68,100,0.26,ok,,0.22
+7,68,Route123,KAYLEY,Parasol Lady,Kayley,optional,Castform Normal / Gumshoos / Mightyena,64-65,3,0.55,100,0.26,ok,,0.05
+7,68,Route123,ED,Collector,Ed,optional,Zangoose / Seviper / Mightyena,64-65,3,0.57,100,0.26,ok,,0.1
+7,68,Route123,FERNANDO,Guitarist,Fernando,optional,Manectric / Exploud / Dubwool,64-65,3,0.95,100,0.26,ok,,0.28
+7,68,Route123,ALBERTO,Bird Keeper,Alberto,optional,Pelipper / Xatu / Gumshoos,64-65,3,0.77,100,0.26,ok,,0.28
+7,68,Route123,FREDRICK,Expert,Frederick,optional,Hariyama / Machamp / Leavanny,64-65,3,0.95,100,0.26,ok,,0.33
+7,68,Route123,JAZMYN,Cooltrainer 2,Jazmyn,optional,Absol / Vileplume / Kecleon,64-65,3,0.3,100,0.26,ok,,0.1
+7,68,Route123,DAVIS,Bug Catcher,Davis,optional,Pinsir / Kecleon / Leavanny,64-65,3,0.38,100,0.26,ok,,0.05
+7,68,Route124,SPENCER,Swimmer M,Spencer,mandatory,Tentacruel / Pelipper / Squawkabilly Green,59-60,1,0.5,100,0.26,,,0.5
+7,68,Route124,JENNY,Swimmer F,Jenny,mandatory,Wailord / Pelipper / Gastrodon East,60-61,1,0.27,100,0.26,,,0.32
+7,68,Route124,GRACE,Swimmer F,Grace,mandatory,Azumarill / Shiinotic / Florges Red,60-61,1,0.03,100,0.26,,,0.03
+7,68,Route124,DECLAN,Swimmer M,Declan,mandatory,Gyarados / Altaria / Dodrio,60-61,1,0.43,100,0.26,,,0.42
+7,68,Route124,ROLAND,Swimmer M,Roland,optional,Sharpedo / Slowbro / Krookodile,64-65,3,0.67,100,0.26,ok,,0.48
+7,68,Route124,CHAD,Swimmer M,Chad,optional,Tentacruel / Wailord / Gastrodon East,64-65,3,0.87,100,0.26,ok,,0.32
+7,68,Route124,LILA & ROY,Sis And Bro,Lila,optional,Lanturn / Sharpedo / Barbaracle,64-65,3,0.43,100,0.26,ok,Never Melt Ice,0.32
+7,68,Route124,ISABELLA,Triathlete,Isabella,optional,Starmie / Pelipper / Omastar,64-65,3,0.78,100,0.26,ok,,0.27
+7,68,Route125,NOLEN,Swimmer M,Nolen,optional,Tentacruel / Glimmora / Lapras,64-65,3,1.23,100,0.26,ok,,0.58
+7,68,Route125,STAN,Swimmer M,Stan,optional,Kingdra / Ludicolo / Clawitzer,64-65,3,0.93,100,0.26,ok,Shell Bell,0.38
+7,68,Route125,TANYA,Swimmer F,Tanya,optional,Luvdisc / Slowbro / Golisopod,64-65,3,0.85,100,0.26,ok,,0.27
+7,68,Route125,SHARON,Swimmer F,Sharon,optional,Seaking / Kabutops / Pelipper,64-65,3,0.43,100,0.26,ok,,0.13
+7,68,Route125,ERNEST,Sailor,Ernest,optional,Pelipper / Machamp / Hariyama,64-65,3,1.15,100,0.26,ok,,0.73
+7,68,Route125,KIM & IRIS,Sr And Jr,Kim,optional,Altaria / Camerupt / Charizard,64-65,3,0.5,100,0.26,ok,,0.32
+7,68,Route125,PRESLEY,Bird Keeper,Presley,optional,Tropius / Xatu / Espathra,64-65,3,0.87,100,0.26,ok,,0.43
+7,68,Route125,AURON,Expert,Auron,optional,Manectric / Machamp / Manectric,64-65,3,0.97,100,0.26,ok,,0.42
+7,68,Route126,BARRY,Swimmer M,Barry,optional,Gyarados / Farfetchd / Hawlucha,64-65,3,1.08,100,0.26,ok,,0.45
+7,68,Route126,DEAN,Swimmer M,Dean,optional,Sharpedo / Pelipper / Sharpedo,64-65,3,0.3,100,0.26,ok,,0.0
+7,68,Route126,NIKKI,Swimmer F,Nikki,optional,Azumarill / Walrein / Sandslash Alola,64-65,3,0.85,100,0.26,ok,,0.57
+7,68,Route126,BRENDA,Swimmer F,Brenda,optional,Seaking / Carracosta / Lapras,64-65,3,0.88,100,0.26,ok,,0.15
+7,68,Route126,SIENNA,Swimmer F,Sienna,optional,Luvdisc / Luvdisc / Feraligatr,64-65,3,0.27,100,0.26,ok,,0.1
+7,68,Route126,PABLO,Triathlete,Pablo,optional,Starmie / Starmie / Carracosta,64-65,3,0.58,98,0.26,ok,,0.28
+7,68,Route126,ISOBEL,Triathlete,Isobel,optional,Starmie / Golisopod / Pelipper,64-65,3,1.07,100,0.26,ok,,0.83
+7,68,Route126,LEONARDO,Swimmer M,Leonardo,optional,Sharpedo / Muk Alola / Honchkrow,64-65,3,1.05,100,0.26,ok,Life Orb,0.62
+7,68,Route127,DONNY,Triathlete,Donny,mandatory,Pelipper / Starmie / Lapras,60-61,1,0.65,100,0.26,,,0.65
+7,68,Route127,CAMDEN,Triathlete,Camden,optional,Starmie / Starmie / Azumarill,64-65,3,0.52,98,0.26,ok,,0.17
+7,68,Route127,JONAH,Fisherman,Jonah,optional,Wailord / Tentacruel / Sharpedo,64-65,3,0.87,100,0.26,ok,,0.2
+7,68,Route127,ROGER,Fisherman,Roger,optional,Gyarados / Gyarados / Gyarados,64-65,3,1.3,98,0.26,ok,,0.47
+7,68,Route127,HENRY,Fisherman,Henry,optional,Sharpedo / Tentacruel / Zoroark,64-65,3,0.93,100,0.26,ok,,0.5
+7,68,Route127,AIDAN,Bird Keeper,Aidan,optional,Swellow / Skarmory / Kecleon,64-65,3,0.7,100,0.26,ok,,0.35
+7,68,Route127,KOJI,Black Belt,Koji,optional,Machamp / Falinks / Passimian,64-65,3,0.98,98,0.26,ok,Black Belt,0.58
+7,68,Route127,ATHENA,Cooltrainer,Athena,optional,Manectric / Linoone / Toxtricity Amped,64-65,3,0.88,100,0.26,ok,,0.25
+7,68,SootopolisCity_Gym_B1F,ANDREA,Lass,Andrea,optional,Veluza / Barbaracle / Bruxish / Drednaw / Empoleon,67-68,5,2.27,95,0.26,ok,,2.27
+7,68,SootopolisCity_Gym_B1F,CONNIE,Beauty,Connie,optional,Whiscash / Lumineon / Slowking / Poliwrath / Floatzel,67-68,5,1.67,98,0.26,ok,,1.7
+7,68,SootopolisCity_Gym_B1F,BRIANNA,Lady,Brianna,optional,Wugtrio / Sharpedo / Slowbro / Corsola / Samurott,67-68,5,1.6,100,0.26,ok,,1.6
+7,68,SootopolisCity_Gym_B1F,BRIDGET,Beauty,Bridget,optional,Basculegion M / Golduck / Azumarill / Cloyster / Basculin Red Striped,67-68,5,1.5,100,0.26,ok,,1.6
+7,68,SootopolisCity_Gym_B1F,CRISSY,Lass,Crissy,optional,Simipour / Wailord / Gyarados / Clawitzer / Dracovish,67-68,5,1.93,100,0.26,ok,,1.97
+8,74,MossdeepCity_SpaceCenter_1F,GRUNT,Team Magma,Grunt3,mandatory,Camerupt / Weezing / Golem / Salazzle,67-69,1,0.32,100,1.0,,,0.32
+8,74,MossdeepCity_SpaceCenter_1F,GRUNT,Team Magma,Grunt1,mandatory,Claydol / Houndoom / Krookodile / Camerupt,67-69,1,0.92,100,1.0,,,0.92
+8,74,MossdeepCity_SpaceCenter_1F,GRUNT,Team Magma,Grunt4,mandatory,Mightyena / Crobat / Salazzle / Krookodile,68-69,1,1.37,98,1.0,,,1.37
+8,74,MossdeepCity_SpaceCenter_1F,GRUNT,Team Magma,Grunt2,mandatory,Magcargo / Golem / Camerupt / Salazzle,67-69,1,0.12,100,1.0,,,0.12
+8,74,MossdeepCity_SpaceCenter_2F,GRUNT,Team Magma,BattleThreeMagmaGrunts,mandatory,Camerupt / Crobat / Magcargo / Golem,67-69,1,0.12,100,1.0,,,0.13
+8,74,Route110_TrickHousePuzzle7,JOSHUA,Psychic,Joshua,optional,Alakazam / Solrock / Barbaracle / Farigiraf,70-71,4,1.57,100,1.0,ok,,1.27
+8,74,Route110_TrickHousePuzzle7,ALEXIS,Psychic,Alexis,optional,Gardevoir / Xatu / Tinkaton / Grumpig,70-71,4,1.62,100,1.0,ok,,1.43
+8,74,Route110_TrickHousePuzzle7,PATRICIA,Hex Maniac,Patricia,optional,Banette / Lunatone / Trevenant / Mr Mime,70-71,4,1.02,100,1.0,ok,,0.78
+8,74,Route110_TrickHousePuzzle7,ALVARO,Psychic,Alvaro,optional,Banette / Alakazam / Chimecho / Annihilape,70-71,4,1.87,98,1.0,ok,,1.65
+8,74,Route110_TrickHousePuzzle7,MARIELA,Psychic,Mariela,optional,Chimecho / Gothitelle / Farigiraf / Lunatone,70-71,4,1.0,100,1.0,below mandatory average,,0.83
+8,74,Route110_TrickHousePuzzle7,EVERETT,Gentleman,Everett,optional,Wobbuffet / Espathra / Lunatone / Sigilyph,70-71,4,1.3,100,1.0,ok,,0.98
+8,74,Route128,ISAIAH,Triathlete,Isaiah,mandatory,Starmie / Pelipper / Slowbro / Drednaw,68-70,2,1.2,100,1.0,,,1.17
+8,74,Route128,TRISTAN,Cooltrainer,Ruben,mandatory,Clawitzer / Chandelure / Mimikyu Disguised / Zeraora / Garchomp,66-69,5,2.97,92,1.0,,,2.95
+8,74,Route128,KATELYN,Triathlete,Katelyn,optional,Starmie / Golduck / Omastar / Azumarill,70-71,4,0.97,100,1.0,below mandatory average,,0.87
+8,74,Route128,WYNN,Fisherman,Wayne,optional,Whimsicott / Sylveon / Zoroark Hisui / Snorlax / Mew,70-71,5,2.55,98,1.0,ok,Lucky Egg,2.22
+8,74,Route128,ALEXA,Cooltrainer,Alexa,optional,Vileplume / Azumarill / Ludicolo / Wigglytuff,70-71,4,1.17,100,1.0,ok,,1.08
+8,74,Route128,CARLEE,Swimmer F,Carlee,optional,Seaking / Drednaw / Clawitzer / Kabutops,70-71,4,0.95,100,1.0,below mandatory average,,0.43
+8,74,Route128,HARRISON,Swimmer M,Harrison,optional,Tentacruel / Revavroom / Toxicroak / Nidoqueen,70-71,4,1.53,100,1.0,ok,,1.1
+8,74,Route129,CHASE,Triathlete,Chase,mandatory,Pelipper / Starmie / Talonflame / Salamence,68-70,2,1.6,100,1.0,,,1.58
+8,74,Route129,ALLISON,Triathlete,Allison,mandatory,Pelipper / Starmie / Walrein / Dodrio,68-70,2,1.7,98,1.0,,,1.65
+8,74,Route129,TISHA,Swimmer F,Tisha,mandatory,Lanturn / Pelipper / Golisopod / Manectric,68-70,2,1.27,100,1.0,,,1.27
+8,74,Route129,REED,Swimmer M,Reed,mandatory,Walrein / Sharpedo / Beartic / Pelipper,68-70,2,0.92,100,1.0,,,0.92
+8,74,Route129,CLARENCE,Swimmer M,Clarence,mandatory,Sharpedo / Walrein / Mightyena / Houndoom,68-70,2,1.02,100,1.0,,,1.03
+8,74,Route130,RODNEY,Swimmer M,Rodney,mandatory,Gyarados / Wobbuffet / Indeedee M / Chimecho,68-70,2,0.78,100,1.0,,,0.78
+8,74,Route130,KATIE,Swimmer F,Katie,mandatory,Seaking / Walrein / Wobbuffet / Hatterene,68-70,2,1.1,100,1.0,,,1.08
+8,74,Route130,SANTIAGO,Swimmer M,Santiago,mandatory,Tentacruel / Wailord / Wobbuffet / Wobbuffet,68-70,2,0.33,100,1.0,,,0.35
+8,74,Route131,RICHARD,Swimmer M,Richard,mandatory,Pelipper / Kilowattrel / Drifblim / Unfezant,68-70,2,1.32,100,1.0,,,1.32
+8,74,Route131,KARA,Swimmer F,Kara,mandatory,Seaking / Ludicolo / Ludicolo / Walrein,68-70,2,0.95,100,1.0,,,0.95
+8,74,Route131,KEVIN,Swimmer M,Kevin,mandatory,Walrein / Carracosta / Pelipper / Beartic,68-70,2,1.12,100,1.0,,,1.12
+8,74,Route131,TALIA,Triathlete,Talia,mandatory,Starmie / Clawitzer / Gastrodon East / Omastar,68-70,2,0.58,100,1.0,,,0.6
+8,74,Route131,HERMAN,Swimmer M,Herman,optional,Pelipper / Tentacruel / Honchkrow / Ludicolo,70-71,4,1.38,100,1.0,ok,,1.28
+8,74,Route131,SUSIE,Swimmer F,Susie,optional,Luvdisc / Carracosta / Pelipper / Golduck,70-71,4,0.75,100,1.0,below mandatory average,,0.65
+8,74,Route131,RELI & IAN,Sis And Bro,Reli,optional,Azumarill / Pelipper / Dodrio / Xatu,70-71,4,1.43,100,1.0,ok,,1.17
+8,74,Route132,GILBERT,Swimmer M,Gilbert,optional,Sharpedo / Kingambit / Clawitzer / Carracosta,70-71,4,1.33,100,1.0,ok,,0.82
+8,74,Route132,DANA,Swimmer F,Dana,optional,Azumarill / Ludicolo / Klefki / Mr Mime,70-71,4,1.1,100,1.0,ok,,0.93
+8,74,Route132,KIYO,Black Belt,Kiyo,optional,Hariyama / Bewear / Pawmot / Kommo O,70-71,4,2.18,98,1.0,ok,,1.88
+8,74,Route132,RONALD,Fisherman,Ronald,optional,Gyarados / Gyarados / Gyarados / Gyarados / Gyarados / Gyarados,70-71,6,2.92,72,1.0,ok,,2.63
+8,74,Route132,PAXTON,Expert,Paxton,optional,Swellow / Breloom / Smeargle / Conkeldurr,70-71,4,1.08,100,1.0,ok,,1.02
+8,74,Route132,DARCY,Cooltrainer,Darcy,optional,Pelipper / Camerupt / Squawkabilly Green / Pelipper,70-71,4,1.38,100,1.0,ok,,1.18
+8,74,Route132,MAKAYLA,Expert,Makayla,optional,Roserade / Medicham / Scovillain / Lunatone,70-71,4,1.18,100,1.0,ok,,1.08
+8,74,Route132,JACOB,Winstrate,Jonathan,optional,Tyranitar / Excadrill / Krookodile / Darkrai,70-71,4,2.53,98,1.0,ok,Ability Patch,1.78
+8,74,Route133,FRANKLIN,Swimmer M,Franklin,optional,Walrein / Walrein / Primarina / Pelipper,70-71,4,1.57,100,1.0,ok,,1.25
+8,74,Route133,LINDA,Swimmer F,Linda,optional,Kingdra / Kingdra / Ludicolo / Carracosta,70-71,4,1.9,97,1.0,ok,,1.63
+8,74,Route133,DEBRA,Swimmer F,Debra,optional,Seaking / Walrein / Pelipper / Azumarill,70-71,4,0.98,100,1.0,below mandatory average,,0.87
+8,74,Route133,BECK,Bird Keeper,Beck,optional,Tropius / Maractus / Talonflame / Talonflame,70-71,4,1.05,100,1.0,ok,,0.95
+8,74,Route133,WARREN,Cooltrainer,Warren,optional,Golem / Ludicolo / Golurk / Sunflora,70-71,4,1.12,100,1.0,ok,,0.92
+8,74,Route133,MOLLIE,Expert,Mollie,optional,Whiscash / Medicham / Kabutops / Farigiraf,70-71,4,1.23,100,1.0,ok,,1.05
+8,74,Route133,CONOR,Expert,Conor,optional,Lanturn / Hariyama / Plusle / Luxray,70-71,4,1.45,100,1.0,ok,,1.17
+8,74,Route134,JACK,Swimmer M,Jack,optional,Gyarados / Pelipper / Corviknight / Toucannon,70-71,4,1.15,100,1.0,ok,,1.02
+8,74,Route134,LAUREL,Swimmer F,Laurel,optional,Luvdisc / Luvdisc / Clawitzer / Feraligatr,70-71,4,1.0,100,1.0,below mandatory average,,0.62
+8,74,Route134,AARON,Dragon Tamer,Aaron,optional,Salamence / Haxorus / Drampa / Dragapult,70-71,4,2.58,98,1.0,ok,,2.15
+8,74,Route134,ALEX,Bird Keeper,Alex,optional,Xatu / Swellow / Heliolisk / Beheeyem,70-71,4,1.53,100,1.0,ok,,1.03
+8,74,Route134,HITOSHI,Black Belt,Hitoshi,optional,Machamp / Machamp / Toxicroak / Hariyama,70-71,4,1.62,100,1.0,ok,,1.55
+8,74,Route134,MARLEY,Cooltrainer,Marley,optional,Manectric / Electrode / Kilowattrel / Zebstrika,70-71,4,1.57,100,1.0,ok,,1.27
+8,74,Route134,KELVIN,Sailor,Kelvin,optional,Machamp / Walrein / Dragonite / Avalugg,70-71,4,2.05,100,1.0,ok,Pp Max,1.72
+8,74,Route134,REYNA,Battle Girl,Reyna,optional,Medicham / Hariyama / Metagross / Beheeyem,70-71,4,1.37,100,1.0,ok,,1.18
+8,74,Route134,HUDSON,Sailor,Hudson,optional,Wailord / Carracosta / Clawitzer / Ludicolo,70-71,4,1.17,100,1.0,ok,,0.77
+8,74,SeafloorCavern_Room1,GRUNT,Team Aqua,Grunt1,mandatory,Muk / Pelipper / Weavile / Sharpedo,67-69,1,0.45,100,1.0,,,0.45
+8,74,SeafloorCavern_Room1,GRUNT,Team Aqua,Grunt2,mandatory,Muk / Tentacruel / Crawdaunt / Mightyena,67-69,1,1.0,100,1.0,,,0.97
+8,74,SeafloorCavern_Room3,GRUNT,Team Aqua,Grunt5,mandatory,Sharpedo / Muk / Tentacruel / Toxapex,67-69,1,0.87,100,1.0,,,0.87
+8,74,SeafloorCavern_Room4,GRUNT,Team Aqua,Grunt3,optional,Crawdaunt / Weavile / Muk / Mightyena,70-71,4,1.05,100,1.0,ok,,0.93
+8,74,SeafloorCavern_Room4,GRUNT,Team Aqua,Grunt4,optional,Toxapex / Muk / Crobat / Sharpedo,70-71,4,1.15,100,1.0,ok,,0.8
+8,74,SootopolisCity_Gym_B1F,TIFFANY,Beauty,Tiffany,optional,Ludicolo / Primarina / Cramorant / Quaquaval / Gorebyss,67-69,5,1.42,100,1.0,ok,,1.42
+8,74,SootopolisCity_Gym_B1F,BETHANY,Pokefan,Bethany,optional,Swanna / Mantine / Bibarel / Feraligatr / Luvdisc,67-69,5,0.87,100,1.0,below mandatory average,,0.85
+8,74,SootopolisCity_Gym_B1F,OLIVIA,Beauty,Olivia,optional,Palafin Zero / Vaporeon / Greninja / Kabutops / Golisopod,67-69,5,1.3,100,1.0,ok,,1.32
+8,74,SootopolisCity_Gym_B1F,DAPHNE,Lady,Daphne,optional,Jellicent / Walrein / Araquanid / Inteleon / Seaking,67-69,5,1.45,100,1.0,ok,,1.48
+8,74,SootopolisCity_Gym_B1F,ANNIKA,Pokefan,Annika,optional,Gastrodon West / Dewgong / Samurott Hisui / Blastoise / Toxapex,67-69,5,1.52,98,1.0,ok,,1.52
+9,94,MeteorFalls_1F_2R,NICOLAS,Dragon Tamer,Nicolas,optional,Kingdra / Flygon / Altaria / Haxorus / Salamence,82-84,5,1.56,99,1.33,ok,Dragon Fang,0.22
+9,94,MeteorFalls_1F_2R,JOHN & JAY,Old Couple,John,optional,Medicham / Hariyama / Hawlucha / Passimian,77-79,4,0.63,100,1.33,below mandatory average,,0.48
+9,94,Route110_TrickHousePuzzle8,VINCENT,Cooltrainer,Vincent,optional,Sableye / Medicham / Sharpedo / Hariyama,85-87,4,1.13,100,1.33,below mandatory average,,1.03
+9,94,Route110_TrickHousePuzzle8,LEROY,Cooltrainer,Leroy,optional,Mawile / Starmie / Wobbuffet / Dedenne,88-90,4,0.95,100,1.33,below mandatory average,,0.95
+9,94,Route110_TrickHousePuzzle8,KEIRA,Cooltrainer,Keira,optional,Aggron / Manectric / Orthworm / Kabutops,86-88,4,0.58,100,1.33,below mandatory average,,0.6
+9,94,VictoryRoad_1F,EDGAR,Cooltrainer,Edgar,mandatory,Torkoal / Venusaur / Heliolisk / Lilligant Hisui,80-81,2,1.15,100,1.33,,,1.23
+9,94,VictoryRoad_1F,HOPE,Cooltrainer,Hope,mandatory,Whimsicott / Talonflame / Haxorus / Kleavor,81-82,2,1.35,100,1.33,,,1.35
+9,94,VictoryRoad_1F,ALBERT,Cooltrainer,Albert,mandatory,Rillaboom / Breloom / Amoonguss / Hydrapple,80-81,2,0.22,100,1.33,,,0.22
+9,94,VictoryRoad_1F,KATELYNN,Cooltrainer,Katelynn,mandatory,Liepard / Grimmsnarl / Weavile / Meowscarada,82-83,2,0.92,100,1.33,,,0.92
+9,94,VictoryRoad_1F,QUINCY,Cooltrainer,Quincy,mandatory,Politoed / Ludicolo / Toxicroak / Barraskewda,81-82,2,1.68,100,1.33,,,1.68
+9,94,VictoryRoad_B1F,SAMUEL,Cooltrainer,Samuel,mandatory,Sigilyph / Mamoswine / Electivire / Dragonite,82-83,2,1.5,100,1.33,,,1.47
+9,94,VictoryRoad_B1F,SHANNON,Cooltrainer,Shannon,mandatory,Garganacl / Skarmory / Glimmora / Goodra Hisui,83-84,2,0.87,100,1.33,,,0.85
+9,94,VictoryRoad_B1F,MICHELLE,Cooltrainer,Michelle,mandatory,Heracross / Drifblim / Zangoose / Ursaluna,83-84,4,0.82,100,1.33,,,0.82
+9,94,VictoryRoad_B1F,MITCHELL,Cooltrainer,Mitchell,mandatory,Ribombee / Galvantula / Lycanroc Midday / Cinderace / Noivern,84-85,2,1.75,100,1.33,,,1.75
+9,94,VictoryRoad_B1F,HALLE,Cooltrainer,Halle,mandatory,Abomasnow / Beartic / Arctozolt / Sandslash Alola / Cetitan,84-85,2,2.12,100,1.33,,,2.12
+9,94,VictoryRoad_B2F,VITO,Cooltrainer,Vito,mandatory,Indeedee M / Espeon / Gallade / Bruxish / Armarouge,85-86,2,1.77,100,1.33,,,1.77
+9,94,VictoryRoad_B2F,OWEN,Cooltrainer,Owen,mandatory,Quagsire / Clodsire / Toxapex / Mandibuzz / Dondozo,85-86,2,1.53,100,1.33,,,1.55
+9,94,VictoryRoad_B2F,CAROLINE,Cooltrainer,Caroline,mandatory,Froslass / Cursola / Pyukumuku / Dusknoir / Houndstone,86-87,2,0.95,100,1.33,,,0.95
+9,94,VictoryRoad_B2F,JULIE,Cooltrainer,Julie,mandatory,Klefki / Delphox / Lopunny / Mr Rime / Slowking Galar,86-87,5,1.52,100,1.33,,,1.52
+9,94,VictoryRoad_B2F,DIANNE,Cooltrainer,Dianne,mandatory,Hatterene / Reuniclus / Conkeldurr / Rhyperior / Copperajah,87-88,2,1.78,100,1.33,,,1.78
+9,94,VictoryRoad_B2F,FELIX,Cooltrainer,Felix,mandatory,Gengar / Altaria / Lapras / Gothitelle / Aegislash Shield,87-88,2,1.35,100,1.33,,,1.35

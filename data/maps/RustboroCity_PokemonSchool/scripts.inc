@@ -264,8 +264,12 @@ RustboroCity_PokemonSchool_Text_TradingRightNow:
 	.string "right now.$"
 
 RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot:
-	.string "I always wanted a SEEDOT, and\n"
-	.string "I'm finally getting one!$"
+	.string "I always wanted a SEEDOT, and I'm\n"
+	.string "finally getting one!\p"
+	.string "TEACHER says if you're never happy\n"
+	.string "with what you have, you won't be\l"
+	.string "happy with what you get.\p"
+	.string "But I'll be happy! It's a SEEDOT!$"
 
 RustboroCity_PokemonSchool_Text_PokemontCantUseManMadeItems:
 	.string "POKéMON can hold items, but they\n"
