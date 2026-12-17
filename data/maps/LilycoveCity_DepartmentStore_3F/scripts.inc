@@ -183,6 +183,7 @@ LilycoveCity_DepartmentStore_3F_Pokemart_StatBoosters_Badge5:
 	.2byte ITEM_SCEPTILITE
 	.2byte ITEM_BLAZIKENITE
 	.2byte ITEM_SWAMPERTITE
+	.2byte ITEM_SCOLIPITE
 	.2byte ITEM_BEEDRILLITE
 	.2byte ITEM_PIDGEOTITE
 	.2byte ITEM_STARAPTITE
@@ -232,6 +233,7 @@ LilycoveCity_DepartmentStore_3F_Pokemart_StatBoosters_Badge6:
 	.2byte ITEM_SCEPTILITE
 	.2byte ITEM_BLAZIKENITE
 	.2byte ITEM_SWAMPERTITE
+	.2byte ITEM_SCOLIPITE
 	.2byte ITEM_BEEDRILLITE
 	.2byte ITEM_PIDGEOTITE
 	.2byte ITEM_STARAPTITE
@@ -293,6 +295,7 @@ LilycoveCity_DepartmentStore_3F_Pokemart_StatBoosters_Badge7:
 	.2byte ITEM_SCEPTILITE
 	.2byte ITEM_BLAZIKENITE
 	.2byte ITEM_SWAMPERTITE
+	.2byte ITEM_SCOLIPITE
 	.2byte ITEM_BEEDRILLITE
 	.2byte ITEM_PIDGEOTITE
 	.2byte ITEM_STARAPTITE
@@ -323,6 +326,7 @@ LilycoveCity_DepartmentStore_3F_Pokemart_StatBoosters_Badge7:
 	.2byte ITEM_HAWLUCHANITE
 	.2byte ITEM_SCOVILLAINITE
 	.2byte ITEM_GLIMMORANITE
+	.2byte ITEM_BEAST_BALL
 	.2byte ITEM_VENUSAURITE
 	.2byte ITEM_CHARIZARDITE_X
 	.2byte ITEM_CHARIZARDITE_Y
@@ -352,6 +356,9 @@ LilycoveCity_DepartmentStore_3F_Pokemart_StatBoosters_Badge7:
 	.2byte ITEM_CHANDELURITE
 	.2byte ITEM_DRAMPANITE
 	.2byte ITEM_TATSUGIRINITE
+	.2byte ITEM_VICTREEBELITE
+	.2byte ITEM_AERODACTYLITE
+	.2byte ITEM_PINSIRITE
 	.2byte ITEM_BOTTLE_CAP
 	.2byte ITEM_LEEK
 	.2byte ITEM_THICK_CLUB
@@ -383,6 +390,7 @@ LilycoveCity_DepartmentStore_3F_Pokemart_StatBoosters_Badge8:
 	.2byte ITEM_SCEPTILITE
 	.2byte ITEM_BLAZIKENITE
 	.2byte ITEM_SWAMPERTITE
+	.2byte ITEM_SCOLIPITE
 	.2byte ITEM_BEEDRILLITE
 	.2byte ITEM_PIDGEOTITE
 	.2byte ITEM_STARAPTITE
@@ -413,6 +421,7 @@ LilycoveCity_DepartmentStore_3F_Pokemart_StatBoosters_Badge8:
 	.2byte ITEM_HAWLUCHANITE
 	.2byte ITEM_SCOVILLAINITE
 	.2byte ITEM_GLIMMORANITE
+	.2byte ITEM_BEAST_BALL
 	.2byte ITEM_VENUSAURITE
 	.2byte ITEM_CHARIZARDITE_X
 	.2byte ITEM_CHARIZARDITE_Y
@@ -442,6 +451,9 @@ LilycoveCity_DepartmentStore_3F_Pokemart_StatBoosters_Badge8:
 	.2byte ITEM_CHANDELURITE
 	.2byte ITEM_DRAMPANITE
 	.2byte ITEM_TATSUGIRINITE
+	.2byte ITEM_VICTREEBELITE
+	.2byte ITEM_AERODACTYLITE
+	.2byte ITEM_PINSIRITE
 	.2byte ITEM_ALAKAZITE
 	.2byte ITEM_GENGARITE
 	.2byte ITEM_MAWILITE
@@ -456,6 +468,7 @@ LilycoveCity_DepartmentStore_3F_Pokemart_StatBoosters_Badge8:
 	.2byte ITEM_SLOWBRONITE
 	.2byte ITEM_GOLURKITE
 	.2byte ITEM_GOLISOPITE
+	.2byte ITEM_KANGASKHANITE
 	.2byte ITEM_BOTTLE_CAP
 	.2byte ITEM_LEEK
 	.2byte ITEM_THICK_CLUB

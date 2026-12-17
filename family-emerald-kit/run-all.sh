@@ -13,7 +13,7 @@ for f in salman-lines brian-lines gandhar-lines natalyn-lines max-lines raiie-li
          meggie-lines ariz-lines gsandy-lines brothers-lines champion-lines champion-room \
          rival-lines rival-house wally-cleanup jody-tutorial route104-tommy-text route-trainer-lines evil-team-lines grunt-lines world-npc-lines emotion-quotes story-seams \
          granite-cave-salman sootopolis-birch-ariz legendary-portals wild-encounters \
-         victory-road-lines victory-road-guide infinite-candy apply-teams install-sprites install-portal evo-rebalance pc-guide balance-fixes; do
+         victory-road-lines victory-road-guide infinite-candy apply-teams install-sprites install-portal missing-species evo-rebalance pc-guide balance-fixes; do
   step "$f.py"; python3 "$D/$f.py"
 done
 step music/install-music.py;   python3 "$D/music/install-music.py"

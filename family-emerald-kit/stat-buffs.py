@@ -269,6 +269,30 @@ for _ls, _mv in {
 }.items():
     LEVEL_MOVES[_ls] = LEVEL_MOVES.get(_ls, []) + _mv
 
+# ---- v1.1.0: Scolipede line (Heston 2026-12-16 "make Scolipede & Mega Scolipede an A tier mon ... attainable in
+# the early-mid stages"). Venipede is wild on Route 102 (missing-species.py), Whirlipede at 18, Scolipede at 26,
+# Scolipite in the first Mega tier (badge 5). Speed Boost guaranteed on every stage, Mega included.
+# Rated with the power-rating tool on the v1.1.0 build: A early / A mid / A late (tool can't see Speed Boost).
+STATS.update({
+    "VENIPEDE":       (45, 60, 65, 30, 45, 65),     # 260 -> 310
+    "WHIRLIPEDE":     (55, 75, 105, 40, 79, 56),    # 360 -> 410  Speed Boost + Iron Defense wall
+    "SCOLIPEDE":      (75, 115, 95, 55, 75, 112),   # 485 -> 527
+    "SCOLIPEDE_MEGA": (75, 140, 139, 55, 99, 77),   # 585 -> 585  same total, more HP/Speed, less SpA (Speed Boost does the rest)
+})
+ABILITIES.update({
+    "VENIPEDE":       ("SPEED_BOOST", "NONE", "POISON_POINT"),
+    "WHIRLIPEDE":     ("SPEED_BOOST", "NONE", "POISON_POINT"),
+    "SCOLIPEDE":      ("SPEED_BOOST", "NONE", "POISON_POINT"),
+    "SCOLIPEDE_MEGA": ("SPEED_BOOST", "SPEED_BOOST", "SPEED_BOOST"),   # was Shell Armor
+})
+for _ls, _mv in {
+    "sVenipedeLevelUpLearnset":   [(9, "BUG_BITE"), (18, "POISON_JAB")],
+    "sWhirlipedeLevelUpLearnset": [(1, "BUG_BITE"), (1, "POISON_JAB"), (22, "LEECH_LIFE")],
+    "sScolipedeLevelUpLearnset":  [(1, "POISON_JAB"), (1, "LEECH_LIFE"), (34, "SWORDS_DANCE"), (40, "MEGAHORN"), (46, "EARTHQUAKE")],
+}.items():
+    LEVEL_MOVES[_ls] = LEVEL_MOVES.get(_ls, []) + _mv
+EVO_LEVELS.update({"WHIRLIPEDE": 18, "SCOLIPEDE": 26})   # was 22 / 30: Scolipede by Brian's cap (26)
+
 SHOP_ITEMS = ["ITEM_LEEK", "ITEM_THICK_CLUB"]
 FIELDS = ["baseHP", "baseAttack", "baseDefense", "baseSpAttack", "baseSpDefense", "baseSpeed"]
 

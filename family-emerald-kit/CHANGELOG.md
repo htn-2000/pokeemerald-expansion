@@ -9,6 +9,49 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.0 - 2026-12-16 (every Pokemon catchable + Scolipede, save-safe)
+
+### Wild Pokemon (missing-species.py)
+- Every non-legendary Pokemon can now be caught before the Champion. 98 single wild slots were swapped (same
+  odds and levels as before), and every Pokemon they replaced is still caught somewhere else. Heston's encounter
+  rules still hold: 14 per pool, 24 per area, early areas keep their type focus, Paradox slots untouched.
+- Early game: Patrat (Rt 101), Venipede (Rt 102), Corphish, Panpour, Alolan Meowth, Alolan Rattata (Rt 103),
+  Scatterbug, Combee, Swirlix (Oldale), Drowzee (Petalburg), Bunnelby (Rt 104), Alolan Geodude, Pachirisu, Emolga,
+  Morpeko (Rustboro), Pansear, Galarian Farfetch'd (Rt 116), Durant, Ferroseed, Galarian Meowth, Galarian Stunfisk,
+  Alolan Diglett (Rusturf), Sneasel, West Sea Shellos, Galarian Darumaka (Dewford), Vullaby, Woobat, Combat Tauros,
+  Bonsly, Klawf, Druddigon (Granite Cave), Doduo, Rattata (Rt 115).
+- Mid game: Pincurchin, Trubbish (Slateport), Herdier, Yanma (Rt 118), Sunkern (Rt 117), Aipom (Verdanturf),
+  Arbok (Rt 112), Grimer, Blaze Tauros (Fiery Path), Parasect, Stunfisk (Rt 114), Minior (Meteor Falls), Stonjourner
+  (Jagged Pass), Galarian Ponyta (Lavaridge), Ariados, Kricketune, Burmy, Pineco, Escavalier, Shelmet (Fallarbor),
+  Unown, Galarian Yamask, Aerodactyl, Dracozolt, Dracovish (Mirage Tower), Hisuian Voltorb (New Mauville),
+  Weepinbell, Exeggcute, Komala, Cherrim, Pinsir, Blue-Striped Basculin (Rt 119), Mabosstiff, Venomoth,
+  Red-Striped Basculin (Rt 120), Pansage (Fortree).
+- Late game: Bouffalant, Kangaskhan, Tauros, Lickilicky (Rt 121), Comfey, Aqua Tauros (Rt 123), Furfrou,
+  Aromatisse, Alcremie (Lilycove), Runerigus, Gimmighoul (Mt. Pyre), Veluza (Rt 124 Surf), Stretchy Tatsugiri
+  (Rt 125 Surf), Jynx, Sneasel, Galarian Darumaka, Arctozolt, Arctovish (Shoal Cave), Bloodmoon Ursaluna (Victory
+  Road B2F).
+- Ultra Beasts are rare 1% guests from Gym 8 on: Celesteela, Kartana, Xurkitree (Sky Pillar), Nihilego, Guzzlord
+  (Cave of Origin), Stakataka, Buzzwole, Pheromosa (Meteor Falls), Blacephalon (Ever Grande), Poipole (Victory Road).
+- Smoochum/Jynx, Tauros, Pinsir and Druddigon used to come only from the one random Game Corner pick; now they are wild.
+
+### Items
+- ROTOM CATALOG in the Mauville Mart (2,000): switch Rotom between its six forms.
+- RED, YELLOW, PINK and PURPLE NECTAR in the Fortree Mart: switch Oricorio's style.
+- BEAST BALLS (1,000) on the badge shelves from badge 7. Other balls catch Ultra Beasts at a tenth of the usual rate.
+- New Mega Stones on the badge shelves: SCOLIPITE (badge 5), VICTREEBELITE, AERODACTYLITE, PINSIRITE (badge 7),
+  KANGASKHANITE (badge 8).
+
+### Balance (stat-buffs.py)
+- Scolipede line, A tier early, mid and late on the power-rating tool (which can't even see Speed Boost):
+  Speed Boost guaranteed on every stage and on Mega Scolipede (was Shell Armor). Venipede 310, Whirlipede 410,
+  Scolipede 527, Mega Scolipede 585 (75/140/139/55/99/77). Whirlipede at Lv 18 (was 22), Scolipede at Lv 26 (was 30),
+  so you have it before Gandhar. New moves: Bug Bite 9, Poison Jab 18, Leech Life 22 on Whirlipede, Swords Dance 34,
+  Megahorn 40, Earthquake 46 on Scolipede.
+
+### Guide
+- Player guide v1.1.0 (PDF + Excel). Ultra Beasts, Bloodmoon Ursaluna, Aerodactyl and Druddigon are listed under
+  rare wild guests.
+
 ## v1.0.14 - 2026-12-13 (gym text fixes, save-safe)
 
 ### Text

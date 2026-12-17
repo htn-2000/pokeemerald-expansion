@@ -348,7 +348,7 @@ PcGuide_Text_Mega:
 
 PcGuide_Text_Mega5:
 	.string "Right now: your first partner's stone\n"
-	.string "and lighter ones like BEEDRILLITE.\p"
+	.string "and lighter ones like SCOLIPITE.\p"
 	.string "Next BADGE: sturdier ones like\n"
 	.string "AGGRONITE.$"
 

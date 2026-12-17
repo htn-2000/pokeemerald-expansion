@@ -245,7 +245,7 @@ T.append(text("PcGuide_Text_Mega", [
     "GUIDE: With the MEGA RING, every new\\n", "BADGE puts stronger MEGA STONES on\\l",
     "the shelves, up to the eighth.$"]))
 T.append(text("PcGuide_Text_Mega5", ["Right now: your first partner's stone\\n",
-                                     "and lighter ones like BEEDRILLITE.\\p",
+                                     "and lighter ones like SCOLIPITE.\\p",
                                      "Next BADGE: sturdier ones like\\n", "AGGRONITE.$"]))
 T.append(text("PcGuide_Text_Mega6", ["Sturdier ones like AGGRONITE are in.\\n",
                                      "Next BADGE: big hitters like\\l", "GARDEVOIRITE.$"]))
