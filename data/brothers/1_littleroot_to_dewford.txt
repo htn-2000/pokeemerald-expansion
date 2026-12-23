@@ -319,3 +319,17 @@ Now nobody sits in it. Go on. Sit. Rest.
 NERY: You and TATE used to fight over that chair. HESTON would just stand and eat.
 
 Now nobody sits in it. Go on. Sit. Rest.
+
+= PetalburgCity_Gym_Text_GeorgePostBattle
+[both]
+I should have expected no less from HESTON's little brother.
+
+No, wait! A TRAINER's abilities are earned only through effort.
+
+I lost because my own efforts weren't enough. Go on! The ONE-HIT KO ROOM is next.
+
+= PetalburgCity_Gym_Text_BerkeIntro
+[both]
+I'm not going to take it easy just because our LEADER knows your family.
+
+I'll show you how horrid it is for a POKéMON to take a critical hit!

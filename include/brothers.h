@@ -33,6 +33,6 @@ const u8 *RemapTextForCharacter(const u8 *text);
 const u8 *const *GetBrothersTrainerSlides(u16 trainerId);
 const u8 *GetBrothersRivalMatchCallName(void);
 const u8 *GetBrothersRivalMatchCallDesc(void);
-void Script_GetPlayerCharacter(void);
+u16 Script_GetPlayerCharacter(void);
 
 #endif // GUARD_BROTHERS_H

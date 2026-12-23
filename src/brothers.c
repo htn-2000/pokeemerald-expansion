@@ -375,8 +375,8 @@ const u8 *GetBrothersRivalMatchCallDesc(void)
     }
 }
 
-// special: VAR_RESULT = PLAYER_*
-void Script_GetPlayerCharacter(void)
+// specialvar VAR_RESULT: PLAYER_*
+u16 Script_GetPlayerCharacter(void)
 {
-    gSpecialVar_Result = GetPlayerCharacter();
+    return GetPlayerCharacter();
 }

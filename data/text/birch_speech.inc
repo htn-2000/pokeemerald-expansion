@@ -44,8 +44,8 @@ gText_Birch_SoItsPlayer::
 
 gText_Birch_YourePlayer::
 	.string "Ah, okay!\p"
-	.string "You're {PLAYER}{KUN} who's moving to my\n"
-	.string "hometown of LITTLEROOT.\l"
+	.string "You're {PLAYER}{KUN}, moving back to\n"
+	.string "LITTLEROOT after all these years.\l"
 	.string "I get it now!\p"
 	.string "$"
 

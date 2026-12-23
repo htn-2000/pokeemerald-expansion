@@ -44,6 +44,8 @@ gBrothersTextRemaps::
 	.4byte DewfordTown_Gym_Text_BrawlyIntro, Brothers_Both_DewfordTown_Gym_Text_BrawlyIntro, Brothers_Both_DewfordTown_Gym_Text_BrawlyIntro
 	.4byte DewfordTown_Gym_Text_BrawlyDefeat, Brothers_Both_DewfordTown_Gym_Text_BrawlyDefeat, Brothers_Both_DewfordTown_Gym_Text_BrawlyDefeat
 	.4byte Story_Text_NeryBadge6, Brothers_Tate_Story_Text_NeryBadge6, Brothers_Kip_Story_Text_NeryBadge6
+	.4byte PetalburgCity_Gym_Text_GeorgePostBattle, Brothers_Both_PetalburgCity_Gym_Text_GeorgePostBattle, Brothers_Both_PetalburgCity_Gym_Text_GeorgePostBattle
+	.4byte PetalburgCity_Gym_Text_BerkeIntro, Brothers_Both_PetalburgCity_Gym_Text_BerkeIntro, Brothers_Both_PetalburgCity_Gym_Text_BerkeIntro
 	.4byte Story_Text_SlateportTour1, Brothers_Tate_Story_Text_SlateportTour1, Brothers_Kip_Story_Text_SlateportTour1
 	.4byte Story_Text_SlateportTour2, Brothers_Tate_Story_Text_SlateportTour2, Brothers_Kip_Story_Text_SlateportTour2
 	.4byte Story_Text_SlateportTour3, Brothers_Tate_Story_Text_SlateportTour3, Brothers_Kip_Story_Text_SlateportTour3
@@ -550,6 +552,22 @@ Brothers_Kip_Story_Text_NeryBadge6:
 	.string "stand and eat.\p"
 	.string "Now nobody sits in it. Go on. Sit.\n"
 	.string "Rest.$"
+
+Brothers_Both_PetalburgCity_Gym_Text_GeorgePostBattle:
+	.string "I should have expected no less\n"
+	.string "from HESTON's little brother.\p"
+	.string "No, wait! A TRAINER's abilities\n"
+	.string "are earned only through effort.\p"
+	.string "I lost because my own efforts\n"
+	.string "weren't enough. Go on! The ONE-HIT\l"
+	.string "KO ROOM is next.$"
+
+Brothers_Both_PetalburgCity_Gym_Text_BerkeIntro:
+	.string "I'm not going to take it easy just\n"
+	.string "because our LEADER knows your\l"
+	.string "family.\p"
+	.string "I'll show you how horrid it is for\n"
+	.string "a POKéMON to take a critical hit!$"
 
 Brothers_Tate_Story_Text_SlateportTour1:
 	.string "KIP: Yo. CHINESE. Over here.\p"
