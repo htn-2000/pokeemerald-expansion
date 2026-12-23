@@ -1350,14 +1350,14 @@
             },
             {
 #line 526
-            .species = SPECIES_HYDRAPPLE,
+            .species = SPECIES_RAIKOU,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 526
-            .heldItem = ITEM_SITRUS_BERRY,
+            .heldItem = ITEM_LEFTOVERS,
 #line 529
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 527
-            .ability = ABILITY_REGENERATOR,
+            .ability = ABILITY_PRESSURE,
 #line 528
             .lvl = 93,
             .ball = POKEBALL_COUNT,
@@ -1365,10 +1365,10 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 530
-                MOVE_GIGA_DRAIN,
-                MOVE_DRAGON_PULSE,
-                MOVE_EARTH_POWER,
-                MOVE_NASTY_PLOT,
+                MOVE_CALM_MIND,
+                MOVE_SUBSTITUTE,
+                MOVE_THUNDERBOLT,
+                MOVE_SCALD,
             },
             },
             {
@@ -1516,14 +1516,14 @@
             },
             {
 #line 591
-            .species = SPECIES_HYDRAPPLE,
+            .species = SPECIES_RAIKOU,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 591
-            .heldItem = ITEM_SITRUS_BERRY,
+            .heldItem = ITEM_LEFTOVERS,
 #line 594
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 592
-            .ability = ABILITY_REGENERATOR,
+            .ability = ABILITY_PRESSURE,
 #line 593
             .lvl = 94,
             .ball = POKEBALL_COUNT,
@@ -1531,10 +1531,10 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 595
-                MOVE_GIGA_DRAIN,
-                MOVE_DRAGON_PULSE,
-                MOVE_EARTH_POWER,
-                MOVE_NASTY_PLOT,
+                MOVE_CALM_MIND,
+                MOVE_SUBSTITUTE,
+                MOVE_THUNDERBOLT,
+                MOVE_SCALD,
             },
             },
             {

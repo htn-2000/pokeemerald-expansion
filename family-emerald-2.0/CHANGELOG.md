@@ -18,7 +18,7 @@ Version 2.0 lives on branch `brothers-playable`. It is edited straight in the so
   around Slateport, gives you the Go-Goggles, and stands next to you in the Magma Hideout and the Space Center.
 - Heston is your second rival: Mauville and Lilycove. He walks you around Mauville and meets you after Mt. Chimney.
 - Before Victory Road, Quoc and Shana fight you together in a double battle while they make up.
-- Elite Four: NERY the caretaker sits in your empty room with a team of Dragons. The other room is your brother's.
+- Elite Four: NERY the caretaker sits in your empty room with five Dragons and an annoying RAIKOU (Calm Mind, Substitute, Leftovers). The other room is your brother's.
 - The Champion is Heston. The ending, the dinner, phone calls and townspeople know who you are.
 
 ### Heston's route
