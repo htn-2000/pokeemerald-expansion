@@ -1,0 +1,343 @@
+# The Elite Four, Champion Heston, and dinner
+
+= EverGrandeCity_PhoebesRoom_Text_IntroSpeech
+[both]
+…
+
+…{PLAYER}.
+
+…MEGGIE and MAX said you'd make it. How are they?
+
+…Let's go.
+
+= EverGrandeCity_PhoebesRoom_Text_Defeat
+[both]
+…
+
+…You battle like him.
+
+= EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech
+[both]
+… … …
+
+I never knew what to say to your brother. At MAX's GYM. At MEGGIE's. Here.
+
+We were kids. Then we weren't.
+
+Nobody did anything wrong. We just… went different ways.
+
+…I'm glad it was us, back then. If you see him, tell him that.
+
+…No. I'll tell him myself.
+
+Go on, {PLAYER}. He's closer than you think.
+
+= EverGrandeCity_GlaciasRoom_Text_IntroSpeech
+[tate]
+???: …You took your time.
+
+-The TRAINER turns around. He has your coat. Your hair. Your face.-
+
+???: I was in the back of the truck. I was in the empty room next door.
+
+Every time you got up and left before it got too quiet, I was the quiet.
+
+You're always up high somewhere. Rooftops. Planes. Nothing can hurt you up there.
+
+Nobody can reach you, either.
+
+Come down here, TATE. Look at me!
+[kip]
+TATE: Yo, MONKEY! Took you long enough!
+
+They gave me a room, KIP! In the ELITE FOUR! I put a plant in it!
+
+I said I'd only keep the chair warm until you got here. First one to the top, remember?
+
+GROUND types, by the way. Me! I hate dirt! But somebody's got to dig you out of that shell.
+
+Don't cry when I bury you, MONKEY!
+
+= EverGrandeCity_GlaciasRoom_Text_Defeat
+[tate]
+…There. Feet on the ground.
+[kip]
+Okay, okay… Not bad, MONKEY. Not bad at all.
+
+= EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech
+[tate]
+???: It's not so bad down here, is it?
+
+You never had to make everybody laugh to keep your seat at the table. It was always yours.
+
+KIP's behind the next door. He's scared you'll leave again when this is over.
+
+He'd never say it. So you say it first.
+
+-You blink, and there's nobody there. Just you.-
+[kip]
+TATE: For real, though. I'm proud of you, KIP.
+
+There's somebody in the next room. I peeked. He looks just like you, and he didn't laugh at a single one of my jokes.
+
+So be nice to him, okay? He's just been in there by himself for too long.
+
+= EverGrandeCity_DrakesRoom_Text_IntroSpeech
+[tate]
+KIP: Finally, CHINESE. Thought you got lost.
+
+I got here first. Write that down. They gave me the last chair and everything.
+
+I had your back at the SPACE CENTER. Today? No favors.
+
+You want the CHAMPION, you go through me. Quit stalling. Let's go!
+[kip]
+???: …Door's closed.
+
+-The TRAINER doesn't turn around. You know those shoulders. They're yours.-
+
+???: I was in the back of the truck. I was in the empty room next door. I didn't make a fuss. You never do.
+
+Somebody knocks, you say you're fine. Somebody helps, you say you've got it.
+
+You think that if you're hard enough, nothing gets in.
+
+Nothing does, KIP. That's the problem.
+
+You want to go through? Then knock!
+
+= EverGrandeCity_DrakesRoom_Text_Defeat
+[tate]
+Tch. Lucky shot, CHINESE.
+[kip]
+…It's open.
+
+= EverGrandeCity_DrakesRoom_Text_PostBattleSpeech
+[tate]
+KIP: …Fine. You earned it.
+
+I looked through that door, you know. Before you got here. I saw who's in there.
+
+I couldn't do it. I just stood there.
+
+…I'm not gonna tell you. Just go easy on him after, okay? And don't fly off when it's over.
+
+Go on. Show him who you are, CHINESE.
+[kip]
+???: See? Nothing broke.
+
+TATE's been knocking his whole life. HESTON's been standing outside with a plate of food. You could always let them in.
+
+There's one more person behind the last door. He's hard-headed, too. He won't ask for help, either.
+
+You'll know what to say. You're the only one who will.
+
+-You blink, and there's nobody there. Just you.-
+
+= Story_Text_ChampionWhisper
+[both]
+…
+
+-Someone is standing at the far end of the room, with his back to you.-
+
+-You'd know that back anywhere. You grew up walking behind it.-
+
+= EverGrandeCity_ChampionsRoom_Text_IntroSpeech
+[tate]
+HESTON: Hello, TATE.
+
+…Yeah. It's me. I should have told you. I should have told you a lot of things.
+
+You know what a big brother does? He goes first. He walks ahead, so the road is clear when you two get there.
+
+So I went. Adventure. Hunger. Sadness. Envy. Anger. All those lonely nights.
+
+I just kept climbing. And one day I got to the top, and I turned around to tell somebody…
+
+…and nobody was there. I'd walked so far ahead that I'd left everyone behind.
+
+I told you I was fine. I'm not always fine. I'm learning to say that.
+
+You didn't do it my way. You brought everybody with you. That's better.
+
+So this is the last thing I have to teach you, little bro.
+
+Beat me. So I can stop being the CHAMPION, and go back to being your brother.
+[kip]
+HESTON: Hello, KIP.
+
+…Yeah. It's me. I should have told you. I should have told you a lot of things.
+
+You know what a big brother does? He goes first. He walks ahead, so the road is clear when you two get there.
+
+So I went. Adventure. Hunger. Sadness. Envy. Anger. All those lonely nights.
+
+I just kept climbing. And one day I got to the top, and I turned around to tell somebody…
+
+…and nobody was there. I'd carried it all by myself, because I thought that was what strong meant.
+
+You learned that from me. I'm sorry. I was wrong.
+
+You let people in, KIP. You got here, and you're not alone. That's stronger than anything I ever did.
+
+So this is the last thing I have to teach you, little bro.
+
+Beat me. So I can stop being the CHAMPION, and go back to being your brother.
+
+= EverGrandeCity_ChampionsRoom_Text_Defeat
+[both]
+HESTON: …Ha. Hahaha!
+
+I've never been so happy to lose.
+
+= EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech
+[tate]
+HESTON: I watched you the whole way up, you know. I couldn't help it.
+
+A falcon from across the sea. A teacher on the mat.
+
+KIP yelling at you in the rain. KIP right next to you, a week later.
+
+A father who finally laughed. A mother who let go. I tried to get those two back on the same side for years.
+
+And every time I looked, you were still there. You didn't fly away.
+
+I don't have to go first anymore, do I?
+
+And so, I now proclaim you to be the new HOENN region…
+[kip]
+HESTON: I watched you the whole way up, you know. I couldn't help it.
+
+A falcon from across the sea. A teacher on the mat.
+
+TATE yelling at you in the rain. TATE right next to you, a week later.
+
+A father who finally laughed. A mother who let go. I tried to get those two back on the same side for years.
+
+And every time I looked, there were more people standing next to you.
+
+I don't have to go first anymore, do I?
+
+And so, I now proclaim you to be the new HOENN region…
+
+= EverGrandeCity_ChampionsRoom_Text_TATECongrats
+[kip]
+TATE: MONKEY!! You actually did it!
+
+And look! There's a whole room full of people in here, and you're not even trying to leave!
+
+I'm so proud of you that I could throw up!
+
+= EverGrandeCity_ChampionsRoom_Text_KIPCongrats
+[tate]
+KIP: Hah! CHINESE, you did it!
+
+I wore him out for you. You're welcome.
+
+…Come here. No. Shut up. Come here.
+
+-KIP nearly breaks your ribs.-
+
+= EverGrandeCity_ChampionsRoom_Text_GSANDYCongrats
+[both]
+G. SANDY: Ho ho! Well, would you look at that!
+
+All three of my grandbabies in one room! And your mother and father standing next to each other!
+
+Now come home soon, dears. All of you. I'll make your favorites.
+
+= EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe
+[both]
+HESTON: {PLAYER}…
+
+No. Let me say it properly.
+
+My little brother. The new CHAMPION!
+
+= EverGrandeCity_ChampionsRoom_Text_LightFollowMe
+[both]
+HESTON: Come on. I'll walk you in. Let me go first, one last time.
+
+= EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside
+[both]
+HESTON: Only CHAMPIONS past this door. Sorry, everybody. House rules.
+
+We'll be right back. Both of us.
+
+= EverGrandeCity_ChampionsRoom_Text_MayCongratulations
+[tate]
+KIP: Don't trip on the way in, CHINESE!
+
+QUOC: And stand up straight for the picture!
+[kip]
+TATE: Go get 'em, MONKEY! Smile! With TEETH!
+
+QUOC: And stand up straight for the picture!
+
+= EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions
+[both]
+HESTON: This is the room.
+
+The POKéMON that made it through the hardest battles are remembered here. And so are the people who raised them.
+
+I stood in here by myself, last time. It echoes.
+
+= EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames
+[both]
+HESTON: Come on, {PLAYER}. Let's write your name down. Yours, and your partners'.
+
+Right there. Next to mine.
+
+= Story_Text_Dinner1
+[tate]
+NERY: There you are! Sit, sit. Everyone's here.
+
+-For the first time in years, every chair at the table is full.-
+
+HESTON: The CHAMPION sleeps in, huh?
+
+KIP: He earned it. …Don't tell him I said that.
+
+SHANA: I made fish, sweetie.
+
+QUOC: And I made steak.
+
+SHANA: …Of course you did.
+
+QUOC: The land feeds the family, SHANA.
+
+SHANA: The sea feeds the land, dear.
+
+NERY: Surf and turf, then! Nobody floods or erupts anything at my table.
+
+QUOC: …Hahaha! Fair enough.
+[kip]
+NERY: There you are! Sit, sit. Everyone's here.
+
+-For the first time in years, every chair at the table is full.-
+
+TATE: The CHAMPION sleeps in, huh, MONKEY?
+
+HESTON: He earned it. Let him sleep.
+
+SHANA: I made fish, sweetie.
+
+QUOC: And I made steak.
+
+SHANA: …Of course you did.
+
+QUOC: The land feeds the family, SHANA.
+
+SHANA: The sea feeds the land, dear.
+
+NERY: Surf and turf, then! Nobody floods or erupts anything at my table.
+
+QUOC: …Hahaha! Fair enough.
+
+= Story_Text_Dinner3
+[both]
+-A warm breeze comes in through the window.-
+
+-HESTON doesn't get up to close it. He doesn't clear the plates. He just sits there with his mouth full, laughing.-
+
+HESTON: …It's good to be home.

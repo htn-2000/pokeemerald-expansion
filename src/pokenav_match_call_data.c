@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle_setup.h"
+#include "brothers.h"
 #include "data.h"
 #include "event_data.h"
 #include "string_util.h"
@@ -1078,6 +1079,14 @@ static void MatchCall_GetNameAndDesc_Wally(match_call_t matchCall, const u8 **de
 
 static void MatchCall_GetNameAndDesc_Rival(match_call_t matchCall, const u8 **desc, const u8 **name)
 {
+    const u8 *brotherName = GetBrothersRivalMatchCallName();
+
+    if (brotherName != NULL)
+    {
+        *desc = GetBrothersRivalMatchCallDesc();
+        *name = brotherName;
+        return;
+    }
     *desc = matchCall.rival->desc;
     *name = matchCall.rival->name;
 }

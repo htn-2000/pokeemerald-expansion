@@ -717,3 +717,23 @@ const u16 gObjectEventPal_CustomHolly[] = INCGFX_U16("graphics/object_events/pal
 // Legendary portal (install-portal.py)
 const u32 gObjectEventPic_CustomPortal[] = INCGFX_U32("graphics/object_events/pics/misc/custom_portal.png", ".4bpp", "-mwidth 4 -mheight 4");
 const u16 gObjectEventPal_CustomPortal[] = INCGFX_U16("graphics/object_events/palettes/custom/portal.pal", ".gbapal");
+
+// Tate and Kip as the player
+const u32 gObjectEventPic_TatePlayerNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/tate/walking.4bpp", "graphics/object_events/pics/people/tate/running.4bpp");
+const u32 gObjectEventPic_TatePlayerFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/tate/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_TatePlayerSurfing[] = INCGFX_U32("graphics/object_events/pics/people/tate/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_TatePlayerMachBike[] = INCGFX_U32("graphics/object_events/pics/people/tate/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_TatePlayerAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/tate/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_TatePlayerFishing[] = INCGFX_U32("graphics/object_events/pics/people/tate/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_TatePlayerWatering[] = INCGFX_U32("graphics/object_events/pics/people/tate/watering.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_TatePlayerUnderwater[] = INCGFX_U32("graphics/object_events/pics/people/tate/underwater.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_TatePlayerDecorating[] = INCGFX_U32("graphics/object_events/pics/people/tate/decorating.png", ".4bpp");
+const u32 gObjectEventPic_KipPlayerNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/kip/walking.4bpp", "graphics/object_events/pics/people/kip/running.4bpp");
+const u32 gObjectEventPic_KipPlayerFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/kip/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_KipPlayerSurfing[] = INCGFX_U32("graphics/object_events/pics/people/kip/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_KipPlayerMachBike[] = INCGFX_U32("graphics/object_events/pics/people/kip/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_KipPlayerAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/kip/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_KipPlayerFishing[] = INCGFX_U32("graphics/object_events/pics/people/kip/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_KipPlayerWatering[] = INCGFX_U32("graphics/object_events/pics/people/kip/watering.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_KipPlayerUnderwater[] = INCGFX_U32("graphics/object_events/pics/people/kip/underwater.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_KipPlayerDecorating[] = INCGFX_U32("graphics/object_events/pics/people/kip/decorating.png", ".4bpp");

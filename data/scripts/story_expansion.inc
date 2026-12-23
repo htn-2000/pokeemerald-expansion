@@ -833,6 +833,12 @@ Story_Text_NextMorning:
 	.string "-The next morning…-$"
 
 Story_EventScript_AngerIntro::
+	specialvar VAR_RESULT, Script_GetPlayerCharacter
+	goto_if_eq VAR_RESULT, PLAYER_HESTON, Story_EventScript_HestonAngerIntro
+	msgbox Story_Text_AngerRest, MSGBOX_DEFAULT
+	return
+
+Story_EventScript_HestonAngerIntro::
 	msgbox Story_Text_AngerDots, MSGBOX_DEFAULT
 	playse SE_THUNDER
 	msgbox Story_Text_AngerCrack, MSGBOX_DEFAULT

@@ -1,0 +1,263 @@
+# Heston's and Kip's friends on the road, and the PokéNav
+
+= Route117_Text_LydiaIntro
+[both]
+You're HESTON's brother, right? He got out of ETOILE. Lucky.
+
+My boss called me on my day off. TWICE. I need to hit something.
+
+= Route118_Text_ChesterIntro
+[both]
+Hey! It's MONEY MAN's little brother! What's up!
+
+LINH and I came out to hike and climb. Good day for it!
+
+See my little buddy at the front? Be careful!
+
+= Route118_Text_ChesterDefeat
+[both]
+Ha! You passed. Gold star, little MONEY MAN!
+
+= SkyPillar_Outside_Text_Paolo
+[both]
+PAOLO: Little MONEY MAN! A tower climb AND a fight? Best field trip ever.
+
+Go, we've got the door!
+
+= Route118_Text_DaltonIntro
+[both]
+No way. You're HESTON's little brother! He and I played in orchestra together.
+
+Now let's see if you can keep tempo with my team!
+
+= Route118_Text_DaltonPostRematch
+[both]
+HESTON was the best section mate I ever had. You'd have been a close second!
+
+= Route121_Text_VanessaIntro
+[both]
+{PLAYER}, right? HESTON's brother! We play pickleball together.
+
+He talks about you two between every point. It's how I win. Let's play!
+
+= Route121_Text_VanessaPostBattle
+[both]
+Doctor's note for your brother: he needs a break. Good food and a board game.
+
+I heard there's a new spot in LILYCOVE. Drag him along next time?
+
+= Route123_Text_WendyIntro
+[both]
+Wait, are you HESTON's little brother?! Wow, it's been YEARS!
+
+You were tiny! And now you've got BADGES!
+
+The kid's napping, so I've got time for one battle. Let's go!
+
+= Route123_Text_WendyPostBattle
+[both]
+Life's busy with the family now, but I wouldn't change a thing.
+
+Tell HESTON not to be a stranger, okay?
+
+= Route128_Text_RubenIntro
+[tate]
+Whoa, KIP's brother?! TATE, man, it's been a minute!
+
+I ship out for the military soon. One last battle first!
+[kip]
+KIP!! No way! It's been a minute, man!
+
+I ship out soon. You know I couldn't leave without one last battle!
+
+= Route128_Text_RubenDefeat
+[kip]
+No way… Even my GARCHOMP? You've been holding out on me!
+
+= Route128_Text_RubenPostBattle
+[kip]
+You, me and WYNN. Inseparable, right? That doesn't stop because I ship out.
+
+So write me back this time, KIP. More than one word!
+
+= Route128_Text_WayneIntro
+[tate]
+Yo, it's KIP's brother!
+
+I'm on a break from my construction management class.
+
+Fish aren't biting, though. Maybe you will!
+[kip]
+KIP! Yo! What are you doing all the way out here?
+
+I'm on a break from my construction management class.
+
+Fish aren't biting, though. Maybe you will!
+
+= Route128_Text_WaynePostBattle
+[kip]
+Did you find TRISTAN? He ships out soon. Wild, right? He's gonna miss you, you know.
+
+Anyway, I'm starving. Down for a bite? Like old times. Literally anything.
+
+= MatchCall_Text_NeryTate
+[tate]
+NERY: HESTON sent a postcard. There's no return address on it, of course.
+
+It just says, “I'm fine. Is TATE eating?”
+
+I put it on the fridge next to your drawing.
+[kip]
+NERY: TATE sent a postcard from some big city.
+
+It just says, “Tell MONKEY to call me back.”
+
+…So call him back, honey.
+
+= MatchCall_Text_NeryKip
+[tate]
+NERY: KIP dropped by!
+
+He ate everything in the fridge and fixed the fence without being asked.
+
+He asked if you'd called. From him, that's a speech.
+[kip]
+NERY: HESTON came home last night! He washed every dish, fixed the fence, and was gone before breakfast.
+
+I told him to rest. He said, “I'm fine.”
+
+…You two are so much alike, honey.
+
+= MatchCall_Text_Juan_Preparing
+[both]
+MEGGIE: Oh, {PLAYER}. Hey.
+
+That battle took me back a ways, to when HESTON and the rest of us used to train until dark.
+
+Go on to the LEAGUE. I'm rooting for you from here.
+
+= MatchCall_Text_Glacia
+[tate]
+???: …Still up high somewhere?
+
+…Good. The view's nice. Just remember the way down.
+
+= MatchCall_Text_Drake
+[kip]
+???: …Is the door still open?
+
+…Good. Leave it that way.
+
+= MatchCall_Text_MayRayquazaCall
+[tate]
+… … … … … … Beep!
+
+KIP: CHINESE. You in PACIFIDLOG?
+
+Something green just crossed the sky. Huge. Way up there, where you like it.
+
+Never seen anything like it. Remember it, okay? Feels important.
+
+…That's all. Bye.
+
+… … … … … … Click!
+[kip]
+… … … … … … Beep!
+
+TATE: MONKEY! Are you in PACIFIDLOG? LOOK UP!
+
+Something green just crossed the sky! It was HUGE! It was higher than any plane I've ever been on!
+
+Remember it, okay? I've got a feeling about that one!
+
+… … … … … … Click!
+
+= MatchCall_Text_May1
+[tate]
+KIP: Old sailor still goes out every day. Tough guy. I like him.
+[kip]
+TATE: MR. BRINEY let me steer the boat! …For about four seconds.
+
+= MatchCall_Text_May2
+[tate]
+KIP: SLATEPORT's got no GYM. Whole city, no GYM. What do they even do all day?
+[kip]
+TATE: There's no GYM in SLATEPORT! They've got a beach, though. Go sit on it. For ten whole minutes.
+
+= MatchCall_Text_May3
+[tate]
+KIP: The CUTTER's little brother lives in MAUVILLE. He'll teach you to smash rocks. Best guy ever.
+[kip]
+TATE: The CUTTER's little brother in MAUVILLE will teach you to smash rocks! With a POKéMON, KIP. Not your head.
+
+= MatchCall_Text_May4
+[tate]
+KIP: Some guy dug through solid rock to see his girlfriend. By hand. …Respect.
+[kip]
+TATE: Did you hear? A guy dug a whole tunnel just to see somebody he loves! And you can't pick up the phone!
+
+= MatchCall_Text_May5
+[tate]
+KIP: There's an old lady north of the desert who lets people rest. She gave me soup. You should go.
+[kip]
+TATE: There's a nice old lady north of the desert who lets travelers rest at her house. LET her, okay?
+
+= MatchCall_Text_May6
+[tate]
+KIP: I saw a tower in the desert. I looked away. No more tower. I don't like it.
+[kip]
+TATE: There's a tower in the desert that comes and goes! I waved at it. Just in case.
+
+= MatchCall_Text_May7
+[tate]
+KIP: It never stops raining on ROUTE 119. Good. It suits me.
+[kip]
+TATE: ROUTE 119. It never stops raining there. My hair, MONKEY. My HAIR.
+
+= MatchCall_Text_May8
+[tate]
+KIP: MT. PYRE's where people go to remember their POKéMON. …I went up. Didn't say much. It was good.
+[kip]
+TATE: I went up MT. PYRE. It's quiet there. I didn't tell one joke. …You'd have been proud.
+
+= MatchCall_Text_May9
+[tate]
+KIP: Guys in red hoods near JAGGED PASS. Lots of them. Don't go alone.
+[kip]
+TATE: There's a crowd of red hoods near JAGGED PASS. Do NOT go in there by yourself. I mean it!
+
+= MatchCall_Text_May10
+[tate]
+KIP: There's a cavern under the sea. Mom used to tell us stories about it. Remember?
+[kip]
+TATE: You remember Mom's story about the cavern under the sea? I think it's real, KIP.
+
+= MatchCall_Text_May11
+[tate]
+KIP: No boat? Then get a POKéMON to drag you under. Easy.
+[kip]
+TATE: You don't need a submarine! A POKéMON can take you under! Hold your breath, though.
+
+= MatchCall_Text_May12
+[tate]
+KIP: Sea's in your way? Go under it. Follow the trench, then come up.
+[kip]
+TATE: If the sea's in your way, go under it! Follow the trench, then come back up. Please come back up.
+
+= MatchCall_Text_May13
+[tate]
+KIP: Three ancient POKéMON, older than anything. Bet I could take one.
+[kip]
+TATE: Three ancient POKéMON, and one of them lives in the SKY. That one's obviously mine.
+
+= MatchCall_Text_May14
+[tate]
+KIP: You're almost at SOOTOPOLIS? Tch. Me too. Wait for me. …I mean, don't.
+[kip]
+TATE: SOOTOPOLIS! You're almost there! So am I! Race you!
+
+= MatchCall_Text_May15
+[tate]
+KIP: Everybody keeps asking me if I'm the CHAMPION's brother. …I say yeah.
+[kip]
+TATE: I told the guy at the noodle stand that my brother's the CHAMPION. He gave me extra pork!

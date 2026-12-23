@@ -1,0 +1,736 @@
+/* Trainers for Tate's and Kip's routes. The ids are in include/constants/brothers.h, and
+src/brothers.c says which Heston-route trainer each of them stands in for. */
+
+=== BROTHERS_TRAINER_NONE ===
+Name:
+Class: Pkmn Trainer 1
+Pic: Brendan
+Gender: Male
+Music: Male
+
+=== BROTHERS_TRAINER_KIP_ROUTE_103 ===
+Name: KIP
+Class: Rival
+Pic: Elite Four Drake
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Riolu
+Ability: Steadfast
+Level: 5
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Quick Attack
+- Endure
+- Leer
+
+=== BROTHERS_TRAINER_KIP_ROUTE_104 ===
+Name: KIP
+Class: Rival
+Pic: Elite Four Drake
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Magnemite @ Oran Berry
+Ability: Sturdy
+Level: 22
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Shock
+- Magnet Bomb
+- Thunder Wave
+- Sonic Boom
+
+Pawniard @ Oran Berry
+Ability: Defiant
+Level: 22
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metal Claw
+- Assurance
+- Scratch
+- Torment
+
+Falinks @ Oran Berry
+Ability: Battle Armor
+Level: 22
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Smash
+- Headbutt
+- Bulk Up
+- Protect
+
+Riolu @ Sitrus Berry
+Ability: Inner Focus
+Level: 22
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Force Palm
+- Bite
+- Bullet Punch
+- Screech
+
+=== BROTHERS_TRAINER_KIP_ROUTE_110 ===
+Name: KIP
+Class: Rival
+Pic: Elite Four Drake
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Pawniard @ Black Glasses
+Ability: Defiant
+Level: 27
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Metal Claw
+- Assurance
+- Rock Tomb
+- Torment
+
+Magnemite @ Magnet
+Ability: Sturdy
+Level: 27
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Electro Ball
+- Magnet Bomb
+- Thunder Wave
+- Light Screen
+
+Falinks @ Sitrus Berry
+Ability: Battle Armor
+Level: 27
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brick Break
+- Headbutt
+- Bulk Up
+- Protect
+
+Riolu @ Black Belt
+Ability: Inner Focus
+Level: 28
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Force Palm
+- Crunch
+- Bullet Punch
+- Swords Dance
+
+=== BROTHERS_TRAINER_KIP_ROUTE_119 ===
+Name: KIP
+Class: Rival
+Pic: Elite Four Drake
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Magnezone @ Magnet
+Ability: Sturdy
+Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Flash Cannon
+- Thunder Wave
+- Tri Attack
+
+Falinks @ Black Belt
+Ability: Defiant
+Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- No Retreat
+- Close Combat
+- Iron Head
+- Rock Slide
+
+Scizor @ Silver Powder
+Ability: Technician
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bullet Punch
+- X-Scissor
+- Aerial Ace
+- Swords Dance
+
+Bisharp @ Black Glasses
+Ability: Defiant
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Night Slash
+- Iron Head
+- Sucker Punch
+- Swords Dance
+
+Lucario @ Lucarionite
+Ability: Inner Focus
+Level: 51
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Meteor Mash
+- Crunch
+- Extreme Speed
+
+=== BROTHERS_TRAINER_TATE_ROUTE_103 ===
+Name: TATE
+Class: Rival
+Pic: Elite Four Glacia
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Sandile
+Ability: Moxie
+Level: 5
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Trip
+- Leer
+- Hone Claws
+
+=== BROTHERS_TRAINER_TATE_ROUTE_104 ===
+Name: TATE
+Class: Rival
+Pic: Elite Four Glacia
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Drilbur @ Oran Berry
+Ability: Sand Rush
+Level: 22
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bulldoze
+- Metal Claw
+- Hone Claws
+- Rapid Spin
+
+Gligar @ Oran Berry
+Ability: Hyper Cutter
+Level: 22
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Knock Off
+- Quick Attack
+- Harden
+- Bulldoze
+
+Corvisquire @ Oran Berry
+Ability: Keen Eye
+Level: 22
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Pluck
+- Hone Claws
+- Power Trip
+- Fury Attack
+
+Sandile @ Sitrus Berry
+Ability: Moxie
+Level: 22
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bite
+- Bulldoze
+- Torment
+- Hone Claws
+
+=== BROTHERS_TRAINER_TATE_ROUTE_110 ===
+Name: TATE
+Class: Rival
+Pic: Elite Four Glacia
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Gligar @ Sharp Beak
+Ability: Hyper Cutter
+Level: 27
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aerial Ace
+- Bulldoze
+- Knock Off
+- Harden
+
+Drilbur @ Soft Sand
+Ability: Sand Rush
+Level: 27
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bulldoze
+- Metal Claw
+- Rock Slide
+- Hone Claws
+
+Corvisquire @ Sitrus Berry
+Ability: Keen Eye
+Level: 27
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drill Peck
+- Hone Claws
+- Scary Face
+- Power Trip
+
+Krokorok @ Black Glasses
+Ability: Moxie
+Level: 29
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Bulldoze
+- Torment
+- Rock Tomb
+
+=== BROTHERS_TRAINER_TATE_ROUTE_119 ===
+Name: TATE
+Class: Rival
+Pic: Elite Four Glacia
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Gliscor @ Sharp Beak
+Ability: Hyper Cutter
+Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aerial Ace
+- Earthquake
+- Knock Off
+- Swords Dance
+
+Excadrill @ Soft Sand
+Ability: Sand Rush
+Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Iron Head
+- Rock Slide
+- Swords Dance
+
+Corviknight @ Sitrus Berry
+Ability: Mirror Armor
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drill Peck
+- Iron Head
+- Bulk Up
+- Roost
+
+Krookodile @ Black Glasses
+Ability: Intimidate
+Level: 50
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Crunch
+- Stone Edge
+- Bulk Up
+
+Steelix @ Steelixite
+Ability: Sturdy
+Level: 51
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Heavy Slam
+- Rock Slide
+- Curse
+
+=== BROTHERS_TRAINER_HESTON_MAUVILLE ===
+Name: HESTON
+Class: Rival
+Pic: Champion Wallace
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Munchlax @ Sitrus Berry
+Ability: Gluttony
+Level: 28
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Bite
+- Stockpile
+- Swallow
+
+Kadabra @ Twisted Spoon
+Ability: Synchronize
+Level: 28
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psybeam
+- Confusion
+- Reflect
+- Recover
+
+Donphan @ Soft Sand
+Ability: Sturdy
+Level: 28
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bulldoze
+- Rollout
+- Knock Off
+- Defense Curl
+
+Crocalor @ Charcoal
+Ability: Blaze
+Level: 29
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Incinerate
+- Bite
+- Snarl
+- Yawn
+
+=== BROTHERS_TRAINER_HESTON_LILYCOVE ===
+Name: HESTON
+Class: Rival
+Pic: Champion Wallace
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Archaludon @ Metal Coat
+Ability: Sturdy
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flash Cannon
+- Dragon Pulse
+- Thunderbolt
+- Body Press
+
+Donphan @ Soft Sand
+Ability: Sturdy
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Ice Shard
+- Knock Off
+- Stone Edge
+
+Snorlax @ Sitrus Berry
+Ability: Gluttony
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Crunch
+- Earthquake
+- Curse
+
+Skeledirge @ Charcoal
+Ability: Blaze
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Torch Song
+- Shadow Ball
+- Will-O-Wisp
+- Slack Off
+
+Alakazam @ Alakazite
+Ability: Synchronize
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Shadow Ball
+- Dazzling Gleam
+- Calm Mind
+
+=== BROTHERS_TRAINER_QUOC_VICTORY_ROAD ===
+Name: QUOC
+Class: Magma Leader
+Pic: Magma Leader Maxie
+Gender: Male
+Music: Magma
+Items: Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Arcanine @ Sitrus Berry
+Ability: Intimidate
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Close Combat
+- Extreme Speed
+- Protect
+
+Volcanion @ Soft Sand
+Ability: Water Absorb
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Steam Eruption
+- Heat Wave
+- Earth Power
+- Protect
+
+Camerupt @ Cameruptite
+Ability: Solid Rock
+Level: 89
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Earth Power
+- Rock Slide
+- Protect
+
+=== BROTHERS_TRAINER_SHANA_VICTORY_ROAD ===
+Name: SHANA
+Class: Aqua Leader
+Pic: Aqua Leader Archie
+Gender: Female
+Music: Aqua
+Items: Full Restore
+Double Battle: No
+AI: Basic Trainer
+
+Milotic @ Wacan Berry
+Ability: Competitive
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Ice Beam
+- Icy Wind
+- Recover
+
+Suicune @ Mystic Water
+Ability: Pressure
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Ice Beam
+- Tailwind
+- Protect
+
+Sharpedo @ Sharpedonite
+Ability: Speed Boost
+Level: 89
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Liquidation
+- Crunch
+- Ice Fang
+- Protect
+
+=== BROTHERS_TRAINER_REFLECTION_TATE ===
+Name: ???
+Class: Elite Four
+Pic: Elite Four Glacia
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer / Ace Pokemon
+Mugshot: Pink
+
+Hippowdon @ Smooth Rock
+Ability: Sand Stream
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Slack Off
+- Stealth Rock
+- Yawn
+
+Gliscor @ Toxic Orb
+Ability: Poison Heal
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Knock Off
+- Toxic
+- Protect
+
+Excadrill @ Soft Sand
+Ability: Sand Rush
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Iron Head
+- Rock Slide
+- Swords Dance
+
+Krookodile @ Black Glasses
+Ability: Intimidate
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Crunch
+- Stone Edge
+- Bulk Up
+
+Steelix @ Steelixite
+Ability: Sturdy
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Heavy Slam
+- Stone Edge
+- Curse
+
+Groudon @ Passho Berry
+Ability: Drought
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Precipice Blades
+- Fire Punch
+- Stone Edge
+- Swords Dance
+
+=== BROTHERS_TRAINER_REFLECTION_KIP ===
+Name: ???
+Class: Elite Four
+Pic: Elite Four Drake
+Gender: Male
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Blue
+
+Melmetal @ Sitrus Berry
+Ability: Iron Fist
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Double Iron Bash
+- Thunder Punch
+- Ice Punch
+- Acid Armor
+
+Magnezone @ Magnet
+Ability: Sturdy
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Thunder Wave
+
+Falinks @ Black Belt
+Ability: Defiant
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- No Retreat
+- Close Combat
+- Iron Head
+- Rock Slide
+
+Scizor @ Silver Powder
+Ability: Technician
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bullet Punch
+- X-Scissor
+- Close Combat
+- Swords Dance
+
+Kingambit @ Black Glasses
+Ability: Supreme Overlord
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Kowtow Cleave
+- Iron Head
+- Sucker Punch
+- Swords Dance
+
+Metagross @ Metagrossite
+Ability: Clear Body
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
+
+=== BROTHERS_TRAINER_KIP_ELITE_FOUR ===
+Name: KIP
+Class: Elite Four
+Pic: Elite Four Drake
+Gender: Male
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Blue
+
+Melmetal @ Sitrus Berry
+Ability: Iron Fist
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Double Iron Bash
+- Thunder Punch
+- Ice Punch
+- Acid Armor
+
+Lucario @ Metal Coat
+Ability: Inner Focus
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+- Swords Dance
+
+Falinks @ Black Belt
+Ability: Defiant
+Level: 94
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- No Retreat
+- Close Combat
+- Iron Head
+- Rock Slide
+
+Scizor @ Silver Powder
+Ability: Technician
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bullet Punch
+- X-Scissor
+- Close Combat
+- Swords Dance
+
+Kingambit @ Black Glasses
+Ability: Supreme Overlord
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Kowtow Cleave
+- Iron Head
+- Sucker Punch
+- Swords Dance
+
+Metagross @ Metagrossite
+Ability: Clear Body
+Level: 96
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
+
+=== BROTHERS_TRAINER_PARTNER_TATE ===
+Name: TATE
+Class: Rival
+Pic: Elite Four Glacia
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Excadrill @ Sitrus Berry
+Ability: Mold Breaker
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Iron Head
+- Rock Slide
+- Swords Dance
+
+Gliscor @ Sharp Beak
+Ability: Hyper Cutter
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aerial Ace
+- High Horsepower
+- Knock Off
+- Protect
+
+Steelix @ Steelixite
+Ability: Sturdy
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Heavy Slam
+- Stone Edge
+- Curse
+

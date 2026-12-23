@@ -1,4 +1,5 @@
 #include "global.h"
+#include "brothers.h"
 #include "main.h"
 #include "text.h"
 #include "menu.h"
@@ -125,6 +126,10 @@ static const u32 sRegionMapBg_GfxLZ[] = INCGFX_U32("graphics/pokenav/region_map/
 static const u32 sRegionMapBg_TilemapLZ[] = INCGFX_U32("graphics/pokenav/region_map/map.bin", ".smolTM");
 static const u16 sRegionMapPlayerIcon_BrendanPal[] = INCGFX_U16("graphics/pokenav/region_map/brendan_icon.png", ".gbapal");
 static const u8 sRegionMapPlayerIcon_BrendanGfx[] = INCGFX_U8("graphics/pokenav/region_map/brendan_icon.png", ".4bpp");
+static const u16 sRegionMapPlayerIcon_TatePal[] = INCGFX_U16("graphics/pokenav/region_map/tate_icon.png", ".gbapal");
+static const u8 sRegionMapPlayerIcon_TateGfx[] = INCGFX_U8("graphics/pokenav/region_map/tate_icon.png", ".4bpp");
+static const u16 sRegionMapPlayerIcon_KipPal[] = INCGFX_U16("graphics/pokenav/region_map/kip_icon.png", ".gbapal");
+static const u8 sRegionMapPlayerIcon_KipGfx[] = INCGFX_U8("graphics/pokenav/region_map/kip_icon.png", ".4bpp");
 static const u16 sRegionMapPlayerIcon_MayPal[] = INCGFX_U16("graphics/pokenav/region_map/may_icon.png", ".gbapal");
 static const u8 sRegionMapPlayerIcon_MayGfx[] = INCGFX_U8("graphics/pokenav/region_map/may_icon.png", ".4bpp");
 static const u16 sRegionMapPlayerIcon_RedPal[] = INCGFX_U16("graphics/pokenav/region_map/red_icon.pal", ".gbapal");
@@ -1758,6 +1763,16 @@ void CreateRegionMapPlayerIcon(u16 tileTag, u16 paletteTag)
     {
         sheet.data = sRegionMapPlayerIcon_RedGfx;
         palette.data = sRegionMapPlayerIcon_RedPal;
+    }
+    else if (GetPlayerCharacter() == PLAYER_TATE)
+    {
+        sheet.data = sRegionMapPlayerIcon_TateGfx;
+        palette.data = sRegionMapPlayerIcon_TatePal;
+    }
+    else if (GetPlayerCharacter() == PLAYER_KIP)
+    {
+        sheet.data = sRegionMapPlayerIcon_KipGfx;
+        palette.data = sRegionMapPlayerIcon_KipPal;
     }
     LoadSpriteSheet(&sheet);
     LoadSpritePalette(&palette);

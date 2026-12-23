@@ -1,5 +1,6 @@
 #include "global.h"
 #include "frontier_util.h"
+#include "brothers.h"
 #include "battle_setup.h"
 #include "battle_util.h"
 #include "berry.h"
@@ -1197,7 +1198,7 @@ bool8 ScrCmd_waitfanfare(struct ScriptContext *ctx)
 
 bool8 ScrCmd_playbgm(struct ScriptContext *ctx)
 {
-    u16 songId = ScriptReadHalfword(ctx);
+    u16 songId = RemapSongForCharacter(ScriptReadHalfword(ctx));
     bool8 save = ScriptReadByte(ctx);
 
     Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE | SCREFF_HARDWARE);

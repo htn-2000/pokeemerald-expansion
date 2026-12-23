@@ -3,6 +3,7 @@ VictoryRoad_1F_MapScripts::
 	.byte 0
 
 VictoryRoad_1F_OnTransition:
+	setflag FLAG_UNUSED_0x037  @ Shana only walks in for Tate's and Kip's parents battle
 	call_if_eq VAR_VICTORY_ROAD_1F_STATE, 1, VictoryRoad_1F_EventScript_SetEntranceWallyPos1
 	call_if_eq VAR_VICTORY_ROAD_1F_STATE, 2, VictoryRoad_1F_EventScript_SetEntranceWallyPos2
 	end
@@ -20,6 +21,8 @@ VictoryRoad_1F_EventScript_SetEntranceWallyPos2::
 VictoryRoad_1F_EventScript_WallyBattleTrigger1::
 	lockall
 	setvar VAR_0x8008, 1
+	specialvar VAR_RESULT, Script_GetPlayerCharacter
+	goto_if_ne VAR_RESULT, PLAYER_HESTON, VictoryRoad_1F_EventScript_ParentsBattle
 	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
 	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayer1
 	waitmovement 0
@@ -29,6 +32,8 @@ VictoryRoad_1F_EventScript_WallyBattleTrigger1::
 VictoryRoad_1F_EventScript_WallyBattleTrigger2::
 	lockall
 	setvar VAR_0x8008, 2
+	specialvar VAR_RESULT, Script_GetPlayerCharacter
+	goto_if_ne VAR_RESULT, PLAYER_HESTON, VictoryRoad_1F_EventScript_ParentsBattle
 	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
 	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayer2
 	waitmovement 0
@@ -48,6 +53,101 @@ VictoryRoad_1F_EventScript_WallyEntranceBattle::
 	copyvar VAR_VICTORY_ROAD_1F_STATE, VAR_0x8008
 	releaseall
 	end
+
+@ Tate's and Kip's routes: Quoc and Shana fight together and make up
+VictoryRoad_1F_EventScript_ParentsBattle::
+	specialvar VAR_RESULT, CountPartyNonEggMons
+	goto_if_le VAR_RESULT, 1, VictoryRoad_1F_EventScript_ParentsNeedTwoMons
+	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	addobject LOCALID_VICTORY_ROAD_ENTRANCE_SHANA
+	call_if_eq VAR_0x8008, 1, VictoryRoad_1F_EventScript_ParentsApproach1
+	call_if_eq VAR_0x8008, 2, VictoryRoad_1F_EventScript_ParentsApproach2
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	playbgm MUS_NOCTURNE20, FALSE
+	msgbox VictoryRoad_1F_Text_ParentsBicker, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playfanfare MUS_HEAL
+	waitfanfare
+	special HealPlayerParty
+	fadescreen FADE_FROM_BLACK
+	msgbox VictoryRoad_1F_Text_ParentsChallenge, MSGBOX_DEFAULT
+	trainerbattle_two_trainers TRAINER_WALLY_VR_1, VictoryRoad_1F_Text_QuocDefeat, TRAINER_BRENDAN_PLACEHOLDER, VictoryRoad_1F_Text_ShanaDefeat
+	msgbox VictoryRoad_1F_Text_ParentsLaugh, MSGBOX_DEFAULT
+	closemessage
+	call_if_eq VAR_0x8008, 1, VictoryRoad_1F_EventScript_ParentsFaceEachOther1
+	call_if_eq VAR_0x8008, 2, VictoryRoad_1F_EventScript_ParentsFaceEachOther2
+	delay 30
+	msgbox VictoryRoad_1F_Text_ParentsMakeUp, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_SHANA, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	msgbox VictoryRoad_1F_Text_ParentsGoodbye, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	removeobject LOCALID_VICTORY_ROAD_ENTRANCE_SHANA
+	fadescreen FADE_FROM_BLACK
+	fadedefaultbgm
+	setflag FLAG_DEFEATED_WALLY_VICTORY_ROAD
+	setvar VAR_VICTORY_ROAD_1F_STATE, 3
+	releaseall
+	end
+
+VictoryRoad_1F_EventScript_ParentsNeedTwoMons::
+	msgbox VictoryRoad_1F_Text_ParentsNeedTwoMons, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, VictoryRoad_1F_Movement_PlayerStepBack
+	waitmovement 0
+	releaseall
+	end
+
+VictoryRoad_1F_EventScript_ParentsApproach1::
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayer1
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_SHANA, VictoryRoad_1F_Movement_WallyApproachPlayer1
+	waitmovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	waitmovement LOCALID_VICTORY_ROAD_ENTRANCE_SHANA
+	return
+
+VictoryRoad_1F_EventScript_ParentsApproach2::
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayer2
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_SHANA, VictoryRoad_1F_Movement_ShanaApproachPlayer2
+	waitmovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	waitmovement LOCALID_VICTORY_ROAD_ENTRANCE_SHANA
+	return
+
+VictoryRoad_1F_EventScript_ParentsFaceEachOther1::
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_SHANA, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	return
+
+VictoryRoad_1F_EventScript_ParentsFaceEachOther2::
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_SHANA, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	return
+
+VictoryRoad_1F_Movement_PlayerStepBack:
+	walk_down
+	step_end
+
+VictoryRoad_1F_Movement_ShanaApproachPlayer2:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	step_end
 
 VictoryRoad_1F_Movement_WallyApproachPlayer1:
 	walk_left

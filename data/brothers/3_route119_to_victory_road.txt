@@ -1,0 +1,539 @@
+# The big argument on Route 119, Lilycove, the hideout, the Space Center, and Quoc and Shana making up
+
+= Story_Text_AngerRest
+[tate]
+KIP: HEY! CHINESE!
+
+HESTON knew. About Mom, about Dad, all of it. He knew, and nobody said one word to KIP!
+
+And you! Things get bad, you crack a joke and fly off to the next city!
+
+And I'm the one still standing there with it!
+
+I'm not mad at Mom! I'm not mad at Dad! I'm mad at YOU!
+
+Get down here and FIGHT ME!
+[kip]
+TATE: Don't you walk past me!
+
+I called you six times, KIP! SIX!
+
+HESTON told me you were okay. A guy at a noodle stand told me you were okay! But not YOU!
+
+You find out about Mom, you say nothing. You find out about Dad, you say nothing!
+
+You think you're protecting us? You're just leaving us outside!
+
+You want to be a wall? FINE! I'm coming THROUGH it!
+
+= Route119_Text_MayDefeat
+[tate]
+…Why do you always win when I'm the one who's right?
+[kip]
+…I'm so mad that I'm almost laughing. I hate it.
+
+= Route119_Text_MayPresentForYou
+[tate]
+KIP: … … … …
+
+…I shouldn't have yelled.
+
+Here. I found this. I was gonna keep it, but it's more your kind of thing.
+[kip]
+TATE: … … … …
+
+…Sorry. I don't yell. I'm not even good at it.
+
+Here. I have a spare. I always get a spare.
+
+= Route119_Text_MayExplainFly
+[tate]
+That's FLY. Your POKéMON can carry you to any town you've visited. You'll need FORTREE's BADGE first.
+
+So go ahead. Fly off. I know you will.
+
+Just fly back, okay?
+
+…That's it. That's all I wanted to say.
+[kip]
+That's FLY. Your POKéMON can carry you to any town you've visited. You'll need FORTREE's BADGE first.
+
+So next time it gets heavy, you don't have to walk it off alone. You can be at my door in five minutes.
+
+…It's open, MONKEY. It's always been open.
+
+= FortreeCity_Gym_Text_WinonaIntro
+[both]
+Oh, hey, {PLAYER}.
+
+I'm RAIIE, the LEADER here. You know me, though. I'm always at your house playing games with HESTON.
+
+I'm usually home taking care of my family these days, so it's nice to get out for a battle.
+
+You two used to beg for the second controller. Well, here you go. Ready?
+
+= FortreeCity_Gym_Text_WinonaDefeat
+[both]
+…Yeah. You're better than he was at your age. Don't tell him.
+
+Here. You earned this BADGE.
+
+= FortreeCity_Gym_Text_WinonaPostBattle
+[both]
+HESTON's always had my back. So I've got yours. That's how it works.
+
+Tell him to come over sometime. No reason. Just games.
+
+= LilycoveCity_Text_MayShoppingLetsBattle
+[tate]
+HESTON: Shh. Listen.
+
+There's a WAILORD out there that sings at 52 hertz. None of the others can hear it.
+
+It's been singing for years. All over the sea, calling. Nothing ever calls back.
+
+…I come out here a lot. I'm not sure why.
+
+You're quiet tonight, TATE. That's not like you.
+
+Battle me? I could use the company.
+[kip]
+HESTON: Shh. Listen.
+
+There's a WAILORD out there that sings at 52 hertz. None of the others can hear it.
+
+It's been singing for years. All over the sea, calling. Nothing ever calls back.
+
+…I come out here a lot. I'm not sure why.
+
+You don't have to say anything, KIP. It's nice that you're here.
+
+Battle me? I could use the company.
+
+= LilycoveCity_Text_MayNotRaisingPokemon
+[both]
+HESTON: That's okay. I'll be here for a while. Just listening.
+
+= LilycoveCity_Text_MayBattleMe
+[both]
+HESTON: Still here? …Me too. Want to battle?
+
+= LilycoveCity_Text_MayWontBeBeaten
+[both]
+It's strange. You can stand in a room full of people who love you, and still feel like that WAILORD.
+
+= LilycoveCity_Text_MayDefeat
+[both]
+…You heard me. Didn't you?
+
+= LilycoveCity_Text_MayGoingBackToLittleroot
+[tate]
+HESTON: I tell everybody I'm fine. It's a good song. Nobody ever asks about the words.
+
+You tell jokes. KIP goes quiet. I say I'm fine.
+
+…I think it's all the same song, TATE.
+
+I have to go on ahead for a while. There's somewhere I have to be.
+
+But I'm glad you came.
+[kip]
+HESTON: I tell everybody I'm fine. It's a good song. Nobody ever asks about the words.
+
+You go quiet. TATE tells jokes. I say I'm fine.
+
+…I think it's all the same song, KIP.
+
+I have to go on ahead for a while. There's somewhere I have to be.
+
+But I'm glad you came.
+
+= Story_Text_NothingBack
+[tate]
+-You cup your hands around your mouth and sing back. Loudly. Badly.-
+
+-HESTON laughs so hard that he has to sit down.-
+[kip]
+-You hum back, very quietly, so that nobody will notice.-
+
+-HESTON notices.-
+
+= LilycoveCity_Text_MayYouGoingToCollectBadges, LilycoveCity_Text_MayYouGoingToPokemonLeague, LilycoveCity_Text_MayYouGoingToBattleFrontier
+[tate]
+-Somewhere far out, something sings at 52 hertz…-
+
+-You sing back. Loudly. Badly.-
+[kip]
+-Somewhere far out, something sings at 52 hertz…-
+
+-You hum back, very quietly.-
+
+= Story_Text_HideoutIntro
+[tate]
+KIP: You weren't gonna go in there alone, were you?
+
+SALMAN: Assalamu alaikum, my friend! HESTON called us. We came as fast as we could.
+
+BRIAN: Never go into a fight without support. We'll hold the flanks.
+
+HESTON: …I asked for help. Somebody write down the date.
+
+KIP: I'm still a little mad at you, CHINESE. We'll finish it after.
+
+HESTON: Everybody spread out! TATE, straight up the middle!
+[kip]
+TATE: MONKEY! Wait up! You weren't going in there alone, were you?
+
+SALMAN: Assalamu alaikum, my friend! HESTON called us. We came as fast as we could.
+
+BRIAN: Never go into a fight without support. We'll hold the flanks.
+
+HESTON: …I asked for help. Somebody write down the date.
+
+TATE: See, KIP? Even HESTON can do it!
+
+HESTON: Everybody spread out! KIP, straight up the middle!
+
+= Story_Text_HideoutTATE
+[tate]
+HESTON: Keep going, TATE. Dad's up ahead.
+
+…He's not a bad man. He's just been tired for a very long time. Trust me. I'd know.
+
+= Story_Text_HideoutKIP
+[kip]
+HESTON: Go on, KIP. Dad's through there.
+
+Talk to him first. …Then hit him.
+
+= MagmaHideout_4F_Text_MaxieDefeat
+[both]
+Again?!
+
+Where did you learn to battle like this?! …Did HESTON teach you?!
+
+= MossdeepCity_Text_WantKingsRockStevenGaveMe
+[tate]
+Hey, you're TATE! You live in the house over there. You gave me this, remember?
+
+I still don't know what it's good for. KING'S ROCK, right? Do you want it back?
+
+= MossdeepCity_Text_YouCanKeepIt
+[tate]
+So why'd you give it to me, then? You're weird.
+
+= MossdeepCity_Text_StevensHouseOverThere
+[tate]
+That's your place right over there! You call it your “hideout.” Everybody knows it's there.
+
+There was a light on last night, though. Is somebody staying with you?
+
+= MossdeepCity_Gym_Text_TateAndLizaIntro
+[both]
+MYKO: Ayy, {PLAYER}! Long time!
+
+TIFF: Hiii! Surprised it's us?
+
+MYKO: Last time was ROUTE 104, huh? Me and little bro TOMMY, fishing.
+
+Those MAGIKARP grew up, by the way.
+
+TIFF: And my little TANDEMAUS grew up into a MAUSHOLD! Look at them!
+
+MYKO: I met your brother in gym class, you know. We've been stuck with him ever since.
+
+TIFF: Now we both work in medicine. The shifts are so long!
+
+MYKO: So battles are how we unwind. Like a good co-op game.
+
+TIFF: Winners buy PHO after?
+
+MYKO: Deal. Let's go!
+
+= MossdeepCity_SpaceCenter_1F_Text_StevenMagmaCantBeAllowedToTakeFuel
+[kip]
+TATE: MONKEY! Did you see that notice?
+
+TEAM MAGMA's coming for the rocket fuel. …Yeah. Dad's crew.
+
+I told the guards three jokes, and now I'm in charge of this door. Not bad, right?
+
+Go check out the town or whatever. I'll yell if anything blows up.
+
+= MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel
+[kip]
+TATE: Dad! ROCKET fuel?! You don't even like driving on the highway!
+
+= MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle
+[tate]
+KIP: CHINESE! About time!
+
+You and me. Same side, for once. Let's knock some sense into the old man! Ready?
+[kip]
+TATE: MONKEY! Perfect timing!
+
+You and me. Same side! No jokes. …Okay, one joke. Ready?
+
+= MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly
+[kip]
+TATE: Then hurry! I'm running out of small talk over here!
+
+= MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome
+[tate]
+KIP: Hah! Did you see his face?!
+
+…“Last stand,” huh? He's up to something.
+
+I'm calling everyone. The WINSTRATES, the LEADERS, all of them. Whatever he's planning, we'll be there.
+
+Oh, and somebody's been sleeping at your hideout here. Relax. It's HESTON. Go say hi.
+
+…Good fight, CHINESE. I'm not mad anymore. Don't make it weird.
+[kip]
+TATE: HAHA! Did you see his face?!
+
+…“Last stand,” huh? He's up to something.
+
+I'm calling everyone. The WINSTRATES, the LEADERS, all of them. I've got everybody's number.
+
+Come by my hideout before you go. It's right here on the island.
+
+…We're a really good team, MONKEY. We should've tried this years ago.
+
+= MossdeepCity_StevensHouse_Text_YouveEarnedHMDive
+[tate]
+HESTON: Hey, TATE. Sorry. You gave me a key once. I didn't think I'd ever use it.
+
+I couldn't sleep. It's quiet here. You've got pictures of all of us on the wall. You never told me that.
+
+KIP says you two stood up to Dad. Together. I would've paid to see it.
+
+…You asked me once why Mom and Dad are on opposite teams. I said I'd tell you when you were older.
+
+They used to work together. Same office, same big dream: a better world for us kids.
+
+Dad figured more land meant more room for families to grow. Mom figured the sea is where all life comes from.
+
+They argued about it over dinner for years. Then they each took their side to work. Literally.
+
+I ran back and forth between them until I couldn't anymore. You don't have to do that.
+
+Just tell them to come home. That's all it ever needed.
+
+Here. It's the HIDDEN MACHINE DIVE. It's for when you have to go somewhere deep.
+[kip]
+TATE: Yo, MONKEY! Welcome to my hideout. You're the first person I've ever let in here.
+
+Not much to look at, I know. I'm usually up in the clouds or out in the city.
+
+…So. Mom and Dad. HESTON finally told me the whole thing. Why they're on opposite teams.
+
+They used to work together, you know. Same office, same big dream: a better world for us kids.
+
+Dad figured more land meant more room for families to grow. Mom figured the sea is where all life comes from.
+
+They argued about it over dinner for years. Then they each took their side to work. Literally.
+
+Neither one would back down. …Remind you of anybody, hard head?
+
+Here. It's the HIDDEN MACHINE DIVE.
+
+Don't get used to it. I'm not giving you stuff every time.
+
+= MossdeepCity_StevensHouse_Text_ExplainDive
+[tate]
+HESTON: When you're SURFING, look for dark patches of water.
+
+Use DIVE there and you'll drop to the seafloor. Use it again to come back up.
+
+Always come back up. Okay?
+
+= MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis
+[tate]
+HESTON: There's an underwater cavern between MOSSDEEP and SOOTOPOLIS.
+
+Mom's crew is down there. …Go check on her, TATE. You could always make her laugh.
+
+= MossdeepCity_StevensHouse_Text_LetterFromSteven
+[tate]
+It's a letter.
+
+… … … … … …
+
+To TATE…
+
+Thanks for the couch. I'm going to go see some of those cities you're always talking about.
+
+Take the POKé BALL on the desk. It's a BELDUM. Take care of it.
+
+I'll call. I mean it this time.
+
+HESTON
+
+= MossdeepCity_StevensHouse_Text_CollectionOfRareRocks
+[tate]
+It's your stack of city maps and flight magazines. Someone has folded a blanket on top of it.
+
+= SkyPillar_Entrance_Text_Sami
+[kip]
+SAMI: TATE called the whole house! Go on, we'll hold the door!
+
+= SkyPillar_Outside_Text_OpenedDoorToSkyPillar
+[both]
+ARIZ: …Sorry. Left you behind.
+
+…We always did that to you, as kids. HESTON would go back for you.
+
+…The door's open. Let's go.
+
+= CaveOfOrigin_B1F_Text_WallaceStory
+[both]
+ARIZ: …
+
+…{PLAYER}. HESTON's little brother.
+
+…You got tall.
+
+… … … … … …
+
+GROUDON and KYOGRE… Super-ancient POKéMON.
+
+…There's a third. RAYQUAZA.
+
+Long ago, it calmed the other two.
+
+…I don't know where it is.
+
+= SootopolisCity_Text_NoOrdinaryTourist
+[both]
+Hm! You came all the way to SOOTOPOLIS? You're no ordinary tourist.
+
+…You look a bit like someone MEGGIE used to talk about. A boy from her old crew on the mainland.
+
+= SootopolisCity_Text_HereWereAreHelpWallace
+[both]
+PROF. BIRCH: Here we are!
+
+Inside, you'll find a young man named ARIZ. He used to be a friend of your brother's, I believe?
+
+I think you have what's needed to help him…
+
+= SootopolisCity_Gym_1F_Text_JuanIntro
+[both]
+{PLAYER}… Wow. For a second I thought you were HESTON.
+
+I'm MEGGIE. Do you remember me? It was him, me, MAX, and ARIZ. We were always together.
+
+And you'd be running behind us, yelling, “Wait for me!”
+
+Things changed. People move on. I'm not upset about it anymore.
+
+But for old times' sake, let's make this one count.
+
+= SootopolisCity_Gym_1F_Text_JuanDefeat
+[both]
+Ha… You don't have to run behind anybody anymore, do you?
+
+I'm glad I got to see it. The RAIN BADGE is yours.
+
++ VictoryRoad_1F_Text_ParentsBicker
+QUOC: …I'm telling you, SHANA, the boy takes after me!
+
+SHANA: He has my eyes, dear.
+
+QUOC: And MY eyebrows!
+
+SHANA: …Oh! Hello, sweetie.
+
+QUOC: Hrmph. We said we'd be here. So we're here.
+
+SHANA: We also said we'd talk. We've been talking since MT. PYRE.
+
+QUOC: The whole way! In one car!
+
+SHANA: It's… going better.
+
+QUOC: She still can't read a map.
+
+SHANA: He still won't ask for directions.
+
+Look at you, sweetie, all beat up. Hold still. Let me see your POKéMON.
+
++ VictoryRoad_1F_Text_ParentsChallenge
+SHANA: There. All better.
+
+QUOC: Now. Your mother and I have agreed on exactly one thing this week.
+
+SHANA: Nobody walks into that LEAGUE without one last test from his parents.
+
+QUOC: From both of us. Side by side. First time in…
+
+SHANA: …A long time, dear.
+
+QUOC: Don't you dare go easy on us!
+
+SHANA: And eat something after!
+
++ VictoryRoad_1F_Text_QuocDefeat
+Hah! SHANA! Would you look at our kid!
+
++ VictoryRoad_1F_Text_ShanaDefeat
+Oh, QUOC… Look at him.
+
++ VictoryRoad_1F_Text_ParentsLaugh
+QUOC: …Hahaha! HAHAHAHA! Did you see that?!
+
+SHANA: I saw. You kept covering me.
+
+QUOC: YOU kept covering ME!
+
++ VictoryRoad_1F_Text_ParentsMakeUp
+SHANA: You used to do that at the office, you know. Every time I had a bad day.
+
+QUOC: … … … …
+
+…I'm sorry, SHANA.
+
+Not just for the volcano. For every dinner I wasn't home for.
+
+SHANA: I wasn't home for them, either.
+
+I spent years looking for a better world for our boys.
+
+And they were at home the whole time, waiting for the door to open.
+
+QUOC: …We could go home.
+
+SHANA: We could go home.
+
+QUOC: I'll cook fish.
+
+SHANA: You hate fish.
+
+QUOC: I know.
+
+-SHANA takes QUOC's hand. He holds on.-
+
++ VictoryRoad_1F_Text_ParentsGoodbye
+QUOC: {PLAYER}. We've missed a lot. We're not missing this one.
+
+SHANA: We'll be there at the end, sweetie. I promise.
+
+QUOC: WE promise.
+
+SHANA: And whoever is waiting at the very top…
+
+Be kind to him, too. He's been up there on his own for a while.
+
+QUOC: Now go! Before your mother starts crying.
+
+SHANA: You're the one crying, QUOC.
+
+QUOC: It's DUST. It's a CAVE.
+
++ VictoryRoad_1F_Text_ParentsNeedTwoMons
+-Two voices are arguing about a map, somewhere up ahead…-
+
+-You know those voices. Those two always do everything as a pair.-
+
+-Better come back with at least two POKéMON.-

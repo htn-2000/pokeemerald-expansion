@@ -1,0 +1,321 @@
+# Littleroot, Birch, the first two fights against your brother, Petalburg, Salman and Brian
+
+= Story_Text_FamilyPhoto
+[tate]
+A family photo. Mom, Dad, HESTON, KIP and you.
+
+Everyone is laughing except Dad, who is trying very hard not to.
+[kip]
+A family photo. Mom, Dad, HESTON, TATE and you.
+
+Everyone is laughing except Dad, who is trying very hard not to.
+
+= Story_Text_TrioPhoto
+[both]
+Four kids in front of PETALBURG GYM: HESTON, MAX, MEGGIE and ARIZ.
+
+You're behind them, making a face at the camera.
+
+On the back: “Friends forever.” The ink has faded.
+
+= LittlerootTown_Text_OurNewHomeLetsGoInside
+[both]
+NERY: {PLAYER}, we're here, honey!
+
+It must be tiring riding with our things in the moving truck.
+
+Well… we're back. LITTLEROOT TOWN.
+
+It's been years, hasn't it? Your parents' old house, right where they left it.
+
+You three made so much noise in there. It's been awfully quiet.
+
+Your old room is still yours, {PLAYER}! Let's go inside.
+
+= LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival
+[both]
+PROF. BIRCH: If you work at POKéMON and gain experience, I think you'll make an extremely good TRAINER.
+
+That brother of yours just picked one, too. {RIVAL} ran straight up to ROUTE 103 with it.
+
+Why not go and say hello?
+
+= LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou
+[both]
+PROF. BIRCH: Great! Go on, then. {RIVAL} should be up on ROUTE 103!
+
+= LittlerootTown_ProfessorBirchsLab_Text_DontBeThatWay
+[both]
+PROF. BIRCH: Oh, don't be that way. How long has it been since you two saw each other?
+
+= LittlerootTown_ProfessorBirchsLab_Text_HeardYouBeatRivalTakePokedex
+[tate]
+PROF. BIRCH: Oh, hi, {PLAYER}! Back from ROUTE 103 already?
+
+…Hm? There's dirt all over your jacket! So you found KIP.
+
+He came in here grumbling that he “let you win”. Ha ha!
+
+Here, {PLAYER}, I ordered this for my research, but I think you should have this POKéDEX.
+[kip]
+PROF. BIRCH: Oh, hi, {PLAYER}! Back from ROUTE 103 already?
+
+…Hm? You're almost smiling! So you found TATE.
+
+He came in here telling everyone it was “a practice round”. Ha ha!
+
+Here, {PLAYER}, I ordered this for my research, but I think you should have this POKéDEX.
+
+= OldaleTown_Text_MayLetsGoBack
+[tate]
+KIP: Yo. LAB's back that way.
+
+BIRCH has something for you. Move it, CHINESE. I'm not waiting.
+[kip]
+TATE: There you are, MONKEY!
+
+BIRCH has something for you back at the LAB. Come on, I'll race you!
+
+= Route103_Text_MayRoute103Pokemon
+[tate]
+KIP: Tall grass, ROUTE 103… Nobody around. Good.
+[kip]
+TATE: So this is ROUTE 103! Huh. No rooftops. No lights. Not even a noodle stand.
+
+= Route103_Text_MayLetsBattle
+[tate]
+KIP: …Huh. CHINESE. NERY said you were moving back in.
+
+I thought the big city ate you.
+
+You hear about HESTON? He took off to do the GYMS. All eight. Hasn't called in weeks.
+
+So I'm going after him. And I'm gonna get there first.
+
+What, you too? Hah!
+
+Then quit floating around up there and show me what you've got!
+[kip]
+TATE: Whoa! MONKEY! You actually left your cave!
+
+NERY told me you were moving back in. I didn't believe her.
+
+Did you hear? HESTON took off to do the GYMS. All eight. He hasn't called in weeks.
+
+So I'm going after him. Straight to the top!
+
+…You too? By yourself, I bet. As usual.
+
+Okay, MONKEY! Let's see who gets there first!
+
+= Route103_Text_MayDefeated
+[tate]
+Tch. Lucky.
+[kip]
+Ow! Okay, okay! You still hit like a truck!
+
+= Route103_Text_MayTimeToHeadBack
+[tate]
+KIP: That one doesn't count. I had grass in my eye.
+
+BIRCH wants us back at the LAB. Come on, CHINESE. Keep up.
+[kip]
+TATE: That was a practice round. Everybody knows the first one's practice.
+
+BIRCH wants us back at the LAB. Let's fly, MONKEY!
+
+= Route104_Text_MayWeShouldRegister, RustboroCity_Text_MayHiLetsRegister
+[tate]
+KIP: CHINESE. Hold up.
+
+NERY says I have to put my number in that thing. Give it here.
+[kip]
+TATE: MONKEY! Is that a POKéNAV? Look at you, joining the modern world!
+
+Give it here. I'm putting my number in before you can say no.
+
+= Route104_Text_RegisteredMay, RustboroCity_Text_RegisteredMay
+[both]
+{PLAYER} registered {RIVAL} in the POKéNAV.
+
+= Route104_Text_MayHowsYourPokedex
+[tate]
+KIP: You eat yet? I just had four sandwiches. Fifth one's yours if you ask nice.
+[kip]
+TATE: You eat yet? There's a place in town that does pork buns the size of your head!
+
+= Route104_Text_MayMinesDecentLetsBattle
+[tate]
+Heard you beat SALMAN. Yeah, well. So did I. Before lunch.
+
+…I'm still hungry, though. Battle me.
+[kip]
+SALMAN told me you beat him. He's still smiling about it.
+
+Loser buys dinner. You in, MONKEY?
+
+= RustboroCity_Text_MayPassedBrineyWantToBattle
+[tate]
+KIP: Heard you beat SALMAN. Yeah, well. So did I. Before lunch.
+
+I just had four sandwiches and I'm still hungry. Battle me.
+[kip]
+TATE: SALMAN told me you beat him. He's still smiling about it.
+
+I found a place that does pork buns the size of your head. Loser buys. You in, MONKEY?
+
+= Route104_Text_MayHaventRaisedPokemon, RustboroCity_Text_MayOhHaventRaisedPokemonEnough
+[tate]
+KIP: No? Fine. I'm keeping the sandwich.
+[kip]
+TATE: No? Fine by me. More pork buns for TATE!
+
+= Route104_Text_MayLetsBattle, RustboroCity_Text_MayWantToBattle
+[tate]
+KIP: Done stretching your legs? Let's go. I'm hungry.
+[kip]
+TATE: Back for dinner? Loser still pays. Let's go!
+
+= Route104_Text_MayIntro, RustboroCity_Text_MayImNotGoingToLose
+[tate]
+Four sandwiches' worth of muscle. Come on!
+[kip]
+I already know what I'm ordering!
+
+= Route104_Text_MayDefeat, RustboroCity_Text_MayDefeat
+[tate]
+…Should've stopped at three.
+[kip]
+Noooo! My wallet!
+
+= Route104_Text_MayPostBattle, RustboroCity_Text_MayMrBrineyHint
+[tate]
+KIP: Here. Take the sandwich. You earned it. Don't make it weird.
+
+BRIAN's across the water in DEWFORD. HESTON's old boss. Remember him?
+
+The old sailor's back at his cottage by the sea. He'll take you.
+
+I'm taking the first boat. Later, CHINESE.
+[kip]
+TATE: Fine! One pork bun. …Okay, two. I know how you eat.
+
+BRIAN's across the water in DEWFORD. HESTON's old boss, remember?
+
+The old sailor's back at his cottage by the sea. Ask him for a ride.
+
+And bring someone along for once, okay? It's a long way to go alone.
+
+= PetalburgCity_Text_AreYouRookieTrainer
+[both]
+Hiya! Hey… you've got a familiar face.
+
+Aren't you HESTON's little brother? He was always here with MAX, MEGGIE and ARIZ.
+
+The four of them, always together, and you running behind. Haven't seen that in a long time.
+
+= PetalburgCity_PokemonCenter_1F_Text_OranBerryRegainedHP
+[both]
+MAX doesn't come in here much anymore.
+
+He used to bring a whole crew of kids along. Your big brother was one of them, wasn't he?
+
+…People grow up. That's all. Nobody's fault.
+
+= PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon
+[both]
+MAX: Hm? {PLAYER}. HESTON's little brother.
+
+Your parents asked me to keep an eye on you.
+
+A POKéMON, huh? HESTON and I used to talk about this, back then.
+
+Come back with four BADGES. Then we'll battle.
+
+= PetalburgCity_Gym_Text_NormanIntro
+[both]
+MAX: {PLAYER}.
+
+Four BADGES. HESTON and I always said we'd get those together.
+
+…He came through here, you know. We battled. We didn't talk much.
+
+Let's just battle.
+
+= PetalburgCity_Gym_Text_NormanDefeat
+[both]
+…You're not him. I can see that now.
+
+Here. Take this.
+
+= PetalburgCity_Gym_Text_DadHappyAndSad
+[both]
+MAX: If you see your brother, tell him…
+
+…Tell him MAX says hi.
+
+= Story_Text_NeryBadge5
+[both]
+NERY: MAX called. He said for a second he thought he was battling your brother.
+
+I told him there's only one {PLAYER}. Rest, honey.
+
+= RustboroCity_Gym_Text_RoxanneIntro
+[both]
+Ahlan wa sahlan! I am SALMAN!
+
+I flew all the way from SAUDI ARABIA to give HESTON a good fight.
+
+We worked together at BAKER HUGHES, he and I, under BRIAN.
+
+He already came and won his BADGE. And now, his little brother!
+
+He talks about you two all the time, my friend. So show me. Yalla!
+
+= RustboroCity_Gym_Text_RoxanneDefeat
+[both]
+Mashallah! It runs in the family!
+
+HESTON said you'd beat me. He was very quiet that day, but he smiled when he said it.
+
+BRIAN runs the DEWFORD GYM now, so expect him to be waiting.
+
+The winner earns this, my friend. The official POKéMON LEAGUE STONE BADGE.
+
+= GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister
+[both]
+SALMAN: Your POKéMON are getting stronger. I felt it in our battle.
+
+You remind me of HESTON, except you ask for help when you need it. He never does.
+
+Keep going like this, and you might just become CHAMPION one day!
+
+= DewfordTown_Gym_Text_BrawlyIntro
+[both]
+I'm BRIAN, DEWFORD's GYM LEADER!
+
+So you're HESTON's brother. He and SALMAN used to work for me. I trained them both well.
+
+In finance and on the mat, the rule is the same: manage your risk.
+
+As SUN TZU said, every battle is won before it is fought.
+
+Let's see how well you prepared!
+
+= DewfordTown_Gym_Text_BrawlyDefeat
+[both]
+Hah! You took me down like a proper jiu-jitsu sweep!
+
+IKE said plans are worthless, but planning is everything.
+
+Your brother plans everything. You trust your gut. Both work. Take this GYM BADGE!
+
+= Story_Text_NeryBadge6
+[tate]
+NERY: You and KIP used to fight over that chair. HESTON would just stand and eat.
+
+Now nobody sits in it. Go on. Sit. Rest.
+[kip]
+NERY: You and TATE used to fight over that chair. HESTON would just stand and eat.
+
+Now nobody sits in it. Go on. Sit. Rest.

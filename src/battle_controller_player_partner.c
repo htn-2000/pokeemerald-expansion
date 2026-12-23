@@ -197,12 +197,12 @@ void PlayerPartnerBufferExecCompleted(enum BattlerId battler)
     }
 }
 
-static enum TrainerPicID PlayerPartnerGetTrainerBackPicId(enum DifficultyLevel difficulty)
+static enum TrainerPicID PlayerPartnerGetTrainerBackPicId(void)
 {
     enum TrainerPicID trainerPicId;
 
     if (gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER)
-        trainerPicId = gBattlePartners[difficulty][gPartnerTrainerId - TRAINER_PARTNER(PARTNER_NONE)].trainerPic;
+        trainerPicId = GetTrainerStructFromId(gPartnerTrainerId)->trainerPic;
     else
         trainerPicId = GetPlayerTrainerPic(gSaveBlock2Ptr->playerGender, GAME_VERSION);
 
@@ -218,7 +218,6 @@ static void PlayerPartnerHandleDrawTrainerPic(enum BattlerId battler)
     s16 xPos, yPos;
     enum TrainerPicID trainerPicId;
 
-    enum DifficultyLevel difficulty = GetBattlePartnerDifficultyLevel(gPartnerTrainerId);
 
     if (TESTING)
     {
@@ -228,7 +227,7 @@ static void PlayerPartnerHandleDrawTrainerPic(enum BattlerId battler)
     }
     else if (gPartnerTrainerId > TRAINER_PARTNER(PARTNER_NONE))
     {
-        trainerPicId = PlayerPartnerGetTrainerBackPicId(difficulty);
+        trainerPicId = PlayerPartnerGetTrainerBackPicId();
         xPos = 90;
         yPos = (8 - GetTrainerBackPicCoords(trainerPicId)->size) * 4 + 80;
     }
@@ -256,8 +255,7 @@ static void PlayerPartnerHandleDrawTrainerPic(enum BattlerId battler)
 
 static void PlayerPartnerHandleTrainerSlide(enum BattlerId battler)
 {
-    enum DifficultyLevel difficulty = GetBattlePartnerDifficultyLevel(gPartnerTrainerId);
-    enum TrainerPicID trainerPicId = PlayerPartnerGetTrainerBackPicId(difficulty);
+    enum TrainerPicID trainerPicId = PlayerPartnerGetTrainerBackPicId();
     BtlController_HandleTrainerSlide(battler, trainerPicId);
 }
 
@@ -323,10 +321,9 @@ static void PlayerPartnerHandleChoosePokemon(enum BattlerId battler)
 static void PlayerPartnerHandleIntroTrainerBallThrow(enum BattlerId battler)
 {
     const u16 *trainerPal;
-    enum DifficultyLevel difficulty = GetBattlePartnerDifficultyLevel(gPartnerTrainerId);
 
     if (gPartnerTrainerId > TRAINER_PARTNER(PARTNER_NONE))
-        trainerPal = GetTrainerBackPicPalette(gBattlePartners[difficulty][gPartnerTrainerId - TRAINER_PARTNER(PARTNER_NONE)].trainerPic);
+        trainerPal = GetTrainerBackPicPalette(GetTrainerStructFromId(gPartnerTrainerId)->trainerPic);
     else if (IsAiVsAiBattle())
         trainerPal = GetTrainerFrontPicPalette(GetTrainerPicFromId(gPartnerTrainerId));
     else

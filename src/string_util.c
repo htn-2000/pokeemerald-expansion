@@ -1,4 +1,5 @@
 #include "global.h"
+#include "brothers.h"
 #include "string_util.h"
 #include "text.h"
 #include "strings.h"
@@ -345,6 +346,8 @@ u8 *ConvertIntToHexStringN(u8 *dest, s32 value, enum StringConvertMode mode, u8 
 
 u8 *StringExpandPlaceholders(u8 *dest, const u8 *src)
 {
+    src = RemapTextForCharacter(src);
+
     for (;;)
     {
         u8 c = *src++;
@@ -471,6 +474,12 @@ static const u8 *ExpandPlaceholder_RivalName(void)
     if (gSaveBlock1Ptr->rivalName[0] != EOS)
         return gSaveBlock1Ptr->rivalName;
 #endif
+
+    // On Tate's and Kip's routes the rival is no mystery: it is the other brother.
+    if (GetPlayerCharacter() == PLAYER_TATE)
+        return GetPlayerCharacterName(PLAYER_KIP);
+    if (GetPlayerCharacter() == PLAYER_KIP)
+        return GetPlayerCharacterName(PLAYER_TATE);
 
     if (gSaveBlock2Ptr->playerGender == MALE)
         return (IS_FRLG ? gText_ExpandedPlaceholder_Green : gText_ExpandedPlaceholder_May);

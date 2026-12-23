@@ -470,6 +470,8 @@ const u32 gTrainerFrontPic_PainterFrlg[] = INCGFX_U32("graphics/trainers/front_p
 const u16 gTrainerPalette_PainterFrlg[] = INCGFX_U16("graphics/trainers/palettes/painter_frlg.pal", ".gbapal");
 
 static const u8 gTrainerBackPic_None[] = INCGFX_U8("graphics/trainers/back_pics/none.png", ".4bpp");
+const u8 gTrainerBackPic_TatePlayer[] = INCGFX_U8("graphics/trainers/back_pics/tate_player.png", ".4bpp");
+const u8 gTrainerBackPic_KipPlayer[] = INCGFX_U8("graphics/trainers/back_pics/kip_player.png", ".4bpp");
 const u8 gTrainerBackPic_Brendan[] = INCGFX_U8("graphics/trainers/back_pics/brendan.png", ".4bpp");
 const u8 gTrainerBackPic_May[] = INCGFX_U8("graphics/trainers/back_pics/may.png", ".4bpp");
 const u8 gTrainerBackPic_Red[] = INCGFX_U8("graphics/trainers/back_pics/red.png", ".4bpp");
@@ -584,6 +586,7 @@ const union AnimCmd *const sBackAnims_OldManPokedude[] = {
     }}
 
 const u16 gTrainerPalette_PlayerBack[] = INCGFX_U16("graphics/trainers/palettes/custom_player.pal", ".gbapal");
+const u16 gTrainerPalette_TateBack[] = INCGFX_U16("graphics/trainers/back_pics/tate_player.png", ".gbapal");
 const u16 gTrainerPalette_KipBack[] = INCGFX_U16("graphics/trainers/palettes/custom_kip.pal", ".gbapal");
 const u16 gTrainerPalette_JodyBack[] = INCGFX_U16("graphics/trainers/palettes/custom_jody.pal", ".gbapal");
 const u32 gTrainerFrontPic_RivalAdventure[] = INCGFX_U32("graphics/trainers/front_pics/custom_rival_adventure.png", ".4bpp.smol");
@@ -918,10 +921,12 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_ELITE_FOUR_GLACIA] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_EliteFourGlacia, gTrainerPalette_EliteFourGlacia, -4, 4, 0x1B0),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_TatePlayer, gTrainerPalette_TateBack, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_ELITE_FOUR_DRAKE] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_EliteFourDrake, gTrainerPalette_EliteFourDrake, 0, 5, 0x1A0),
+        .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_KipPlayer, gTrainerPalette_KipBack, sBackAnims_Hoenn),
     },
     [TRAINER_PIC_LEADER_ROXANNE] =
     {

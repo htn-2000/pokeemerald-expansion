@@ -1,4 +1,5 @@
 #include "global.h"
+#include "brothers.h"
 #include "scanline_effect.h"
 #include "palette.h"
 #include "task.h"
@@ -1906,7 +1907,11 @@ static void CreateTrainerCardTrainerPic(void)
     }
     else
     {
-        CreateTrainerCardTrainerPicSprite(FacilityClassToPicIndex(sTrainerPicFacilityClass[sData->cardType][sData->trainerCard.gender]),
+        enum TrainerPicID trainerPicId = FacilityClassToPicIndex(sTrainerPicFacilityClass[sData->cardType][sData->trainerCard.gender]);
+
+        if (!sData->isLink && trainerPicId == TRAINER_PIC_BRENDAN)
+            trainerPicId = GetPlayerCharacterTrainerPic();
+        CreateTrainerCardTrainerPicSprite(trainerPicId,
                     TRUE,
                     sTrainerPicOffset[sData->isHoenn][sData->trainerCard.gender][0],
                     sTrainerPicOffset[sData->isHoenn][sData->trainerCard.gender][1],

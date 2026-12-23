@@ -399,14 +399,19 @@ Route110_EventScript_PlayBrendanMusic::
 	return
 
 Route110_EventScript_MayBattle::
-	setweather WEATHER_RAIN
-	doweather
+	specialvar VAR_RESULT, Script_GetPlayerCharacter
+	call_if_eq VAR_RESULT, PLAYER_HESTON, Route110_EventScript_SadnessRain
 	msgbox Route110_Text_MayLetsBattle, MSGBOX_DEFAULT
 	switch VAR_STARTER_MON
 	case 0, Route110_EventScript_MayBattleTreecko
 	case 1, Route110_EventScript_MayBattleTorchic
 	case 2, Route110_EventScript_MayBattleMudkip
 	end
+
+Route110_EventScript_SadnessRain::
+	setweather WEATHER_RAIN
+	doweather
+	return
 
 Route110_EventScript_MayBattleTreecko::
 	trainerbattle_no_intro TRAINER_MAY_ROUTE_110_TREECKO, Route110_Text_MayDefeated

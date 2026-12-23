@@ -2802,3 +2802,131 @@ static const struct SpriteFrameImage sPicTable_CustomPortal[] = {
     overworld_frame(gObjectEventPic_CustomPortal, 4, 4, 2),
     overworld_frame(gObjectEventPic_CustomPortal, 4, 4, 3),
 };
+
+// Tate and Kip as the player
+static const struct SpriteFrameImage sPicTable_TatePlayerNormal[] = {
+    overworld_ascending_frames(gObjectEventPic_TatePlayerNormalRunning, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_TatePlayerMachBike[] = {
+    overworld_ascending_frames(gObjectEventPic_TatePlayerMachBike, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_TatePlayerAcroBike[] = {
+    overworld_ascending_frames(gObjectEventPic_TatePlayerAcroBike, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_TatePlayerSurfing[] = {
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 1),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 3),
+    overworld_frame(gObjectEventPic_TatePlayerSurfing, 4, 4, 5),
+};
+
+static const struct SpriteFrameImage sPicTable_TatePlayerFieldMove[] = {
+    overworld_ascending_frames(gObjectEventPic_TatePlayerFieldMove, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_TatePlayerUnderwater[] = {
+    overworld_frame(gObjectEventPic_TatePlayerUnderwater, 4, 4, 0),
+    overworld_frame(gObjectEventPic_TatePlayerUnderwater, 4, 4, 1),
+    overworld_frame(gObjectEventPic_TatePlayerUnderwater, 4, 4, 2),
+    overworld_frame(gObjectEventPic_TatePlayerUnderwater, 4, 4, 0),
+    overworld_frame(gObjectEventPic_TatePlayerUnderwater, 4, 4, 0),
+    overworld_frame(gObjectEventPic_TatePlayerUnderwater, 4, 4, 1),
+    overworld_frame(gObjectEventPic_TatePlayerUnderwater, 4, 4, 1),
+    overworld_frame(gObjectEventPic_TatePlayerUnderwater, 4, 4, 2),
+    overworld_frame(gObjectEventPic_TatePlayerUnderwater, 4, 4, 2),
+};
+
+static const struct SpriteFrameImage sPicTable_TatePlayerFishing[] = {
+    overworld_ascending_frames(gObjectEventPic_TatePlayerFishing, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_TatePlayerWatering[] = {
+    overworld_frame(gObjectEventPic_TatePlayerWatering, 4, 4, 0),
+    overworld_frame(gObjectEventPic_TatePlayerWatering, 4, 4, 2),
+    overworld_frame(gObjectEventPic_TatePlayerWatering, 4, 4, 4),
+    overworld_frame(gObjectEventPic_TatePlayerWatering, 4, 4, 1),
+    overworld_frame(gObjectEventPic_TatePlayerWatering, 4, 4, 1),
+    overworld_frame(gObjectEventPic_TatePlayerWatering, 4, 4, 3),
+    overworld_frame(gObjectEventPic_TatePlayerWatering, 4, 4, 3),
+    overworld_frame(gObjectEventPic_TatePlayerWatering, 4, 4, 5),
+    overworld_frame(gObjectEventPic_TatePlayerWatering, 4, 4, 5),
+};
+
+static const struct SpriteFrameImage sPicTable_TatePlayerDecorating[] = {
+    obj_frame_tiles(gObjectEventPic_TatePlayerDecorating),
+};
+
+static const struct SpriteFrameImage sPicTable_KipPlayerNormal[] = {
+    overworld_ascending_frames(gObjectEventPic_KipPlayerNormalRunning, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KipPlayerMachBike[] = {
+    overworld_ascending_frames(gObjectEventPic_KipPlayerMachBike, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KipPlayerAcroBike[] = {
+    overworld_ascending_frames(gObjectEventPic_KipPlayerAcroBike, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KipPlayerSurfing[] = {
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 1),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 3),
+    overworld_frame(gObjectEventPic_KipPlayerSurfing, 4, 4, 5),
+};
+
+static const struct SpriteFrameImage sPicTable_KipPlayerFieldMove[] = {
+    overworld_ascending_frames(gObjectEventPic_KipPlayerFieldMove, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KipPlayerUnderwater[] = {
+    overworld_frame(gObjectEventPic_KipPlayerUnderwater, 4, 4, 0),
+    overworld_frame(gObjectEventPic_KipPlayerUnderwater, 4, 4, 1),
+    overworld_frame(gObjectEventPic_KipPlayerUnderwater, 4, 4, 2),
+    overworld_frame(gObjectEventPic_KipPlayerUnderwater, 4, 4, 0),
+    overworld_frame(gObjectEventPic_KipPlayerUnderwater, 4, 4, 0),
+    overworld_frame(gObjectEventPic_KipPlayerUnderwater, 4, 4, 1),
+    overworld_frame(gObjectEventPic_KipPlayerUnderwater, 4, 4, 1),
+    overworld_frame(gObjectEventPic_KipPlayerUnderwater, 4, 4, 2),
+    overworld_frame(gObjectEventPic_KipPlayerUnderwater, 4, 4, 2),
+};
+
+static const struct SpriteFrameImage sPicTable_KipPlayerFishing[] = {
+    overworld_ascending_frames(gObjectEventPic_KipPlayerFishing, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_KipPlayerWatering[] = {
+    overworld_frame(gObjectEventPic_KipPlayerWatering, 4, 4, 0),
+    overworld_frame(gObjectEventPic_KipPlayerWatering, 4, 4, 2),
+    overworld_frame(gObjectEventPic_KipPlayerWatering, 4, 4, 4),
+    overworld_frame(gObjectEventPic_KipPlayerWatering, 4, 4, 1),
+    overworld_frame(gObjectEventPic_KipPlayerWatering, 4, 4, 1),
+    overworld_frame(gObjectEventPic_KipPlayerWatering, 4, 4, 3),
+    overworld_frame(gObjectEventPic_KipPlayerWatering, 4, 4, 3),
+    overworld_frame(gObjectEventPic_KipPlayerWatering, 4, 4, 5),
+    overworld_frame(gObjectEventPic_KipPlayerWatering, 4, 4, 5),
+};
+
+static const struct SpriteFrameImage sPicTable_KipPlayerDecorating[] = {
+    obj_frame_tiles(gObjectEventPic_KipPlayerDecorating),
+};
+

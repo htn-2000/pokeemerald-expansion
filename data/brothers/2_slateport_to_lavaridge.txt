@@ -1,0 +1,415 @@
+# Your brother in Slateport, his bad day on Route 110, Heston in Mauville and at Jagged Pass
+
+= Story_Text_SlateportTour1
+[tate]
+KIP: Yo. CHINESE. Over here.
+
+Beat you here by a whole boat ride.
+
+Remember this place? HESTON used to carry you around on his shoulders so you could see over everybody.
+
+He's off who knows where, so you're stuck with me. Come on.
+[kip]
+TATE: MONKEY! Over here! Look, a city! Well, a small one.
+
+I've been here for hours. I made three friends and lost a bet.
+
+Remember this place? HESTON used to buy us one ice cream and let us fight over it.
+
+He's off who knows where, so I'm your guide today. Come on!
+
+= Story_Text_SlateportTour2
+[tate]
+KIP: SLATEPORT MARKET. Dad used to bring us here every Sunday. Back when he was home on Sundays.
+
+He'd buy fish for Mom, even though he hates fish.
+
+And she'd make him steak, even though she hates steak.
+
+Then they'd argue about it the whole way home. …Good times.
+[kip]
+TATE: SLATEPORT MARKET! Dad brought us here every Sunday. Back when he was home on Sundays.
+
+He'd buy fish for Mom, even though he hates fish.
+
+And she'd make him steak, even though she hates steak!
+
+They'd argue about it the whole way home. Loudest car in HOENN. …I miss that car.
+
+= Story_Text_SlateportTour3
+[tate]
+KIP: STERN's SHIPYARD. Guy builds subs to explore the bottom of the sea.
+
+Mom used to say the sea is where everything starts. Dad said the land is where everything lives.
+
+Same fight, every dinner. You'd tell jokes till they stopped.
+
+…You know I noticed that, right? That you did that.
+
+Forget it. Keep walking.
+[kip]
+TATE: STERN's SHIPYARD. They build subs that go all the way down! Way too dark for me.
+
+Mom used to say the sea is where everything starts. Dad said the land is where everything lives.
+
+Same fight, every dinner. You'd get up and wash the dishes so nobody would see your face.
+
+…I saw, you know. I should've said something.
+
+Anyway! Next stop!
+
+= Story_Text_SlateportTour4
+[kip]
+TATE: And that's the OCEANIC MUSEUM. Mom loved that place.
+
+…Huh. That's a weird line for a MUSEUM.
+
+TEAM AQUA. They've been all over the news lately.
+
+… … …
+
+= Story_Text_SlateportGift
+[tate]
+KIP: Here. Before I forget.
+
+Mine's a PAWNIARD. Same as my first one.
+
+Stubborn. Hard-headed. Keeps both feet on the ground. You could use one of those.
+[kip]
+TATE: Oh! Before I forget. This little guy followed me around the MARKET all morning.
+
+A PAWNIARD. Doesn't smile. Doesn't talk. Headbutts strangers.
+
+I took one look at it and thought, “KIP!”
+
+= Story_Text_SlateportOutro
+[tate]
+KIP: Don't go easy on it. It hates that.
+
+…And if you go in that MUSEUM today, keep your eyes open, CHINESE.
+
+HESTON was seen in MAUVILLE. Go find him. He'll say he's fine. He always says that.
+[kip]
+TATE: Take care of it, MONKEY. It's not good at asking, either.
+
+…And if you go in that MUSEUM today, be careful, okay?
+
+Someone saw HESTON up in MAUVILLE! If you find him, tell him to call his cooler brother!
+
+= Story_Text_PawniardPCLine
+[kip]
+TATE: Your party's full? You have FRIENDS? MONKEY, I'm so proud!
+
+I'll send it to your PC. Don't leave it in there forever.
+
+= Story_Text_PawniardNoRoom
+[kip]
+TATE: No room anywhere? Not even in your BOXES?
+
+Okay, wow. Guess this one stays with me, then. We'll work on the smiling.
+
+= Route110_Text_MayLetsBattle
+[tate]
+KIP: …CHINESE.
+
+I went in that MUSEUM after you.
+
+They said the lady in charge of TEAM AQUA knew you by name. They said she called you “sweetie”.
+
+…There's only one person who says it like that.
+
+You saw Mom. And you were just gonna walk past me with a smile on, like always?
+
+… … … …
+
+I don't want to talk. Battle me.
+[kip]
+TATE: …Hey, MONKEY.
+
+I went to the MUSEUM. I wanted to buy Mom a postcard. She used to like the ones with WAILMER on them.
+
+And somebody there told me who runs TEAM AQUA now.
+
+…You saw her. And you weren't going to tell me, were you?
+
+You were just going to carry it around by yourself.
+
+… … … …
+
+Battle me. Please. I don't want to stand here and be sad.
+
+= Route110_Text_MayDefeated
+[tate]
+…Whatever. I'm fine.
+[kip]
+…Ha. Okay. That helped. A little.
+
+= Route110_Text_MayTakeThis
+[tate]
+KIP: …Here. Found this on the way. I don't need it.
+[kip]
+TATE: …Here. I bought two. I always buy two of things.
+
+= Route110_Text_MayExplainItemfinder
+[tate]
+It finds stuff that's hidden. Makes a sound when you're close.
+
+Maybe it works on moms.
+
+…Next time, tell me, okay? I can take it. I'd rather know.
+[kip]
+It finds things that are hidden. It makes a sound when you get close.
+
+I'd point it at you, but it would never stop beeping.
+
+…Next time, just tell me, MONKEY. You don't have to be the wall.
+
+= Story_Text_MauvilleTour1
+[tate]
+HESTON: …TATE?
+
+Look at you. You got tall. When did you get tall?
+
+I know, I know. I haven't called. I've been… busy. I'm fine.
+
+KIP's doing the GYMS too? Both of you. Ha. Of course.
+
+Come on. You love this city. Walk with me for a bit.
+[kip]
+HESTON: …KIP?
+
+Look at you. You're bigger than me now. When did that happen?
+
+I know, I know. I haven't called. I've been… busy. I'm fine.
+
+TATE's doing the GYMS too? Both of you. Ha. Of course.
+
+Come on. Walk with me for a bit. You don't have to say anything.
+
+= Story_Text_MauvilleTour2
+[tate]
+HESTON: The GAME CORNER. Mom made me promise never to let you in here.
+
+…You were in there by the time I'd finished promising.
+
+Dad used to win us dolls. Mom pretended to be mad, then put every one on the shelf.
+
+They're all still in a box in LITTLEROOT. She never threw a single one away.
+[kip]
+HESTON: The GAME CORNER. Mom made me promise never to let TATE in here.
+
+She never worried about you. You just stood by the door and kept watch for us.
+
+Dad used to win us dolls. Mom pretended to be mad, then put every one on the shelf.
+
+They're all still in a box in LITTLEROOT. Yours are the ones with no stuffing left.
+
+= Story_Text_MauvilleTour3
+[tate]
+HESTON: RYDEL's CYCLES. You got your first bike here and rode it straight into a fountain.
+
+I jumped in after you with my shoes on. You were laughing the whole time.
+
+…Listen. About Mom and Dad.
+
+I was away working for the worst of it. You two were at home. I sent money and told myself that counted.
+
+They love you, TATE. Even when it doesn't look like it. So do I.
+[kip]
+HESTON: RYDEL's CYCLES. TATE got his first bike here and rode it straight into a fountain.
+
+You pulled him out by the collar. You were so small. You didn't even ask for help.
+
+…Listen. About Mom and Dad.
+
+I was away working for the worst of it. You two were at home. I sent money and told myself that counted.
+
+They love you, KIP. Even when it doesn't look like it. So do I.
+
+= Story_Text_MauvilleGift
+[tate]
+HESTON: Here. I've been holding on to this for you.
+
+This ONIX hatched at our old place, way back. One day it'll be a STEELIX.
+
+It lives deep down in the ground. For when you get tired of the clouds.
+[kip]
+HESTON: Here. I've been holding on to this for you.
+
+This ONIX hatched at our old place, way back. One day it'll be a STEELIX.
+
+Hard as a rock now, hard as steel later. I have no idea why I thought of you.
+
+= Story_Text_MauvilleOutro
+[tate]
+HESTON: Take care of it, TATE. It's family now.
+
+GANDHAR runs the GYM here. He's known you since you were in diapers. Don't let him tell the stories.
+
+I should go. I've got… a lot to do. I always do.
+[kip]
+HESTON: Take care of it, KIP. It's family now.
+
+GANDHAR runs the GYM here. He's known you since you were in diapers. He's still scared of you.
+
+I should go. I've got… a lot to do. I always do.
+
+= Story_Text_OnixPCLine
+[both]
+HESTON: Full party already? Good. It's good not to be alone out there.
+
+I'll send it to your PC. Say hi to it sometime.
+
+= Story_Text_OnixNoRoom
+[both]
+HESTON: No room, even in your BOXES?
+
+It's okay. I'll hold on to it a little longer. I'm used to it.
+
+= MauvilleCity_Text_WallyWantToChallengeGym
+[both]
+HESTON: … … … …
+
+= MauvilleCity_Text_WallyWeCanBeatAnyone
+[both]
+HESTON: Oh. It's you. I was just leaving.
+
+…Listen to them in there. Laughing. When's the last time all of us laughed like that?
+
+= MauvilleCity_Text_WallyWillYouBattleMe
+[tate]
+You could walk in there right now and have ten friends by midnight. You've always been like that.
+
+I'd be the one checking the doors are locked.
+
+…I envy that. I never told you.
+
+Hey. Want to battle your big brother?
+[kip]
+You could leave any party you want, whenever you want. You never cared who was watching.
+
+I'd stay to the end and stack the chairs.
+
+…I envy that. I never told you.
+
+Hey. Want to battle your big brother?
+
+= MauvilleCity_Text_WallyMyUncleWontKnowImStrong
+[both]
+HESTON: No? That's okay. Go have fun, little bro. I'll be here.
+
+= MauvilleCity_Text_WallyPleaseBattleMe
+[both]
+HESTON: Changed your mind? One battle. Like when we were kids.
+
+= MauvilleCity_Text_WallyHereICome
+[both]
+These ones are still young. I won't hold back, though. You'd know.
+
+= MauvilleCity_Text_WallyDefeat
+[both]
+…Ha. When did you pass me?
+
+= MauvilleCity_Text_WallyIllGoBackToVerdanturf
+[both]
+HESTON: You know, I used to let you win. I didn't have to this time.
+
+= MauvilleCity_Text_ThankYouNotEnoughToBattle
+[both]
+Go on. Get your BADGE.
+
+I'll be ahead of you somewhere. That's the job, right? Big brother goes first.
+
+= MauvilleCity_Text_UncleNoNeedToBeDown
+[both]
+MAN: Hm? Was that your brother, kid?
+
+He's been standing out here all night. I offered him a drink. He asked if I'd eaten.
+
+= MauvilleCity_Text_ScottYouDidntHoldBack
+[both]
+SCOTT: Hehe… I was watching that match!
+
+That fellow you beat… I've seen him battle before. He's got a much bigger team than that!
+
+Anyway, you didn't hold anything back. That's what a real POKéMON battle is all about!
+
+I idolize TRAINERS like that!
+
+… … … … … … I'll be cheering for you!
+
+= MauvilleCity_Gym_Text_WattsonIntro
+[both]
+Ayy, look who finally rolled in!
+
+It's me, GANDHAR! I've known HESTON my whole life, so I've known you your whole life!
+
+I engineer stuff all week and ride my motorcycle all weekend.
+
+Wired up this whole GYM myself. Your brother says it's a fire hazard.
+
+Alright, no pressure. Let's just have a good time with this one!
+
+= MauvilleCity_Gym_Text_WattsonPostBattle
+[both]
+You're really going places, huh?
+
+HESTON never slows down either. If you catch him, make him sit on a motorcycle and do nothing for a day.
+
+= LavaridgeTown_Text_MayNiceBadgesTakeThis
+[tate]
+KIP: Yo. CHINESE. Four BADGES. Not bad.
+
+I'm on four too, so don't get excited.
+
+Here. You're gonna cry like a baby in that desert without these.
+[kip]
+TATE: Yo, MONKEY! Over here!
+
+Four BADGES! Me too! We're neck and neck!
+
+Thought you'd need these for the desert. Can't have sand in those monkey eyes!
+
+= LavaridgeTown_Text_MayExplainGoGogglesChallengeDad
+[tate]
+KIP: GO-GOGGLES. Keeps the sand out near ROUTE 111. So keep your head down for once.
+
+…I heard about MT. CHIMNEY. About Dad.
+
+I'm not ready to talk about it. I just wanted to see you were okay.
+
+You are. Good. Later.
+[kip]
+TATE: GO-GOGGLES. Sand won't bother you in the desert near ROUTE 111 with those on.
+
+…I heard about MT. CHIMNEY. About Dad. I made two jokes on the way here and neither one worked.
+
+Are you okay? …You don't have to answer. Just don't go quiet on me for a month.
+
+Keep climbing, MONKEY. I'll see you at the top!
+
+= Story_Text_JaggedKip
+[tate]
+HESTON: TATE. …I got here too late, didn't I?
+
+So now you know. Mom's AQUA, Dad's MAGMA.
+
+I knew. I've known for a while. I kept thinking I could fix it before you two had to see it.
+
+…I was wrong. You had a right to know. I'm sorry.
+
+You don't have to laugh this one off, you know. Not with me.
+
+If Dad tries something big, call me. I'll come. Now go on. I'm okay. Really.
+[kip]
+HESTON: KIP. …I got here too late, didn't I?
+
+So now you know. Mom's AQUA, Dad's MAGMA.
+
+I knew. I've known for a while. I kept thinking I could fix it before you two had to see it.
+
+…I was wrong. You had a right to know. I'm sorry.
+
+Don't carry this one by yourself. I know. Look who's talking.
+
+If Dad tries something big, call me. I'll come. Now go on. I'm okay. Really.

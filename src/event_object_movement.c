@@ -2,6 +2,7 @@
 #include "malloc.h"
 #include "battle_anim.h"
 #include "battle_pyramid.h"
+#include "brothers.h"
 #include "battle_util.h"
 #include "berry.h"
 #include "data.h"
@@ -3230,8 +3231,37 @@ static void SetBerryTreeGraphics(struct ObjectEvent *objectEvent, struct Sprite 
     }
 }
 
+// Indexed by [playerCharacter - PLAYER_TATE][PLAYER_GFX_*]
+static const struct ObjectEventGraphicsInfo *const sBrotherPlayerGraphicsInfos[][PLAYER_GFX_COUNT] =
+{
+    {
+        [PLAYER_GFX_NORMAL] = &gObjectEventGraphicsInfo_TatePlayerNormal,
+        [PLAYER_GFX_MACH_BIKE] = &gObjectEventGraphicsInfo_TatePlayerMachBike,
+        [PLAYER_GFX_ACRO_BIKE] = &gObjectEventGraphicsInfo_TatePlayerAcroBike,
+        [PLAYER_GFX_SURFING] = &gObjectEventGraphicsInfo_TatePlayerSurfing,
+        [PLAYER_GFX_FIELD_MOVE] = &gObjectEventGraphicsInfo_TatePlayerFieldMove,
+        [PLAYER_GFX_UNDERWATER] = &gObjectEventGraphicsInfo_TatePlayerUnderwater,
+        [PLAYER_GFX_FISHING] = &gObjectEventGraphicsInfo_TatePlayerFishing,
+        [PLAYER_GFX_WATERING] = &gObjectEventGraphicsInfo_TatePlayerWatering,
+        [PLAYER_GFX_DECORATING] = &gObjectEventGraphicsInfo_TatePlayerDecorating,
+    },
+    {
+        [PLAYER_GFX_NORMAL] = &gObjectEventGraphicsInfo_KipPlayerNormal,
+        [PLAYER_GFX_MACH_BIKE] = &gObjectEventGraphicsInfo_KipPlayerMachBike,
+        [PLAYER_GFX_ACRO_BIKE] = &gObjectEventGraphicsInfo_KipPlayerAcroBike,
+        [PLAYER_GFX_SURFING] = &gObjectEventGraphicsInfo_KipPlayerSurfing,
+        [PLAYER_GFX_FIELD_MOVE] = &gObjectEventGraphicsInfo_KipPlayerFieldMove,
+        [PLAYER_GFX_UNDERWATER] = &gObjectEventGraphicsInfo_KipPlayerUnderwater,
+        [PLAYER_GFX_FISHING] = &gObjectEventGraphicsInfo_KipPlayerFishing,
+        [PLAYER_GFX_WATERING] = &gObjectEventGraphicsInfo_KipPlayerWatering,
+        [PLAYER_GFX_DECORATING] = &gObjectEventGraphicsInfo_KipPlayerDecorating,
+    },
+};
+
 const struct ObjectEventGraphicsInfo *GetObjectEventGraphicsInfo(u16 graphicsId)
 {
+    u32 playerGfx;
+
     if (graphicsId >= OBJ_EVENT_GFX_VARS && graphicsId <= OBJ_EVENT_GFX_VAR_F)
         graphicsId = VarGetObjectEventGraphicsId(graphicsId - OBJ_EVENT_GFX_VARS);
 
@@ -3243,6 +3273,14 @@ const struct ObjectEventGraphicsInfo *GetObjectEventGraphicsInfo(u16 graphicsId)
 
     if (graphicsId >= NUM_OBJ_EVENT_GFX)
         graphicsId = OBJ_EVENT_GFX_NINJA_BOY;
+
+    if (GetPlayerCharacter() != PLAYER_HESTON)
+    {
+        playerGfx = GetPlayerGfxFromGraphicsId(graphicsId);
+        if (playerGfx != PLAYER_GFX_COUNT)
+            return sBrotherPlayerGraphicsInfos[GetPlayerCharacter() - PLAYER_TATE][playerGfx];
+        graphicsId = RemapGraphicsIdForCharacter(graphicsId);
+    }
 
     return gObjectEventGraphicsInfoPointers[graphicsId];
 }
@@ -3350,7 +3388,12 @@ u8 LoadPlayerObjectEventPalette(enum Gender gender)
     {
     default:
     case MALE:
-        paletteTag = OBJ_EVENT_PAL_TAG_BRENDAN;
+        if (GetPlayerCharacter() == PLAYER_TATE)
+            paletteTag = OBJ_EVENT_PAL_TAG_CUSTOM_TATE;
+        else if (GetPlayerCharacter() == PLAYER_KIP)
+            paletteTag = OBJ_EVENT_PAL_TAG_CUSTOM_KIP;
+        else
+            paletteTag = OBJ_EVENT_PAL_TAG_BRENDAN;
         break;
     case FEMALE:
         paletteTag = OBJ_EVENT_PAL_TAG_MAY;

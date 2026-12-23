@@ -58,16 +58,10 @@ EverGrandeCity_ChampionsRoom_EventScript_Defeated::
 	closemessage
 	playse SE_DOOR
 	playbgm MUS_NIMROD, FALSE
-	addobject LOCALID_CHAMPIONS_ROOM_TATE
-	applymovement LOCALID_CHAMPIONS_ROOM_TATE, EverGrandeCity_ChampionsRoom_Movement_TATERunIn
-	waitmovement 0
-	msgbox EverGrandeCity_ChampionsRoom_Text_TATECongrats, MSGBOX_DEFAULT
-	closemessage
-	addobject LOCALID_CHAMPIONS_ROOM_KIP
-	applymovement LOCALID_CHAMPIONS_ROOM_KIP, EverGrandeCity_ChampionsRoom_Movement_KIPRunIn
-	waitmovement 0
-	msgbox EverGrandeCity_ChampionsRoom_Text_KIPCongrats, MSGBOX_DEFAULT
-	closemessage
+	specialvar VAR_RESULT, Script_GetPlayerCharacter
+	call_if_ne VAR_RESULT, PLAYER_TATE, EverGrandeCity_ChampionsRoom_EventScript_TateCongrats
+	specialvar VAR_RESULT, Script_GetPlayerCharacter
+	call_if_ne VAR_RESULT, PLAYER_KIP, EverGrandeCity_ChampionsRoom_EventScript_KipCongrats
 	addobject LOCALID_CHAMPIONS_ROOM_QUOC
 	applymovement LOCALID_CHAMPIONS_ROOM_QUOC, EverGrandeCity_ChampionsRoom_Movement_QUOCRunIn
 	waitmovement 0
@@ -85,6 +79,42 @@ EverGrandeCity_ChampionsRoom_EventScript_Defeated::
 	closemessage
 	goto EverGrandeCity_ChampionsRoom_EventScript_BirchArrivesExitForHoF
 	end
+
+EverGrandeCity_ChampionsRoom_EventScript_TateCongrats::
+	addobject LOCALID_CHAMPIONS_ROOM_TATE
+	applymovement LOCALID_CHAMPIONS_ROOM_TATE, EverGrandeCity_ChampionsRoom_Movement_TATERunIn
+	waitmovement 0
+	msgbox EverGrandeCity_ChampionsRoom_Text_TATECongrats, MSGBOX_DEFAULT
+	closemessage
+	return
+
+EverGrandeCity_ChampionsRoom_EventScript_KipCongrats::
+	addobject LOCALID_CHAMPIONS_ROOM_KIP
+	applymovement LOCALID_CHAMPIONS_ROOM_KIP, EverGrandeCity_ChampionsRoom_Movement_KIPRunIn
+	waitmovement 0
+	msgbox EverGrandeCity_ChampionsRoom_Text_KIPCongrats, MSGBOX_DEFAULT
+	closemessage
+	return
+
+EverGrandeCity_ChampionsRoom_EventScript_HestonBecomesLight::
+	msgbox EverGrandeCity_ChampionsRoom_Text_LightFades, MSGBOX_DEFAULT
+	closemessage
+	playse SE_M_MOONLIGHT
+	delay 30
+	removeobject LOCALID_CHAMPIONS_ROOM_WALLACE
+	addobject LOCALID_CHAMPIONS_ROOM_LIGHT
+	waitse
+	msgbox EverGrandeCity_ChampionsRoom_Text_LightFollowMe, MSGBOX_DEFAULT
+	closemessage
+	return
+
+@ Tate's and Kip's routes: the light object wears Heston's sprite, so he walks in with his brother
+EverGrandeCity_ChampionsRoom_EventScript_BrotherLeadsTheWay::
+	removeobject LOCALID_CHAMPIONS_ROOM_WALLACE
+	addobject LOCALID_CHAMPIONS_ROOM_LIGHT
+	msgbox EverGrandeCity_ChampionsRoom_Text_LightFollowMe, MSGBOX_DEFAULT
+	closemessage
+	return
 
 EverGrandeCity_ChampionsRoom_EventScript_PlayMayMusic::
 	playbgm MUS_ENCOUNTER_MAY, FALSE
@@ -138,15 +168,10 @@ EverGrandeCity_ChampionsRoom_EventScript_BirchArrivesExitForHoF::
 	applymovement LOCALID_CHAMPIONS_ROOM_WALLACE, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	msgbox EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe, MSGBOX_DEFAULT
-	msgbox EverGrandeCity_ChampionsRoom_Text_LightFades, MSGBOX_DEFAULT
 	closemessage
-	playse SE_M_MOONLIGHT
-	delay 30
-	removeobject LOCALID_CHAMPIONS_ROOM_WALLACE
-	addobject LOCALID_CHAMPIONS_ROOM_LIGHT
-	waitse
-	msgbox EverGrandeCity_ChampionsRoom_Text_LightFollowMe, MSGBOX_DEFAULT
-	closemessage
+	specialvar VAR_RESULT, Script_GetPlayerCharacter
+	call_if_eq VAR_RESULT, PLAYER_HESTON, EverGrandeCity_ChampionsRoom_EventScript_HestonBecomesLight
+	call_if_ne VAR_RESULT, PLAYER_HESTON, EverGrandeCity_ChampionsRoom_EventScript_BrotherLeadsTheWay
 	delay 30
 	applymovement LOCALID_CHAMPIONS_ROOM_LIGHT, EverGrandeCity_ChampionsRoom_Movement_WallaceExitStart
 	applymovement LOCALID_PLAYER, EverGrandeCity_ChampionsRoom_Movement_PlayerExitStart

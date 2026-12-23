@@ -7,6 +7,7 @@
 #include "battle_setup.h"
 #include "battle_tower.h"
 #include "battle_z_move.h"
+#include "brothers.h"
 #include "data.h"
 #include "event_data.h"
 #include "frontier_util.h"
@@ -127,8 +128,11 @@ static const u8* const *GetTrainerSlideArray(enum DifficultyLevel difficulty, u3
 #else
     if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
         return sFrontierTrainerSlides[difficulty][trainerId];
-    else
-        return sTrainerSlides[difficulty][trainerId];
+
+    const u8 *const *brothersSlides = GetBrothersTrainerSlides(trainerId);
+    if (brothersSlides != NULL)
+        return brothersSlides;
+    return sTrainerSlides[difficulty][trainerId];
 #endif // TESTING
 }
 
