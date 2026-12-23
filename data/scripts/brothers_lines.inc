@@ -40,7 +40,7 @@ gBrothersTextRemaps::
 	.4byte Story_Text_NeryBadge5, Brothers_Both_Story_Text_NeryBadge5, Brothers_Both_Story_Text_NeryBadge5
 	.4byte RustboroCity_Gym_Text_RoxanneIntro, Brothers_Both_RustboroCity_Gym_Text_RoxanneIntro, Brothers_Both_RustboroCity_Gym_Text_RoxanneIntro
 	.4byte RustboroCity_Gym_Text_RoxanneDefeat, Brothers_Both_RustboroCity_Gym_Text_RoxanneDefeat, Brothers_Both_RustboroCity_Gym_Text_RoxanneDefeat
-	.4byte GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister, Brothers_Both_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister, Brothers_Both_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister
+	.4byte GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister, Brothers_Tate_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister, Brothers_Kip_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister
 	.4byte DewfordTown_Gym_Text_BrawlyIntro, Brothers_Both_DewfordTown_Gym_Text_BrawlyIntro, Brothers_Both_DewfordTown_Gym_Text_BrawlyIntro
 	.4byte DewfordTown_Gym_Text_BrawlyDefeat, Brothers_Both_DewfordTown_Gym_Text_BrawlyDefeat, Brothers_Both_DewfordTown_Gym_Text_BrawlyDefeat
 	.4byte Story_Text_NeryBadge6, Brothers_Tate_Story_Text_NeryBadge6, Brothers_Kip_Story_Text_NeryBadge6
@@ -508,12 +508,22 @@ Brothers_Both_RustboroCity_Gym_Text_RoxanneDefeat:
 	.string "The official POKéMON LEAGUE STONE\l"
 	.string "BADGE.$"
 
-Brothers_Both_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
+Brothers_Tate_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
 	.string "SALMAN: Your POKéMON are getting\n"
 	.string "stronger. I felt it in our battle.\p"
 	.string "You remind me of HESTON, except\n"
-	.string "you ask for help when you need it.\l"
-	.string "He never does.\p"
+	.string "you still know how to laugh. I\l"
+	.string "think he forgot.\p"
+	.string "Keep going like this, and you\n"
+	.string "might just become CHAMPION one\l"
+	.string "day!$"
+
+Brothers_Kip_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
+	.string "SALMAN: Your POKéMON are getting\n"
+	.string "stronger. I felt it in our battle.\p"
+	.string "You remind me of HESTON. He never\n"
+	.string "asks for help, either. Try it one\l"
+	.string "day, my friend. People will come.\p"
 	.string "Keep going like this, and you\n"
 	.string "might just become CHAMPION one\l"
 	.string "day!$"

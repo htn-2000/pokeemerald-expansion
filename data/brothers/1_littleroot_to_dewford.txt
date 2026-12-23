@@ -283,10 +283,16 @@ BRIAN runs the DEWFORD GYM now, so expect him to be waiting.
 The winner earns this, my friend. The official POKéMON LEAGUE STONE BADGE.
 
 = GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister
-[both]
+[tate]
 SALMAN: Your POKéMON are getting stronger. I felt it in our battle.
 
-You remind me of HESTON, except you ask for help when you need it. He never does.
+You remind me of HESTON, except you still know how to laugh. I think he forgot.
+
+Keep going like this, and you might just become CHAMPION one day!
+[kip]
+SALMAN: Your POKéMON are getting stronger. I felt it in our battle.
+
+You remind me of HESTON. He never asks for help, either. Try it one day, my friend. People will come.
 
 Keep going like this, and you might just become CHAMPION one day!
 
