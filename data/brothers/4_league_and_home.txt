@@ -34,19 +34,17 @@ Go on, {PLAYER}. He's closer than you think.
 
 = EverGrandeCity_GlaciasRoom_Text_IntroSpeech
 [tate]
-???: …You took your time.
+NERY: There you are! Wipe your feet, honey.
 
--The TRAINER turns around. He has your coat. Your hair. Your face.-
+…What? You thought I only did laundry?
 
-???: I was in the back of the truck. I was in the empty room next door.
+I raised three boys and a house full of strays. A few of the strays turned out to be DRAGONS.
 
-Every time you got up and left before it got too quiet, I was the quiet.
+You always ate standing up, TATE. One foot out the door, telling a joke.
 
-You're always up high somewhere. Rooftops. Planes. Nothing can hurt you up there.
+Not today. Today you're staying until we're done.
 
-Nobody can reach you, either.
-
-Come down here, TATE. Look at me!
+Come on. Show me how high you can fly!
 [kip]
 TATE: Yo, MONKEY! Took you long enough!
 
@@ -60,27 +58,29 @@ Don't cry when I bury you, MONKEY!
 
 = EverGrandeCity_GlaciasRoom_Text_Defeat
 [tate]
-…There. Feet on the ground.
+Oh, honey… Look at you go!
 [kip]
 Okay, okay… Not bad, MONKEY. Not bad at all.
 
 = EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech
 [tate]
-???: It's not so bad down here, is it?
+NERY: You'd come in with a joke and leave before I could ask how you were.
 
-You never had to make everybody laugh to keep your seat at the table. It was always yours.
+You don't need a joke to come home, TATE. You just need to come home.
 
-KIP's behind the next door. He's scared you'll leave again when this is over.
+KIP's in the next room. The first thing he asked me was if you'd eaten.
 
-He'd never say it. So you say it first.
+He won't say he missed you. So you say it first.
 
--You blink, and there's nobody there. Just you.-
+And I left soup for the one in the last room. Make sure he eats it.
 [kip]
 TATE: For real, though. I'm proud of you, KIP.
 
-There's somebody in the next room. I peeked. He looks just like you, and he didn't laugh at a single one of my jokes.
+There's somebody in the next room. I'm not allowed to say who.
 
-So be nice to him, okay? He's just been in there by himself for too long.
+…Okay, one hint. She packed me a lunch.
+
+So be nice, okay? And don't let the apron fool you. I still have the bruises.
 
 = EverGrandeCity_DrakesRoom_Text_IntroSpeech
 [tate]
@@ -92,25 +92,21 @@ I had your back at the SPACE CENTER. Today? No favors.
 
 You want the CHAMPION, you go through me. Quit stalling. Let's go!
 [kip]
-???: …Door's closed.
+NERY: The door's open, honey! Come in, come in!
 
--The TRAINER doesn't turn around. You know those shoulders. They're yours.-
+You should see your face. I still have a few secrets, you know.
 
-???: I was in the back of the truck. I was in the empty room next door. I didn't make a fuss. You never do.
+I raised three boys and a house full of strays. A few of the strays turned out to be DRAGONS.
 
-Somebody knocks, you say you're fine. Somebody helps, you say you've got it.
+You used to carry all the groceries in one trip, so nobody else had to. You never let me help. Not once.
 
-You think that if you're hard enough, nothing gets in.
-
-Nothing does, KIP. That's the problem.
-
-You want to go through? Then knock!
+So today I'm not asking. Show me everything you've been carrying, KIP!
 
 = EverGrandeCity_DrakesRoom_Text_Defeat
 [tate]
 Tch. Lucky shot, CHINESE.
 [kip]
-…It's open.
+There it is! Now, was that so hard?
 
 = EverGrandeCity_DrakesRoom_Text_PostBattleSpeech
 [tate]
@@ -124,15 +120,17 @@ I couldn't do it. I just stood there.
 
 Go on. Show him who you are, CHINESE.
 [kip]
-???: See? Nothing broke.
+NERY: See? You let somebody in, and the roof didn't fall down.
 
-TATE's been knocking his whole life. HESTON's been standing outside with a plate of food. You could always let them in.
+You eat last. You lock up at night. You think nobody notices.
 
-There's one more person behind the last door. He's hard-headed, too. He won't ask for help, either.
+I noticed, KIP. Every night.
 
-You'll know what to say. You're the only one who will.
+There's one more person behind the last door. I left him soup. He told me he was fine.
 
--You blink, and there's nobody there. Just you.-
+He's hard-headed, too. He won't ask for help, either.
+
+You'll know what to say, honey.
 
 = Story_Text_ChampionWhisper
 [both]
@@ -194,6 +192,8 @@ I've never been so happy to lose.
 [tate]
 HESTON: I watched you the whole way up, you know. I couldn't help it.
 
+The whisper by the truck. The empty room next door. That was me. I wasn't ready to say hello.
+
 A falcon from across the sea. A teacher on the mat.
 
 KIP yelling at you in the rain. KIP right next to you, a week later.
@@ -207,6 +207,8 @@ I don't have to go first anymore, do I?
 And so, I now proclaim you to be the new HOENN region…
 [kip]
 HESTON: I watched you the whole way up, you know. I couldn't help it.
+
+The whisper by the truck. The empty room next door. That was me. I wasn't ready to say hello.
 
 A falcon from across the sea. A teacher on the mat.
 
@@ -287,6 +289,14 @@ I stood in here by myself, last time. It echoes.
 HESTON: Come on, {PLAYER}. Let's write your name down. Yours, and your partners'.
 
 Right there. Next to mine.
+
+= Story_Text_NeryBadge8
+[both]
+NERY: The LEAGUE! Oh, I'm so proud of you, honey.
+
+If I'm not here when you call, don't worry. I have a little errand to run up there.
+
+…No, I'm not telling you what it is.
 
 = Story_Text_Dinner1
 [tate]

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "brothers.h"
 #include "bg.h"
 #include "data.h"
 #include "decompress.h"
@@ -349,8 +350,13 @@ static const struct SpriteTemplate sSpriteTemplate_StarterCircle =
 // .text
 u16 GetStarterPokemon(u16 chosenStarterId)
 {
-    if (chosenStarterId > STARTER_MON_COUNT)
+    u32 brothersStarter;
+
+    if (chosenStarterId >= STARTER_MON_COUNT)
         chosenStarterId = 0;
+    brothersStarter = GetBrothersStarter(chosenStarterId);
+    if (brothersStarter != SPECIES_NONE)
+        return brothersStarter;
     return sStarterMon[chosenStarterId];
 }
 

@@ -10,6 +10,8 @@ const u16 gTrainerPalette_Hiker[] = INCGFX_U16("graphics/trainers/front_pics/hik
 const u32 gTrainerFrontPic_AquaGruntM[] = INCGFX_U32("graphics/trainers/front_pics/aqua_grunt_m.png", ".4bpp.smol");
 const u16 gTrainerPalette_AquaGruntM[] = INCGFX_U16("graphics/trainers/front_pics/aqua_grunt_m.png", ".gbapal");
 
+const u32 gTrainerFrontPic_Nery[] = INCGFX_U32("graphics/trainers/front_pics/nery.png", ".4bpp.smol");
+const u16 gTrainerPalette_Nery[] = INCGFX_U16("graphics/trainers/front_pics/nery.png", ".gbapal");
 const u32 gTrainerFrontPic_PokemonBreederF[] = INCGFX_U32("graphics/trainers/front_pics/pokemon_breeder_f.png", ".4bpp.smol");
 const u16 gTrainerPalette_PokemonBreederF[] = INCGFX_U16("graphics/trainers/front_pics/pokemon_breeder_f.png", ".gbapal");
 
@@ -773,6 +775,10 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_AQUA_GRUNT_M] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_AquaGruntM, gTrainerPalette_AquaGruntM),
+    },
+    [TRAINER_PIC_NERY] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Nery, gTrainerPalette_Nery),
     },
     [TRAINER_PIC_POKEMON_BREEDER_F] =
     {

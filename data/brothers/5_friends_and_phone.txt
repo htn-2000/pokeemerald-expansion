@@ -138,15 +138,15 @@ Go on to the LEAGUE. I'm rooting for you from here.
 
 = MatchCall_Text_Glacia
 [tate]
-???: …Still up high somewhere?
+NERY: Hi, honey! The DRAGONS say hello. One of them ate the curtains.
 
-…Good. The view's nice. Just remember the way down.
+Come home for dinner soon. No jokes required.
 
 = MatchCall_Text_Drake
 [kip]
-???: …Is the door still open?
+NERY: Hi, honey! The DRAGONS miss you. One of them won't eat unless you're here.
 
-…Good. Leave it that way.
+Come home for dinner. And let somebody else carry the groceries.
 
 = MatchCall_Text_MayRayquazaCall
 [tate]

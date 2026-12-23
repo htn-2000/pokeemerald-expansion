@@ -23,6 +23,7 @@ enum PlayerGfx
 u32 GetPlayerCharacter(void);
 void SetPlayerCharacter(u32 character);
 const u8 *GetPlayerCharacterName(u32 character);
+u32 GetBrothersStarter(u32 starterId);
 enum TrainerPicID GetPlayerCharacterTrainerPic(void);
 enum PlayerGfx GetPlayerGfxFromGraphicsId(u16 graphicsId);
 u16 RemapGraphicsIdForCharacter(u16 graphicsId);

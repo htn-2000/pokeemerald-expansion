@@ -10,6 +10,7 @@ Version 2.0 lives on branch `brothers-playable`. It is edited straight in the so
 - Birch asks which of the three brothers you are: HESTON, TATE or KIP. It replaces the boy or girl question.
 - Tate and Kip have their own walking, running, bike, surf, dive and fishing sprites, battle back sprites,
   trainer card picture and map icon. Leaving the name empty uses the brother's name.
+- Tate picks a Gen 4 starter (Turtwig, Chimchar or Piplup) and Kip a Gen 5 one (Snivy, Tepig or Oshawott).
 - A 1.1 save still loads, and plays as Heston.
 
 ### Tate's and Kip's routes
@@ -17,7 +18,7 @@ Version 2.0 lives on branch `brothers-playable`. It is edited straight in the so
   around Slateport, gives you the Go-Goggles, and stands next to you in the Magma Hideout and the Space Center.
 - Heston is your second rival: Mauville and Lilycove. He walks you around Mauville and meets you after Mt. Chimney.
 - Before Victory Road, Quoc and Shana fight you together in a double battle while they make up.
-- Elite Four: your own room holds a "???" who looks just like you. The other room is your brother's.
+- Elite Four: NERY the caretaker sits in your empty room with a team of Dragons. The other room is your brother's.
 - The Champion is Heston. The ending, the dinner, phone calls and townspeople know who you are.
 
 ### Heston's route

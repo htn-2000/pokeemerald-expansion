@@ -296,6 +296,48 @@ You remind me of HESTON. He never asks for help, either. Try it one day, my frie
 
 Keep going like this, and you might just become CHAMPION one day!
 
+= PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType
+[tate]
+For example, your TURTWIG is a GRASS type.
+
+It's strong against the WATER, GROUND and ROCK types.
+
+But, it's weak against FIRE-type POKéMON.
+[kip]
+For example, your SNIVY is a GRASS type.
+
+It's strong against the WATER, GROUND and ROCK types.
+
+But, it's weak against FIRE-type POKéMON.
+
+= PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType
+[tate]
+For example, your CHIMCHAR is a FIRE type.
+
+It's strong against the GRASS and BUG types.
+
+But, it's weak against WATER-type POKéMON.
+[kip]
+For example, your TEPIG is a FIRE type.
+
+It's strong against the GRASS and BUG types.
+
+But, it's weak against WATER-type POKéMON.
+
+= PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType
+[tate]
+For example, your PIPLUP is a WATER type.
+
+It's strong against the FIRE type.
+
+But, it's weak against GRASS-type and ELECTRIC-type POKéMON.
+[kip]
+For example, your OSHAWOTT is a WATER type.
+
+It's strong against the FIRE type.
+
+But, it's weak against GRASS-type and ELECTRIC-type POKéMON.
+
 = DewfordTown_Gym_Text_BrawlyIntro
 [both]
 I'm BRIAN, DEWFORD's GYM LEADER!

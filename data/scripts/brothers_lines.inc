@@ -41,6 +41,9 @@ gBrothersTextRemaps::
 	.4byte RustboroCity_Gym_Text_RoxanneIntro, Brothers_Both_RustboroCity_Gym_Text_RoxanneIntro, Brothers_Both_RustboroCity_Gym_Text_RoxanneIntro
 	.4byte RustboroCity_Gym_Text_RoxanneDefeat, Brothers_Both_RustboroCity_Gym_Text_RoxanneDefeat, Brothers_Both_RustboroCity_Gym_Text_RoxanneDefeat
 	.4byte GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister, Brothers_Tate_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister, Brothers_Kip_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister
+	.4byte PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType, Brothers_Tate_PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType, Brothers_Kip_PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType
+	.4byte PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType, Brothers_Tate_PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType, Brothers_Kip_PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType
+	.4byte PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType, Brothers_Tate_PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType, Brothers_Kip_PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType
 	.4byte DewfordTown_Gym_Text_BrawlyIntro, Brothers_Both_DewfordTown_Gym_Text_BrawlyIntro, Brothers_Both_DewfordTown_Gym_Text_BrawlyIntro
 	.4byte DewfordTown_Gym_Text_BrawlyDefeat, Brothers_Both_DewfordTown_Gym_Text_BrawlyDefeat, Brothers_Both_DewfordTown_Gym_Text_BrawlyDefeat
 	.4byte Story_Text_NeryBadge6, Brothers_Tate_Story_Text_NeryBadge6, Brothers_Kip_Story_Text_NeryBadge6
@@ -145,6 +148,7 @@ gBrothersTextRemaps::
 	.4byte EverGrandeCity_ChampionsRoom_Text_MayCongratulations, Brothers_Tate_EverGrandeCity_ChampionsRoom_Text_MayCongratulations, Brothers_Kip_EverGrandeCity_ChampionsRoom_Text_MayCongratulations
 	.4byte EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions, Brothers_Both_EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions, Brothers_Both_EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions
 	.4byte EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames, Brothers_Both_EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames, Brothers_Both_EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames
+	.4byte Story_Text_NeryBadge8, Brothers_Both_Story_Text_NeryBadge8, Brothers_Both_Story_Text_NeryBadge8
 	.4byte Story_Text_Dinner1, Brothers_Tate_Story_Text_Dinner1, Brothers_Kip_Story_Text_Dinner1
 	.4byte Story_Text_Dinner3, Brothers_Both_Story_Text_Dinner3, Brothers_Both_Story_Text_Dinner3
 	.4byte Route117_Text_LydiaIntro, Brothers_Both_Route117_Text_LydiaIntro, Brothers_Both_Route117_Text_LydiaIntro
@@ -528,6 +532,52 @@ Brothers_Kip_GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
 	.string "might just become CHAMPION one\l"
 	.string "day!$"
 
+Brothers_Tate_PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType:
+	.string "For example, your TURTWIG is a\n"
+	.string "GRASS type.\p"
+	.string "It's strong against the WATER,\n"
+	.string "GROUND and ROCK types.\p"
+	.string "But, it's weak against FIRE-type\n"
+	.string "POKéMON.$"
+
+Brothers_Kip_PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType:
+	.string "For example, your SNIVY is a GRASS\n"
+	.string "type.\p"
+	.string "It's strong against the WATER,\n"
+	.string "GROUND and ROCK types.\p"
+	.string "But, it's weak against FIRE-type\n"
+	.string "POKéMON.$"
+
+Brothers_Tate_PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType:
+	.string "For example, your CHIMCHAR is a\n"
+	.string "FIRE type.\p"
+	.string "It's strong against the GRASS and\n"
+	.string "BUG types.\p"
+	.string "But, it's weak against WATER-type\n"
+	.string "POKéMON.$"
+
+Brothers_Kip_PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType:
+	.string "For example, your TEPIG is a FIRE\n"
+	.string "type.\p"
+	.string "It's strong against the GRASS and\n"
+	.string "BUG types.\p"
+	.string "But, it's weak against WATER-type\n"
+	.string "POKéMON.$"
+
+Brothers_Tate_PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType:
+	.string "For example, your PIPLUP is a\n"
+	.string "WATER type.\p"
+	.string "It's strong against the FIRE type.\p"
+	.string "But, it's weak against GRASS-type\n"
+	.string "and ELECTRIC-type POKéMON.$"
+
+Brothers_Kip_PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType:
+	.string "For example, your OSHAWOTT is a\n"
+	.string "WATER type.\p"
+	.string "It's strong against the FIRE type.\p"
+	.string "But, it's weak against GRASS-type\n"
+	.string "and ELECTRIC-type POKéMON.$"
+
 Brothers_Both_DewfordTown_Gym_Text_BrawlyIntro:
 	.string "I'm BRIAN, DEWFORD's GYM LEADER!\p"
 	.string "So you're HESTON's brother. He and\n"
@@ -775,8 +825,8 @@ Brothers_Tate_Story_Text_MauvilleTour1:
 	.string "did you get tall?\p"
 	.string "I know, I know. I haven't called.\n"
 	.string "I've been… busy. I'm fine.\p"
-	.string "KIP's doing the GYMS too? Both of\n"
-	.string "you. Ha. Of course.\p"
+	.string "KIP's doing the GYMS too? The baby\n"
+	.string "of the family? Ha. Of course.\p"
 	.string "Come on. You love this city. Walk\n"
 	.string "with me for a bit.$"
 
@@ -1072,7 +1122,8 @@ Brothers_Tate_Story_Text_AngerRest:
 	.string "KIP: HEY! CHINESE!\p"
 	.string "HESTON knew. About Mom, about Dad,\n"
 	.string "all of it. He knew, and nobody\l"
-	.string "said one word to KIP!\p"
+	.string "told me! Nobody ever tells the\l"
+	.string "youngest!\p"
 	.string "And you! Things get bad, you crack\n"
 	.string "a joke and fly off to the next\l"
 	.string "city!\p"
@@ -1084,7 +1135,9 @@ Brothers_Tate_Story_Text_AngerRest:
 
 Brothers_Kip_Story_Text_AngerRest:
 	.string "TATE: Don't you walk past me!\p"
-	.string "I called you six times, KIP! SIX!\p"
+	.string "I called you six times, KIP! SIX!\n"
+	.string "HESTON's not your only big\l"
+	.string "brother, you know!\p"
 	.string "HESTON told me you were okay. A\n"
 	.string "guy at a noodle stand told me you\l"
 	.string "were okay! But not YOU!\p"
@@ -1673,20 +1726,20 @@ Brothers_Both_EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
 	.string "you think.$"
 
 Brothers_Tate_EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
-	.string "???: …You took your time.\p"
-	.string "-The TRAINER turns around. He has\n"
-	.string "your coat. Your hair. Your face.-\p"
-	.string "???: I was in the back of the\n"
-	.string "truck. I was in the empty room\l"
-	.string "next door.\p"
-	.string "Every time you got up and left\n"
-	.string "before it got too quiet, I was the\l"
-	.string "quiet.\p"
-	.string "You're always up high somewhere.\n"
-	.string "Rooftops. Planes. Nothing can hurt\l"
-	.string "you up there.\p"
-	.string "Nobody can reach you, either.\p"
-	.string "Come down here, TATE. Look at me!$"
+	.string "NERY: There you are! Wipe your\n"
+	.string "feet, honey.\p"
+	.string "…What? You thought I only did\n"
+	.string "laundry?\p"
+	.string "I raised three boys and a house\n"
+	.string "full of strays. A few of the\l"
+	.string "strays turned out to be DRAGONS.\p"
+	.string "You always ate standing up, TATE.\n"
+	.string "One foot out the door, telling a\l"
+	.string "joke.\p"
+	.string "Not today. Today you're staying\n"
+	.string "until we're done.\p"
+	.string "Come on. Show me how high you can\n"
+	.string "fly!$"
 
 Brothers_Kip_EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
 	.string "TATE: Yo, MONKEY! Took you long\n"
@@ -1702,36 +1755,37 @@ Brothers_Kip_EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
 	.string "Don't cry when I bury you, MONKEY!$"
 
 Brothers_Tate_EverGrandeCity_GlaciasRoom_Text_Defeat:
-	.string "…There. Feet on the ground.$"
+	.string "Oh, honey… Look at you go!$"
 
 Brothers_Kip_EverGrandeCity_GlaciasRoom_Text_Defeat:
 	.string "Okay, okay… Not bad, MONKEY. Not\n"
 	.string "bad at all.$"
 
 Brothers_Tate_EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
-	.string "???: It's not so bad down here, is\n"
-	.string "it?\p"
-	.string "You never had to make everybody\n"
-	.string "laugh to keep your seat at the\l"
-	.string "table. It was always yours.\p"
-	.string "KIP's behind the next door. He's\n"
-	.string "scared you'll leave again when\l"
-	.string "this is over.\p"
-	.string "He'd never say it. So you say it\n"
-	.string "first.\p"
-	.string "-You blink, and there's nobody\n"
-	.string "there. Just you.-$"
+	.string "NERY: You'd come in with a joke\n"
+	.string "and leave before I could ask how\l"
+	.string "you were.\p"
+	.string "You don't need a joke to come\n"
+	.string "home, TATE. You just need to come\l"
+	.string "home.\p"
+	.string "KIP's in the next room. The first\n"
+	.string "thing he asked me was if you'd\l"
+	.string "eaten.\p"
+	.string "He won't say he missed you. So you\n"
+	.string "say it first.\p"
+	.string "And I left soup for the one in the\n"
+	.string "last room. Make sure he eats it.$"
 
 Brothers_Kip_EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
 	.string "TATE: For real, though. I'm proud\n"
 	.string "of you, KIP.\p"
 	.string "There's somebody in the next room.\n"
-	.string "I peeked. He looks just like you,\l"
-	.string "and he didn't laugh at a single\l"
-	.string "one of my jokes.\p"
-	.string "So be nice to him, okay? He's just\n"
-	.string "been in there by himself for too\l"
-	.string "long.$"
+	.string "I'm not allowed to say who.\p"
+	.string "…Okay, one hint. She packed me a\n"
+	.string "lunch.\p"
+	.string "So be nice, okay? And don't let\n"
+	.string "the apron fool you. I still have\l"
+	.string "the bruises.$"
 
 Brothers_Tate_EverGrandeCity_DrakesRoom_Text_IntroSpeech:
 	.string "KIP: Finally, CHINESE. Thought you\n"
@@ -1746,29 +1800,27 @@ Brothers_Tate_EverGrandeCity_DrakesRoom_Text_IntroSpeech:
 	.string "go!$"
 
 Brothers_Kip_EverGrandeCity_DrakesRoom_Text_IntroSpeech:
-	.string "???: …Door's closed.\p"
-	.string "-The TRAINER doesn't turn around.\n"
-	.string "You know those shoulders. They're\l"
-	.string "yours.-\p"
-	.string "???: I was in the back of the\n"
-	.string "truck. I was in the empty room\l"
-	.string "next door. I didn't make a fuss.\l"
-	.string "You never do.\p"
-	.string "Somebody knocks, you say you're\n"
-	.string "fine. Somebody helps, you say\l"
-	.string "you've got it.\p"
-	.string "You think that if you're hard\n"
-	.string "enough, nothing gets in.\p"
-	.string "Nothing does, KIP. That's the\n"
-	.string "problem.\p"
-	.string "You want to go through? Then\n"
-	.string "knock!$"
+	.string "NERY: The door's open, honey! Come\n"
+	.string "in, come in!\p"
+	.string "You should see your face. I still\n"
+	.string "have a few secrets, you know.\p"
+	.string "I raised three boys and a house\n"
+	.string "full of strays. A few of the\l"
+	.string "strays turned out to be DRAGONS.\p"
+	.string "You used to carry all the\n"
+	.string "groceries in one trip, so nobody\l"
+	.string "else had to. You never let me\l"
+	.string "help. Not once.\p"
+	.string "So today I'm not asking. Show me\n"
+	.string "everything you've been carrying,\l"
+	.string "KIP!$"
 
 Brothers_Tate_EverGrandeCity_DrakesRoom_Text_Defeat:
 	.string "Tch. Lucky shot, CHINESE.$"
 
 Brothers_Kip_EverGrandeCity_DrakesRoom_Text_Defeat:
-	.string "…It's open.$"
+	.string "There it is! Now, was that so\n"
+	.string "hard?$"
 
 Brothers_Tate_EverGrandeCity_DrakesRoom_Text_PostBattleSpeech:
 	.string "KIP: …Fine. You earned it.\p"
@@ -1784,18 +1836,17 @@ Brothers_Tate_EverGrandeCity_DrakesRoom_Text_PostBattleSpeech:
 	.string "CHINESE.$"
 
 Brothers_Kip_EverGrandeCity_DrakesRoom_Text_PostBattleSpeech:
-	.string "???: See? Nothing broke.\p"
-	.string "TATE's been knocking his whole\n"
-	.string "life. HESTON's been standing\l"
-	.string "outside with a plate of food. You\l"
-	.string "could always let them in.\p"
+	.string "NERY: See? You let somebody in,\n"
+	.string "and the roof didn't fall down.\p"
+	.string "You eat last. You lock up at\n"
+	.string "night. You think nobody notices.\p"
+	.string "I noticed, KIP. Every night.\p"
 	.string "There's one more person behind the\n"
-	.string "last door. He's hard-headed, too.\l"
-	.string "He won't ask for help, either.\p"
-	.string "You'll know what to say. You're\n"
-	.string "the only one who will.\p"
-	.string "-You blink, and there's nobody\n"
-	.string "there. Just you.-$"
+	.string "last door. I left him soup. He\l"
+	.string "told me he was fine.\p"
+	.string "He's hard-headed, too. He won't\n"
+	.string "ask for help, either.\p"
+	.string "You'll know what to say, honey.$"
 
 Brothers_Both_Story_Text_ChampionWhisper:
 	.string "…\p"
@@ -1873,6 +1924,9 @@ Brothers_Tate_EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 	.string "HESTON: I watched you the whole\n"
 	.string "way up, you know. I couldn't help\l"
 	.string "it.\p"
+	.string "The whisper by the truck. The\n"
+	.string "empty room next door. That was me.\l"
+	.string "I wasn't ready to say hello.\p"
 	.string "A falcon from across the sea. A\n"
 	.string "teacher on the mat.\p"
 	.string "KIP yelling at you in the rain.\n"
@@ -1893,6 +1947,9 @@ Brothers_Kip_EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 	.string "HESTON: I watched you the whole\n"
 	.string "way up, you know. I couldn't help\l"
 	.string "it.\p"
+	.string "The whisper by the truck. The\n"
+	.string "empty room next door. That was me.\l"
+	.string "I wasn't ready to say hello.\p"
 	.string "A falcon from across the sea. A\n"
 	.string "teacher on the mat.\p"
 	.string "TATE yelling at you in the rain.\n"
@@ -1978,6 +2035,15 @@ Brothers_Both_EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:
 	.string "write your name down. Yours, and\l"
 	.string "your partners'.\p"
 	.string "Right there. Next to mine.$"
+
+Brothers_Both_Story_Text_NeryBadge8:
+	.string "NERY: The LEAGUE! Oh, I'm so proud\n"
+	.string "of you, honey.\p"
+	.string "If I'm not here when you call,\n"
+	.string "don't worry. I have a little\l"
+	.string "errand to run up there.\p"
+	.string "…No, I'm not telling you what it\n"
+	.string "is.$"
 
 Brothers_Tate_Story_Text_Dinner1:
 	.string "NERY: There you are! Sit, sit.\n"
@@ -2184,13 +2250,18 @@ Brothers_Both_MatchCall_Text_Juan_Preparing:
 	.string "for you from here.$"
 
 Brothers_Tate_MatchCall_Text_Glacia:
-	.string "???: …Still up high somewhere?\p"
-	.string "…Good. The view's nice. Just\n"
-	.string "remember the way down.$"
+	.string "NERY: Hi, honey! The DRAGONS say\n"
+	.string "hello. One of them ate the\l"
+	.string "curtains.\p"
+	.string "Come home for dinner soon. No\n"
+	.string "jokes required.$"
 
 Brothers_Kip_MatchCall_Text_Drake:
-	.string "???: …Is the door still open?\p"
-	.string "…Good. Leave it that way.$"
+	.string "NERY: Hi, honey! The DRAGONS miss\n"
+	.string "you. One of them won't eat unless\l"
+	.string "you're here.\p"
+	.string "Come home for dinner. And let\n"
+	.string "somebody else carry the groceries.$"
 
 Brothers_Tate_MatchCall_Text_MayRayquazaCall:
 	.string "… … … … … … Beep!\p"

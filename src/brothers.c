@@ -62,6 +62,13 @@ static const u8 *const sPlayerCharacterNames[PLAYER_CHARACTER_COUNT] =
     [PLAYER_KIP]    = COMPOUND_STRING("KIP"),
 };
 
+// In VAR_STARTER_MON order: grass, fire, water
+static const u16 sBrothersStarters[PLAYER_CHARACTER_COUNT][3] =
+{
+    [PLAYER_TATE] = {SPECIES_TURTWIG, SPECIES_CHIMCHAR, SPECIES_PIPLUP},
+    [PLAYER_KIP]  = {SPECIES_SNIVY, SPECIES_TEPIG, SPECIES_OSHAWOTT},
+};
+
 // The brothers' overworld sprites sit in these slots.
 #define GFX_TATE   OBJ_EVENT_GFX_GLACIA
 #define GFX_KIP    OBJ_EVENT_GFX_DRAKE
@@ -70,7 +77,7 @@ static const u8 *const sPlayerCharacterNames[PLAYER_CHARACTER_COUNT] =
 // The first match wins, so map-specific rows go above the general ones.
 static const struct GraphicsRemap sGraphicsRemapsTate[] =
 {
-    {MAP_EVER_GRANDE_CITY_GLACIAS_ROOM, GFX_TATE,                      GFX_TATE}, // his own reflection
+    {MAP_EVER_GRANDE_CITY_GLACIAS_ROOM, GFX_TATE,                      OBJ_EVENT_GFX_MOM}, // Nery
     {MAP_LAVARIDGE_TOWN,                GFX_TATE,                      GFX_KIP},
     {MAP_JAGGED_PASS,                   GFX_KIP,                       GFX_HESTON},
     {MAP_VICTORY_ROAD_1F,               OBJ_EVENT_GFX_RIVAL_AMBITION,  OBJ_EVENT_GFX_MAXIE},
@@ -86,7 +93,7 @@ static const struct GraphicsRemap sGraphicsRemapsTate[] =
 
 static const struct GraphicsRemap sGraphicsRemapsKip[] =
 {
-    {MAP_EVER_GRANDE_CITY_DRAKES_ROOM,  GFX_KIP,                       GFX_KIP}, // his own reflection
+    {MAP_EVER_GRANDE_CITY_DRAKES_ROOM,  GFX_KIP,                       OBJ_EVENT_GFX_MOM}, // Nery
     {MAP_SLATEPORT_CITY,                GFX_KIP,                       GFX_TATE},
     {MAP_JAGGED_PASS,                   GFX_KIP,                       GFX_HESTON},
     {MAP_MOSSDEEP_CITY_SPACE_CENTER_1F, GFX_KIP,                       GFX_TATE},
@@ -118,8 +125,8 @@ static const struct TrainerRemap sTrainerRemaps[] =
     {TRAINER_WALLY_MAUVILLE,      BROTHERS_TRAINER_HESTON_MAUVILLE,    BROTHERS_TRAINER_HESTON_MAUVILLE},
     {TRAINER_WALLY_VR_1,          BROTHERS_TRAINER_QUOC_VICTORY_ROAD,  BROTHERS_TRAINER_QUOC_VICTORY_ROAD},
     {TRAINER_BRENDAN_PLACEHOLDER, BROTHERS_TRAINER_SHANA_VICTORY_ROAD, BROTHERS_TRAINER_SHANA_VICTORY_ROAD},
-    {TRAINER_GLACIA,              BROTHERS_TRAINER_REFLECTION_TATE,    BROTHERS_TRAINER_NONE},
-    {TRAINER_DRAKE,               BROTHERS_TRAINER_KIP_ELITE_FOUR,     BROTHERS_TRAINER_REFLECTION_KIP},
+    {TRAINER_GLACIA,              BROTHERS_TRAINER_NERY_TATE,          BROTHERS_TRAINER_NONE},
+    {TRAINER_DRAKE,               BROTHERS_TRAINER_KIP_ELITE_FOUR,     BROTHERS_TRAINER_NERY_KIP},
     {TRAINER_PARTNER(PARTNER_STEVEN), BROTHERS_TRAINER_NONE,           BROTHERS_TRAINER_PARTNER_TATE},
 };
 
@@ -138,8 +145,6 @@ static const u16 sBrothersTrainerSongs[BROTHERS_TRAINERS_COUNT] =
     [BROTHERS_TRAINER_HESTON_LILYCOVE]    = MUS_NOCTURNE20,
     [BROTHERS_TRAINER_QUOC_VICTORY_ROAD]  = MUS_WAVES_OF_THE_DANUBE,
     [BROTHERS_TRAINER_SHANA_VICTORY_ROAD] = MUS_WAVES_OF_THE_DANUBE,
-    [BROTHERS_TRAINER_REFLECTION_TATE]    = MUS_NOCTURNE20,
-    [BROTHERS_TRAINER_REFLECTION_KIP]     = MUS_NOCTURNE20,
 };
 
 // The mysterious rival's Nocturne belongs to Heston. A brother bursting in gets his own fanfare.
@@ -176,6 +181,12 @@ void SetPlayerCharacter(u32 character)
 const u8 *GetPlayerCharacterName(u32 character)
 {
     return sPlayerCharacterNames[character];
+}
+
+// Returns SPECIES_NONE on Heston's route
+u32 GetBrothersStarter(u32 starterId)
+{
+    return sBrothersStarters[GetPlayerCharacter()][starterId];
 }
 
 enum TrainerPicID GetPlayerCharacterTrainerPic(void)
