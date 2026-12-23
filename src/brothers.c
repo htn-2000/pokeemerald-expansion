@@ -378,9 +378,9 @@ const u8 *GetBrothersRivalMatchCallDesc(void)
     switch (GetPlayerCharacter())
     {
     case PLAYER_TATE:
-        return COMPOUND_STRING("HARD HEADED BROTHER");
+        return COMPOUND_STRING("HARD HEADED");
     case PLAYER_KIP:
-        return COMPOUND_STRING("HIGH FLYING BROTHER");
+        return COMPOUND_STRING("HIGH FLYING");
     default:
         return NULL;
     }

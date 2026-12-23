@@ -169,8 +169,8 @@ gBrothersTextRemaps::
 	.4byte MatchCall_Text_NeryTate, Brothers_Tate_MatchCall_Text_NeryTate, Brothers_Kip_MatchCall_Text_NeryTate
 	.4byte MatchCall_Text_NeryKip, Brothers_Tate_MatchCall_Text_NeryKip, Brothers_Kip_MatchCall_Text_NeryKip
 	.4byte MatchCall_Text_Juan_Preparing, Brothers_Both_MatchCall_Text_Juan_Preparing, Brothers_Both_MatchCall_Text_Juan_Preparing
-	.4byte MatchCall_Text_Glacia, Brothers_Tate_MatchCall_Text_Glacia, NULL
-	.4byte MatchCall_Text_Drake, NULL, Brothers_Kip_MatchCall_Text_Drake
+	.4byte MatchCall_Text_Glacia, Brothers_Tate_MatchCall_Text_Glacia, Brothers_Kip_MatchCall_Text_Glacia
+	.4byte MatchCall_Text_Drake, Brothers_Tate_MatchCall_Text_Drake, Brothers_Kip_MatchCall_Text_Drake
 	.4byte MatchCall_Text_MayRayquazaCall, Brothers_Tate_MatchCall_Text_MayRayquazaCall, Brothers_Kip_MatchCall_Text_MayRayquazaCall
 	.4byte MatchCall_Text_May1, Brothers_Tate_MatchCall_Text_May1, Brothers_Kip_MatchCall_Text_May1
 	.4byte MatchCall_Text_May2, Brothers_Tate_MatchCall_Text_May2, Brothers_Kip_MatchCall_Text_May2
@@ -187,6 +187,40 @@ gBrothersTextRemaps::
 	.4byte MatchCall_Text_May13, Brothers_Tate_MatchCall_Text_May13, Brothers_Kip_MatchCall_Text_May13
 	.4byte MatchCall_Text_May14, Brothers_Tate_MatchCall_Text_May14, Brothers_Kip_MatchCall_Text_May14
 	.4byte MatchCall_Text_May15, Brothers_Tate_MatchCall_Text_May15, Brothers_Kip_MatchCall_Text_May15
+	.4byte PetalburgCity_House2_Text_NormanBecameGymLeader, Brothers_Both_PetalburgCity_House2_Text_NormanBecameGymLeader, Brothers_Both_PetalburgCity_House2_Text_NormanBecameGymLeader
+	.4byte MtChimney_Text_ArchieThankYou, Brothers_Both_MtChimney_Text_ArchieThankYou, Brothers_Both_MtChimney_Text_ArchieThankYou
+	.4byte MauvilleCity_Gym_Text_ShawnPostBattle, Brothers_Both_MauvilleCity_Gym_Text_ShawnPostBattle, Brothers_Both_MauvilleCity_Gym_Text_ShawnPostBattle
+	.4byte MauvilleCity_Gym_Text_VivianPostBattle, Brothers_Both_MauvilleCity_Gym_Text_VivianPostBattle, Brothers_Both_MauvilleCity_Gym_Text_VivianPostBattle
+	.4byte MauvilleCity_Text_WattsonYoungTakeCharge, Brothers_Both_MauvilleCity_Text_WattsonYoungTakeCharge, Brothers_Both_MauvilleCity_Text_WattsonYoungTakeCharge
+	.4byte MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis, Brothers_Both_MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis, Brothers_Both_MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis
+	.4byte MtPyre_Summit_Text_OrbsHaveBeenTaken, Brothers_Both_MtPyre_Summit_Text_OrbsHaveBeenTaken, Brothers_Both_MtPyre_Summit_Text_OrbsHaveBeenTaken
+	.4byte SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue, Brothers_Both_SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue, Brothers_Both_SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue
+	.4byte MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle, Brothers_Both_MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle, Brothers_Both_MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle
+	.4byte MossdeepCity_SpaceCenter_Text_TabithaDefeat, Brothers_Both_MossdeepCity_SpaceCenter_Text_TabithaDefeat, Brothers_Both_MossdeepCity_SpaceCenter_Text_TabithaDefeat
+	.4byte SootopolisCity_Text_DazzledByMentor, Brothers_Both_SootopolisCity_Text_DazzledByMentor, Brothers_Both_SootopolisCity_Text_DazzledByMentor
+	.4byte SkyPillar_3F_Text_Raiie, Brothers_Both_SkyPillar_3F_Text_Raiie, Brothers_Both_SkyPillar_3F_Text_Raiie
+	.4byte SkyPillar_3F_Text_Meggie, Brothers_Both_SkyPillar_3F_Text_Meggie, Brothers_Both_SkyPillar_3F_Text_Meggie
+	.4byte VictoryRoad_B2F_Text_OwenPostBattle, Brothers_Both_VictoryRoad_B2F_Text_OwenPostBattle, Brothers_Both_VictoryRoad_B2F_Text_OwenPostBattle
+	.4byte Route110_Text_IsabelIntro, Brothers_Both_Route110_Text_IsabelIntro, Brothers_Both_Route110_Text_IsabelIntro
+	.4byte Route110_Text_IsabelRegister, Brothers_Both_Route110_Text_IsabelRegister, Brothers_Both_Route110_Text_IsabelRegister
+	.4byte Route116_Text_JaniceIntro, Brothers_Both_Route116_Text_JaniceIntro, Brothers_Both_Route116_Text_JaniceIntro
+	.4byte Route111_Text_CeliaIntro, Brothers_Both_Route111_Text_CeliaIntro, Brothers_Both_Route111_Text_CeliaIntro
+	.4byte Route112_Text_LarryIntro, Brothers_Both_Route112_Text_LarryIntro, Brothers_Both_Route112_Text_LarryIntro
+	.4byte Route113_Text_SophieIntro, Brothers_Both_Route113_Text_SophieIntro, Brothers_Both_Route113_Text_SophieIntro
+	.4byte Route118_Text_RoseIntro, Brothers_Both_Route118_Text_RoseIntro, Brothers_Both_Route118_Text_RoseIntro
+	.4byte Route118_Text_RosePostBattle, Brothers_Both_Route118_Text_RosePostBattle, Brothers_Both_Route118_Text_RosePostBattle
+	.4byte Route123_Text_WendyDefeat, Brothers_Both_Route123_Text_WendyDefeat, Brothers_Both_Route123_Text_WendyDefeat
+	.4byte LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork, Brothers_Tate_LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork, Brothers_Kip_LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork
+	.4byte LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere, Brothers_Tate_LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere, Brothers_Kip_LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere
+	.4byte LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier, Brothers_Tate_LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier, Brothers_Kip_LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier
+	.4byte SootopolisCity_Gym_1F_Text_JuanPreRematch, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanPreRematch, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanPreRematch
+	.4byte SootopolisCity_Gym_1F_Text_JuanRematchDefeat, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanRematchDefeat, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanRematchDefeat
+	.4byte SootopolisCity_Gym_1F_Text_JuanPostRematch, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanPostRematch, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanPostRematch
+	.4byte SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons
+	.4byte MatchCall_Text_Juan_PreparingPostGame, Brothers_Both_MatchCall_Text_Juan_PreparingPostGame, Brothers_Both_MatchCall_Text_Juan_PreparingPostGame
+	.4byte MatchCall_Text_Juan_RematchReady, Brothers_Both_MatchCall_Text_Juan_RematchReady, Brothers_Both_MatchCall_Text_Juan_RematchReady
+	.4byte MatchCall_Text_Juan_PostRematch, Brothers_Both_MatchCall_Text_Juan_PostRematch, Brothers_Both_MatchCall_Text_Juan_PostRematch
+	.4byte MatchCall_Text_Wallace, Brothers_Tate_MatchCall_Text_Wallace, Brothers_Kip_MatchCall_Text_Wallace
 	.4byte NULL, NULL, NULL
 
 Brothers_Tate_Story_Text_FamilyPhoto:
@@ -2256,6 +2290,20 @@ Brothers_Tate_MatchCall_Text_Glacia:
 	.string "Come home for dinner soon. No\n"
 	.string "jokes required.$"
 
+Brothers_Kip_MatchCall_Text_Glacia:
+	.string "TATE: MONKEY! You called ME?\n"
+	.string "Somebody write down the date!\p"
+	.string "I've been training, you know. Come\n"
+	.string "back to the LEAGUE and I'll show\l"
+	.string "you!$"
+
+Brothers_Tate_MatchCall_Text_Drake:
+	.string "KIP: CHINESE. What.\p"
+	.string "…There's some place called the\n"
+	.string "BATTLE FRONTIER now. Whatever. The\l"
+	.string "LEAGUE's better.\p"
+	.string "I'm here. Come fight me.$"
+
 Brothers_Kip_MatchCall_Text_Drake:
 	.string "NERY: Hi, honey! The DRAGONS miss\n"
 	.string "you. One of them won't eat unless\l"
@@ -2433,3 +2481,229 @@ Brothers_Kip_MatchCall_Text_May15:
 	.string "TATE: I told the guy at the noodle\n"
 	.string "stand that my brother's the\l"
 	.string "CHAMPION. He gave me extra pork!$"
+
+Brothers_Both_PetalburgCity_House2_Text_NormanBecameGymLeader:
+	.string "MAX became our town's GYM LEADER.\p"
+	.string "I remember when he was just a kid,\n"
+	.string "hanging around outside with his\l"
+	.string "friends.$"
+
+Brothers_Both_MtChimney_Text_ArchieThankYou:
+	.string "SHANA: {PLAYER}! Thank you!\p"
+	.string "With your help, we thwarted TEAM\n"
+	.string "MAGMA's destructive plan!\p"
+	.string "But… {PLAYER}… Whose side are you\n"
+	.string "on, really?\p"
+	.string "Ah, it doesn't matter.\p"
+	.string "We will remain vigilant and keep\n"
+	.string "up our pursuit of TEAM MAGMA.\p"
+	.string "Go home, sweetie. Please.$"
+
+Brothers_Both_MauvilleCity_Gym_Text_ShawnPostBattle:
+	.string "GANDHAR, our GYM LEADER, wired\n"
+	.string "this whole place himself.\p"
+	.string "Then he rode his motorcycle\n"
+	.string "through it. Legend.$"
+
+Brothers_Both_MauvilleCity_Gym_Text_VivianPostBattle:
+	.string "I've heard GANDHAR built every\n"
+	.string "switch in this GYM.\p"
+	.string "He must know all sorts of things!$"
+
+Brothers_Both_MauvilleCity_Text_WattsonYoungTakeCharge:
+	.string "GANDHAR: Haha! That's what I like\n"
+	.string "to see! Somebody stepping up!$"
+
+Brothers_Both_MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
+	.string "Oh, no… This cannot happen…\p"
+	.string "Not only the BLUE ORB, but even\n"
+	.string "the RED ORB has been taken…\p"
+	.string "The BLUE ORB and RED ORB must\n"
+	.string "never be separated. They belong\l"
+	.string "together.\p"
+	.string "What are those people trying to do\n"
+	.string "with the two ORBS?\p"
+	.string "… … … … … … … … … … … …\p"
+	.string "Oh, yes. Was it TEAM MAGMA who\n"
+	.string "came and took the BLUE ORB first?\p"
+	.string "Well, in their haste, they left\n"
+	.string "this behind.\p"
+	.string "I couldn't imagine what exactly it\n"
+	.string "could be.\p"
+	.string "I would like you to have it.\n"
+	.string "Perhaps it will be useful in some\l"
+	.string "way.$"
+
+Brothers_Both_MtPyre_Summit_Text_OrbsHaveBeenTaken:
+	.string "The BLUE ORB and RED ORB taken by\n"
+	.string "those sinister people…\p"
+	.string "They must never be apart… I fear\n"
+	.string "something terrible will happen…$"
+
+Brothers_Both_SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue:
+	.string "QUOC: We don't have time to argue!\n"
+	.string "Go outside and see for yourself!\p"
+	.string "Is this the world we wanted for\n"
+	.string "our boys?$"
+
+Brothers_Both_MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle:
+	.string "Two of the BOSS's kids here? This\n"
+	.string "is a family feud now!$"
+
+Brothers_Both_MossdeepCity_SpaceCenter_Text_TabithaDefeat:
+	.string "Two of the BOSS's kids?! That's\n"
+	.string "not fair…$"
+
+Brothers_Both_SootopolisCity_Text_DazzledByMentor:
+	.string "ARIZ: …MEGGIE's at the GYM.\p"
+	.string "…She'll remember you.$"
+
+Brothers_Both_SkyPillar_3F_Text_Raiie:
+	.string "RAIIE: Told you.\p"
+	.string "HESTON's got my back. So I've got\n"
+	.string "yours. Go.$"
+
+Brothers_Both_SkyPillar_3F_Text_Meggie:
+	.string "MEGGIE: Hey! ARIZ ran up ahead.\n"
+	.string "Just like old times, huh?\p"
+	.string "…Only this time, you're the one he\n"
+	.string "needs. Go on.$"
+
+Brothers_Both_VictoryRoad_B2F_Text_OwenPostBattle:
+	.string "The rumors I heard, that tough\n"
+	.string "little kid is from LITTLEROOT\l"
+	.string "TOWN.$"
+
+Brothers_Both_Route110_Text_IsabelIntro:
+	.string "Wait, you're HESTON's little\n"
+	.string "brother! I used to live next door!\p"
+	.string "Battle first, then we talk!$"
+
+Brothers_Both_Route110_Text_IsabelRegister:
+	.string "HESTON and I keep saying we'll\n"
+	.string "catch up. You look like you'd\l"
+	.string "actually call. POKéNAV me!$"
+
+Brothers_Both_Route116_Text_JaniceIntro:
+	.string "YOOO! HESTON's little brother! No\n"
+	.string "way! You hacked through a tree\l"
+	.string "just to say hi? I LOVE that!\p"
+	.string "Okay okay okay. Battle! Now! Loser\n"
+	.string "does ten cartwheels!$"
+
+Brothers_Both_Route111_Text_CeliaIntro:
+	.string "You're HESTON's brother, right? I\n"
+	.string "finally got a day off from the\l"
+	.string "hospital.\p"
+	.string "Let's make this battle quick and\n"
+	.string "efficient!$"
+
+Brothers_Both_Route112_Text_LarryIntro:
+	.string "Yo, it's HESTON's little brother!\n"
+	.string "IRENE and I are chasing a\l"
+	.string "motocross race up the mountain.\p"
+	.string "Got time for a pit stop battle?$"
+
+Brothers_Both_Route113_Text_SophieIntro:
+	.string "Oye, HESTON's little brother! You\n"
+	.string "look like you need some fun!\p"
+	.string "Battle first, then a round of CASA\n"
+	.string "MAESTRI. Vamos!$"
+
+Brothers_Both_Route118_Text_RoseIntro:
+	.string "Hiii! You're HESTON's brother!\n"
+	.string "PAOLO says I need to battle more.\l"
+	.string "I picked the cutest ones!\p"
+	.string "…How does this work again?$"
+
+Brothers_Both_Route118_Text_RosePostBattle:
+	.string "You're so good at this! If you\n"
+	.string "ever want a job, call me.\p"
+	.string "I'm a recruiter, you know! I'd\n"
+	.string "place you in a heartbeat.$"
+
+Brothers_Both_Route123_Text_WendyDefeat:
+	.string "Ha! It runs in the family, huh?\n"
+	.string "Good times.$"
+
+Brothers_Tate_LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork:
+	.string "KIP: I'm taking a break, CHINESE.\n"
+	.string "The PROF needs somebody to lift\l"
+	.string "stuff.$"
+
+Brothers_Kip_LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork:
+	.string "TATE: Taking a break, MONKEY. The\n"
+	.string "PROF laughs at my jokes. Somebody\l"
+	.string "has to.$"
+
+Brothers_Tate_LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere:
+	.string "KIP: So what's next, CHINESE? More\n"
+	.string "battles? Or filling that POKéDEX?\p"
+	.string "I'm staying here a while. The PROF\n"
+	.string "needs the help.$"
+
+Brothers_Kip_LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere:
+	.string "TATE: So what's next, MONKEY? More\n"
+	.string "battles? Or filling that POKéDEX?\p"
+	.string "I'm staying here a while. The PROF\n"
+	.string "needs the help.$"
+
+Brothers_Tate_LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier:
+	.string "KIP: CHINESE! You been to the\n"
+	.string "BATTLE FRONTIER yet? I'm going to\l"
+	.string "beat your record.$"
+
+Brothers_Kip_LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier:
+	.string "TATE: Yo, MONKEY! You been to the\n"
+	.string "BATTLE FRONTIER yet? Save me a\l"
+	.string "seat!$"
+
+Brothers_Both_SootopolisCity_Gym_1F_Text_JuanPreRematch:
+	.string "MEGGIE: {PLAYER}! Back again? It\n"
+	.string "was so quiet in here.\p"
+	.string "No running behind anybody this\n"
+	.string "time. Let's battle!$"
+
+Brothers_Both_SootopolisCity_Gym_1F_Text_JuanRematchDefeat:
+	.string "Ha… You got me again!$"
+
+Brothers_Both_SootopolisCity_Gym_1F_Text_JuanPostRematch:
+	.string "MEGGIE: You used to yell “Wait for\n"
+	.string "me!” Now I'm the one catching up.\p"
+	.string "Come back anytime, {PLAYER}.$"
+
+Brothers_Both_SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons:
+	.string "MEGGIE: Back again, {PLAYER}? I'd\n"
+	.string "love to, but you only have one\l"
+	.string "POKéMON with you.\p"
+	.string "Bring two or more, okay?$"
+
+Brothers_Both_MatchCall_Text_Juan_PreparingPostGame:
+	.string "MEGGIE: {PLAYER}! You did it! You\n"
+	.string "went all the way up!\p"
+	.string "I'm really glad it was you. Come\n"
+	.string "battle me again sometime.$"
+
+Brothers_Both_MatchCall_Text_Juan_RematchReady:
+	.string "MEGGIE: Hey, {PLAYER}! The GYM's\n"
+	.string "open again.\p"
+	.string "Come by whenever. I've been\n"
+	.string "practicing.$"
+
+Brothers_Both_MatchCall_Text_Juan_PostRematch:
+	.string "MEGGIE: Good battle, {PLAYER}. I'm\n"
+	.string "still thinking about it.\p"
+	.string "You've come a long way from “Wait\n"
+	.string "for me!”$"
+
+Brothers_Tate_MatchCall_Text_Wallace:
+	.string "HESTON: Hey, TATE. …It's quiet\n"
+	.string "today. Quiet used to bother me.\p"
+	.string "Come home for dinner. I'm cooking.\n"
+	.string "And yes, I'm eating, too.$"
+
+Brothers_Kip_MatchCall_Text_Wallace:
+	.string "HESTON: Hey, KIP. You called\n"
+	.string "first. I'm writing that down.\p"
+	.string "Come home for dinner. I'm cooking.\n"
+	.string "And yes, I'm eating, too.$"

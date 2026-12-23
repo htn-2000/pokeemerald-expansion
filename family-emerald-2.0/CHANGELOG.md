@@ -20,9 +20,11 @@ Version 2.0 lives on branch `brothers-playable`. It is edited straight in the so
 - Before Victory Road, Quoc and Shana fight you together in a double battle while they make up.
 - Elite Four: NERY the caretaker sits in your empty room with five Dragons and an annoying RAIKOU (Calm Mind, Substitute, Leftovers). The other room is your brother's.
 - The Champion is Heston. The ending, the dinner, phone calls and townspeople know who you are.
+- Every original Emerald line was read as Tate and as Kip, and the ones that only fit Heston now have their own version.
 
 ### Heston's route
-- Plays as in 1.1. Only Birch's opening words differ.
+- Plays as in 1.1, except for Birch's opening words and Nery's phone calls. Her calls with family news
+  (badges 3, 4, 6, 7 and 8) never played in 1.1 and now do.
 
 ### Where things are
 - `src/brothers.c`: who stands in for whom on each route (trainers, songs, sprites, lines).

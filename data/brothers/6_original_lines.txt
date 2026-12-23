@@ -1,0 +1,221 @@
+# Original Emerald and 1.1 lines that only fit HESTON or no longer fit the story
+
+= PetalburgCity_House2_Text_NormanBecameGymLeader
+[both]
+MAX became our town's GYM LEADER.
+
+I remember when he was just a kid, hanging around outside with his friends.
+
+= MtChimney_Text_ArchieThankYou
+[both]
+SHANA: {PLAYER}! Thank you!
+
+With your help, we thwarted TEAM MAGMA's destructive plan!
+
+But… {PLAYER}… Whose side are you on, really?
+
+Ah, it doesn't matter.
+
+We will remain vigilant and keep up our pursuit of TEAM MAGMA.
+
+Go home, sweetie. Please.
+
+= MauvilleCity_Gym_Text_ShawnPostBattle
+[both]
+GANDHAR, our GYM LEADER, wired this whole place himself.
+
+Then he rode his motorcycle through it. Legend.
+
+= MauvilleCity_Gym_Text_VivianPostBattle
+[both]
+I've heard GANDHAR built every switch in this GYM.
+
+He must know all sorts of things!
+
+= MauvilleCity_Text_WattsonYoungTakeCharge
+[both]
+GANDHAR: Haha! That's what I like to see! Somebody stepping up!
+
+= MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis
+[both]
+Oh, no… This cannot happen…
+
+Not only the BLUE ORB, but even the RED ORB has been taken…
+
+The BLUE ORB and RED ORB must never be separated. They belong together.
+
+What are those people trying to do with the two ORBS?
+
+… … … … … … … … … … … …
+
+Oh, yes. Was it TEAM MAGMA who came and took the BLUE ORB first?
+
+Well, in their haste, they left this behind.
+
+I couldn't imagine what exactly it could be.
+
+I would like you to have it. Perhaps it will be useful in some way.
+
+= MtPyre_Summit_Text_OrbsHaveBeenTaken
+[both]
+The BLUE ORB and RED ORB taken by those sinister people…
+
+They must never be apart… I fear something terrible will happen…
+
+= SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue
+[both]
+QUOC: We don't have time to argue! Go outside and see for yourself!
+
+Is this the world we wanted for our boys?
+
+= MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle
+[both]
+Two of the BOSS's kids here? This is a family feud now!
+
+= MossdeepCity_SpaceCenter_Text_TabithaDefeat
+[both]
+Two of the BOSS's kids?! That's not fair…
+
+= SootopolisCity_Text_DazzledByMentor
+[both]
+ARIZ: …MEGGIE's at the GYM.
+
+…She'll remember you.
+
+= SkyPillar_3F_Text_Raiie
+[both]
+RAIIE: Told you.
+
+HESTON's got my back. So I've got yours. Go.
+
+= SkyPillar_3F_Text_Meggie
+[both]
+MEGGIE: Hey! ARIZ ran up ahead. Just like old times, huh?
+
+…Only this time, you're the one he needs. Go on.
+
+= VictoryRoad_B2F_Text_OwenPostBattle
+[both]
+The rumors I heard, that tough little kid is from LITTLEROOT TOWN.
+
+= Route110_Text_IsabelIntro
+[both]
+Wait, you're HESTON's little brother! I used to live next door!
+
+Battle first, then we talk!
+
+= Route110_Text_IsabelRegister
+[both]
+HESTON and I keep saying we'll catch up. You look like you'd actually call. POKéNAV me!
+
+= Route116_Text_JaniceIntro
+[both]
+YOOO! HESTON's little brother! No way! You hacked through a tree just to say hi? I LOVE that!
+
+Okay okay okay. Battle! Now! Loser does ten cartwheels!
+
+= Route111_Text_CeliaIntro
+[both]
+You're HESTON's brother, right? I finally got a day off from the hospital.
+
+Let's make this battle quick and efficient!
+
+= Route112_Text_LarryIntro
+[both]
+Yo, it's HESTON's little brother! IRENE and I are chasing a motocross race up the mountain.
+
+Got time for a pit stop battle?
+
+= Route113_Text_SophieIntro
+[both]
+Oye, HESTON's little brother! You look like you need some fun!
+
+Battle first, then a round of CASA MAESTRI. Vamos!
+
+= Route118_Text_RoseIntro
+[both]
+Hiii! You're HESTON's brother! PAOLO says I need to battle more. I picked the cutest ones!
+
+…How does this work again?
+
+= Route118_Text_RosePostBattle
+[both]
+You're so good at this! If you ever want a job, call me.
+
+I'm a recruiter, you know! I'd place you in a heartbeat.
+
+= Route123_Text_WendyDefeat
+[both]
+Ha! It runs in the family, huh? Good times.
+
+= LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork
+[tate]
+KIP: I'm taking a break, CHINESE. The PROF needs somebody to lift stuff.
+[kip]
+TATE: Taking a break, MONKEY. The PROF laughs at my jokes. Somebody has to.
+
+= LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere
+[tate]
+KIP: So what's next, CHINESE? More battles? Or filling that POKéDEX?
+
+I'm staying here a while. The PROF needs the help.
+[kip]
+TATE: So what's next, MONKEY? More battles? Or filling that POKéDEX?
+
+I'm staying here a while. The PROF needs the help.
+
+= LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier
+[tate]
+KIP: CHINESE! You been to the BATTLE FRONTIER yet? I'm going to beat your record.
+[kip]
+TATE: Yo, MONKEY! You been to the BATTLE FRONTIER yet? Save me a seat!
+
+= SootopolisCity_Gym_1F_Text_JuanPreRematch
+[both]
+MEGGIE: {PLAYER}! Back again? It was so quiet in here.
+
+No running behind anybody this time. Let's battle!
+
+= SootopolisCity_Gym_1F_Text_JuanRematchDefeat
+[both]
+Ha… You got me again!
+
+= SootopolisCity_Gym_1F_Text_JuanPostRematch
+[both]
+MEGGIE: You used to yell “Wait for me!” Now I'm the one catching up.
+
+Come back anytime, {PLAYER}.
+
+= SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons
+[both]
+MEGGIE: Back again, {PLAYER}? I'd love to, but you only have one POKéMON with you.
+
+Bring two or more, okay?
+
+= MatchCall_Text_Juan_PreparingPostGame
+[both]
+MEGGIE: {PLAYER}! You did it! You went all the way up!
+
+I'm really glad it was you. Come battle me again sometime.
+
+= MatchCall_Text_Juan_RematchReady
+[both]
+MEGGIE: Hey, {PLAYER}! The GYM's open again.
+
+Come by whenever. I've been practicing.
+
+= MatchCall_Text_Juan_PostRematch
+[both]
+MEGGIE: Good battle, {PLAYER}. I'm still thinking about it.
+
+You've come a long way from “Wait for me!”
+
+= MatchCall_Text_Wallace
+[tate]
+HESTON: Hey, TATE. …It's quiet today. Quiet used to bother me.
+
+Come home for dinner. I'm cooking. And yes, I'm eating, too.
+[kip]
+HESTON: Hey, KIP. You called first. I'm writing that down.
+
+Come home for dinner. I'm cooking. And yes, I'm eating, too.

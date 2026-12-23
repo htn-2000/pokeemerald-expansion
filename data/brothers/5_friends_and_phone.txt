@@ -141,8 +141,18 @@ Go on to the LEAGUE. I'm rooting for you from here.
 NERY: Hi, honey! The DRAGONS say hello. One of them ate the curtains.
 
 Come home for dinner soon. No jokes required.
+[kip]
+TATE: MONKEY! You called ME? Somebody write down the date!
+
+I've been training, you know. Come back to the LEAGUE and I'll show you!
 
 = MatchCall_Text_Drake
+[tate]
+KIP: CHINESE. What.
+
+…There's some place called the BATTLE FRONTIER now. Whatever. The LEAGUE's better.
+
+I'm here. Come fight me.
 [kip]
 NERY: Hi, honey! The DRAGONS miss you. One of them won't eat unless you're here.
 
