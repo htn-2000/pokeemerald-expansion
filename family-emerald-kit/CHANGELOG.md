@@ -9,6 +9,11 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.1 - 2026-12-22 (Nery's phone calls, save-safe)
+
+- Fixed: Nery's five phone calls with family news (after badges 3, 4, 6, 7 and 8) were in the game but never
+  played. Call her on the PokeNav to hear them. Nothing else changed, so the v1.1.0 player guide still applies.
+
 ## v1.1.0 - 2026-12-16 (every Pokemon catchable + Scolipede, save-safe)
 
 ### Wild Pokemon (missing-species.py)

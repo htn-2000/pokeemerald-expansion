@@ -174,6 +174,13 @@ once("src/pokenav_match_call_data.c",
      "    { MatchCall_Text_Mom2, FLAG_DEFEATED_PETALBURG_GYM, NO_FLAG_TO_SET },\n    { MatchCall_Text_Mom3, FLAG_SYS_GAME_CLEAR,         NO_FLAG_TO_SET },\n",
      "".join("    { MatchCall_Text_%s, %s, NO_FLAG_TO_SET },\n" % (n, f) for n, f, b in CALLS) +
      "    { MatchCall_Text_Mom3, FLAG_SYS_GAME_CLEAR,         NO_FLAG_TO_SET },\n")
+# v1.1.1: the PokeNav entry used its own three-call list, so the list above never played
+once("src/pokenav_match_call_data.c",
+     "    .textData = (const match_call_text_data_t[]) {\n        { MatchCall_Text_Mom1, ALWAYS_AVAILABLE,            NO_FLAG_TO_SET },\n"
+     "        { MatchCall_Text_Mom2, FLAG_DEFEATED_PETALBURG_GYM, NO_FLAG_TO_SET },\n"
+     "        { MatchCall_Text_Mom3, FLAG_SYS_GAME_CLEAR,         NO_FLAG_TO_SET },\n"
+     "        MATCH_CALL_TEXT_END\n    }\n",
+     "    .textData = sMomTextScripts\n")
 
 # =====================================================================================
 # 2. Cold open + your room
