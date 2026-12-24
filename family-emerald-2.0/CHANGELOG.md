@@ -13,6 +13,20 @@ Version 2.0 lives on branch `brothers-playable`. It is edited straight in the so
 - Kubfu evolves into Urshifu with a Dusk Stone (Single Strike, Dark) or a Dawn Stone (Rapid Strike, Water).
 - The scene is `data/scripts/brian_kubfu.inc`; the brothers' lines are in `data/brothers/3_route119_to_victory_road.txt`.
 
+### Bibarel, Exploud and Castform
+- **Bibarel**: ADAPTABILITY on every ordinary Bibarel (its Normal and Water moves hit for x2 instead of x1.5, so Cut,
+  Strength, Surf, Waterfall and Dive all gain). Simple moves to the hidden slot; Unaware and Moody are gone.
+- **Exploud**: new ability ANGER BOOMBOX. When it takes a hit, its next damaging sound move has double power.
+  The boost waits until it is used (or Exploud leaves the field), and Roar or Screech don't use it up.
+  Every Whismur and Loudred evolves into an Exploud with it. Soundproof is the second ability, Scrappy still hidden.
+  Stats 120/65/80/130/90/35 (HP/Atk/Def/SpA/SpD/Spe), total 520 (was 490).
+- **Whismur line sound moves**: Disarming Voice 12, Snarl 18, Overdrive 34, Psychic Noise 42 (Loudred 46),
+  Sparkling Aria 49 (Loudred 53), Alluring Voice 58 (Loudred 60).
+- **Castform**: HP 80, Sp. Atk 115, Speed 115 in all four forms, total 510 (was 470).
+- The Explouds of PARKER (Petalburg Gym), CRISTIN and FERNANDO have Anger Boombox and special sound moves
+  instead of Double-Edge, Outrage and Earthquake.
+- Irene's Castform gets the new stats too.
+
 ## v2.0.0 (Tate and Kip playable)
 
 ### Pick a brother

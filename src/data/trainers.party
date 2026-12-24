@@ -2518,13 +2518,13 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 
 Exploud @ Sitrus Berry
-Ability: Soundproof
+Ability: Anger Boombox
 Level: 45
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
 - Echoed Voice
-- Crunch
-- Stomp
+- Snarl
+- Overdrive
+- Psychic Noise
 
 Chatot @ Silk Scarf
 Ability: Punk Rock
@@ -6766,13 +6766,13 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder Wave
 
 Exploud @ Sitrus Berry
-Ability: Soundproof
+Ability: Anger Boombox
 Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Edge
-- Outrage
-- Earthquake
-- Toxic
+- Hyper Voice
+- Snarl
+- Overdrive
+- Sparkling Aria
 
 Dubwool @ Magnet
 Ability: Fluffy
@@ -26149,13 +26149,13 @@ Double Battle: No
 AI: Basic Trainer
 
 Exploud
-Ability: Soundproof
+Ability: Anger Boombox
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Edge
-- Outrage
-- Earthquake
-- Toxic
+- Hyper Voice
+- Snarl
+- Overdrive
+- Sparkling Aria
 
 Slaking @ Silk Scarf
 Ability: Truant

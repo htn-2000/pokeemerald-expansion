@@ -5245,6 +5245,8 @@ static enum MoveEndResult MoveEndClearBits(struct BattleCalcValues *cv)
 
     SetSameMoveTurnValues(cv->moveEffect);
     TryClearChargeVolatile(moveType);
+    if (IsSoundMove(gCurrentMove) && !IsBattleMoveStatus(gCurrentMove))
+        gBattleMons[cv->battlerAtk].volatiles.soundCharge = FALSE;
     gProtectStructs[cv->battlerAtk].shellTrap = FALSE;
     gBattleStruct->battlerState[cv->battlerAtk].ateBoost = FALSE;
     gBattleScripting.moveEffect = MOVE_EFFECT_NONE;
