@@ -1666,6 +1666,10 @@
     {
       "id": "MAPSEC_GIFT_GAME_CORNER",
       "name": "GAME CORNER"
+    },
+    {
+      "id": "MAPSEC_GIFT_BRIANS_GIFT",
+      "name": "BRIAN'S GIFT"
     }
   ]
 }

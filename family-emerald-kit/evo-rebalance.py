@@ -154,7 +154,7 @@ D={
 ('SNOM','FROSMOTH'):(L,36,'was friendship at night'),
 ('DURALUDON','ARCHALUDON'):(L,80,'was Metal Alloy'),
 ('KUBFU','URSHIFU_SINGLE_STRIKE'):(S,'DUSK','was Scroll of Darkness'),
-('KUBFU','URSHIFU_RAPID_STRIKE'):(S,'WATER','was Scroll of Waters'),
+('KUBFU','URSHIFU_RAPID_STRIKE'):(S,'DAWN','was Scroll of Waters'),
 ('LECHONK','OINKOLOGNE_M'):(K,18,'level 18, gender picks the form'),('LECHONK','OINKOLOGNE_F'):(K,18,''),
 ('PAWMO','PAWMOT'):(L,32,'was 1,000 steps'),
 ('TANDEMAUS','MAUSHOLD_FOUR'):(L,25,'was Lv 25 in battle only'),('TANDEMAUS','MAUSHOLD_THREE'):(L,25,''),

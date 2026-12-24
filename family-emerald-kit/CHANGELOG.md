@@ -9,6 +9,14 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.2 - in progress (save-safe)
+
+### Brian's gift (brian-kubfu.py)
+- After you beat the Magma Hideout, BRIAN meets you outside its entrance on Jagged Pass and gives you a KUBFU
+  (Lv 60, perfect IVs, met at BRIAN'S GIFT). On a save that is already past the hideout, he waits there for you.
+- Kubfu evolves into Urshifu with a Dusk Stone (Single Strike, Dark) or a Dawn Stone (Rapid Strike, Water).
+  The Dawn Stone replaces the Water Stone.
+
 ## v1.1.1 - 2026-12-22 (Nery's phone calls, save-safe)
 
 - Fixed: Nery's five phone calls with family news (after badges 3, 4, 6, 7 and 8) were in the game but never
