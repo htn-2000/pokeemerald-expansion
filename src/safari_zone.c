@@ -61,7 +61,7 @@ void EnterSafariMode(void)
     if (IS_FRLG)
         gSafariZoneStepCounter = 600;
     else
-        gSafariZoneStepCounter = 500;
+        gSafariZoneStepCounter = 1000;
     sSafariZoneCaughtMons = 0;
     sSafariZonePkblkUses = 0;
 }

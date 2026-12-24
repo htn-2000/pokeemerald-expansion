@@ -35,6 +35,12 @@ Version 2.0 lives on branch `brothers-playable`. It is edited straight in the so
   recoil, fossils, priority moves...). No species appears twice among an area's grunts, and nobody opens with Amnesia.
 - The Mt. Chimney and Jagged Pass grunts' Numel lost Amnesia too.
 
+### Easier catching
+- Starters, pseudo-legendaries, legendaries, mythicals, Ultra Beasts and Paradox Pokemon are about 2.5 times
+  easier to catch per ball. A legendary with catch rate 3 is now 7, a starter 45 is now 112.
+- False Swipe is a level 1 move on 228 level-up lists (22 before), so the move relearner always offers it.
+- A Safari Zone game lasts 1,000 steps instead of 500.
+
 ## v2.0.0 (Tate and Kip playable)
 
 ### Pick a brother
