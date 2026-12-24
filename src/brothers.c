@@ -94,11 +94,9 @@ static const struct GraphicsRemap sGraphicsRemapsTate[] =
 static const struct GraphicsRemap sGraphicsRemapsKip[] =
 {
     {MAP_EVER_GRANDE_CITY_DRAKES_ROOM,  GFX_KIP,                       OBJ_EVENT_GFX_MOM}, // Nery
-    {MAP_SLATEPORT_CITY,                GFX_KIP,                       GFX_TATE},
     {MAP_JAGGED_PASS,                   GFX_KIP,                       GFX_HESTON},
     {MAP_MOSSDEEP_CITY_SPACE_CENTER_1F, GFX_KIP,                       GFX_TATE},
     {MAP_MOSSDEEP_CITY_SPACE_CENTER_2F, GFX_KIP,                       GFX_TATE},
-    {MAP_MAUVILLE_CITY,                 GFX_TATE,                      GFX_HESTON},
     {MAP_VICTORY_ROAD_1F,               OBJ_EVENT_GFX_RIVAL_AMBITION,  OBJ_EVENT_GFX_MAXIE},
     {MAP_UNDEFINED,                     GFX_KIP,                       GFX_HESTON},
     {MAP_UNDEFINED,                     OBJ_EVENT_GFX_RIVAL_ADVENTURE, GFX_TATE},

@@ -1670,6 +1670,10 @@
     {
       "id": "MAPSEC_GIFT_BRIANS_GIFT",
       "name": "BRIAN'S GIFT"
+    },
+    {
+      "id": "MAPSEC_GIFT_HESTONS_GIFT",
+      "name": "HESTON'S GIFT"
     }
   ]
 }

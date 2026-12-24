@@ -4,6 +4,14 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.2 - 2026-12-24 (Heston's city tour and Fuecoco, save-safe)
+
+- Heston now takes the city tour that would have been yours, and gives you a FUECOCO (Lv 20, perfect IVs, met at
+  HESTON'S GIFT). As Tate he shows you around Mauville and the Fuecoco replaces the Onix. As Kip he shows you around
+  Slateport and it replaces the Pawniard.
+- Tate shows Kip around Mauville and gives him the Onix. Kip still shows Tate around Slateport with the Pawniard.
+- Heston's route is unchanged.
+
 ## v2.0.1 - 2026-12-24 (grunt teams, Kubfu, late-game moves, easier catching; save-safe)
 
 ### Brian's gift

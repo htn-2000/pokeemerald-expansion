@@ -123,6 +123,8 @@ Story_Text_TrioPhoto:
 	.string "The ink has faded.$"
 
 Story_EventScript_GivePawniard::
+	specialvar VAR_RESULT, Script_GetPlayerCharacter
+	goto_if_eq VAR_RESULT, PLAYER_KIP, Story_EventScript_GiveFuecoco
 	givemon SPECIES_PAWNIARD, 20
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Story_EventScript_PawniardParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Story_EventScript_PawniardPC
@@ -155,6 +157,8 @@ Story_EventScript_PawniardFanfare::
 	return
 
 Story_EventScript_GiveOnix::
+	specialvar VAR_RESULT, Script_GetPlayerCharacter
+	goto_if_eq VAR_RESULT, PLAYER_TATE, Story_EventScript_GiveFuecoco
 	givemon SPECIES_ONIX, 20
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Story_EventScript_OnixParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Story_EventScript_OnixPC
@@ -184,6 +188,47 @@ Story_EventScript_OnixFanfare::
 	waitmessage
 	waitfanfare
 	bufferspeciesname STR_VAR_1, SPECIES_ONIX
+	return
+
+@ Heston's gift, in place of the one from the brother you're playing
+Story_EventScript_GiveFuecoco::
+	givemon SPECIES_FUECOCO, 20
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Story_EventScript_FuecocoParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Story_EventScript_FuecocoPC
+	msgbox Story_Text_FuecocoNoRoom, MSGBOX_DEFAULT
+	return
+
+Story_EventScript_FuecocoParty::
+	call Story_EventScript_FuecocoFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Story_Return
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+	return
+
+Story_EventScript_FuecocoPC::
+	msgbox Story_Text_FuecocoPCLine, MSGBOX_DEFAULT
+	call Story_EventScript_FuecocoFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	call_if_eq VAR_RESULT, YES, Story_EventScript_NameFuecocoInBox
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_FUECOCO
+	call Common_EventScript_TransferredToPC
+	return
+
+@ Common_EventScript_NameReceivedBoxMon without the faceplayer: nobody was talked to here
+Story_EventScript_NameFuecocoInBox::
+	fadescreen FADE_TO_BLACK
+	setvar VAR_0x8004, PC_MON_CHOSEN
+	special ChangePokemonNickname
+	return
+
+Story_EventScript_FuecocoFanfare::
+	bufferspeciesname STR_VAR_2, SPECIES_FUECOCO
+	playfanfare MUS_OBTAIN_ITEM
+	message Story_Text_ObtainedGiftMon
+	waitmessage
+	waitfanfare
+	bufferspeciesname STR_VAR_1, SPECIES_FUECOCO
 	return
 
 Story_Text_PawniardPCLine:

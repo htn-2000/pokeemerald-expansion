@@ -1,4 +1,5 @@
-# Your brother in Slateport, his bad day on Route 110, Heston in Mauville and at Jagged Pass
+# The two city tours, your brother's bad day on Route 110, Heston in Mauville and at Jagged Pass.
+# Heston takes the tour that would have been yours: Mauville for Tate, Slateport for Kip.
 
 = Story_Text_SlateportTour1
 [tate]
@@ -10,13 +11,15 @@ Remember this place? HESTON used to carry you around on his shoulders so you cou
 
 He's off who knows where, so you're stuck with me. Come on.
 [kip]
-TATE: MONKEY! Over here! Look, a city! Well, a small one.
+HESTON: …KIP?
 
-I've been here for hours. I made three friends and lost a bet.
+Look at you. You're bigger than me now. When did that happen?
 
-Remember this place? HESTON used to buy us one ice cream and let us fight over it.
+I know, I know. I haven't called. I've been… busy. I'm fine.
 
-He's off who knows where, so I'm your guide today. Come on!
+TATE's doing the GYMS too? Both of you. Ha. Of course.
+
+Come on. Walk with me for a bit. You don't have to say anything.
 
 = Story_Text_SlateportTour2
 [tate]
@@ -28,13 +31,15 @@ And she'd make him steak, even though she hates steak.
 
 Then they'd argue about it the whole way home. …Good times.
 [kip]
-TATE: SLATEPORT MARKET! Dad brought us here every Sunday. Back when he was home on Sundays.
+HESTON: SLATEPORT MARKET. Dad brought us here every Sunday. Back when he was home on Sundays.
 
 He'd buy fish for Mom, even though he hates fish.
 
-And she'd make him steak, even though she hates steak!
+And she'd make him steak, even though she hates steak.
 
-They'd argue about it the whole way home. Loudest car in HOENN. …I miss that car.
+They'd argue about it the whole way home. TATE sang over them. You carried the bags.
+
+…You always carried the bags. I should've taken some.
 
 = Story_Text_SlateportTour3
 [tate]
@@ -48,23 +53,21 @@ Same fight, every dinner. You'd tell jokes till they stopped.
 
 Forget it. Keep walking.
 [kip]
-TATE: STERN's SHIPYARD. They build subs that go all the way down! Way too dark for me.
+HESTON: STERN's SHIPYARD. They build subs to explore the bottom of the sea.
 
 Mom used to say the sea is where everything starts. Dad said the land is where everything lives.
 
-Same fight, every dinner. You'd get up and wash the dishes so nobody would see your face.
+Same fight, every dinner. …Listen.
 
-…I saw, you know. I should've said something.
+I was away working for the worst of it. You two were at home. I sent money and told myself that counted.
 
-Anyway! Next stop!
+They love you, KIP. Even when it doesn't look like it. So do I.
 
 = Story_Text_SlateportTour4
 [kip]
-TATE: And that's the OCEANIC MUSEUM. Mom loved that place.
+HESTON: And that's the OCEANIC MUSEUM. Mom loved that place.
 
-…Huh. That's a weird line for a MUSEUM.
-
-TEAM AQUA. They've been all over the news lately.
+…TEAM AQUA. They've been all over the news lately.
 
 … … …
 
@@ -76,11 +79,13 @@ Mine's a PAWNIARD. Same as my first one.
 
 Stubborn. Hard-headed. Keeps both feet on the ground. You could use one of those.
 [kip]
-TATE: Oh! Before I forget. This little guy followed me around the MARKET all morning.
+HESTON: Here. I've been holding on to this for you.
 
-A PAWNIARD. Doesn't smile. Doesn't talk. Headbutts strangers.
+This FUECOCO hatched at our old place. My first POKéMON was one, too.
 
-I took one look at it and thought, “KIP!”
+Slow to warm up. Never backs down. Naps next to whoever's sad.
+
+I have no idea why I thought of you.
 
 = Story_Text_SlateportOutro
 [tate]
@@ -90,23 +95,13 @@ KIP: Don't go easy on it. It hates that.
 
 HESTON was seen in MAUVILLE. Go find him. He'll say he's fine. He always says that.
 [kip]
-TATE: Take care of it, MONKEY. It's not good at asking, either.
+HESTON: Take care of it, KIP. It's family now.
 
-…And if you go in that MUSEUM today, be careful, okay?
+If you go in that MUSEUM today… … … Never mind. Just eat something first.
 
-Someone saw HESTON up in MAUVILLE! If you find him, tell him to call his cooler brother!
+TATE's on his way up to MAUVILLE. He never could stay away from the lights. Let him show you around.
 
-= Story_Text_PawniardPCLine
-[kip]
-TATE: Your party's full? You have FRIENDS? MONKEY, I'm so proud!
-
-I'll send it to your PC. Don't leave it in there forever.
-
-= Story_Text_PawniardNoRoom
-[kip]
-TATE: No room anywhere? Not even in your BOXES?
-
-Okay, wow. Guess this one stays with me, then. We'll work on the smiling.
+I should go. I've got… a lot to do. I always do.
 
 = Route110_Text_MayLetsBattle
 [tate]
@@ -176,15 +171,15 @@ KIP's doing the GYMS too? The baby of the family? Ha. Of course.
 
 Come on. You love this city. Walk with me for a bit.
 [kip]
-HESTON: …KIP?
+TATE: MONKEY! Over here!
 
-Look at you. You're bigger than me now. When did that happen?
+About ROUTE 110… I'm okay. Really. I ate three bowls of noodles and felt a lot better.
 
-I know, I know. I haven't called. I've been… busy. I'm fine.
+And I heard HESTON showed you around SLATEPORT! Did he say he's fine? He always says he's fine.
 
-TATE's doing the GYMS too? Both of you. Ha. Of course.
+Well, welcome to MAUVILLE! Best city in HOENN! Everything under one roof!
 
-Come on. Walk with me for a bit. You don't have to say anything.
+Come on. Let me show you the good stuff!
 
 = Story_Text_MauvilleTour2
 [tate]
@@ -196,9 +191,9 @@ Dad used to win us dolls. Mom pretended to be mad, then put every one on the she
 
 They're all still in a box in LITTLEROOT. She never threw a single one away.
 [kip]
-HESTON: The GAME CORNER. Mom made me promise never to let TATE in here.
+TATE: The GAME CORNER! Mom made HESTON promise never to let me in here. So naturally, it's the first stop!
 
-She never worried about you. You just stood by the door and kept watch for us.
+You never came in with us. You just stood by the door and kept watch.
 
 Dad used to win us dolls. Mom pretended to be mad, then put every one on the shelf.
 
@@ -216,29 +211,33 @@ I was away working for the worst of it. You two were at home. I sent money and t
 
 They love you, TATE. Even when it doesn't look like it. So do I.
 [kip]
-HESTON: RYDEL's CYCLES. TATE got his first bike here and rode it straight into a fountain.
+TATE: RYDEL's CYCLES! I got my first bike here and rode it straight into a fountain!
 
-You pulled him out by the collar. You were so small. You didn't even ask for help.
+You pulled me out by the collar. You were so small! You grumbled the whole way home.
 
-…Listen. About Mom and Dad.
+…Okay. Real talk for a second, MONKEY. About Mom.
 
-I was away working for the worst of it. You two were at home. I sent money and told myself that counted.
+When I'm sad, I make jokes. When you're sad, you go quiet. Same thing, right?
 
-They love you, KIP. Even when it doesn't look like it. So do I.
+They both love us. Even when it doesn't look like it.
+
+So if anything else happens, you call me. Deal?
 
 = Story_Text_MauvilleGift
 [tate]
 HESTON: Here. I've been holding on to this for you.
 
-This ONIX hatched at our old place, way back. One day it'll be a STEELIX.
+This FUECOCO hatched at our old place. My first POKéMON was one, too.
 
-It lives deep down in the ground. For when you get tired of the clouds.
+It's loud, it's always hungry, and one day it'll sing all night long.
+
+I have no idea why I thought of you.
 [kip]
-HESTON: Here. I've been holding on to this for you.
+TATE: Almost forgot! I got you something!
 
 This ONIX hatched at our old place, way back. One day it'll be a STEELIX.
 
-Hard as a rock now, hard as steel later. I have no idea why I thought of you.
+Hard as a rock now, hard as steel later. I took one look at it and thought, “KIP!”
 
 = Story_Text_MauvilleOutro
 [tate]
@@ -248,20 +247,18 @@ GANDHAR runs the GYM here. He's known you since you were in diapers. Don't let h
 
 I should go. I've got… a lot to do. I always do.
 [kip]
-HESTON: Take care of it, KIP. It's family now.
+TATE: Take care of it, MONKEY! It's family now!
 
 GANDHAR runs the GYM here. He's known you since you were in diapers. He's still scared of you.
 
-I should go. I've got… a lot to do. I always do.
+See you around! Higher up than this, next time!
 
-= Story_Text_OnixPCLine
-[both]
++ Story_Text_FuecocoPCLine
 HESTON: Full party already? Good. It's good not to be alone out there.
 
 I'll send it to your PC. Say hi to it sometime.
 
-= Story_Text_OnixNoRoom
-[both]
++ Story_Text_FuecocoNoRoom
 HESTON: No room, even in your BOXES?
 
 It's okay. I'll hold on to it a little longer. I'm used to it.

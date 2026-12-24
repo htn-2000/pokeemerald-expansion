@@ -55,8 +55,6 @@ gBrothersTextRemaps::
 	.4byte Story_Text_SlateportTour4, NULL, Brothers_Kip_Story_Text_SlateportTour4
 	.4byte Story_Text_SlateportGift, Brothers_Tate_Story_Text_SlateportGift, Brothers_Kip_Story_Text_SlateportGift
 	.4byte Story_Text_SlateportOutro, Brothers_Tate_Story_Text_SlateportOutro, Brothers_Kip_Story_Text_SlateportOutro
-	.4byte Story_Text_PawniardPCLine, NULL, Brothers_Kip_Story_Text_PawniardPCLine
-	.4byte Story_Text_PawniardNoRoom, NULL, Brothers_Kip_Story_Text_PawniardNoRoom
 	.4byte Route110_Text_MayLetsBattle, Brothers_Tate_Route110_Text_MayLetsBattle, Brothers_Kip_Route110_Text_MayLetsBattle
 	.4byte Route110_Text_MayDefeated, Brothers_Tate_Route110_Text_MayDefeated, Brothers_Kip_Route110_Text_MayDefeated
 	.4byte Route110_Text_MayTakeThis, Brothers_Tate_Route110_Text_MayTakeThis, Brothers_Kip_Route110_Text_MayTakeThis
@@ -66,8 +64,6 @@ gBrothersTextRemaps::
 	.4byte Story_Text_MauvilleTour3, Brothers_Tate_Story_Text_MauvilleTour3, Brothers_Kip_Story_Text_MauvilleTour3
 	.4byte Story_Text_MauvilleGift, Brothers_Tate_Story_Text_MauvilleGift, Brothers_Kip_Story_Text_MauvilleGift
 	.4byte Story_Text_MauvilleOutro, Brothers_Tate_Story_Text_MauvilleOutro, Brothers_Kip_Story_Text_MauvilleOutro
-	.4byte Story_Text_OnixPCLine, Brothers_Both_Story_Text_OnixPCLine, Brothers_Both_Story_Text_OnixPCLine
-	.4byte Story_Text_OnixNoRoom, Brothers_Both_Story_Text_OnixNoRoom, Brothers_Both_Story_Text_OnixNoRoom
 	.4byte MauvilleCity_Text_WallyWantToChallengeGym, Brothers_Both_MauvilleCity_Text_WallyWantToChallengeGym, Brothers_Both_MauvilleCity_Text_WallyWantToChallengeGym
 	.4byte MauvilleCity_Text_WallyWeCanBeatAnyone, Brothers_Both_MauvilleCity_Text_WallyWeCanBeatAnyone, Brothers_Both_MauvilleCity_Text_WallyWeCanBeatAnyone
 	.4byte MauvilleCity_Text_WallyWillYouBattleMe, Brothers_Tate_MauvilleCity_Text_WallyWillYouBattleMe, Brothers_Kip_MauvilleCity_Text_WallyWillYouBattleMe
@@ -676,15 +672,15 @@ Brothers_Tate_Story_Text_SlateportTour1:
 	.string "you're stuck with me. Come on.$"
 
 Brothers_Kip_Story_Text_SlateportTour1:
-	.string "TATE: MONKEY! Over here! Look, a\n"
-	.string "city! Well, a small one.\p"
-	.string "I've been here for hours. I made\n"
-	.string "three friends and lost a bet.\p"
-	.string "Remember this place? HESTON used\n"
-	.string "to buy us one ice cream and let us\l"
-	.string "fight over it.\p"
-	.string "He's off who knows where, so I'm\n"
-	.string "your guide today. Come on!$"
+	.string "HESTON: …KIP?\p"
+	.string "Look at you. You're bigger than me\n"
+	.string "now. When did that happen?\p"
+	.string "I know, I know. I haven't called.\n"
+	.string "I've been… busy. I'm fine.\p"
+	.string "TATE's doing the GYMS too? Both of\n"
+	.string "you. Ha. Of course.\p"
+	.string "Come on. Walk with me for a bit.\n"
+	.string "You don't have to say anything.$"
 
 Brothers_Tate_Story_Text_SlateportTour2:
 	.string "KIP: SLATEPORT MARKET. Dad used to\n"
@@ -698,16 +694,18 @@ Brothers_Tate_Story_Text_SlateportTour2:
 	.string "whole way home. …Good times.$"
 
 Brothers_Kip_Story_Text_SlateportTour2:
-	.string "TATE: SLATEPORT MARKET! Dad\n"
+	.string "HESTON: SLATEPORT MARKET. Dad\n"
 	.string "brought us here every Sunday. Back\l"
 	.string "when he was home on Sundays.\p"
 	.string "He'd buy fish for Mom, even though\n"
 	.string "he hates fish.\p"
 	.string "And she'd make him steak, even\n"
-	.string "though she hates steak!\p"
+	.string "though she hates steak.\p"
 	.string "They'd argue about it the whole\n"
-	.string "way home. Loudest car in HOENN. …I\l"
-	.string "miss that car.$"
+	.string "way home. TATE sang over them. You\l"
+	.string "carried the bags.\p"
+	.string "…You always carried the bags. I\n"
+	.string "should've taken some.$"
 
 Brothers_Tate_Story_Text_SlateportTour3:
 	.string "KIP: STERN's SHIPYARD. Guy builds\n"
@@ -723,25 +721,24 @@ Brothers_Tate_Story_Text_SlateportTour3:
 	.string "Forget it. Keep walking.$"
 
 Brothers_Kip_Story_Text_SlateportTour3:
-	.string "TATE: STERN's SHIPYARD. They build\n"
-	.string "subs that go all the way down! Way\l"
-	.string "too dark for me.\p"
+	.string "HESTON: STERN's SHIPYARD. They\n"
+	.string "build subs to explore the bottom\l"
+	.string "of the sea.\p"
 	.string "Mom used to say the sea is where\n"
 	.string "everything starts. Dad said the\l"
 	.string "land is where everything lives.\p"
-	.string "Same fight, every dinner. You'd\n"
-	.string "get up and wash the dishes so\l"
-	.string "nobody would see your face.\p"
-	.string "…I saw, you know. I should've said\n"
-	.string "something.\p"
-	.string "Anyway! Next stop!$"
+	.string "Same fight, every dinner. …Listen.\p"
+	.string "I was away working for the worst\n"
+	.string "of it. You two were at home. I\l"
+	.string "sent money and told myself that\l"
+	.string "counted.\p"
+	.string "They love you, KIP. Even when it\n"
+	.string "doesn't look like it. So do I.$"
 
 Brothers_Kip_Story_Text_SlateportTour4:
-	.string "TATE: And that's the OCEANIC\n"
+	.string "HESTON: And that's the OCEANIC\n"
 	.string "MUSEUM. Mom loved that place.\p"
-	.string "…Huh. That's a weird line for a\n"
-	.string "MUSEUM.\p"
-	.string "TEAM AQUA. They've been all over\n"
+	.string "…TEAM AQUA. They've been all over\n"
 	.string "the news lately.\p"
 	.string "… … …$"
 
@@ -754,13 +751,15 @@ Brothers_Tate_Story_Text_SlateportGift:
 	.string "one of those.$"
 
 Brothers_Kip_Story_Text_SlateportGift:
-	.string "TATE: Oh! Before I forget. This\n"
-	.string "little guy followed me around the\l"
-	.string "MARKET all morning.\p"
-	.string "A PAWNIARD. Doesn't smile. Doesn't\n"
-	.string "talk. Headbutts strangers.\p"
-	.string "I took one look at it and thought,\n"
-	.string "“KIP!”$"
+	.string "HESTON: Here. I've been holding on\n"
+	.string "to this for you.\p"
+	.string "This FUECOCO hatched at our old\n"
+	.string "place. My first POKéMON was one,\l"
+	.string "too.\p"
+	.string "Slow to warm up. Never backs down.\n"
+	.string "Naps next to whoever's sad.\p"
+	.string "I have no idea why I thought of\n"
+	.string "you.$"
 
 Brothers_Tate_Story_Text_SlateportOutro:
 	.string "KIP: Don't go easy on it. It hates\n"
@@ -773,26 +772,16 @@ Brothers_Tate_Story_Text_SlateportOutro:
 	.string "always says that.$"
 
 Brothers_Kip_Story_Text_SlateportOutro:
-	.string "TATE: Take care of it, MONKEY.\n"
-	.string "It's not good at asking, either.\p"
-	.string "…And if you go in that MUSEUM\n"
-	.string "today, be careful, okay?\p"
-	.string "Someone saw HESTON up in MAUVILLE!\n"
-	.string "If you find him, tell him to call\l"
-	.string "his cooler brother!$"
-
-Brothers_Kip_Story_Text_PawniardPCLine:
-	.string "TATE: Your party's full? You have\n"
-	.string "FRIENDS? MONKEY, I'm so proud!\p"
-	.string "I'll send it to your PC. Don't\n"
-	.string "leave it in there forever.$"
-
-Brothers_Kip_Story_Text_PawniardNoRoom:
-	.string "TATE: No room anywhere? Not even\n"
-	.string "in your BOXES?\p"
-	.string "Okay, wow. Guess this one stays\n"
-	.string "with me, then. We'll work on the\l"
-	.string "smiling.$"
+	.string "HESTON: Take care of it, KIP. It's\n"
+	.string "family now.\p"
+	.string "If you go in that MUSEUM today… …\n"
+	.string "… Never mind. Just eat something\l"
+	.string "first.\p"
+	.string "TATE's on his way up to MAUVILLE.\n"
+	.string "He never could stay away from the\l"
+	.string "lights. Let him show you around.\p"
+	.string "I should go. I've got… a lot to\n"
+	.string "do. I always do.$"
 
 Brothers_Tate_Route110_Text_MayLetsBattle:
 	.string "KIP: …CHINESE.\p"
@@ -866,15 +855,18 @@ Brothers_Tate_Story_Text_MauvilleTour1:
 	.string "with me for a bit.$"
 
 Brothers_Kip_Story_Text_MauvilleTour1:
-	.string "HESTON: …KIP?\p"
-	.string "Look at you. You're bigger than me\n"
-	.string "now. When did that happen?\p"
-	.string "I know, I know. I haven't called.\n"
-	.string "I've been… busy. I'm fine.\p"
-	.string "TATE's doing the GYMS too? Both of\n"
-	.string "you. Ha. Of course.\p"
-	.string "Come on. Walk with me for a bit.\n"
-	.string "You don't have to say anything.$"
+	.string "TATE: MONKEY! Over here!\p"
+	.string "About ROUTE 110… I'm okay. Really.\n"
+	.string "I ate three bowls of noodles and\l"
+	.string "felt a lot better.\p"
+	.string "And I heard HESTON showed you\n"
+	.string "around SLATEPORT! Did he say he's\l"
+	.string "fine? He always says he's fine.\p"
+	.string "Well, welcome to MAUVILLE! Best\n"
+	.string "city in HOENN! Everything under\l"
+	.string "one roof!\p"
+	.string "Come on. Let me show you the good\n"
+	.string "stuff!$"
 
 Brothers_Tate_Story_Text_MauvilleTour2:
 	.string "HESTON: The GAME CORNER. Mom made\n"
@@ -890,12 +882,13 @@ Brothers_Tate_Story_Text_MauvilleTour2:
 	.string "single one away.$"
 
 Brothers_Kip_Story_Text_MauvilleTour2:
-	.string "HESTON: The GAME CORNER. Mom made\n"
-	.string "me promise never to let TATE in\l"
-	.string "here.\p"
-	.string "She never worried about you. You\n"
+	.string "TATE: The GAME CORNER! Mom made\n"
+	.string "HESTON promise never to let me in\l"
+	.string "here. So naturally, it's the first\l"
+	.string "stop!\p"
+	.string "You never came in with us. You\n"
 	.string "just stood by the door and kept\l"
-	.string "watch for us.\p"
+	.string "watch.\p"
 	.string "Dad used to win us dolls. Mom\n"
 	.string "pretended to be mad, then put\l"
 	.string "every one on the shelf.\p"
@@ -919,39 +912,42 @@ Brothers_Tate_Story_Text_MauvilleTour3:
 	.string "doesn't look like it. So do I.$"
 
 Brothers_Kip_Story_Text_MauvilleTour3:
-	.string "HESTON: RYDEL's CYCLES. TATE got\n"
-	.string "his first bike here and rode it\l"
-	.string "straight into a fountain.\p"
-	.string "You pulled him out by the collar.\n"
-	.string "You were so small. You didn't even\l"
-	.string "ask for help.\p"
-	.string "…Listen. About Mom and Dad.\p"
-	.string "I was away working for the worst\n"
-	.string "of it. You two were at home. I\l"
-	.string "sent money and told myself that\l"
-	.string "counted.\p"
-	.string "They love you, KIP. Even when it\n"
-	.string "doesn't look like it. So do I.$"
+	.string "TATE: RYDEL's CYCLES! I got my\n"
+	.string "first bike here and rode it\l"
+	.string "straight into a fountain!\p"
+	.string "You pulled me out by the collar.\n"
+	.string "You were so small! You grumbled\l"
+	.string "the whole way home.\p"
+	.string "…Okay. Real talk for a second,\n"
+	.string "MONKEY. About Mom.\p"
+	.string "When I'm sad, I make jokes. When\n"
+	.string "you're sad, you go quiet. Same\l"
+	.string "thing, right?\p"
+	.string "They both love us. Even when it\n"
+	.string "doesn't look like it.\p"
+	.string "So if anything else happens, you\n"
+	.string "call me. Deal?$"
 
 Brothers_Tate_Story_Text_MauvilleGift:
 	.string "HESTON: Here. I've been holding on\n"
 	.string "to this for you.\p"
-	.string "This ONIX hatched at our old\n"
-	.string "place, way back. One day it'll be\l"
-	.string "a STEELIX.\p"
-	.string "It lives deep down in the ground.\n"
-	.string "For when you get tired of the\l"
-	.string "clouds.$"
+	.string "This FUECOCO hatched at our old\n"
+	.string "place. My first POKéMON was one,\l"
+	.string "too.\p"
+	.string "It's loud, it's always hungry, and\n"
+	.string "one day it'll sing all night long.\p"
+	.string "I have no idea why I thought of\n"
+	.string "you.$"
 
 Brothers_Kip_Story_Text_MauvilleGift:
-	.string "HESTON: Here. I've been holding on\n"
-	.string "to this for you.\p"
+	.string "TATE: Almost forgot! I got you\n"
+	.string "something!\p"
 	.string "This ONIX hatched at our old\n"
 	.string "place, way back. One day it'll be\l"
 	.string "a STEELIX.\p"
 	.string "Hard as a rock now, hard as steel\n"
-	.string "later. I have no idea why I\l"
-	.string "thought of you.$"
+	.string "later. I took one look at it and\l"
+	.string "thought, “KIP!”$"
 
 Brothers_Tate_Story_Text_MauvilleOutro:
 	.string "HESTON: Take care of it, TATE.\n"
@@ -964,22 +960,22 @@ Brothers_Tate_Story_Text_MauvilleOutro:
 	.string "do. I always do.$"
 
 Brothers_Kip_Story_Text_MauvilleOutro:
-	.string "HESTON: Take care of it, KIP. It's\n"
-	.string "family now.\p"
+	.string "TATE: Take care of it, MONKEY!\n"
+	.string "It's family now!\p"
 	.string "GANDHAR runs the GYM here. He's\n"
 	.string "known you since you were in\l"
 	.string "diapers. He's still scared of you.\p"
-	.string "I should go. I've got… a lot to\n"
-	.string "do. I always do.$"
+	.string "See you around! Higher up than\n"
+	.string "this, next time!$"
 
-Brothers_Both_Story_Text_OnixPCLine:
+Story_Text_FuecocoPCLine::
 	.string "HESTON: Full party already? Good.\n"
 	.string "It's good not to be alone out\l"
 	.string "there.\p"
 	.string "I'll send it to your PC. Say hi to\n"
 	.string "it sometime.$"
 
-Brothers_Both_Story_Text_OnixNoRoom:
+Story_Text_FuecocoNoRoom::
 	.string "HESTON: No room, even in your\n"
 	.string "BOXES?\p"
 	.string "It's okay. I'll hold on to it a\n"
