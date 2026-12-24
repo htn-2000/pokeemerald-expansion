@@ -39,6 +39,12 @@ names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
   recoil, fossils, priority moves...). No species appears twice among an area's grunts, and nobody opens with Amnesia.
 - The Mt. Chimney and Jagged Pass grunts' Numel lost Amnesia too.
 
+### Easier catching (catching.py)
+- Starters, pseudo-legendaries, legendaries, mythicals, Ultra Beasts and Paradox Pokemon are about 2.5 times
+  easier to catch per ball. A legendary with catch rate 3 is now 7, a starter 45 is now 112.
+- False Swipe is a level 1 move on 228 level-up lists (22 before), so the move relearner always offers it.
+- A Safari Zone game lasts 1,000 steps instead of 500.
+
 ## v1.1.1 - 2026-12-22 (Nery's phone calls, save-safe)
 
 - Fixed: Nery's five phone calls with family news (after badges 3, 4, 6, 7 and 8) were in the game but never
