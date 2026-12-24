@@ -1,0 +1,111 @@
+{
+ "title": "Undertow (original theme for Team Aqua grunts)",
+ "source": "aqua-source.mid",
+ "tempo_bpm": 140,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 240.0,
+ "loop_start_beat": 16,
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    9
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 118,
+   "pan": 0
+  },
+  {
+   "name": "low",
+   "from": [
+    1
+   ],
+   "program": 58,
+   "max_poly": 1,
+   "volume": 100,
+   "pan": -8
+  },
+  {
+   "name": "horn",
+   "from": [
+    2
+   ],
+   "program": 60,
+   "max_poly": 1,
+   "volume": 80,
+   "pan": 8
+  },
+  {
+   "name": "lead",
+   "from": [
+    3
+   ],
+   "program": 39,
+   "max_poly": 1,
+   "volume": 86,
+   "pan": 6
+  },
+  {
+   "name": "bass",
+   "from": [
+    7
+   ],
+   "program": 38,
+   "max_poly": 1,
+   "volume": 104,
+   "pan": 0
+  },
+  {
+   "name": "organ",
+   "from": [
+    5
+   ],
+   "program": 19,
+   "max_poly": 2,
+   "volume": 60,
+   "pan": -18
+  },
+  {
+   "name": "str",
+   "from": [
+    6
+   ],
+   "program": 44,
+   "max_poly": 1,
+   "volume": 56,
+   "pan": 18
+  },
+  {
+   "name": "chip",
+   "from": [
+    4
+   ],
+   "program": 81,
+   "max_poly": 1,
+   "volume": 46,
+   "pan": -8
+  },
+  {
+   "name": "arp",
+   "from": [
+    8
+   ],
+   "program": 80,
+   "max_poly": 1,
+   "volume": 44,
+   "pan": 24
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "max_poly": 1,
+   "volume": 64,
+   "pan": 0
+  }
+ ]
+}

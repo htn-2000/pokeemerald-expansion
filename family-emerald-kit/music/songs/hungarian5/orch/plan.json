@@ -1,0 +1,147 @@
+{
+ "title": "Brahms, Hungarian Dance No. 5 (Pokemon League halls and Elite Four rooms)",
+ "source": "source.mid",
+ "tempo_bpm": 126,
+ "beats_per_bar": 2,
+ "start_beat": 0,
+ "end_beat": 160,
+ "loop_start_beat": 0,
+ "tempo_map": [
+  [
+   0,
+   126
+  ],
+  [
+   12,
+   100
+  ],
+  [
+   14,
+   126
+  ],
+  [
+   28,
+   100
+  ],
+  [
+   30,
+   126
+  ],
+  [
+   76,
+   100
+  ],
+  [
+   78,
+   126
+  ],
+  [
+   92,
+   100
+  ],
+  [
+   94,
+   126
+  ],
+  [
+   140,
+   100
+  ],
+  [
+   142,
+   126
+  ],
+  [
+   156,
+   100
+  ],
+  [
+   158,
+   126
+  ]
+ ],
+ "transpose": 0,
+ "voicegroup": "custom_orch",
+ "tracks": [
+  {
+   "name": "solo",
+   "from": [
+    1
+   ],
+   "program": 40,
+   "volume": 112,
+   "pan": -6,
+   "max_poly": 1
+  },
+  {
+   "name": "violins",
+   "from": [
+    2
+   ],
+   "program": 41,
+   "volume": 112,
+   "pan": -8,
+   "max_poly": 1
+  },
+  {
+   "name": "cellomel",
+   "from": [
+    3
+   ],
+   "program": 42,
+   "volume": 70,
+   "pan": 10,
+   "max_poly": 1
+  },
+  {
+   "name": "flute",
+   "from": [
+    4
+   ],
+   "program": 73,
+   "volume": 84,
+   "pan": 14,
+   "max_poly": 1
+  },
+  {
+   "name": "comp",
+   "from": [
+    5
+   ],
+   "program": 45,
+   "volume": 88,
+   "pan": 16,
+   "max_poly": 2
+  },
+  {
+   "name": "bass",
+   "from": [
+    6
+   ],
+   "program": 45,
+   "volume": 112,
+   "pan": -4,
+   "max_poly": 1
+  },
+  {
+   "name": "low",
+   "from": [
+    7
+   ],
+   "program": 43,
+   "volume": 66,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "timpani",
+   "from": [
+    8
+   ],
+   "program": 47,
+   "volume": 88,
+   "pan": 0,
+   "max_poly": 1
+  }
+ ]
+}

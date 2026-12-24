@@ -1,0 +1,111 @@
+{
+ "title": "Where the Kites Go (original theme for Raiie, Gym 6), version 2",
+ "source": "raiie2-source.mid",
+ "tempo_bpm": 184,
+ "beats_per_bar": 3,
+ "start_beat": 0,
+ "end_beat": 276.0,
+ "loop_start_beat": 12,
+ "tracks": [
+  {
+   "name": "kit",
+   "from": [
+    10
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 112,
+   "pan": 0
+  },
+  {
+   "name": "timp",
+   "from": [
+    9
+   ],
+   "program": 47,
+   "max_poly": 1,
+   "volume": 120,
+   "pan": 0
+  },
+  {
+   "name": "vln",
+   "from": [
+    2
+   ],
+   "program": 41,
+   "max_poly": 1,
+   "volume": 112,
+   "pan": 10
+  },
+  {
+   "name": "tpt",
+   "from": [
+    3
+   ],
+   "program": 56,
+   "max_poly": 1,
+   "volume": 86,
+   "pan": -4
+  },
+  {
+   "name": "horn",
+   "from": [
+    4
+   ],
+   "program": 60,
+   "max_poly": 1,
+   "volume": 70,
+   "pan": -14
+  },
+  {
+   "name": "flute",
+   "from": [
+    1
+   ],
+   "program": 73,
+   "max_poly": 1,
+   "volume": 62,
+   "pan": -6
+  },
+  {
+   "name": "cello",
+   "from": [
+    5
+   ],
+   "program": 42,
+   "max_poly": 1,
+   "volume": 92,
+   "pan": -20
+  },
+  {
+   "name": "harp",
+   "from": [
+    6
+   ],
+   "program": 46,
+   "max_poly": 1,
+   "volume": 88,
+   "pan": 22
+  },
+  {
+   "name": "bass",
+   "from": [
+    8
+   ],
+   "program": 87,
+   "max_poly": 1,
+   "volume": 90,
+   "pan": 0
+  },
+  {
+   "name": "pad",
+   "from": [
+    7
+   ],
+   "program": 48,
+   "max_poly": 1,
+   "volume": 58,
+   "pan": 16
+  }
+ ]
+}

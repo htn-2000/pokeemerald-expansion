@@ -5131,9 +5131,6 @@ u16 GetBattleBGM(void)
             trainerClass = GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA);
 
         if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLACE) // add-song.py: TRAINER_WALLACE
-            return MUS_NIMROD;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
          && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAXIE_MT_CHIMNEY) // add-song.py: TRAINER_MAXIE_MT_CHIMNEY
             return MUS_RACH2;
         if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
@@ -5143,104 +5140,11 @@ u16 GetBattleBGM(void)
          && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAXIE_MOSSDEEP) // add-song.py: TRAINER_MAXIE_MOSSDEEP
             return MUS_RACH2;
         if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_QUOC_SKY_PILLAR) // add-song.py: TRAINER_QUOC_SKY_PILLAR
+            return MUS_RACH2;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
          && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ARCHIE) // add-song.py: TRAINER_ARCHIE
             return MUS_PASSACAGLIA;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_LILYCOVE_MUDKIP) // add-song.py: TRAINER_BRENDAN_LILYCOVE_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_LILYCOVE_TORCHIC) // add-song.py: TRAINER_BRENDAN_LILYCOVE_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_LILYCOVE_TREECKO) // add-song.py: TRAINER_BRENDAN_LILYCOVE_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_103_MUDKIP) // add-song.py: TRAINER_BRENDAN_ROUTE_103_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_103_TORCHIC) // add-song.py: TRAINER_BRENDAN_ROUTE_103_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_103_TREECKO) // add-song.py: TRAINER_BRENDAN_ROUTE_103_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_110_MUDKIP) // add-song.py: TRAINER_BRENDAN_ROUTE_110_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_110_TORCHIC) // add-song.py: TRAINER_BRENDAN_ROUTE_110_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_110_TREECKO) // add-song.py: TRAINER_BRENDAN_ROUTE_110_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_119_MUDKIP) // add-song.py: TRAINER_BRENDAN_ROUTE_119_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_119_TORCHIC) // add-song.py: TRAINER_BRENDAN_ROUTE_119_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_119_TREECKO) // add-song.py: TRAINER_BRENDAN_ROUTE_119_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_RUSTBORO_MUDKIP) // add-song.py: TRAINER_BRENDAN_RUSTBORO_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_RUSTBORO_TORCHIC) // add-song.py: TRAINER_BRENDAN_RUSTBORO_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_RUSTBORO_TREECKO) // add-song.py: TRAINER_BRENDAN_RUSTBORO_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_LILYCOVE_MUDKIP) // add-song.py: TRAINER_MAY_LILYCOVE_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_LILYCOVE_TORCHIC) // add-song.py: TRAINER_MAY_LILYCOVE_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_LILYCOVE_TREECKO) // add-song.py: TRAINER_MAY_LILYCOVE_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_103_MUDKIP) // add-song.py: TRAINER_MAY_ROUTE_103_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_103_TORCHIC) // add-song.py: TRAINER_MAY_ROUTE_103_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_103_TREECKO) // add-song.py: TRAINER_MAY_ROUTE_103_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_110_MUDKIP) // add-song.py: TRAINER_MAY_ROUTE_110_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_110_TORCHIC) // add-song.py: TRAINER_MAY_ROUTE_110_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_110_TREECKO) // add-song.py: TRAINER_MAY_ROUTE_110_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_119_MUDKIP) // add-song.py: TRAINER_MAY_ROUTE_119_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_119_TORCHIC) // add-song.py: TRAINER_MAY_ROUTE_119_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_119_TREECKO) // add-song.py: TRAINER_MAY_ROUTE_119_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_RUSTBORO_MUDKIP) // add-song.py: TRAINER_MAY_RUSTBORO_MUDKIP
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_RUSTBORO_TORCHIC) // add-song.py: TRAINER_MAY_RUSTBORO_TORCHIC
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_RUSTBORO_TREECKO) // add-song.py: TRAINER_MAY_RUSTBORO_TREECKO
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_MAUVILLE) // add-song.py: TRAINER_WALLY_MAUVILLE
-            return MUS_NOCTURNE20;
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
-         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_VR_1) // add-song.py: TRAINER_WALLY_VR_1
-            return MUS_NOCTURNE20;
         if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
          && TRAINER_BATTLE_PARAM.opponentA == TRAINER_TABITHA_MT_CHIMNEY) // add-song.py: TRAINER_TABITHA_MT_CHIMNEY
             return MUS_VS_TOMAS;
@@ -5271,6 +5175,225 @@ u16 GetBattleBGM(void)
         if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
          && TRAINER_BATTLE_PARAM.opponentA == TRAINER_DRAKE) // add-song.py: TRAINER_DRAKE
             return MUS_VS_KIP;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ROXANNE_1) // add-song.py: TRAINER_ROXANNE_1
+            return MUS_VS_SALMAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ROXANNE_2) // add-song.py: TRAINER_ROXANNE_2
+            return MUS_VS_SALMAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ROXANNE_3) // add-song.py: TRAINER_ROXANNE_3
+            return MUS_VS_SALMAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ROXANNE_4) // add-song.py: TRAINER_ROXANNE_4
+            return MUS_VS_SALMAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ROXANNE_5) // add-song.py: TRAINER_ROXANNE_5
+            return MUS_VS_SALMAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRAWLY_1) // add-song.py: TRAINER_BRAWLY_1
+            return MUS_VS_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRAWLY_2) // add-song.py: TRAINER_BRAWLY_2
+            return MUS_VS_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRAWLY_3) // add-song.py: TRAINER_BRAWLY_3
+            return MUS_VS_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRAWLY_4) // add-song.py: TRAINER_BRAWLY_4
+            return MUS_VS_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRAWLY_5) // add-song.py: TRAINER_BRAWLY_5
+            return MUS_VS_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WATTSON_1) // add-song.py: TRAINER_WATTSON_1
+            return MUS_VS_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WATTSON_2) // add-song.py: TRAINER_WATTSON_2
+            return MUS_VS_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WATTSON_3) // add-song.py: TRAINER_WATTSON_3
+            return MUS_VS_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WATTSON_4) // add-song.py: TRAINER_WATTSON_4
+            return MUS_VS_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WATTSON_5) // add-song.py: TRAINER_WATTSON_5
+            return MUS_VS_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_FLANNERY_1) // add-song.py: TRAINER_FLANNERY_1
+            return MUS_VS_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_FLANNERY_2) // add-song.py: TRAINER_FLANNERY_2
+            return MUS_VS_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_FLANNERY_3) // add-song.py: TRAINER_FLANNERY_3
+            return MUS_VS_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_FLANNERY_4) // add-song.py: TRAINER_FLANNERY_4
+            return MUS_VS_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_FLANNERY_5) // add-song.py: TRAINER_FLANNERY_5
+            return MUS_VS_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_NORMAN_1) // add-song.py: TRAINER_NORMAN_1
+            return MUS_VS_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_NORMAN_2) // add-song.py: TRAINER_NORMAN_2
+            return MUS_VS_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_NORMAN_3) // add-song.py: TRAINER_NORMAN_3
+            return MUS_VS_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_NORMAN_4) // add-song.py: TRAINER_NORMAN_4
+            return MUS_VS_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_NORMAN_5) // add-song.py: TRAINER_NORMAN_5
+            return MUS_VS_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WINONA_1) // add-song.py: TRAINER_WINONA_1
+            return MUS_VS_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WINONA_2) // add-song.py: TRAINER_WINONA_2
+            return MUS_VS_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WINONA_3) // add-song.py: TRAINER_WINONA_3
+            return MUS_VS_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WINONA_4) // add-song.py: TRAINER_WINONA_4
+            return MUS_VS_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WINONA_5) // add-song.py: TRAINER_WINONA_5
+            return MUS_VS_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_TATE_AND_LIZA_1) // add-song.py: TRAINER_TATE_AND_LIZA_1
+            return MUS_VS_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_TATE_AND_LIZA_2) // add-song.py: TRAINER_TATE_AND_LIZA_2
+            return MUS_VS_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_TATE_AND_LIZA_3) // add-song.py: TRAINER_TATE_AND_LIZA_3
+            return MUS_VS_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_TATE_AND_LIZA_4) // add-song.py: TRAINER_TATE_AND_LIZA_4
+            return MUS_VS_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_TATE_AND_LIZA_5) // add-song.py: TRAINER_TATE_AND_LIZA_5
+            return MUS_VS_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JUAN_1) // add-song.py: TRAINER_JUAN_1
+            return MUS_VS_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JUAN_2) // add-song.py: TRAINER_JUAN_2
+            return MUS_VS_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JUAN_3) // add-song.py: TRAINER_JUAN_3
+            return MUS_VS_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JUAN_4) // add-song.py: TRAINER_JUAN_4
+            return MUS_VS_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JUAN_5) // add-song.py: TRAINER_JUAN_5
+            return MUS_VS_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_103_MUDKIP) // add-song.py: TRAINER_BRENDAN_ROUTE_103_MUDKIP
+            return MUS_RIVAL_ADVENTURE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_103_TORCHIC) // add-song.py: TRAINER_BRENDAN_ROUTE_103_TORCHIC
+            return MUS_RIVAL_ADVENTURE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_103_TREECKO) // add-song.py: TRAINER_BRENDAN_ROUTE_103_TREECKO
+            return MUS_RIVAL_ADVENTURE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_103_MUDKIP) // add-song.py: TRAINER_MAY_ROUTE_103_MUDKIP
+            return MUS_RIVAL_ADVENTURE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_103_TORCHIC) // add-song.py: TRAINER_MAY_ROUTE_103_TORCHIC
+            return MUS_RIVAL_ADVENTURE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_103_TREECKO) // add-song.py: TRAINER_MAY_ROUTE_103_TREECKO
+            return MUS_RIVAL_ADVENTURE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_RUSTBORO_MUDKIP) // add-song.py: TRAINER_BRENDAN_RUSTBORO_MUDKIP
+            return MUS_RIVAL_GLUTTONY;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_RUSTBORO_TORCHIC) // add-song.py: TRAINER_BRENDAN_RUSTBORO_TORCHIC
+            return MUS_RIVAL_GLUTTONY;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_RUSTBORO_TREECKO) // add-song.py: TRAINER_BRENDAN_RUSTBORO_TREECKO
+            return MUS_RIVAL_GLUTTONY;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_RUSTBORO_MUDKIP) // add-song.py: TRAINER_MAY_RUSTBORO_MUDKIP
+            return MUS_RIVAL_GLUTTONY;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_RUSTBORO_TORCHIC) // add-song.py: TRAINER_MAY_RUSTBORO_TORCHIC
+            return MUS_RIVAL_GLUTTONY;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_RUSTBORO_TREECKO) // add-song.py: TRAINER_MAY_RUSTBORO_TREECKO
+            return MUS_RIVAL_GLUTTONY;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_110_MUDKIP) // add-song.py: TRAINER_BRENDAN_ROUTE_110_MUDKIP
+            return MUS_RIVAL_SADNESS;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_110_TORCHIC) // add-song.py: TRAINER_BRENDAN_ROUTE_110_TORCHIC
+            return MUS_RIVAL_SADNESS;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_110_TREECKO) // add-song.py: TRAINER_BRENDAN_ROUTE_110_TREECKO
+            return MUS_RIVAL_SADNESS;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_110_MUDKIP) // add-song.py: TRAINER_MAY_ROUTE_110_MUDKIP
+            return MUS_RIVAL_SADNESS;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_110_TORCHIC) // add-song.py: TRAINER_MAY_ROUTE_110_TORCHIC
+            return MUS_RIVAL_SADNESS;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_110_TREECKO) // add-song.py: TRAINER_MAY_ROUTE_110_TREECKO
+            return MUS_RIVAL_SADNESS;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_MAUVILLE) // add-song.py: TRAINER_WALLY_MAUVILLE
+            return MUS_RIVAL_ENVY;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_119_MUDKIP) // add-song.py: TRAINER_BRENDAN_ROUTE_119_MUDKIP
+            return MUS_RIVAL_ANGER;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_119_TORCHIC) // add-song.py: TRAINER_BRENDAN_ROUTE_119_TORCHIC
+            return MUS_RIVAL_ANGER;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_ROUTE_119_TREECKO) // add-song.py: TRAINER_BRENDAN_ROUTE_119_TREECKO
+            return MUS_RIVAL_ANGER;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_119_MUDKIP) // add-song.py: TRAINER_MAY_ROUTE_119_MUDKIP
+            return MUS_RIVAL_ANGER;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_119_TORCHIC) // add-song.py: TRAINER_MAY_ROUTE_119_TORCHIC
+            return MUS_RIVAL_ANGER;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_ROUTE_119_TREECKO) // add-song.py: TRAINER_MAY_ROUTE_119_TREECKO
+            return MUS_RIVAL_ANGER;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_LILYCOVE_MUDKIP) // add-song.py: TRAINER_BRENDAN_LILYCOVE_MUDKIP
+            return MUS_RIVAL_ISOLATION;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_LILYCOVE_TORCHIC) // add-song.py: TRAINER_BRENDAN_LILYCOVE_TORCHIC
+            return MUS_RIVAL_ISOLATION;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDAN_LILYCOVE_TREECKO) // add-song.py: TRAINER_BRENDAN_LILYCOVE_TREECKO
+            return MUS_RIVAL_ISOLATION;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_LILYCOVE_MUDKIP) // add-song.py: TRAINER_MAY_LILYCOVE_MUDKIP
+            return MUS_RIVAL_ISOLATION;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_LILYCOVE_TORCHIC) // add-song.py: TRAINER_MAY_LILYCOVE_TORCHIC
+            return MUS_RIVAL_ISOLATION;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAY_LILYCOVE_TREECKO) // add-song.py: TRAINER_MAY_LILYCOVE_TREECKO
+            return MUS_RIVAL_ISOLATION;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_VR_1) // add-song.py: TRAINER_WALLY_VR_1
+            return MUS_RIVAL_AMBITION;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLACE) // add-song.py: TRAINER_WALLACE
+            return MUS_RIVAL_CHAMPION;
         if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
          && trainerClass == TRAINER_CLASS_TEAM_MAGMA) // add-song.py class: TRAINER_CLASS_TEAM_MAGMA
             return MUS_VS_MAGMA;

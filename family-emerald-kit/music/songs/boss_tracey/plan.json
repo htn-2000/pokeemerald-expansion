@@ -1,0 +1,142 @@
+{
+ "title": "Tracey: Scheherazade, boss remix",
+ "source": "boss_tracey-source.mid",
+ "tempo_bpm": 176,
+ "beats_per_bar": 6,
+ "start_beat": 0,
+ "end_beat": 228,
+ "loop_start_beat": 0,
+ "voicegroup": "custom_boss",
+ "tempo_map": [
+  [
+   36,
+   120
+  ],
+  [
+   48,
+   176
+  ],
+  [
+   84,
+   132
+  ],
+  [
+   96,
+   176
+  ],
+  [
+   144,
+   112
+  ],
+  [
+   150,
+   176
+  ],
+  [
+   216,
+   104
+  ]
+ ],
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    1
+   ],
+   "program": 0,
+   "volume": 118,
+   "pan": 0,
+   "max_poly": 2
+  },
+  {
+   "name": "solo",
+   "from": [
+    2
+   ],
+   "program": 40,
+   "volume": 124,
+   "pan": -6,
+   "max_poly": 1
+  },
+  {
+   "name": "horn",
+   "from": [
+    3
+   ],
+   "program": 60,
+   "volume": 108,
+   "pan": 8,
+   "max_poly": 1
+  },
+  {
+   "name": "lead",
+   "from": [
+    4
+   ],
+   "program": 39,
+   "volume": 98,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "bass",
+   "from": [
+    5
+   ],
+   "program": 38,
+   "volume": 92,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "celli",
+   "from": [
+    6
+   ],
+   "program": 42,
+   "volume": 104,
+   "pan": -14,
+   "max_poly": 1
+  },
+  {
+   "name": "violins",
+   "from": [
+    7
+   ],
+   "program": 41,
+   "volume": 100,
+   "pan": 14,
+   "max_poly": 1
+  },
+  {
+   "name": "guitar",
+   "from": [
+    8
+   ],
+   "program": 30,
+   "volume": 84,
+   "pan": -4,
+   "max_poly": 1
+  },
+  {
+   "name": "harp",
+   "from": [
+    9
+   ],
+   "program": 46,
+   "volume": 92,
+   "pan": 18,
+   "max_poly": 3
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "volume": 84,
+   "pan": -12,
+   "max_poly": 1
+  }
+ ]
+}

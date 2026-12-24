@@ -1,0 +1,103 @@
+{
+ "title": "Gershwin, Rhapsody in Blue, relaxed town version",
+ "source": "source.mid",
+ "tempo_bpm": 104,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 156,
+ "loop_start_beat": 8,
+ "transpose": 0,
+ "voicegroup": "custom_orch2",
+ "tracks": [
+  {
+   "name": "clarinet",
+   "from": [
+    1
+   ],
+   "program": 71,
+   "volume": 104,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "piano",
+   "from": [
+    2
+   ],
+   "program": 1,
+   "volume": 112,
+   "pan": 6,
+   "max_poly": 3
+  },
+  {
+   "name": "trumpet",
+   "from": [
+    3
+   ],
+   "program": 59,
+   "volume": 96,
+   "pan": -10,
+   "max_poly": 1
+  },
+  {
+   "name": "sax",
+   "from": [
+    4
+   ],
+   "program": 66,
+   "volume": 100,
+   "pan": -10,
+   "max_poly": 2
+  },
+  {
+   "name": "strings",
+   "from": [
+    5
+   ],
+   "program": 48,
+   "volume": 86,
+   "pan": 18,
+   "max_poly": 2
+  },
+  {
+   "name": "comp",
+   "from": [
+    6
+   ],
+   "program": 1,
+   "volume": 96,
+   "pan": -14,
+   "max_poly": 2
+  },
+  {
+   "name": "bass",
+   "from": [
+    7
+   ],
+   "program": 45,
+   "volume": 127,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "low",
+   "from": [
+    8
+   ],
+   "program": 87,
+   "volume": 46,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "hats",
+   "from": [
+    9
+   ],
+   "program": 127,
+   "volume": 20,
+   "pan": 12,
+   "max_poly": 1
+  }
+ ]
+}

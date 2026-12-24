@@ -1,0 +1,111 @@
+{
+ "title": "Pressure Line (original theme for Seafloor Cavern), version 3",
+ "source": "cavern3-source.mid",
+ "tempo_bpm": 118,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 208.0,
+ "loop_start_beat": 0,
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    9
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 116,
+   "pan": 0
+  },
+  {
+   "name": "bass",
+   "from": [
+    7
+   ],
+   "program": 38,
+   "max_poly": 1,
+   "volume": 106,
+   "pan": 0
+  },
+  {
+   "name": "lead",
+   "from": [
+    1
+   ],
+   "program": 39,
+   "max_poly": 1,
+   "volume": 72,
+   "pan": 8
+  },
+  {
+   "name": "harm",
+   "from": [
+    2
+   ],
+   "program": 39,
+   "max_poly": 1,
+   "volume": 42,
+   "pan": -12
+  },
+  {
+   "name": "line",
+   "from": [
+    3
+   ],
+   "program": 48,
+   "max_poly": 1,
+   "volume": 62,
+   "pan": -18
+  },
+  {
+   "name": "choir",
+   "from": [
+    6
+   ],
+   "program": 52,
+   "max_poly": 1,
+   "volume": 54,
+   "pan": 16
+  },
+  {
+   "name": "bell",
+   "from": [
+    4
+   ],
+   "program": 14,
+   "max_poly": 1,
+   "volume": 64,
+   "pan": 10
+  },
+  {
+   "name": "chip",
+   "from": [
+    5
+   ],
+   "program": 81,
+   "max_poly": 1,
+   "volume": 50,
+   "pan": -6
+  },
+  {
+   "name": "arp",
+   "from": [
+    8
+   ],
+   "program": 80,
+   "max_poly": 1,
+   "volume": 44,
+   "pan": 24
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "max_poly": 1,
+   "volume": 68,
+   "pan": 0
+  }
+ ]
+}

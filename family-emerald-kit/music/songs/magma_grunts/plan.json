@@ -1,0 +1,111 @@
+{
+ "title": "Prelude in Overdrive (Rachmaninoff Op. 23 No. 5 remix for Team Magma grunts)",
+ "source": "magma-source.mid",
+ "tempo_bpm": 126,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 268.0,
+ "loop_start_beat": 0,
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    8
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 116,
+   "pan": 0
+  },
+  {
+   "name": "mel",
+   "from": [
+    2
+   ],
+   "program": 1,
+   "max_poly": 1,
+   "volume": 104,
+   "pan": 8
+  },
+  {
+   "name": "piano",
+   "from": [
+    4
+   ],
+   "program": 1,
+   "max_poly": 2,
+   "volume": 72,
+   "pan": -14
+  },
+  {
+   "name": "lead",
+   "from": [
+    1
+   ],
+   "program": 39,
+   "max_poly": 1,
+   "volume": 88,
+   "pan": 6
+  },
+  {
+   "name": "bass",
+   "from": [
+    6
+   ],
+   "program": 38,
+   "max_poly": 1,
+   "volume": 104,
+   "pan": 0
+  },
+  {
+   "name": "timp",
+   "from": [
+    9
+   ],
+   "program": 47,
+   "max_poly": 1,
+   "volume": 90,
+   "pan": 0
+  },
+  {
+   "name": "pad",
+   "from": [
+    5
+   ],
+   "program": 48,
+   "max_poly": 2,
+   "volume": 46,
+   "pan": 18
+  },
+  {
+   "name": "body",
+   "from": [
+    3
+   ],
+   "program": 81,
+   "max_poly": 1,
+   "volume": 46,
+   "pan": -8
+  },
+  {
+   "name": "arp",
+   "from": [
+    7
+   ],
+   "program": 80,
+   "max_poly": 1,
+   "volume": 44,
+   "pan": 24
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "max_poly": 1,
+   "volume": 64,
+   "pan": 0
+  }
+ ]
+}

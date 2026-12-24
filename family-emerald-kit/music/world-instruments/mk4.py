@@ -1,0 +1,4 @@
+from mk2 import plan
+plan('magma','Prelude in Overdrive (Rachmaninoff Op. 23 No. 5 remix for Team Magma grunts)',126,0,[('drums',0,116,0,1),('mel',1,104,8,1),('piano',1,72,-14,2),('lead',39,88,6,1),('bass',38,104,0,1),('timp',47,90,0,1),('pad',48,46,18,2),('body',81,46,-8,1),('arp',80,44,24,1),('hats',127,64,0,1)])
+plan('aqua','Undertow (original theme for Team Aqua grunts)',140,16,[('drums',0,118,0,1),('low',58,100,-8,1),('horn',60,80,8,1),('lead',39,86,6,1),('bass',38,104,0,1),('organ',19,60,-18,2),('str',44,56,18,1),('chip',81,46,-8,1),('arp',80,44,24,1),('hats',127,64,0,1)])
+plan('nery','The House Is Mine (original theme for Nery, Elite Four, 2.0)',98,8,[('drums',0,120,0,1),('tpt',56,96,-6,1),('syn',39,70,8,1),('gtr',24,104,-14,1),('piano',1,62,20,2),('bass',38,104,0,1),('perc',0,104,-20,1),('chug',63,56,14,1),('chip',81,44,-8,1),('hats',127,60,0,1)])

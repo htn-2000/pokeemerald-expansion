@@ -594,6 +594,24 @@ gSongTable::
 	song mus_shoal_cave_neptune, MUSIC_PLAYER_BGM, 0
 	song mus_victory_road_zarathustra, MUSIC_PLAYER_BGM, 0
 	song mus_league_hungarian5, MUSIC_PLAYER_BGM, 0
+	song mus_vs_salman, MUSIC_PLAYER_BGM, 0
+	song mus_vs_brian, MUSIC_PLAYER_BGM, 0
+	song mus_vs_gandhar, MUSIC_PLAYER_BGM, 0
+	song mus_vs_natalyn, MUSIC_PLAYER_BGM, 0
+	song mus_vs_max, MUSIC_PLAYER_BGM, 0
+	song mus_vs_raiie, MUSIC_PLAYER_BGM, 0
+	song mus_vs_myko_tiff, MUSIC_PLAYER_BGM, 0
+	song mus_vs_meggie, MUSIC_PLAYER_BGM, 0
+	song mus_seafloor_cavern_depths, MUSIC_PLAYER_BGM, 0
+	song mus_rival_adventure, MUSIC_PLAYER_BGM, 0
+	song mus_rival_gluttony, MUSIC_PLAYER_BGM, 0
+	song mus_rival_sadness, MUSIC_PLAYER_BGM, 0
+	song mus_rival_envy, MUSIC_PLAYER_BGM, 0
+	song mus_rival_anger, MUSIC_PLAYER_BGM, 0
+	song mus_rival_isolation, MUSIC_PLAYER_BGM, 0
+	song mus_rival_ambition, MUSIC_PLAYER_BGM, 0
+	song mus_rival_champion, MUSIC_PLAYER_BGM, 0
+	song mus_vs_nery, MUSIC_PLAYER_BGM, 0
 	song ph_trap_blend, MUSIC_PLAYER_SE2, 2
 	song ph_trap_held, MUSIC_PLAYER_SE2, 2
 	song ph_trap_solo, MUSIC_PLAYER_SE2, 2

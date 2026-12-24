@@ -1,0 +1,149 @@
+{
+ "title": "Porch Light (original theme for G. Sandy, Elite Four), version 3",
+ "source": "gsandy3-source.mid",
+ "tempo_bpm": 104,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 200.0,
+ "loop_start_beat": 8,
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    9
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 110,
+   "pan": 0
+  },
+  {
+   "name": "gallop",
+   "from": [
+    8
+   ],
+   "program": 116,
+   "max_poly": 1,
+   "volume": 118,
+   "pan": 0
+  },
+  {
+   "name": "fid",
+   "from": [
+    2
+   ],
+   "program": 40,
+   "max_poly": 1,
+   "volume": 80,
+   "pan": 10
+  },
+  {
+   "name": "tpt",
+   "from": [
+    1
+   ],
+   "program": 56,
+   "max_poly": 1,
+   "volume": 70,
+   "pan": -8
+  },
+  {
+   "name": "gtr",
+   "from": [
+    5
+   ],
+   "program": 24,
+   "max_poly": 2,
+   "volume": 104,
+   "pan": -16
+  },
+  {
+   "name": "harm",
+   "from": [
+    3
+   ],
+   "program": 22,
+   "max_poly": 1,
+   "volume": 68,
+   "pan": 8
+  },
+  {
+   "name": "whis",
+   "from": [
+    4
+   ],
+   "program": 78,
+   "max_poly": 1,
+   "volume": 30,
+   "pan": 4
+  },
+  {
+   "name": "choir",
+   "from": [
+    7
+   ],
+   "program": 52,
+   "max_poly": 1,
+   "volume": 74,
+   "pan": 18
+  },
+  {
+   "name": "bass",
+   "from": [
+    6
+   ],
+   "program": 87,
+   "max_poly": 1,
+   "volume": 84,
+   "pan": 0
+  },
+  {
+   "name": "bell",
+   "from": [
+    10
+   ],
+   "program": 14,
+   "max_poly": 1,
+   "volume": 60,
+   "pan": 24
+  }
+ ],
+ "tempo_map": [
+  [
+   8.05,
+   104
+  ],
+  [
+   72,
+   100
+  ],
+  [
+   88,
+   96
+  ],
+  [
+   136,
+   98
+  ],
+  [
+   148,
+   92
+  ],
+  [
+   150,
+   84
+  ],
+  [
+   152,
+   90
+  ],
+  [
+   184,
+   86
+  ],
+  [
+   196,
+   80
+  ]
+ ]
+}

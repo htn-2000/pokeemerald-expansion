@@ -1,0 +1,113 @@
+{
+ "title": "Quoc: Rachmaninoff Concerto No. 2, boss remix",
+ "source": "boss_quoc-source.mid",
+ "tempo_bpm": 138,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 220,
+ "loop_start_beat": 0,
+ "voicegroup": "custom_boss",
+ "tempo_map": [],
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    1
+   ],
+   "program": 0,
+   "volume": 120,
+   "pan": 0,
+   "max_poly": 2
+  },
+  {
+   "name": "violins",
+   "from": [
+    2
+   ],
+   "program": 41,
+   "volume": 114,
+   "pan": 8,
+   "max_poly": 1
+  },
+  {
+   "name": "horn",
+   "from": [
+    3
+   ],
+   "program": 60,
+   "volume": 100,
+   "pan": -18,
+   "max_poly": 1
+  },
+  {
+   "name": "lead",
+   "from": [
+    4
+   ],
+   "program": 39,
+   "volume": 92,
+   "pan": 6,
+   "max_poly": 1
+  },
+  {
+   "name": "bass",
+   "from": [
+    5
+   ],
+   "program": 38,
+   "volume": 92,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "piano",
+   "from": [
+    6
+   ],
+   "program": 1,
+   "volume": 112,
+   "pan": 12,
+   "max_poly": 3
+  },
+  {
+   "name": "guitar",
+   "from": [
+    7
+   ],
+   "program": 30,
+   "volume": 86,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "celli",
+   "from": [
+    8
+   ],
+   "program": 42,
+   "volume": 92,
+   "pan": -12,
+   "max_poly": 1
+  },
+  {
+   "name": "pbass",
+   "from": [
+    9
+   ],
+   "program": 1,
+   "volume": 116,
+   "pan": -6,
+   "max_poly": 1
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "volume": 84,
+   "pan": -14,
+   "max_poly": 1
+  }
+ ]
+}

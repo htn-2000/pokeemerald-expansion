@@ -1,0 +1,111 @@
+{
+ "title": "Rain on Glass (original theme for Meggie, Gym 8)",
+ "source": "meggie-source.mid",
+ "tempo_bpm": 134,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 208.0,
+ "loop_start_beat": 8,
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    8
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 118,
+   "pan": 0
+  },
+  {
+   "name": "piano",
+   "from": [
+    1
+   ],
+   "program": 1,
+   "max_poly": 1,
+   "volume": 112,
+   "pan": 6
+  },
+  {
+   "name": "pno",
+   "from": [
+    2
+   ],
+   "program": 1,
+   "max_poly": 1,
+   "volume": 78,
+   "pan": -16
+  },
+  {
+   "name": "lead",
+   "from": [
+    3
+   ],
+   "program": 39,
+   "max_poly": 1,
+   "volume": 82,
+   "pan": 6
+  },
+  {
+   "name": "bass",
+   "from": [
+    7
+   ],
+   "program": 38,
+   "max_poly": 1,
+   "volume": 108,
+   "pan": 0
+  },
+  {
+   "name": "pluck",
+   "from": [
+    5
+   ],
+   "program": 12,
+   "max_poly": 1,
+   "volume": 84,
+   "pan": 18
+  },
+  {
+   "name": "choir",
+   "from": [
+    6
+   ],
+   "program": 52,
+   "max_poly": 1,
+   "volume": 64,
+   "pan": -10
+  },
+  {
+   "name": "perc",
+   "from": [
+    9
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 80,
+   "pan": 22
+  },
+  {
+   "name": "chip",
+   "from": [
+    4
+   ],
+   "program": 81,
+   "max_poly": 1,
+   "volume": 44,
+   "pan": -8
+  },
+  {
+   "name": "arp",
+   "from": [
+    10
+   ],
+   "program": 80,
+   "max_poly": 1,
+   "volume": 42,
+   "pan": 24
+  }
+ ]
+}

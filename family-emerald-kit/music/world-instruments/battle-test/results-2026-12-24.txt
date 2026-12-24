@@ -1,0 +1,110 @@
+Salman-ko-8          n8 turns  3   60s lag  0.9% worst-third-sec 6/20 sound 17.6/36.0% cut(music 0 fx 0) refused 0 fxOnChip  18% full  11%
+    
+Salman-new-5         n5 turns  9  120s lag  1.3% worst-third-sec 7/20 sound 14.4/24.6% cut(music 18 fx 7) refused 56 fxOnChip  20% full  61%
+    
+Salman-ko-now        n5 turns  3   60s lag  0.9% worst-third-sec 6/20 sound 17.7/31.6% cut(music 0 fx 2) refused 23 fxOnChip  14% full  64%
+    
+Salman-now-5         n5 turns  8  120s lag  1.4% worst-third-sec 7/20 sound 16.9/25.4% cut(music 0 fx 0) refused 7 fxOnChip  21% full  65%
+    
+Salman-new-8         n8 turns 10  120s lag  1.4% worst-third-sec 8/20 sound 18.0/31.6% cut(music 3 fx 0) refused 0 fxOnChip  19% full  27%
+    
+Brian-ko-8           n8 turns  2   60s lag  0.7% worst-third-sec 5/20 sound 15.8/36.8% cut(music 0 fx 0) refused 0 fxOnChip  12% full   1%
+    
+Brian-new-8          n8 turns  7  120s lag  1.0% worst-third-sec 7/20 sound 14.5/28.9% cut(music 0 fx 0) refused 0 fxOnChip  17% full   2%
+    
+Brian-new-5          n5 turns  9  120s lag  1.0% worst-third-sec 6/20 sound 12.8/23.2% cut(music 3 fx 2) refused 5 fxOnChip  15% full  27%
+    
+Brian-now-5          n5 turns  9  120s lag  1.2% worst-third-sec 7/20 sound 16.7/25.4% cut(music 0 fx 0) refused 6 fxOnChip  15% full  65%
+    
+Brian-ko-now         n5 turns  3   60s lag  0.8% worst-third-sec 5/20 sound 17.8/31.6% cut(music 0 fx 3) refused 36 fxOnChip  12% full  64%
+    
+Gandhar-ko-8         n8 turns  2   36s lag  1.5% worst-third-sec 16/20 sound 18.7/35.5% cut(music 0 fx 0) refused 3 fxOnChip   8% full  25%
+    
+Gandhar-new-5        n5 turns 12  120s lag  1.7% worst-third-sec 7/20 sound 15.2/23.7% cut(music 1 fx 9) refused 170 fxOnChip  12% full  72%
+    
+Gandhar-now-5        n5 turns 12  120s lag  1.6% worst-third-sec 7/20 sound 16.7/25.4% cut(music 0 fx 0) refused 4 fxOnChip  12% full  63%
+    
+Gandhar-new-8        n8 turns 11  120s lag  1.6% worst-third-sec 8/20 sound 19.4/31.1% cut(music 0 fx 0) refused 0 fxOnChip  12% full  29%
+    
+Gandhar-ko-now       n5 turns  2   60s lag  0.8% worst-third-sec 6/20 sound 17.8/30.7% cut(music 0 fx 3) refused 24 fxOnChip  11% full  64%
+    
+Natalyn-new-8        n8 turns 11  120s lag  1.6% worst-third-sec 7/20 sound 21.8/33.3% cut(music 0 fx 0) refused 0 fxOnChip  21% full  34%
+    
+Natalyn-ko-8         n8 turns  2   60s lag  0.8% worst-third-sec 6/20 sound 23.4/39.9% cut(music 0 fx 0) refused 1 fxOnChip  12% full  39%
+    
+Natalyn-new-5        n5 turns  9  120s lag  1.5% worst-third-sec 7/20 sound 17.2/24.6% cut(music 29 fx 4) refused 92 fxOnChip  23% full  75%
+    
+Natalyn-now-5        n5 turns  9  120s lag  1.5% worst-third-sec 7/20 sound 16.9/25.0% cut(music 0 fx 0) refused 6 fxOnChip  23% full  68%
+    
+Natalyn-ko-now       n5 turns  2   60s lag  0.8% worst-third-sec 6/20 sound 18.1/31.1% cut(music 0 fx 3) refused 26 fxOnChip  12% full  68%
+    
+Max-new-8            n8 turns 10  120s lag  1.6% worst-third-sec 8/20 sound 20.3/32.0% cut(music 0 fx 0) refused 21 fxOnChip  14% full  40%
+    
+Max-ko-8             n8 turns  2   60s lag  0.8% worst-third-sec 6/20 sound 18.8/38.6% cut(music 0 fx 0) refused 0 fxOnChip  14% full  21%
+    
+Max-new-5            n5 turns  9  120s lag  1.5% worst-third-sec 7/20 sound 15.3/24.1% cut(music 0 fx 16) refused 104 fxOnChip  14% full  62%
+    
+Max-now-5            n5 turns 12  120s lag  1.8% worst-third-sec 8/20 sound 16.8/25.4% cut(music 0 fx 0) refused 8 fxOnChip  15% full  64%
+    
+Max-ko-now           n5 turns  2   60s lag  0.8% worst-third-sec 6/20 sound 17.7/31.6% cut(music 0 fx 2) refused 19 fxOnChip  14% full  66%
+    
+Raiie-new-5          n5 turns 10  120s lag  1.6% worst-third-sec 7/20 sound 16.8/25.0% cut(music 9 fx 7) refused 554 fxOnChip  19% full  92%
+    
+Raiie-now-5          n5 turns 11  120s lag  1.6% worst-third-sec 7/20 sound 16.9/25.4% cut(music 0 fx 1) refused 7 fxOnChip  19% full  67%
+    
+Raiie-ko-8           n8 turns  3   60s lag  1.1% worst-third-sec 7/20 sound 25.3/39.5% cut(music 6 fx 1) refused 30 fxOnChip  13% full  78%
+    
+Raiie-new-8          n8 turns 10  120s lag  1.6% worst-third-sec 9/20 sound 24.2/38.2% cut(music 4 fx 2) refused 42 fxOnChip  15% full  78%
+    
+Raiie-ko-now         n5 turns  3   60s lag  1.0% worst-third-sec 7/20 sound 17.9/30.7% cut(music 0 fx 6) refused 18 fxOnChip  12% full  66%
+    
+MykoTiff-new-5       n5 turns  9  120s lag  3.6% worst-third-sec 20/20 sound 16.2/27.6% cut(music 2 fx 8) refused 542 fxOnChip  19% full  67%
+    
+MykoTiff-ko-8        n8 turns  2   55s lag  2.6% worst-third-sec 19/20 sound 20.5/38.2% cut(music 0 fx 0) refused 5 fxOnChip  14% full  17%
+    
+MykoTiff-now-5       n5 turns  9  120s lag  3.7% worst-third-sec 20/20 sound 16.9/26.3% cut(music 0 fx 2) refused 6 fxOnChip  19% full  65%
+    
+MykoTiff-new-8       n8 turns  9  120s lag  4.4% worst-third-sec 20/20 sound 20.7/34.6% cut(music 0 fx 0) refused 110 fxOnChip  17% full  32%
+    
+MykoTiff-ko-now      n5 turns  2   55s lag  2.5% worst-third-sec 19/20 sound 17.4/31.1% cut(music 0 fx 2) refused 15 fxOnChip  13% full  60%
+    
+Meggie-new-5         n5 turns 11  120s lag  1.8% worst-third-sec 8/20 sound 15.5/23.2% cut(music 4 fx 5) refused 65 fxOnChip  16% full  65%
+    
+Meggie-ko-8          n8 turns  3   49s lag  1.1% worst-third-sec 6/20 sound 18.9/36.8% cut(music 0 fx 0) refused 0 fxOnChip  14% full  19%
+    
+Meggie-new-8         n8 turns 12  120s lag  1.9% worst-third-sec 9/20 sound 19.5/31.1% cut(music 0 fx 0) refused 0 fxOnChip  15% full  26%
+    
+Meggie-now-5         n5 turns 10  120s lag  1.5% worst-third-sec 8/20 sound 16.9/31.1% cut(music 0 fx 3) refused 16 fxOnChip  14% full  64%
+    
+Meggie-ko-now        n5 turns  4   60s lag  1.1% worst-third-sec 6/20 sound 17.1/28.5% cut(music 0 fx 2) refused 9 fxOnChip  14% full  62%
+    
+GSandy-new-5         n5 turns 12  120s lag  2.0% worst-third-sec 8/20 sound 12.9/24.6% cut(music 21 fx 12) refused 74 fxOnChip  15% full  37%
+    
+GSandy-new-8         n8 turns 12  120s lag  1.9% worst-third-sec 8/20 sound 16.1/32.5% cut(music 6 fx 0) refused 5 fxOnChip  14% full  11%
+    
+GSandy-ko-8          n8 turns  2   60s lag  0.9% worst-third-sec 7/20 sound 18.7/36.0% cut(music 1 fx 0) refused 0 fxOnChip  14% full  15%
+    
+GSandy-now-5         n5 turns 10  120s lag  1.7% worst-third-sec 8/20 sound 14.5/25.4% cut(music 0 fx 1) refused 0 fxOnChip  13% full  43%
+    
+GSandy-ko-now        n5 turns  2   60s lag  0.9% worst-third-sec 7/20 sound 15.7/30.7% cut(music 0 fx 1) refused 6 fxOnChip  14% full  47%
+    
+Ariz-new-5           n5 turns  8  120s lag  1.4% worst-third-sec 8/20 sound 15.0/23.7% cut(music 2 fx 9) refused 104 fxOnChip  17% full  67%
+    
+Ariz-ko-8            n8 turns  3   60s lag  1.1% worst-third-sec 7/20 sound 18.4/36.0% cut(music 0 fx 0) refused 0 fxOnChip  15% full  18%
+    
+Ariz-now-5           n5 turns 13  120s lag  2.0% worst-third-sec 8/20 sound 17.4/25.4% cut(music 0 fx 0) refused 3 fxOnChip  20% full  78%
+    
+Ariz-new-8           n8 turns 10  121s lag  1.8% worst-third-sec 9/20 sound 18.9/30.7% cut(music 0 fx 0) refused 1 fxOnChip  19% full  23%
+    
+Ariz-ko-now          n5 turns  3   60s lag  1.1% worst-third-sec 6/20 sound 17.7/28.9% cut(music 0 fx 0) refused 13 fxOnChip  15% full  75%
+    
+Aqua-8               n8 turns 13  120s lag  2.1% worst-third-sec 9/20 sound 19.8/35.1% cut(music 0 fx 0) refused 0 fxOnChip  20% full  27%
+    
+Magma-8              n8 turns  9  120s lag  1.7% worst-third-sec 9/20 sound 21.2/32.9% cut(music 0 fx 0) refused 0 fxOnChip  19% full  25%
+    
+Nery-double-8        n8 turns 10  120s lag  3.9% worst-third-sec 20/20 sound 20.9/36.4% cut(music 0 fx 1) refused 2 fxOnChip  18% full  34%
+    
+Raiie-double-8       n8 turns  9  120s lag  4.1% worst-third-sec 20/20 sound 24.2/36.0% cut(music 3 fx 4) refused 53 fxOnChip  17% full  77%
+    
+Gandhar-double-8     n8 turns 11  121s lag  4.2% worst-third-sec 20/20 sound 19.5/35.1% cut(music 0 fx 0) refused 0 fxOnChip  17% full  30%
+    

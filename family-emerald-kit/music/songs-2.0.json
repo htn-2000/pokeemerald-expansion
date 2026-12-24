@@ -1,0 +1,15 @@
+[
+  {
+    "name": "mus_nimrod",
+    "playbgm": []
+  },
+  {
+    "name": "mus_vs_nery",
+    "mid": "songs/nery_original/mus_nery_original.mid",
+    "voicegroup": "custom_world",
+    "exact_gate": false,
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1
+  }
+]

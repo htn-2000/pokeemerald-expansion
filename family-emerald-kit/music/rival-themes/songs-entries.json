@@ -1,0 +1,115 @@
+[
+ {
+  "name": "mus_rival_adventure",
+  "mid": "rival-themes/mus_rival_adventure.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_ROUTE_103_MUDKIP",
+   "TRAINER_BRENDAN_ROUTE_103_TORCHIC",
+   "TRAINER_BRENDAN_ROUTE_103_TREECKO",
+   "TRAINER_MAY_ROUTE_103_MUDKIP",
+   "TRAINER_MAY_ROUTE_103_TORCHIC",
+   "TRAINER_MAY_ROUTE_103_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_gluttony",
+  "mid": "rival-themes/mus_rival_gluttony.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_RUSTBORO_MUDKIP",
+   "TRAINER_BRENDAN_RUSTBORO_TORCHIC",
+   "TRAINER_BRENDAN_RUSTBORO_TREECKO",
+   "TRAINER_MAY_RUSTBORO_MUDKIP",
+   "TRAINER_MAY_RUSTBORO_TORCHIC",
+   "TRAINER_MAY_RUSTBORO_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_sadness",
+  "mid": "rival-themes/mus_rival_sadness.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_ROUTE_110_MUDKIP",
+   "TRAINER_BRENDAN_ROUTE_110_TORCHIC",
+   "TRAINER_BRENDAN_ROUTE_110_TREECKO",
+   "TRAINER_MAY_ROUTE_110_MUDKIP",
+   "TRAINER_MAY_ROUTE_110_TORCHIC",
+   "TRAINER_MAY_ROUTE_110_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_envy",
+  "mid": "rival-themes/mus_rival_envy.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_WALLY_MAUVILLE"
+  ]
+ },
+ {
+  "name": "mus_rival_anger",
+  "mid": "rival-themes/mus_rival_anger.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_ROUTE_119_MUDKIP",
+   "TRAINER_BRENDAN_ROUTE_119_TORCHIC",
+   "TRAINER_BRENDAN_ROUTE_119_TREECKO",
+   "TRAINER_MAY_ROUTE_119_MUDKIP",
+   "TRAINER_MAY_ROUTE_119_TORCHIC",
+   "TRAINER_MAY_ROUTE_119_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_isolation",
+  "mid": "rival-themes/mus_rival_isolation.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_LILYCOVE_MUDKIP",
+   "TRAINER_BRENDAN_LILYCOVE_TORCHIC",
+   "TRAINER_BRENDAN_LILYCOVE_TREECKO",
+   "TRAINER_MAY_LILYCOVE_MUDKIP",
+   "TRAINER_MAY_LILYCOVE_TORCHIC",
+   "TRAINER_MAY_LILYCOVE_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_ambition",
+  "mid": "rival-themes/mus_rival_ambition.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_WALLY_VR_1"
+  ]
+ },
+ {
+  "name": "mus_rival_champion",
+  "mid": "rival-themes/mus_rival_champion.mid",
+  "voicegroup": "custom_champ",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_WALLACE"
+  ]
+ }
+]

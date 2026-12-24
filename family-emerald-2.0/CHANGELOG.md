@@ -4,6 +4,29 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.3 - 2026-12-24 (new music, save-safe)
+
+### Battles
+- **Gym Leaders**: all eight have their own original theme: Salman, Brian, Gandhar, Natalyn, Max, Raiie, Myko & Tiff
+  and Meggie. Their rematches use it too.
+- **Elite Four**: new original themes for G. Sandy and Ariz. Tate keeps the New World Symphony and Kip keeps Mars, both
+  in much bigger arrangements. Nery has her own theme on Tate's and Kip's routes.
+- **The "???" rival**: each of the seven emotions has its own theme (adventure, gluttony, sadness, envy, anger,
+  isolation, ambition). On Tate's and Kip's routes, Heston brings Envy to Mauville and Isolation to Lilycove, and the
+  brothers' own fights use Tate's and Kip's themes. The Nocturne still plays in the scenes around the fights.
+- **Champion**: "Yourself", where the seven rival themes finally come together. Nimrod still plays when the family runs in.
+- **Quoc, Shana, Tomas and Tracey**: the same pieces, remixed to be more epic and intense.
+- **Grunts**: a longer Team Magma remix that changes as it goes, and a new, more sinister Team Aqua theme.
+
+### Places
+- **Seafloor Cavern** has an original theme, and the **Magma Hideout** plays an electronic remix of Isle of the Dead.
+- Same songs with new instruments: Mossdeep (and the Hall of Fame), Cave of Origin, the League halls, Victory Road,
+  Sky Pillar, Mt. Pyre, Mauville and Lilycove.
+
+### Under the hood
+- 114 new instrument samples, all CC0 or made for this hack. Every source and license is in `family-emerald-kit/music/sources.md`.
+- The game now plays up to 8 sampled notes at once instead of 5, so the bigger arrangements keep all their parts.
+
 ## v2.0.2 - 2026-12-24 (Heston's city tour and Fuecoco, save-safe)
 
 - Heston now takes the city tour that would have been yours, and gives you a FUECOCO (Lv 20, perfect IVs, met at

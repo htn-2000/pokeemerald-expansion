@@ -1,0 +1,112 @@
+{
+ "title": "Isle of the Dead, electronic remix (Magma Hideout)",
+ "source": "isle-remix-source.mid",
+ "tempo_bpm": 92,
+ "beats_per_bar": 5,
+ "start_beat": 0,
+ "end_beat": 177.5,
+ "loop_start_beat": 0,
+ "voicegroup": "custom_remix",
+ "tracks": [
+  {
+   "name": "row",
+   "from": [
+    1
+   ],
+   "program": 48,
+   "volume": 104,
+   "pan": -8,
+   "max_poly": 1
+  },
+  {
+   "name": "horn",
+   "from": [
+    2
+   ],
+   "program": 60,
+   "volume": 92,
+   "pan": -16,
+   "max_poly": 1
+  },
+  {
+   "name": "violins",
+   "from": [
+    3
+   ],
+   "program": 41,
+   "volume": 106,
+   "pan": 12,
+   "max_poly": 1
+  },
+  {
+   "name": "lead",
+   "from": [
+    4
+   ],
+   "program": 39,
+   "volume": 104,
+   "pan": 4,
+   "max_poly": 1
+  },
+  {
+   "name": "organ",
+   "from": [
+    5
+   ],
+   "program": 19,
+   "volume": 88,
+   "pan": 16,
+   "max_poly": 2
+  },
+  {
+   "name": "reese",
+   "from": [
+    6
+   ],
+   "program": 38,
+   "volume": 84,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "drums",
+   "from": [
+    7
+   ],
+   "program": 0,
+   "volume": 120,
+   "pan": 0,
+   "max_poly": 2
+  },
+  {
+   "name": "timp",
+   "from": [
+    8
+   ],
+   "program": 47,
+   "volume": 104,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "arp",
+   "from": [
+    9
+   ],
+   "program": 80,
+   "volume": 84,
+   "pan": 22,
+   "max_poly": 1
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "volume": 90,
+   "pan": -10,
+   "max_poly": 1
+  }
+ ]
+}

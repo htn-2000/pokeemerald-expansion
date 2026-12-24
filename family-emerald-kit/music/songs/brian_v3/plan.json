@@ -1,0 +1,111 @@
+{
+ "title": "Steppe Discipline (original theme for Brian, Gym 2), version 3",
+ "source": "brian3-source.mid",
+ "tempo_bpm": 108,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 212.0,
+ "loop_start_beat": 8,
+ "tracks": [
+  {
+   "name": "taiko",
+   "from": [
+    7
+   ],
+   "program": 116,
+   "max_poly": 1,
+   "volume": 127,
+   "pan": 0
+  },
+  {
+   "name": "drums",
+   "from": [
+    8
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 112,
+   "pan": 0
+  },
+  {
+   "name": "riff",
+   "from": [
+    3
+   ],
+   "program": 63,
+   "max_poly": 1,
+   "volume": 70,
+   "pan": -8
+  },
+  {
+   "name": "fid",
+   "from": [
+    1
+   ],
+   "program": 40,
+   "max_poly": 1,
+   "volume": 72,
+   "pan": 10
+  },
+  {
+   "name": "voice",
+   "from": [
+    4
+   ],
+   "program": 52,
+   "max_poly": 1,
+   "volume": 104,
+   "pan": 0
+  },
+  {
+   "name": "shout",
+   "from": [
+    9
+   ],
+   "program": 53,
+   "max_poly": 1,
+   "volume": 56,
+   "pan": 0
+  },
+  {
+   "name": "drone",
+   "from": [
+    5
+   ],
+   "program": 87,
+   "max_poly": 1,
+   "volume": 84,
+   "pan": 0
+  },
+  {
+   "name": "fidc",
+   "from": [
+    2
+   ],
+   "program": 81,
+   "max_poly": 1,
+   "volume": 48,
+   "pan": -10
+  },
+  {
+   "name": "twang",
+   "from": [
+    6
+   ],
+   "program": 80,
+   "max_poly": 1,
+   "volume": 52,
+   "pan": 22
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "max_poly": 1,
+   "volume": 68,
+   "pan": 0
+  }
+ ]
+}
