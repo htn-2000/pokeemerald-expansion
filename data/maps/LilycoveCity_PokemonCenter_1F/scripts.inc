@@ -60,8 +60,8 @@ LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
 LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
 	.string "I've heard about those TEAMS that\n"
 	.string "steal POKéMON and METEORITES.\p"
-	.string "Word is the two bosses are\n"
-	.string "married. To EACH OTHER!\p"
+	.string "Word is the two bosses raised\n"
+	.string "three boys together. TOGETHER!\p"
 	.string "Can you imagine the dinner table?$"
 
 LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels:

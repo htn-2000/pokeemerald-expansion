@@ -4,6 +4,13 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.7 - 2026-12-24 (Quoc and Shana as good friends, save-safe)
+
+- The talk after Quoc and Shana's double battle ends with the two of them as good friends again. A few smaller lines
+  match: before that fight, the last dinner, Heston's visit in Mossdeep, the Champion's room, the Lilycove Pokemon
+  Center and Nery's phone call after the last badge.
+- Heston's route gets the dinner, Lilycove and phone call lines too.
+
 ## v2.0.6 - 2026-12-24 (new battle songs for Heston, Quoc and Shana, save-safe)
 
 - On Tate's and Kip's routes, Heston's fights in Mauville and Lilycove play "Big Brother", a lighter and faster
