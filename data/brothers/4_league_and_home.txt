@@ -74,7 +74,9 @@ He won't say he missed you. So you say it first.
 
 And I left soup for the one in the last room. Make sure he eats it.
 [kip]
-TATE: For real, though. I'm proud of you, KIP.
+TATE: …Okay. That one wasn't practice. You got me.
+
+For real, though. I'm proud of you, KIP.
 
 There's somebody in the next room. I'm not allowed to say who.
 
@@ -110,7 +112,7 @@ There it is! Now, was that so hard?
 
 = EverGrandeCity_DrakesRoom_Text_PostBattleSpeech
 [tate]
-KIP: …Fine. You earned it.
+KIP: …Fine. That one counts.
 
 I looked through that door, you know. Before you got here. I saw who's in there.
 
@@ -321,6 +323,10 @@ SHANA: The sea feeds the land, dear.
 NERY: Surf and turf, then! Nobody floods or erupts anything at my table.
 
 QUOC: …Hahaha! Fair enough.
+
+KIP: So who's on dishes? HESTON lost last.
+
+HESTON: That one doesn't count. I had grass in my eye.
 [kip]
 NERY: There you are! Sit, sit. Everyone's here.
 
@@ -343,6 +349,10 @@ SHANA: The sea feeds the land, dear.
 NERY: Surf and turf, then! Nobody floods or erupts anything at my table.
 
 QUOC: …Hahaha! Fair enough.
+
+TATE: So who's on dishes? HESTON lost last!
+
+HESTON: That? That was a practice round.
 
 = Story_Text_Dinner3
 [both]

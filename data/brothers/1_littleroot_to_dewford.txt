@@ -94,7 +94,9 @@ So I'm going after him. And I'm gonna get there first.
 
 What, you too? Hah!
 
-Then quit floating around up there and show me what you've got!
+Okay. Loser does the dishes for a week.
+
+So quit floating around up there and show me what you've got!
 [kip]
 TATE: Whoa! MONKEY! You actually left your cave!
 
@@ -106,7 +108,7 @@ So I'm going after him. Straight to the top!
 
 …You too? By yourself, I bet. As usual.
 
-Okay, MONKEY! Let's see who gets there first!
+First one to the top wins, MONKEY! And whoever loses today does the dishes for a week!
 
 = Route103_Text_MayDefeated
 [tate]
@@ -116,11 +118,11 @@ Ow! Okay, okay! You still hit like a truck!
 
 = Route103_Text_MayTimeToHeadBack
 [tate]
-KIP: That one doesn't count. I had grass in my eye.
+KIP: That one doesn't count. I had grass in my eye. And I'm not doing your dishes.
 
 BIRCH wants us back at the LAB. Come on, CHINESE. Keep up.
 [kip]
-TATE: That was a practice round. Everybody knows the first one's practice.
+TATE: That was a practice round. Everybody knows the first one's practice. No dishes for practice!
 
 BIRCH wants us back at the LAB. Let's fly, MONKEY!
 
@@ -192,6 +194,8 @@ Noooo! My wallet!
 [tate]
 KIP: Here. Take the sandwich. You earned it. Don't make it weird.
 
+And that one doesn't count, either. I was hungry.
+
 BRIAN's across the water in DEWFORD. HESTON's old boss. Remember him?
 
 The old sailor's back at his cottage by the sea. He'll take you.
@@ -199,6 +203,8 @@ The old sailor's back at his cottage by the sea. He'll take you.
 I'm taking the first boat. Later, CHINESE.
 [kip]
 TATE: Fine! One pork bun. …Okay, two. I know how you eat.
+
+That was still practice, by the way. I'll tell you when it stops being practice.
 
 BRIAN's across the water in DEWFORD. HESTON's old boss, remember?
 

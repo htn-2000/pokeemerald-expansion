@@ -38,11 +38,15 @@ KIP: … … … …
 
 …I shouldn't have yelled.
 
+But that one doesn't count. There was rain in my eyes.
+
 Here. I found this. I was gonna keep it, but it's more your kind of thing.
 [kip]
 TATE: … … … …
 
 …Sorry. I don't yell. I'm not even good at it.
+
+Can we call that one practice, too?
 
 Here. I have a spare. I always get a spare.
 
@@ -178,7 +182,9 @@ BRIAN: Never go into a fight without support. We'll hold the flanks.
 
 HESTON: …I asked for help. Somebody write down the date.
 
-KIP: I'm still a little mad at you, CHINESE. We'll finish it after.
+KIP: Already did. I'm framing it.
+
+And I'm still a little mad at you, CHINESE. We'll finish it after.
 
 HESTON: Everybody spread out! TATE, straight up the middle!
 [kip]
@@ -298,7 +304,7 @@ I'm calling everyone. The WINSTRATES, the LEADERS, all of them. I've got everybo
 
 Come by my hideout before you go. It's right here on the island.
 
-…We're a really good team, MONKEY. We should've tried this years ago.
+…We're a really good team, MONKEY. I carried you, obviously. But we should've tried this years ago.
 
 = MossdeepCity_StevensHouse_Text_YouveEarnedHMDive
 [tate]
@@ -306,7 +312,9 @@ HESTON: Hey, TATE. Sorry. You gave me a key once. I didn't think I'd ever use it
 
 I couldn't sleep. It's quiet here. You've got pictures of all of us on the wall. You never told me that.
 
-KIP says you two stood up to Dad. Together. I would've paid to see it.
+KIP says you two stood up to Dad. Together. He also says he did all the work.
+
+I would've paid to see it.
 
 …You asked me once why Mom and Dad are on opposite teams. I said I'd tell you when you were older.
 
