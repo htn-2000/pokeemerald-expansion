@@ -4,6 +4,14 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.5 - 2026-12-24 (more teasing between the brothers, save-safe)
+
+- 25 spots on Tate's and Kip's routes: Heston, Tate and Kip needle each other more and still have each other's backs.
+  It covers their rival fights, Heston's city tours, the Magma Hideout, the Space Center, Mossdeep, the League,
+  the last dinner and some phone calls.
+- Running jokes: Kip says a loss "doesn't count", Tate calls it "practice", and the loser does the dishes.
+- Heston's own route is unchanged.
+
 ## v2.0.4 - 2026-12-24 (faster text and movement, save-safe)
 
 ### Movement
