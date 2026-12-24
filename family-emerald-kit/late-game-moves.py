@@ -2,16 +2,16 @@
 """Late-game firepower (Heston 2026-12-24, thread "Add late-game moves to evolved Pokemon").
 
 Every fully evolved (or never-evolving) Pokemon whose level-up list stopped at Lv 60 or earlier learns two
-strong STAB or coverage moves: one at Lv 75 (reachable after Gym 7) and one at Lv 90 (Victory Road / League).
+strong STAB or coverage moves: one at Lv 68 (in time for Gym 7, cap 70) and one at Lv 90 (Victory Road / League).
 Steelix also learns Earthquake at Lv 50. Weak late-game moves get better accuracy (MOVE_ACCURACY).
 Skipped: Ditto, Wobbuffet and Pyukumuku, which do not fight with attacking moves.
 Run from the pokeemerald-expansion folder, after stat-buffs.py and move-changes.py. Re-runnable.
 """
 import re, sys
 
-LV_A, LV_B = 75, 90
+LV_A, LV_B = 68, 90
 
-# learnset name: (Lv 75 move, Lv 90 move)
+# learnset name: (Lv 68 move, Lv 90 move)
 LATE = {
     "Abomasnow": ("EARTH_POWER", "LEAF_STORM"),
     "Absol": ("MEGAHORN", "CLOSE_COMBAT"),

@@ -25,7 +25,7 @@ step trainer-variety.py;       python3 "$D/trainer-variety.py"   # themed grunts
 step hoa-shop.py;              python3 "$D/hoa-shop.py"          # HOA's black-market shop in Mauville
 step stat-buffs.py;            python3 "$D/stat-buffs.py"       # base stat / ability buffs (v1.0.4)
 step move-changes.py;          python3 "$D/move-changes.py"     # signature moves + accuracy/power sweep (v1.0.10)
-step late-game-moves.py;       python3 "$D/late-game-moves.py"   # Lv 75 / Lv 90 moves + accuracy buffs (v1.1.2)
+step late-game-moves.py;       python3 "$D/late-game-moves.py"   # Lv 68 / Lv 90 moves + accuracy buffs (v1.1.2)
 step bibarel-exploud-castform.py; python3 "$D/bibarel-exploud-castform.py"   # Anger Boombox, Adaptability, Castform (v1.1.2)
 step gift-ivs-metloc.py;       python3 "$D/gift-ivs-metloc.py"   # perfect IVs + own met location for every gift (v1.0.3)
 step casino-claim.py;          python3 "$D/casino-claim.py"      # Mauville Game Corner prize Pokemon claim (v1.0.3)
