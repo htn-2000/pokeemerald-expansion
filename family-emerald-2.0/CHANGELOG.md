@@ -4,6 +4,20 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.4 - 2026-12-24 (faster text and movement, save-safe)
+
+### Movement
+- Walking is as fast as running used to be (twice as fast). That includes walking underwater.
+- Running and surfing are about a third faster. The Acro Bike is half again as fast. The Mach Bike picks up speed sooner,
+  and its top speed is the same.
+- Your following Pokemon, and partners who walk with you, keep up. Your Pokemon also pops out of its ball faster.
+- Not changed: how people walk in story scenes, ice and other forced movement, muddy slopes, rock stairs, ledges.
+
+### Text
+- TEXT SPEED in Options: FAST now prints two letters at a time (twice the old FAST), MID is the old FAST, SLOW is the old MID.
+- New games start on FAST. A save you already have keeps its own setting, so check Options once.
+- Dramatic pauses in dialogue last as long as before.
+
 ## v2.0.3 - 2026-12-24 (new music, save-safe)
 
 ### Battles

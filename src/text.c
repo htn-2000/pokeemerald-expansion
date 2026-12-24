@@ -292,8 +292,8 @@ static const u8 sMenuCursorDimensions[][2] =
 // these three arrays are most for readability, ie instead of returning a magic number 8
 static const u8 sTextSpeedFrameDelays[] =
 {
-    [OPTIONS_TEXT_SPEED_SLOW]    = 8,
-    [OPTIONS_TEXT_SPEED_MID]     = 4,
+    [OPTIONS_TEXT_SPEED_SLOW]    = 4,
+    [OPTIONS_TEXT_SPEED_MID]     = 1,
     [OPTIONS_TEXT_SPEED_FAST]    = 1,
     [OPTIONS_TEXT_SPEED_INSTANT] = 1,
 };
@@ -308,9 +308,9 @@ static const u8 sTextSpeedModifiers[] =
 
 static const u8 sTextScrollSpeeds[] =
 {
-    [OPTIONS_TEXT_SPEED_SLOW]    = 1,
-    [OPTIONS_TEXT_SPEED_MID]     = 2,
-    [OPTIONS_TEXT_SPEED_FAST]    = 4,
+    [OPTIONS_TEXT_SPEED_SLOW]    = 2,
+    [OPTIONS_TEXT_SPEED_MID]     = 4,
+    [OPTIONS_TEXT_SPEED_FAST]    = 8,
     [OPTIONS_TEXT_SPEED_INSTANT] = 6,
 };
 
@@ -1440,7 +1440,7 @@ static u16 RenderText(struct TextPrinter *textPrinter)
             case EXT_CTRL_CODE_RESET_FONT:
                 return RENDER_REPEAT;
             case EXT_CTRL_CODE_PAUSE:
-                textPrinter->delayCounter = *textPrinter->printerTemplate.currentChar;
+                textPrinter->delayCounter = min(*textPrinter->printerTemplate.currentChar * GetPlayerTextSpeedModifier(), 255);
                 textPrinter->printerTemplate.currentChar++;
                 textPrinter->state = RENDER_STATE_PAUSE;
                 return RENDER_REPEAT;

@@ -105,8 +105,8 @@ static void (*const sMachBikeTransitions[])(enum Direction) =
 // bikeFrameCounter is input which is represented by sMachBikeSpeeds in order
 static void (*const sMachBikeSpeedCallbacks[])(enum Direction) =
 {
-    PlayerWalkNormal,
     PlayerWalkFast,
+    PlayerRideWaterCurrent,
     PlayerWalkFaster,
 };
 
@@ -142,7 +142,7 @@ static enum AcroTransition (*const sAcroBikeInputHandlers[])(enum Direction *, u
 };
 
 // used with bikeFrameCounter from mach bike
-static const enum PlayerSpeed sMachBikeSpeeds[] = {PLAYER_SPEED_NORMAL, PLAYER_SPEED_FAST, PLAYER_SPEED_FASTEST};
+static const enum PlayerSpeed sMachBikeSpeeds[] = {PLAYER_SPEED_FAST, PLAYER_SPEED_FAST, PLAYER_SPEED_FASTEST};
 
 // this is a list of timers to compare against later, terminated with 0. the only timer being compared against is 4 frames in this list.
 static const u8 sAcroBikeJumpTimerList[] = {4, 0};
@@ -860,7 +860,7 @@ static void AcroBikeTransition_Moving(enum Direction direction)
         if (ObjectMovingOnRockStairs(playerObjEvent, direction))
             PlayerWalkFast(direction);
         else
-            PlayerRideWaterCurrent(direction);
+            PlayerWalkFaster(direction);
     }
 }
 
@@ -1339,7 +1339,7 @@ enum PlayerSpeed GetPlayerSpeed(void)
     else if (gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_SURFING | PLAYER_AVATAR_FLAG_DASH))
         return PLAYER_SPEED_FAST;
     else
-        return PLAYER_SPEED_NORMAL;
+        return PLAYER_SPEED_FAST; // walking (game-speed.py)
 }
 
 void Bike_HandleBumpySlopeJump(void)

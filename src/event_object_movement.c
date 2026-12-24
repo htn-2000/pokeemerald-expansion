@@ -5942,6 +5942,14 @@ bool8 FollowablePlayerMovement_Step(struct ObjectEvent *objectEvent, struct Spri
     {
         objectEvent->movementActionId = GetWalkFastMovementAction(direction);
     }
+    else if (gSprites[gPlayerAvatar.spriteId].data[4] == MOVE_SPEED_FAST_2)
+    {
+        objectEvent->movementActionId = GetRideWaterCurrentMovementAction(direction);
+    }
+    else if (gSprites[gPlayerAvatar.spriteId].data[4] == MOVE_SPEED_FASTER)
+    {
+        objectEvent->movementActionId = GetWalkFasterMovementAction(direction);
+    }
     else
     {
         objectEvent->movementActionId = GetWalkNormalMovementAction(direction);
@@ -7083,7 +7091,7 @@ static void InitMovementNormal(struct ObjectEvent *objectEvent, struct Sprite *s
 
 static void StartRunningAnim(struct ObjectEvent *objectEvent, struct Sprite *sprite, enum Direction direction)
 {
-    InitNpcForMovement(objectEvent, sprite, direction, MOVE_SPEED_FAST_1);
+    InitNpcForMovement(objectEvent, sprite, direction, MOVE_SPEED_FAST_2);
     SetStepAnimHandleAlternation(objectEvent, sprite, GetRunningDirectionAnimNum(objectEvent->facingDirection));
 }
 
@@ -7793,14 +7801,14 @@ bool8 MovementAction_ExitPokeball_Step0(struct ObjectEvent *objectEvent, struct 
     {
         // If player is dashing, the Pokémon must come out faster
         StartSpriteAnimInDirection(objectEvent, sprite, direction, GetJumpSpecialDirectionAnimNum(direction));
-        sprite->sDuration = 8;
+        sprite->sDuration = 6;
         sprite->sSpeedFlip = 0; // fast speed
     }
     else
     {
-        StartSpriteAnimInDirection(objectEvent, sprite, direction, GetMoveDirectionFastestAnimNum(direction));
-        sprite->sDuration = 16;
-        sprite->sSpeedFlip = 1; // normal speed
+        StartSpriteAnimInDirection(objectEvent, sprite, direction, GetJumpSpecialDirectionAnimNum(direction));
+        sprite->sDuration = 8;
+        sprite->sSpeedFlip = 0; // walking is as fast as running used to be
     }
     // If mon's right-facing sprite is h-flipped, we need to use a different affine anim
     if (direction == DIR_EAST && sprite->anims[ANIM_STD_FACE_EAST]->frame.hFlip)
