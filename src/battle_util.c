@@ -1719,6 +1719,19 @@ u32 CheckMoveLimitations(enum BattlerId battler, u8 unusableMoves, u32 check)
     return unusableMoves;
 }
 
+// Recoil, crash and Struggle damage. A portal Pokemon always keeps 1 HP; FALSE means it has none to lose.
+bool32 SetSelfDamageAmount(enum BattlerId battler, s32 value)
+{
+    if (FlagGet(FLAG_PORTAL_BATTLE) && !IsOnPlayerSide(battler) && !(gBattleTypeFlags & BATTLE_TYPE_TRAINER))
+    {
+        if (gBattleMons[battler].hp <= 1)
+            return FALSE;
+        value = min(value, gBattleMons[battler].hp - 1);
+    }
+    SetPassiveDamageAmount(battler, value);
+    return TRUE;
+}
+
 bool32 AreAllMovesUnusable(enum BattlerId battler)
 {
     u32 unusable = CheckMoveLimitations(battler, 0, MOVE_LIMITATIONS_ALL);

@@ -505,7 +505,11 @@ static void HandleSetEffectRecoilHp25(struct BattleCalcValues *cv, struct SetEff
     if (recoil == 0)
         recoil = 1;
 
-    SetPassiveDamageAmount(se->effectBattler, recoil);
+    if (!SetSelfDamageAmount(se->effectBattler, recoil))
+    {
+        gBattlescriptCurrInstr = se->script;
+        return;
+    }
     TryUpdateEvolutionTracker(IF_RECOIL_DAMAGE_GE, gBattleStruct->passiveHpUpdate[cv->battlerAtk], MOVE_NONE);
     BattleScriptPush(se->script);
     gBattlescriptCurrInstr = BattleScript_MoveEffectRecoilHP25;

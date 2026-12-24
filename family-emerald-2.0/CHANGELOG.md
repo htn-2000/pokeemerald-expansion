@@ -40,6 +40,8 @@ Version 2.0 lives on branch `brothers-playable`. It is edited straight in the so
   easier to catch per ball. A legendary with catch rate 3 is now 7, a starter 45 is now 112.
 - False Swipe is a level 1 move on 228 level-up lists (22 before), so the move relearner always offers it.
 - A Safari Zone game lasts 1,000 steps instead of 500.
+- A portal Pokemon can't knock itself out: recoil, crash damage and Struggle leave it at 1 HP, and it never knows
+  a move that makes its user faint (Jirachi's Healing Wish, Ting-Lu's Memento).
 
 ### Late-game moves
 - Every fully evolved Pokemon (and every one that never evolves) whose level-up list stopped at Lv 60 or earlier

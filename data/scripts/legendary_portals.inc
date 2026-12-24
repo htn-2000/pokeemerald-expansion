@@ -274,7 +274,10 @@ LegendaryPortal_VictoryPortal_KORAIDON:
 	goto LegendaryPortal_EventScript_Battle
 
 LegendaryPortal_EventScript_Battle::
+	setflag FLAG_PORTAL_BATTLE
+	special RemovePortalSelfKOMoves
 	dowildbattle
+	clearflag FLAG_PORTAL_BATTLE
 	removeobject VAR_LAST_TALKED
 	msgbox LegendaryPortal_Text_Gone, MSGBOX_DEFAULT
 	release

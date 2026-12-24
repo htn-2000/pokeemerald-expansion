@@ -663,3 +663,48 @@ void FamilyCasinoRoll(void)
     gSpecialVar_0x8005 = level;
     gSpecialVar_0x8006 = badges;
 }
+
+static bool32 IsSelfKOMove(enum Move move)
+{
+    if (IsExplosionMove(move))
+        return TRUE;
+    switch (GetMoveEffect(move))
+    {
+    case EFFECT_HEALING_WISH:
+    case EFFECT_LUNAR_DANCE:
+    case EFFECT_MEMENTO:
+    case EFFECT_FINAL_GAMBIT:
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
+// Rebuilds the portal Pokemon's moves from its level-up list, without moves that make the user faint.
+void RemovePortalSelfKOMoves(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_OPPONENT_A][0];
+    const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(GetMonData(mon, MON_DATA_SPECIES));
+    u32 level = GetMonData(mon, MON_DATA_LEVEL);
+    enum Move moves[MAX_MON_MOVES] = {MOVE_NONE};
+    u32 i, j, count = 0;
+
+    for (i = 0; learnset[i].move != LEVEL_UP_MOVE_END && learnset[i].level <= level; i++)
+    {
+        if (learnset[i].level == 0 || IsSelfKOMove(learnset[i].move))
+            continue;
+        for (j = 0; j < count && moves[j] != learnset[i].move; j++)
+            ;
+        if (j < count)
+            continue;
+        if (count == MAX_MON_MOVES)
+        {
+            for (j = 0; j < MAX_MON_MOVES - 1; j++)
+                moves[j] = moves[j + 1];
+            count--;
+        }
+        moves[count++] = learnset[i].move;
+    }
+    for (i = 0; i < MAX_MON_MOVES; i++)
+        SetMonMoveSlot(mon, moves[i], i);
+}
