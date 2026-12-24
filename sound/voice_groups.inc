@@ -210,3 +210,4 @@
 .include "sound/voicegroups/custom_boss.inc"
 .include "sound/voicegroups/custom_brothers.inc"
 .include "sound/voicegroups/custom_champ.inc"
+.include "sound/voicegroups/custom_spar.inc"

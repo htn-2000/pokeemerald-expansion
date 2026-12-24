@@ -612,6 +612,9 @@ gSongTable::
 	song mus_rival_ambition, MUSIC_PLAYER_BGM, 0
 	song mus_rival_champion, MUSIC_PLAYER_BGM, 0
 	song mus_vs_nery, MUSIC_PLAYER_BGM, 0
+	song mus_big_brother, MUSIC_PLAYER_BGM, 0
+	song mus_quoc_and_shana, MUSIC_PLAYER_BGM, 0
+	song mus_quoc_and_shana_make_up, MUSIC_PLAYER_BGM, 0
 	song ph_trap_blend, MUSIC_PLAYER_SE2, 2
 	song ph_trap_held, MUSIC_PLAYER_SE2, 2
 	song ph_trap_solo, MUSIC_PLAYER_SE2, 2

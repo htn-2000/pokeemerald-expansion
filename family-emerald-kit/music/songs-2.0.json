@@ -11,5 +11,29 @@
     "volume": 100,
     "reverb": 50,
     "priority": 1
+  },
+  {
+    "name": "mus_big_brother",
+    "mid": "rival-themes/mus_rival_spar.mid",
+    "voicegroup": "custom_spar",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1
+  },
+  {
+    "name": "mus_quoc_and_shana",
+    "mid": "songs/boss_parents/mus_boss_parents.mid",
+    "voicegroup": "custom_brothers",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1
+  },
+  {
+    "name": "mus_quoc_and_shana_make_up",
+    "mid": "songs/parents_makeup/mus_parents_makeup.mid",
+    "voicegroup": "custom_brothers",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1
   }
 ]

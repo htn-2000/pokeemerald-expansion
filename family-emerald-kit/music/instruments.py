@@ -15,6 +15,8 @@ VOICEGROUPS = ["orchestra-instruments/custom_orch", "orchestra-instruments/custo
 KEYSPLITS = ["world-instruments/keysplits_world.inc", "orchestra-instruments/keysplits_orch.inc",
              "orchestra-instruments/keysplits_orch2.inc", "champion-instruments/keysplits_champ.inc"]
 MAX_NOTES = 8
+# Sets only 2.0 uses: install-music.py names them here when it is given songs-2.0.json.
+VOICEGROUPS += sys.argv[1:]
 
 
 def read(path):

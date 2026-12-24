@@ -74,6 +74,7 @@ VictoryRoad_1F_EventScript_ParentsBattle::
 	fadescreen FADE_FROM_BLACK
 	msgbox VictoryRoad_1F_Text_ParentsChallenge, MSGBOX_DEFAULT
 	trainerbattle_two_trainers TRAINER_WALLY_VR_1, VictoryRoad_1F_Text_QuocDefeat, TRAINER_BRENDAN_PLACEHOLDER, VictoryRoad_1F_Text_ShanaDefeat
+	playbgm MUS_QUOC_AND_SHANA_MAKE_UP, FALSE
 	msgbox VictoryRoad_1F_Text_ParentsLaugh, MSGBOX_DEFAULT
 	closemessage
 	call_if_eq VAR_0x8008, 1, VictoryRoad_1F_EventScript_ParentsFaceEachOther1

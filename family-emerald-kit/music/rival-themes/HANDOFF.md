@@ -28,3 +28,8 @@
 
 ## Not tested
 None of the eight has been in a real battle. The Champion briefly asks for 9 notes at once (about 4 of its 368 beats); a 12-note recording gave the same section levels within 1 dB.
+
+# Addition, in 2.0.6 (Heston approved 2026-12-24): lighter Heston theme for Tate's and Kip's routes
+`spar.py` -> `mus_rival_spar.mid`, preview `previews/originals/heston_rival_light.mp3`. Volume 100, reverb 50, priority 1, voicegroup `custom_spar` (champion-instruments/custom_spar.inc: custom_champ with the dan tranh on program 107; uses no new samples).
+Song id mus_big_brother (songs-2.0.json). Hook: BOTH BROTHERS_TRAINER_HESTON_MAUVILLE and BROTHERS_TRAINER_HESTON_LILYCOVE in sBrothersTrainerSongs (src/brothers.c), replacing envy and isolation there only. Heston's route and the Champion fight do not change.
+Composition original. Tested in both real fights; never asks for more than 8 notes.

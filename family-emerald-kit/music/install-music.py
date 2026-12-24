@@ -6,7 +6,8 @@ For 2.0 (branch brothers-playable) add its own list: install-music.py songs-2.0.
 The recorded and synthesized instruments go in first (instruments.py)."""
 import json, os, subprocess, sys
 K = os.path.dirname(os.path.abspath(__file__))
-print("== instruments"); subprocess.run([sys.executable, os.path.join(K, "instruments.py")], check=True)
+extra = ["champion-instruments/custom_spar"] if "songs-2.0.json" in sys.argv[1:] else []
+print("== instruments"); subprocess.run([sys.executable, os.path.join(K, "instruments.py")] + extra, check=True)
 songs = {}
 for f in ["songs.json"] + sys.argv[1:]:      # a later list adds songs, or changes keys of an earlier entry
     for s in json.load(open(os.path.join(K, f))): songs.setdefault(s["name"], {}).update(s)

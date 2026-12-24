@@ -4,6 +4,14 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.6 - 2026-12-24 (new battle songs for Heston, Quoc and Shana, save-safe)
+
+- On Tate's and Kip's routes, Heston's fights in Mauville and Lilycove play "Big Brother", a lighter and faster
+  version of his Champion theme. They used to play Envy and Isolation.
+- Quoc and Shana's double battle before Victory Road has its own song that mixes both of their themes, and a gentle
+  version plays while they make up. Waves of the Danube still plays while they bicker beforehand.
+- Heston's own route is unchanged.
+
 ## v2.0.5 - 2026-12-24 (more teasing between the brothers, save-safe)
 
 - 25 spots on Tate's and Kip's routes: Heston, Tate and Kip needle each other more and still have each other's backs.
