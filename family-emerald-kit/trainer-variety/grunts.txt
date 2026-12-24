@@ -79,7 +79,7 @@ Marowak-Alola | Cursed Body | Flare Blitz/Shadow Bone/Bonemerang/Brick Break | C
 T GRUNT_MAGMA_HIDEOUT_15 | Snake pit
 Arbok | Intimidate | Gunk Shot/Crunch/Earthquake/Toxic Spikes
 Salazzle | Corrosion | Toxic/Venoshock/Flamethrower/Dragon Pulse | Poison Barb
-Seviper | Shed Skin | Poison Jab/Earthquake/Flamethrower/Sucker Punch
+Seviper | Shed Skin | Poison Jab/Earthquake/Crunch/Sucker Punch
 Sandaconda | Shed Skin | Earthquake/Rock Slide/Fire Fang/Glare | Soft Sand
 T GRUNT_MAGMA_HIDEOUT_6 | Air patrol
 Crobat | Inner Focus | Cross Poison/Dual Wingbeat/Leech Life/U-turn
