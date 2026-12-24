@@ -9,7 +9,7 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
-## v1.1.2 - in progress (save-safe)
+## v1.1.2 - 2026-12-24 (grunt teams, Kubfu, late-game moves, easier catching; save-safe)
 
 ### Brian's gift (brian-kubfu.py)
 - After you beat the Magma Hideout, BRIAN meets you outside its entrance on Jagged Pass and gives you a KUBFU
