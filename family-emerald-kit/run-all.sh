@@ -24,6 +24,7 @@ step sky-pillar.py;            python3 "$D/sky-pillar.py"        # TEAM MAGMA's 
 step hoa-shop.py;              python3 "$D/hoa-shop.py"          # HOA's black-market shop in Mauville
 step stat-buffs.py;            python3 "$D/stat-buffs.py"       # base stat / ability buffs (v1.0.4)
 step move-changes.py;          python3 "$D/move-changes.py"     # signature moves + accuracy/power sweep (v1.0.10)
+step bibarel-exploud-castform.py; python3 "$D/bibarel-exploud-castform.py"   # Anger Boombox, Adaptability, Castform (v1.1.2)
 step gift-ivs-metloc.py;       python3 "$D/gift-ivs-metloc.py"   # perfect IVs + own met location for every gift (v1.0.3)
 step casino-claim.py;          python3 "$D/casino-claim.py"      # Mauville Game Corner prize Pokemon claim (v1.0.3)
 step brian-kubfu.py;           python3 "$D/brian-kubfu.py"       # BRIAN's gift Kubfu outside the Magma Hideout (v1.1.2)

@@ -3558,6 +3558,14 @@ BattleScript_WindPowerActivates::
 	waitmessage B_WAIT_TIME_LONG
 	return
 
+BattleScript_AngerBoomboxActivates::
+	call BattleScript_AbilityPopUp
+	setvolatile BS_ABILITY_BATTLER, VOLATILE_SOUND_CHARGE, 1
+	copybyte gEffectBattler, gBattlerAbility
+	printstring STRINGID_BEINGHITCRANKEDUPVOLUME
+	waitmessage B_WAIT_TIME_LONG
+	return
+
 BattleScript_ToxicDebrisActivates::
 	call BattleScript_AbilityPopUp
 	pause B_WAIT_TIME_SHORT

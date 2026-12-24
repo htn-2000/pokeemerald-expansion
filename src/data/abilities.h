@@ -2556,4 +2556,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Aura Guard"),
         .description = COMPOUND_STRING("Unimplemented."),
     },
+
+    [ABILITY_ANGER_BOOMBOX] =
+    {
+        .name = _("Anger Boombox"),
+        .description = COMPOUND_STRING("Hits power up sound moves."),
+        .aiRating = 5,
+    },
 };
