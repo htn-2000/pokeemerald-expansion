@@ -9,6 +9,11 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.5 - 2026-12-24 (Quoc and Shana as good friends, save-safe)
+
+- Three lines changed so Quoc and Shana come across as good friends: Shana's line at the last dinner, the rumor in the
+  Lilycove Pokemon Center, and Nery's phone call after the last badge.
+
 ## v1.1.4 - 2026-12-24 (faster text and movement, save-safe)
 
 ### Movement

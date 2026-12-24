@@ -2892,6 +2892,6 @@ MatchCall_Text_NeryBoth::
 	.string "father both called.\p"
 	.string "On the same day! First time in\n"
 	.string "years.\p"
-	.string "…I think something's changing,\n"
-	.string "honey.$"
+	.string "…And neither one said a bad word\n"
+	.string "about the other, honey.$"
 

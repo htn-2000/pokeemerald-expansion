@@ -808,7 +808,7 @@ Story_Text_Dinner1:
 	.string "QUOC: The land feeds the family,\n"
 	.string "SHANA.\p"
 	.string "SHANA: The sea feeds the land,\n"
-	.string "dear.\p"
+	.string "QUOC.\p"
 	.string "NERY: Surf and turf, then! Nobody\n"
 	.string "floods or erupts anything at my\l"
 	.string "table.\p"

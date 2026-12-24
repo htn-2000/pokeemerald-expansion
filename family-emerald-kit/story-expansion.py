@@ -161,7 +161,7 @@ CALLS = [
     ("NeryTate", "FLAG_BADGE07_GET", ["NERY: TATE sent a postcard from some big city.",
         "It just says, “Tell MONKEY to keep climbing.”", "I put it on the fridge next to your drawing."]),
     ("NeryBoth", "FLAG_BADGE08_GET", ["NERY: {PLAYER}… Your mother and father both called.",
-        "On the same day! First time in years.", "…I think something's changing, honey."]),
+        "On the same day! First time in years.", "…And neither one said a bad word about the other, honey."]),
 ]
 MC = "data/text/match_call.inc"
 mc = rd(MC)
@@ -514,7 +514,7 @@ say("Story_Text_Dinner1", ["NERY: There you are! Sit, sit. Everyone's here.",
     "-For the first time in years, every chair at the table is full.-",
     "TATE: Champion sleeps in, huh, MONKEY?", "KIP: He earned it. …Don't tell him I said that.",
     "SHANA: I made fish, sweetie.", "QUOC: And I made steak.", "SHANA: …Of course you did.",
-    "QUOC: The land feeds the family, SHANA.", "SHANA: The sea feeds the land, dear.",
+    "QUOC: The land feeds the family, SHANA.", "SHANA: The sea feeds the land, QUOC.",
     "NERY: Surf and turf, then! Nobody floods or erupts anything at my table.",
     "QUOC: …Hahaha! Fair enough."])
 say("Story_Text_Dinner2", ["G. SANDY: Ho ho! Now THIS is a simple life. A full table!",

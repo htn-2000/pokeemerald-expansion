@@ -172,7 +172,7 @@ say("MossdeepCity_PokemonCenter_1F", "GymLeaderDuoFormidable", [
 # FAMILY: by now everyone has heard the rumor.
 say("LilycoveCity_PokemonCenter_1F", "HeardAboutRottenScoundrels", [
     "I've heard about those TEAMS that steal POKéMON and METEORITES.",
-    "Word is the two bosses are married. To EACH OTHER!",
+    "Word is the two bosses raised three boys together. TOGETHER!",
     "Can you imagine the dinner table?"])
 say("LilycoveCity", "IfWorldBecomesOurs", [
     "If this whole world becomes TEAM AQUA's, it'll be a happier place for POKéMON.",
