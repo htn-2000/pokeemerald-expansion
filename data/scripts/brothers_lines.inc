@@ -126,6 +126,7 @@ gBrothersTextRemaps::
 	.4byte SootopolisCity_Text_HereWereAreHelpWallace, Brothers_Both_SootopolisCity_Text_HereWereAreHelpWallace, Brothers_Both_SootopolisCity_Text_HereWereAreHelpWallace
 	.4byte SootopolisCity_Gym_1F_Text_JuanIntro, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanIntro, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanIntro
 	.4byte SootopolisCity_Gym_1F_Text_JuanDefeat, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanDefeat, Brothers_Both_SootopolisCity_Gym_1F_Text_JuanDefeat
+	.4byte Story_Text_BrianKubfuBefore, Brothers_Tate_Story_Text_BrianKubfuBefore, Brothers_Kip_Story_Text_BrianKubfuBefore
 	.4byte EverGrandeCity_PhoebesRoom_Text_IntroSpeech, Brothers_Both_EverGrandeCity_PhoebesRoom_Text_IntroSpeech, Brothers_Both_EverGrandeCity_PhoebesRoom_Text_IntroSpeech
 	.4byte EverGrandeCity_PhoebesRoom_Text_Defeat, Brothers_Both_EverGrandeCity_PhoebesRoom_Text_Defeat, Brothers_Both_EverGrandeCity_PhoebesRoom_Text_Defeat
 	.4byte EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech, Brothers_Both_EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech, Brothers_Both_EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech
@@ -1733,6 +1734,36 @@ VictoryRoad_1F_Text_ParentsNeedTwoMons::
 	.string "always do everything as a pair.-\p"
 	.string "-Better come back with at least\n"
 	.string "two POKéMON.-$"
+
+Brothers_Tate_Story_Text_BrianKubfuBefore:
+	.string "BRIAN: At ease, {PLAYER}.\p"
+	.string "The whole mountain shook. I\n"
+	.string "figured that was you and your\l"
+	.string "father.\p"
+	.string "You could have flown off to the\n"
+	.string "next city. You stayed, and you\l"
+	.string "stood your ground.\p"
+	.string "SENECA said that people learn\n"
+	.string "while they teach. HESTON proved it\l"
+	.string "to me, back when he worked for me.\p"
+	.string "A student keeps your feet on the\n"
+	.string "ground. I think you're ready for\l"
+	.string "your own now.$"
+
+Brothers_Kip_Story_Text_BrianKubfuBefore:
+	.string "BRIAN: At ease, {PLAYER}.\p"
+	.string "The whole mountain shook. I\n"
+	.string "figured that was you and your\l"
+	.string "father.\p"
+	.string "You held the line. You always do.\n"
+	.string "But nobody holds a line alone\l"
+	.string "forever.\p"
+	.string "SENECA said that people learn\n"
+	.string "while they teach. HESTON proved it\l"
+	.string "to me, back when he worked for me.\p"
+	.string "Let somebody stand next to you. I\n"
+	.string "think you're ready for your own\l"
+	.string "student now.$"
 
 Brothers_Both_EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
 	.string "…\p"

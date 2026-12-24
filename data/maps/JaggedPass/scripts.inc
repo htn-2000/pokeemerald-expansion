@@ -2,6 +2,7 @@ JaggedPass_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, JaggedPass_OnResume
 	map_script MAP_SCRIPT_ON_TRANSITION, JaggedPass_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, JaggedPass_OnLoad
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, JaggedPass_OnFrame
 	.byte 0
 
 JaggedPass_OnResume:
@@ -18,7 +19,12 @@ JaggedPass_EventScript_SetReadyToOpenHideout::
 	setvar VAR_JAGGED_PASS_STATE, 1
 	return
 
+JaggedPass_OnFrame:
+	map_script_2 VAR_TEMP_2, 1, Story_Jagged_BrianMeets
+	.2byte 0
+
 JaggedPass_OnTransition:
+	call Story_Jagged_ShowBrian
 	call Story_Jagged_ShowKip
 	call_if_eq VAR_JAGGED_PASS_ASH_WEATHER, 1, JaggedPass_EventScript_SetWeatherAsh
 	end

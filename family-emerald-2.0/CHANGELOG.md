@@ -4,6 +4,15 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## Changes since the first v2.0.0 build
+
+### Brian's gift
+- After you beat the Magma Hideout, BRIAN meets you outside its entrance on Jagged Pass and gives you a KUBFU
+  (Lv 60, perfect IVs, met at BRIAN'S GIFT). Tate and Kip each have their own version of his speech.
+  On a save that is already past the hideout, he waits there for you.
+- Kubfu evolves into Urshifu with a Dusk Stone (Single Strike, Dark) or a Dawn Stone (Rapid Strike, Water).
+- The scene is `data/scripts/brian_kubfu.inc`; the brothers' lines are in `data/brothers/3_route119_to_victory_road.txt`.
+
 ## v2.0.0 (Tate and Kip playable)
 
 ### Pick a brother

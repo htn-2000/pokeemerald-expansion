@@ -537,3 +537,27 @@ QUOC: It's DUST. It's a CAVE.
 -You know those voices. Those two always do everything as a pair.-
 
 -Better come back with at least two POKéMON.-
+
+# Brian's gift Kubfu outside the Magma Hideout (data/scripts/brian_kubfu.inc)
+
+= Story_Text_BrianKubfuBefore
+[tate]
+BRIAN: At ease, {PLAYER}.
+
+The whole mountain shook. I figured that was you and your father.
+
+You could have flown off to the next city. You stayed, and you stood your ground.
+
+SENECA said that people learn while they teach. HESTON proved it to me, back when he worked for me.
+
+A student keeps your feet on the ground. I think you're ready for your own now.
+[kip]
+BRIAN: At ease, {PLAYER}.
+
+The whole mountain shook. I figured that was you and your father.
+
+You held the line. You always do. But nobody holds a line alone forever.
+
+SENECA said that people learn while they teach. HESTON proved it to me, back when he worked for me.
+
+Let somebody stand next to you. I think you're ready for your own student now.

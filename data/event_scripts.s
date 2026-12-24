@@ -1706,6 +1706,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/flash.inc"
 	.include "data/scripts/players_house.inc"
 	.include "data/scripts/story_expansion.inc"
+	.include "data/scripts/brian_kubfu.inc"
 	.include "data/scripts/brothers_lines.inc"
 	.include "data/scripts/berry_blender.inc"
 	.include "data/text/mauville_man.inc"
