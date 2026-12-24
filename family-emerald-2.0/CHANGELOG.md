@@ -45,9 +45,9 @@ Version 2.0 lives on branch `brothers-playable`. It is edited straight in the so
 
 ### Late-game moves
 - Every fully evolved Pokemon (and every one that never evolves) whose level-up list stopped at Lv 60 or earlier
-  learns two strong same-type or coverage moves: one at Lv 75 (after Gym 7) and one at Lv 90 (Victory Road and
+  learns two strong same-type or coverage moves: one at Lv 68 (in time for Gym 7) and one at Lv 90 (Victory Road and
   the League). 363 move lists. Ditto, Wobbuffet and Pyukumuku are left out.
-- **Steelix** learns Earthquake at Lv 50, Heavy Slam at 75 and Head Smash at 90.
+- **Steelix** learns Earthquake at Lv 50, Heavy Slam at 68 and Head Smash at 90.
 - More accurate: Inferno, Zap Cannon and Dynamic Punch 50 -> 70, Blizzard 70 -> 80 (same as Thunder and Hurricane).
 
 ## v2.0.0 (Tate and Kip playable)
