@@ -45,6 +45,13 @@ names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 - False Swipe is a level 1 move on 228 level-up lists (22 before), so the move relearner always offers it.
 - A Safari Zone game lasts 1,000 steps instead of 500.
 
+### Late-game moves (late-game-moves.py)
+- Every fully evolved Pokemon (and every one that never evolves) whose level-up list stopped at Lv 60 or earlier
+  learns two strong same-type or coverage moves: one at Lv 75 (after Gym 7) and one at Lv 90 (Victory Road and
+  the League). 363 move lists. Ditto, Wobbuffet and Pyukumuku are left out.
+- **Steelix** learns Earthquake at Lv 50, Heavy Slam at 75 and Head Smash at 90.
+- More accurate: Inferno, Zap Cannon and Dynamic Punch 50 -> 70, Blizzard 70 -> 80 (same as Thunder and Hurricane).
+
 ## v1.1.1 - 2026-12-22 (Nery's phone calls, save-safe)
 
 - Fixed: Nery's five phone calls with family news (after badges 3, 4, 6, 7 and 8) were in the game but never
