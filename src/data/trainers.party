@@ -128,32 +128,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Sharpedo
-Ability: Rough Skin
+Politoed @ Damp Rock
+Ability: Drizzle
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Agility
-- Liquidation
-- Take Down
+- Weather Ball
+- Ice Beam
+- Earth Power
+- Focus Blast
 
-Muk
-Ability: Stench
+Ludicolo
+Ability: Swift Swim
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Giga Drain
+- Ice Punch
+- Fake Out
+
+Kabutops
+Ability: Swift Swim
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Screech
-- Gunk Shot
-- Acid Armor
+- Liquidation
+- Stone Edge
+- Leech Life
+- Knock Off
 
-Crobat @ Black Glasses
-Ability: Inner Focus
+Floatzel @ Mystic Water
+Ability: Swift Swim
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Haze
-- Venoshock
-- Confuse Ray
+- Liquidation
+- Crunch
+- Ice Punch
+- Brick Break
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_2 ===
 Name: GRUNT
@@ -164,32 +173,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Crobat
-Ability: Inner Focus
+Vaporeon
+Ability: Water Absorb
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Air Cutter
-- Bite
-- Haze
-- Venoshock
+- Surf
+- Ice Beam
+- Shadow Ball
+- Yawn
 
-Muk
-Ability: Stench
+Lanturn
+Ability: Volt Absorb
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Discharge
+- Surf
+- Ice Beam
+- Thunder Wave
+
+Raichu-Alola @ Magnet
+Ability: Surge Surfer
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge Wave
-- Screech
-- Gunk Shot
-- Acid Armor
+- Thunderbolt
+- Psychic
+- Surf
+- Grass Knot
 
-Crawdaunt @ Poison Barb
-Ability: Hyper Cutter
+Eelektross @ Sitrus Berry
+Ability: Levitate
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
+- Discharge
+- Liquidation
+- Drain Punch
 - Crunch
-- Crabhammer
-- Endeavor
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_3 ===
 Name: GRUNT
@@ -200,32 +218,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Muk
-Ability: Stench
+Cramorant
+Ability: Gulp Missile
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Screech
-- Gunk Shot
-- Acid Armor
+- Surf
+- Air Slash
+- Ice Beam
+- Roost
 
-Mightyena
-Ability: Intimidate
+Liepard
+Ability: Limber
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Taunt
-- Yawn
-- Take Down
+- Fake Out
+- Night Slash
+- Play Rough
+- U-turn
+
+Grapploct @ Black Belt
+Ability: Limber
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drain Punch
+- Liquidation
+- Ice Punch
 - Sucker Punch
 
-Toxicroak @ Black Glasses
-Ability: Anticipation
+Dhelmise @ Occa Berry
+Ability: Steelworker
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Poison Jab
-- Toxic
-- Nasty Plot
-- Sludge Bomb
+- Anchor Shot
+- Power Whip
+- Shadow Claw
+- Earthquake
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_4 ===
 Name: GRUNT
@@ -236,32 +263,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Muk
-Ability: Stench
+Froslass
+Ability: Cursed Body
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge Wave
-- Screech
-- Gunk Shot
-- Acid Armor
+- Ice Beam
+- Shadow Ball
+- Thunderbolt
+- Destiny Bond
 
-Toxicroak
-Ability: Anticipation
+Sandslash-Alola
+Ability: Slush Rush
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Icicle Crash
+- Iron Head
+- Earthquake
+- Rock Slide
+
+Lapras @ Chople Berry
+Ability: Shell Armor
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Poison Jab
-- Toxic
-- Nasty Plot
-- Sludge Bomb
+- Surf
+- Freeze-Dry
+- Thunderbolt
+- Ice Shard
 
-Toxapex @ Poison Barb
-Ability: Merciless
+Walrein @ Never-Melt Ice
+Ability: Thick Fat
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Liquidation
-- Acid Spray
-- Poison Jab
-- Toxic
+- Surf
+- Blizzard
+- Earthquake
+- Body Slam
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_1 ===
 Name: GRUNT
@@ -272,41 +308,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Muk
-Ability: Stench
+Swanna
+Ability: Keen Eye
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Screech
-- Gunk Shot
-- Acid Armor
-
-Pelipper
-Ability: Keen Eye
-Level: 72
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Mist
-- Roost
 - Hurricane
-- Hydro Pump
+- Surf
+- Ice Beam
+- Roost
 
-Weavile
-Ability: Pressure
+Mantine @ Wacan Berry
+Ability: Water Absorb
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hone Claws
-- Nasty Plot
-- Screech
-- Night Slash
+- Surf
+- Air Slash
+- Ice Beam
+- Haze
 
-Sharpedo @ Poison Barb
-Ability: Rough Skin
+Gyarados
+Ability: Intimidate
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Ice Fang
+- Earthquake
+- Crunch
+
+Pelipper @ Damp Rock
+Ability: Drizzle
 Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Agility
-- Liquidation
-- Take Down
+- Hurricane
+- Surf
+- Ice Beam
+- U-turn
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_2 ===
 Name: GRUNT
@@ -317,41 +353,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
+Whiscash
+Ability: Oblivious
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Liquidation
+- Stone Edge
+- Zen Headbutt
+
 Muk
-Ability: Stench
+Ability: Sticky Hold
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Screech
 - Gunk Shot
-- Acid Armor
+- Knock Off
+- Ice Punch
+- Shadow Sneak
 
-Tentacruel
-Ability: Clear Body
-Level: 71
+Seismitoad @ Rindo Berry
+Ability: Water Absorb
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Poison Jab
+- Earthquake
+- Liquidation
+- Sludge Bomb
+- Ice Punch
+
+Gastrodon @ Soft Sand
+Ability: Storm Drain
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earth Power
 - Surf
-- Sludge Wave
-- Hydro Pump
-
-Crawdaunt
-Ability: Hyper Cutter
-Level: 73
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Crabhammer
-- Endeavor
-- Swords Dance
-
-Mightyena @ Black Glasses
-Ability: Intimidate
-Level: 73
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Take Down
-- Sucker Punch
-- Play Rough
+- Ice Beam
+- Sludge Bomb
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_3 ===
 Name: GRUNT
@@ -362,41 +398,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Crawdaunt @ Black Glasses
-Ability: Hyper Cutter
+Floatzel @ Mystic Water
+Ability: Water Veil
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
+- Aqua Jet
+- Liquidation
 - Crunch
-- Crabhammer
-- Endeavor
+- Ice Punch
 
-Weavile @ Black Glasses
+Azumarill @ Sitrus Berry
+Ability: Huge Power
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aqua Jet
+- Play Rough
+- Ice Punch
+- Knock Off
+
+Weavile @ Never-Melt Ice
 Ability: Pressure
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hone Claws
-- Nasty Plot
-- Screech
+- Ice Shard
 - Night Slash
+- Low Kick
+- Icicle Crash
 
-Muk @ Poison Barb
-Ability: Stench
-Level: 72
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge Wave
-- Screech
-- Gunk Shot
-- Acid Armor
-
-Mightyena @ Sitrus Berry
-Ability: Intimidate
+Crawdaunt @ Black Glasses
+Ability: Adaptability
 Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Take Down
-- Sucker Punch
-- Play Rough
+- Aqua Jet
+- Crabhammer
+- Knock Off
+- Swords Dance
 
 === TRAINER_GABRIELLE_1 ===
 Name: GABRIELLE
@@ -534,6 +570,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Swords Dance
 
+Rhydon @ Soft Sand
+Ability: Lightning Rod
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Stone Edge
+- Megahorn
+- Fire Punch
+
 Vileplume
 Ability: Chlorophyll
 Level: 60
@@ -569,6 +614,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Air Slash
 - Heat Wave
 - Calm Mind
+
+Noivern @ Dragon Fang
+Ability: Infiltrator
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Air Slash
+- Dragon Pulse
+- Flamethrower
+- U-turn
 
 Gumshoos @ Soft Sand
 Ability: Stakeout
@@ -606,6 +660,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Swords Dance
 
+Kecleon @ Silk Scarf
+Ability: Protean
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drain Punch
+- Shadow Claw
+- Thunder Punch
+- Sucker Punch
+
 Mightyena @ Black Glasses
 Ability: Intimidate
 Level: 64
@@ -624,41 +687,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Toxapex @ Mystic Water
-Ability: Merciless
+Avalugg @ Never-Melt Ice
+Ability: Sturdy
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Liquidation
-- Acid Spray
-- Poison Jab
-- Toxic
+- Avalanche
+- Body Press
+- Crunch
+- Rapid Spin
 
-Muk @ Poison Barb
-Ability: Stench
+Walrein @ Chople Berry
+Ability: Thick Fat
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge Wave
-- Screech
-- Gunk Shot
-- Acid Armor
+- Surf
+- Ice Beam
+- Earthquake
+- Yawn
 
-Crobat @ Poison Barb
-Ability: Inner Focus
+Dondozo @ Sitrus Berry
+Ability: Oblivious
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Haze
-- Venoshock
-- Confuse Ray
-- Air Slash
+- Wave Crash
+- Heavy Slam
+- Earthquake
+- Crunch
 
-Sharpedo @ Sitrus Berry
-Ability: Rough Skin
+Wailord @ Mystic Water
+Ability: Water Veil
 Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Agility
-- Liquidation
-- Take Down
+- Water Spout
+- Hydro Pump
+- Ice Beam
+- Body Slam
 
 === TRAINER_DECLAN ===
 Name: DECLAN
@@ -686,6 +749,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Outrage
 - Double Edge
 - Dragon Dance
+
+Drifblim @ Sitrus Berry
+Ability: Unburden
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Acrobatics
+- Shadow Ball
+- Thunderbolt
+- Will-O-Wisp
 
 Dodrio
 Ability: Run Away
@@ -750,32 +822,32 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Toxapex
-Ability: Merciless
+Quagsire
+Ability: Water Absorb
 Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Recover
-- Pin Missile
-- Toxic Spikes
-- Liquidation
+- Waterfall
+- Earthquake
+- Ice Punch
+- Yawn
 
 Mightyena
 Ability: Intimidate
 Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swagger
-- Assurance
-- Scary Face
-- Taunt
+- Crunch
+- Play Rough
+- Fire Fang
+- Sucker Punch
 
-Crawdaunt @ Mystic Water
-Ability: Hyper Cutter
+Floatzel @ Mystic Water
+Ability: Water Veil
 Level: 51
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Night Slash
-- Razor Shell
-- Swords Dance
+- Waterfall
+- Crunch
+- Ice Fang
+- Aqua Jet
 
 === TRAINER_GRUNT_WEATHER_INST_2 ===
 Name: GRUNT
@@ -786,32 +858,32 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Mightyena
-Ability: Intimidate
+Lanturn
+Ability: Volt Absorb
 Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swagger
-- Assurance
-- Scary Face
-- Taunt
+- Discharge
+- Surf
+- Ice Beam
+- Thunder Wave
 
 Toxicroak
 Ability: Anticipation
 Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sucker Punch
-- Swagger
 - Poison Jab
-- Toxic
+- Drain Punch
+- Sucker Punch
+- Rock Slide
 
-Golbat @ Sitrus Berry
+Crobat @ Sitrus Berry
 Ability: Inner Focus
 Level: 51
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Quick Guard
-- Air Cutter
-- Bite
-- Haze
+- Cross Poison
+- Air Slash
+- U-turn
+- Leech Life
 
 === TRAINER_GRUNT_WEATHER_INST_3 ===
 Name: GRUNT
@@ -822,32 +894,32 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Muk
-Ability: Stench
+Swalot
+Ability: Liquid Ooze
 Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
-- Sludge Wave
-- Screech
-- Gunk Shot
+- Ice Beam
+- Giga Drain
+- Yawn
 
-Crawdaunt
-Ability: Hyper Cutter
+Raticate-Alola
+Ability: Hustle
 Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Night Slash
-- Razor Shell
-- Swords Dance
+- Crunch
+- Sucker Punch
+- Double-Edge
+- U-turn
 
-Toxicroak @ Sitrus Berry
-Ability: Anticipation
+Muk @ Sitrus Berry
+Ability: Sticky Hold
 Level: 51
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swagger
-- Poison Jab
-- Toxic
-- Nasty Plot
+- Gunk Shot
+- Fire Punch
+- Ice Punch
+- Shadow Sneak
 
 === TRAINER_GRUNT_MUSEUM_1 ===
 Name: GRUNT
@@ -930,41 +1002,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Claydol
-Ability: Levitate
+Arbok
+Ability: Intimidate
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earth Power
-- Guard Split
-- Power Split
-- Sandstorm
-
-Houndoom
-Ability: Early Bird
-Level: 70
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
-- Flamethrower
+- Gunk Shot
 - Crunch
-- Inferno
+- Earthquake
+- Coil
+
+Luxray @ Magnet
+Ability: Intimidate
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Wild Charge
+- Crunch
+- Ice Fang
+- Superpower
 
 Krookodile
 Ability: Intimidate
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
 - Earthquake
-- Thrash
-- Outrage
+- Crunch
+- Stone Edge
+- Superpower
 
-Camerupt @ Sitrus Berry
-Ability: Magma Armor
+Arcanine @ Charcoal
+Ability: Intimidate
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Curse
-- Take Down
-- Yawn
-- Earthquake
+- Flare Blitz
+- Extreme Speed
+- Play Rough
+- Wild Charge
 
 === TRAINER_GRUNT_MT_PYRE_1 ===
 Name: GRUNT
@@ -975,32 +1047,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
+Toxapex
+Ability: Merciless
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Toxic Spikes
+- Liquidation
+- Poison Jab
+- Icy Wind
+
 Crobat
 Ability: Inner Focus
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Air Cutter
-- Bite
-- Haze
-- Venoshock
+- Cross Poison
+- Air Slash
+- Heat Wave
+- U-turn
 
-Mightyena
+Dragalge @ Poison Barb
+Ability: Poison Point
+Level: 61
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Pulse
+- Sludge Bomb
+- Surf
+- Thunderbolt
+
+Overqwil @ Sitrus Berry
 Ability: Intimidate
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Taunt
-- Yawn
-- Take Down
-- Sucker Punch
-
-Toxapex @ Black Glasses
-Ability: Merciless
-Level: 61
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Toxic Spikes
+- Gunk Shot
+- Crunch
 - Liquidation
-- Acid Spray
-- Poison Jab
+- Self Destruct
 
 === TRAINER_GRUNT_MT_PYRE_2 ===
 Name: GRUNT
@@ -1011,32 +1092,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Weavile
-Ability: Pressure
+Dewgong
+Ability: Thick Fat
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Icy Wind
-- Fury Swipes
-- Hone Claws
-- Nasty Plot
+- Surf
+- Ice Beam
+- Fake Out
+- Encore
 
-Sharpedo
-Ability: Rough Skin
+Glalie
+Ability: Inner Focus
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Freeze-Dry
 - Crunch
-- Agility
-- Liquidation
-- Take Down
+- Earthquake
+- Explosion
 
-Toxicroak @ Black Glasses
-Ability: Anticipation
+Cloyster @ Never-Melt Ice
+Ability: Shell Armor
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Icicle Spear
+- Liquidation
+- Rock Blast
+- Ice Shard
+
+Weavile @ Black Glasses
+Ability: Pressure
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Poison Jab
-- Toxic
-- Nasty Plot
-- Sludge Bomb
+- Night Slash
+- Ice Punch
+- Low Kick
+- Fake Out
 
 === TRAINER_GRUNT_MT_PYRE_3 ===
 Name: GRUNT
@@ -1047,32 +1137,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Muk
-Ability: Stench
+Swalot
+Ability: Liquid Ooze
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Screech
-- Gunk Shot
-- Acid Armor
-
-Toxicroak
-Ability: Anticipation
-Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Poison Jab
-- Toxic
-- Nasty Plot
 - Sludge Bomb
+- Ice Beam
+- Earthquake
+- Yawn
 
-Sharpedo @ Poison Barb
-Ability: Rough Skin
+Quagsire @ Rindo Berry
+Ability: Water Absorb
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Liquidation
+- Earthquake
+- Ice Punch
+- Rock Slide
+
+Muk
+Ability: Sticky Hold
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gunk Shot
+- Fire Punch
+- Ice Punch
+- Shadow Sneak
+
+Toxicroak @ Black Belt
+Ability: Dry Skin
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Agility
-- Liquidation
-- Take Down
+- Gunk Shot
+- Drain Punch
+- Sucker Punch
+- Ice Punch
 
 === TRAINER_GRUNT_WEATHER_INST_4 ===
 Name: GRUNT
@@ -1083,32 +1182,32 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Crawdaunt
-Ability: Hyper Cutter
+Qwilfish
+Ability: Intimidate
 Level: 49
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Night Slash
-- Razor Shell
-- Swords Dance
+- Poison Jab
+- Liquidation
+- Crunch
+- Toxic Spikes
 
-Muk
-Ability: Stench
+Kingler
+Ability: Shell Armor
 Level: 50
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Sludge Wave
-- Screech
-- Gunk Shot
+- Crabhammer
+- Rock Slide
+- X-Scissor
+- Knock Off
 
-Toxapex @ Poison Barb
-Ability: Merciless
+Crawdaunt @ Mystic Water
+Ability: Shell Armor
 Level: 51
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pin Missile
-- Toxic Spikes
-- Liquidation
-- Acid Spray
+- Razor Shell
+- Night Slash
+- Aqua Jet
+- Swords Dance
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_5 ===
 Name: GRUNT
@@ -1119,41 +1218,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Toxicroak
-Ability: Anticipation
+Relicanth @ Rindo Berry
+Ability: Rock Head
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Poison Jab
-- Toxic
-- Nasty Plot
-- Sludge Bomb
+- Head Smash
+- Liquidation
+- Earthquake
+- Zen Headbutt
 
-Tentacruel
-Ability: Clear Body
+Octillery
+Ability: Sniper
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Acid Armor
-- Poison Jab
+- Hydro Pump
+- Ice Beam
+- Energy Ball
+- Sludge Bomb
+
+Gorebyss
+Ability: Swift Swim
+Level: 61
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
-- Sludge Wave
+- Psychic
+- Ice Beam
+- Shadow Ball
 
-Muk
-Ability: Stench
+Huntail @ Black Glasses
+Ability: Water Veil
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Screech
-- Gunk Shot
-- Acid Armor
-
-Toxapex @ Sitrus Berry
-Ability: Merciless
-Level: 61
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Liquidation
-- Acid Spray
-- Poison Jab
-- Toxic
+- Waterfall
+- Crunch
+- Ice Fang
+- Sucker Punch
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_6 ===
 Name: GRUNT
@@ -1164,41 +1263,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Muk
-Ability: Stench
+Slowking
+Ability: Oblivious
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Screech
-- Gunk Shot
-- Acid Armor
+- Surf
+- Psychic
+- Flamethrower
+- Ice Beam
 
-Toxicroak
-Ability: Anticipation
+Malamar @ Sitrus Berry
+Ability: Contrary
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Poison Jab
-- Toxic
-- Nasty Plot
-- Sludge Bomb
+- Superpower
+- Night Slash
+- Psycho Cut
+- Rock Slide
 
-Sharpedo
-Ability: Rough Skin
+Starmie
+Ability: Natural Cure
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Agility
-- Liquidation
-- Take Down
+- Surf
+- Psychic
+- Thunderbolt
+- Ice Beam
 
-Crobat @ Black Glasses
-Ability: Inner Focus
+Bruxish @ Twisted Spoon
+Ability: Strong Jaw
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Haze
-- Venoshock
-- Confuse Ray
+- Psychic Fangs
+- Liquidation
+- Crunch
+- Ice Fang
 
 === TRAINER_FREDRICK ===
 Name: FREDRICK
@@ -1226,6 +1325,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Earthquake
 - Bulk Up
+
+Poliwrath @ Mystic Water
+Ability: Water Absorb
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Liquidation
+- Close Combat
+- Ice Punch
+- Earthquake
 
 Leavanny @ Miracle Seed
 Ability: Swarm
@@ -1326,6 +1434,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Earthquake
 - Bulk Up
+
+Heracross @ Silver Powder
+Ability: Guts
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Megahorn
+- Close Combat
+- Rock Slide
+- Night Slash
 
 Falinks @ Black Belt
 Ability: Battle Armor
@@ -1543,6 +1660,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Uproar
 - Energy Ball
 - Calm Mind
+
+Sigilyph @ Sharp Beak
+Ability: Magic Guard
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Air Slash
+- Heat Wave
+- Energy Ball
 
 Solrock @ Hard Stone
 Ability: Levitate
@@ -2848,6 +2974,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Grass Knot
 - Volt Switch
 
+Charizard
+Ability: Solar Power
+Level: 84
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Solar Beam
+- Air Slash
+- Focus Blast
+
 Lilligant-Hisui @ Miracle Seed
 Ability: Chlorophyll
 Level: 85
@@ -2894,6 +3029,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stun Spore
 - Synthesis
 
+Hawlucha
+Ability: Unburden
+Level: 84
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Acrobatics
+- Close Combat
+- Stone Edge
+- Swords Dance
+
 Hydrapple
 Ability: Regenerator
 Level: 84
@@ -2939,6 +3083,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Cross Chop
 - Ice Punch
 - Earthquake
+
+Magnezone
+Ability: Magnet Pull
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Zap Cannon
+- Flash Cannon
+- Tri Attack
+- Thunder Wave
 
 Dragonite @ Dragon Fang
 Ability: Inner Focus
@@ -3497,6 +3650,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Take Down
 - Thunder Wave
 
+Cinccino @ Silk Scarf
+Ability: Skill Link
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tail Slap
+- Rock Blast
+- Bullet Seed
+- U-turn
+
 Boltund
 Ability: Strong Jaw
 Level: 57
@@ -3542,6 +3704,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Poison Jab
 - Iron Tail
+
+Gallade
+Ability: Sharpness
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sacred Sword
+- Psycho Cut
+- Leaf Blade
+- Night Slash
 
 Kleavor @ Hard Stone
 Ability: Sharpness
@@ -3589,6 +3760,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Mortal Spin
 - Earth Power
 
+Dragonite
+Ability: Multiscale
+Level: 87
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Tail
+- Dual Wingbeat
+- Earthquake
+- Roost
+
 Goodra-Hisui @ Metal Coat
 Ability: Gooey
 Level: 88
@@ -3634,6 +3814,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Night Slash
 - Quick Attack
+
+Obstagoon @ Flame Orb
+Ability: Guts
+Level: 87
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Facade
+- Knock Off
+- Close Combat
+- Obstruct
 
 Ursaluna @ Flame Orb
 Ability: Guts
@@ -3914,6 +4103,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Gunk Shot
 - Swords Dance
 
+Sableye @ Spell Tag
+Ability: Prankster
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Foul Play
+- Will-O-Wisp
+- Drain Punch
+- Shadow Sneak
+
 Kecleon @ Black Glasses
 Ability: Protean
 Level: 64
@@ -3949,6 +4147,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Gunk Shot
 - Swords Dance
+
+Drifblim @ Sitrus Berry
+Ability: Unburden
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Acrobatics
+- Thunderbolt
+- Destiny Bond
 
 Passimian
 Ability: Receiver
@@ -3986,6 +4193,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hard Press
 - Will O Wisp
 
+Froslass @ Never-Melt Ice
+Ability: Cursed Body
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Ice Beam
+- Thunderbolt
+- Destiny Bond
+
 Chandelure @ Charcoal
 Ability: Flash Fire
 Level: 64
@@ -4021,6 +4237,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Shadow Claw
 - Swords Dance
+
+Mismagius @ Spell Tag
+Ability: Levitate
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Mystical Fire
+- Dazzling Gleam
+- Power Gem
 
 Gourgeist-Average @ Miracle Seed
 Ability: Pickup
@@ -4204,41 +4429,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Magcargo
-Ability: Magma Armor
+Torkoal @ Heat Rock
+Ability: Drought
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
-- Flamethrower
+- Lava Plume
+- Solar Beam
+- Earth Power
+- Yawn
 
-Golem
-Ability: Rock Head
+Exeggutor
+Ability: Chlorophyll
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Explosion
-- Earthquake
-- Double Edge
-- Stone Edge
+- Solar Beam
+- Psychic
+- Sludge Bomb
+- Leech Seed
 
-Camerupt
-Ability: Magma Armor
+Sawsbuck
+Ability: Chlorophyll
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Curse
-- Take Down
-- Yawn
-- Earthquake
+- Horn Leech
+- Double-Edge
+- High Horsepower
+- Megahorn
 
-Salazzle @ Charcoal
-Ability: Corrosion
+Charizard @ Charcoal
+Ability: Solar Power
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Venoshock
-- Dragon Pulse
 - Flamethrower
-- Toxic
+- Air Slash
+- Solar Beam
+- Dragon Pulse
 
 === TRAINER_CINDY_2 ===
 Name: TIFF
@@ -4519,6 +4744,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Earthquake
 - Swords Dance
+
+Lopunny @ Silk Scarf
+Ability: Limber
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Jump Kick
+- Double-Edge
+- Ice Punch
+- Fake Out
 
 Linoone
 Ability: Pickup
@@ -5095,6 +5329,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stone Edge
 - Swords Dance
 
+Aggron @ Hard Stone
+Ability: Rock Head
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Head Smash
+- Iron Head
+- Earthquake
+- Ice Punch
+
 Ninjask @ Silver Powder
 Ability: Speed Boost
 Level: 64
@@ -5127,7 +5370,7 @@ Ability: Oblivious
 Level: 37
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Incinerate
-- Amnesia
+- Take Down
 - Lava Plume
 - Earth Power
 
@@ -5528,6 +5771,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Toxic
 
+Seviper @ Poison Barb
+Ability: Shed Skin
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Poison Jab
+- Aqua Tail
+- Earthquake
+- Sucker Punch
+
 Squawkabilly-Green
 Ability: Intimidate
 Level: 62
@@ -5563,6 +5815,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Fire Blast
 - Calm Mind
+
+Gliscor @ Yache Berry
+Ability: Hyper Cutter
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Dual Wingbeat
+- Knock Off
+- Rock Slide
 
 Krookodile @ Soft Sand
 Ability: Intimidate
@@ -5600,6 +5861,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earth Power
 - Iron Defense
 
+Dewgong @ Never-Melt Ice
+Ability: Thick Fat
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ice Beam
+- Drill Run
+- Fake Out
+
 Lapras @ Mystic Water
 Ability: Water Absorb
 Level: 66
@@ -5635,6 +5905,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Hyper Voice
 - Toxic
+
+Seadra @ Scope Lens
+Ability: Sniper
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Dragon Pulse
+- Ice Beam
+- Focus Energy
 
 Clawitzer @ Mystic Water
 Ability: Mega Launcher
@@ -5672,6 +5951,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Swords Dance
 
+Staraptor @ Black Belt
+Ability: Reckless
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Close Combat
+- Double-Edge
+- U-turn
+
 Hawlucha @ Sharp Beak
 Ability: Limber
 Level: 66
@@ -5707,6 +5995,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Ice Beam
 - Toxic
+
+Gyarados @ Sitrus Berry
+Ability: Intimidate
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Ice Fang
+- Earthquake
+- Crunch
 
 Sharpedo @ Mystic Water
 Ability: Rough Skin
@@ -6124,6 +6421,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Earthquake
 - Toxic
+
+Octillery @ Mystic Water
+Ability: Sniper
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Ice Beam
+- Fire Blast
+- Energy Ball
 
 Gastrodon-East @ Soft Sand
 Ability: Sticky Hold
@@ -6567,6 +6873,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Bulk Up
 
+Hitmonlee @ Black Belt
+Ability: Reckless
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Jump Kick
+- Stone Edge
+- Blaze Kick
+- Knock Off
+
 Grapploct @ Black Belt
 Ability: Limber
 Level: 64
@@ -6630,32 +6945,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Crobat
-Ability: Inner Focus
+Blastoise
+Ability: Torrent
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Air Cutter
-- Bite
-- Haze
-- Venoshock
+- Hydro Pump
+- Aura Sphere
+- Dark Pulse
+- Ice Beam
 
-Toxapex
-Ability: Merciless
+Omastar @ White Herb
+Ability: Shell Armor
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ancient Power
+- Earth Power
+- Shell Smash
+
+Carracosta
+Ability: Solid Rock
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Liquidation
-- Acid Spray
-- Poison Jab
-- Toxic
+- Stone Edge
+- Crunch
+- Aqua Jet
 
-Pelipper @ Sitrus Berry
-Ability: Keen Eye
+Golisopod @ Silver Powder
+Ability: Emergency Exit
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Mist
-- Roost
-- Hurricane
+- First Impression
+- Liquidation
+- Leech Life
+- Aqua Jet
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_8 ===
 Name: GRUNT
@@ -6666,41 +6990,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Muk
-Ability: Stench
+Mightyena
+Ability: Intimidate
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge Wave
-- Screech
-- Gunk Shot
-- Acid Armor
+- Crunch
+- Play Rough
+- Thunder Fang
+- Sucker Punch
 
-Weavile
-Ability: Pressure
+Drednaw
+Ability: Strong Jaw
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fury Swipes
-- Hone Claws
-- Nasty Plot
-- Screech
+- Jaw Lock
+- Liquidation
+- Rock Slide
+- Ice Fang
 
-Pelipper
-Ability: Keen Eye
+Feraligatr @ Sitrus Berry
+Ability: Sheer Force
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Mist
-- Roost
-- Hurricane
-
-Crawdaunt @ Sitrus Berry
-Ability: Hyper Cutter
-Level: 61
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
+- Liquidation
 - Crunch
-- Crabhammer
-- Endeavor
+- Ice Punch
+- Rock Slide
+
+Sharpedo @ Black Glasses
+Ability: Speed Boost
+Level: 61
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Liquidation
+- Crunch
+- Psychic Fangs
+- Poison Fang
 
 === TRAINER_SHAWN ===
 Name: SHAWN
@@ -6773,6 +7097,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Snarl
 - Overdrive
 - Sparkling Aria
+
+Toxtricity-Low-Key @ Poison Barb
+Ability: Punk Rock
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Overdrive
+- Sludge Bomb
+- Hyper Voice
+- Boomburst
 
 Dubwool @ Magnet
 Ability: Fluffy
@@ -7749,6 +8082,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Energy Ball
 - Quiver Dance
 
+Volbeat @ Silver Powder
+Ability: Swarm
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bug Buzz
+- Thunderbolt
+- Dazzling Gleam
+- Tail Glow
+
 Masquerain @ Sitrus Berry
 Ability: Intimidate
 Level: 58
@@ -8116,6 +8458,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Energy Ball
 - Calm Mind
 
+Gallade @ Black Belt
+Ability: Sharpness
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psycho Cut
+- Sacred Sword
+- Leaf Blade
+- Shadow Sneak
+
 Gardevoir @ Sitrus Berry
 Ability: Synchronize
 Level: 65
@@ -8196,6 +8547,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Close Combat
 - Toxic
+
+Lunatone @ Hard Stone
+Ability: Levitate
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Power Gem
+- Ice Beam
+- Earth Power
 
 Mightyena @ Black Glasses
 Ability: Intimidate
@@ -8499,6 +8859,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Calm Mind
 
+Slowbro @ Colbur Berry
+Ability: Oblivious
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Surf
+- Fire Blast
+- Slack Off
+
 Alakazam @ Sitrus Berry
 Ability: Synchronize
 Level: 65
@@ -8579,6 +8948,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Power Gem
 - Moonblast
 - Calm Mind
+
+Reuniclus @ Colbur Berry
+Ability: Magic Guard
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Focus Blast
+- Energy Ball
+- Recover
 
 Vileplume @ Poison Barb
 Ability: Chlorophyll
@@ -8683,6 +9061,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Zen Headbutt
 - Megahorn
 - Thunder Wave
+
+Bouffalant @ Silk Scarf
+Ability: Sap Sipper
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Head Charge
+- Megahorn
+- Earthquake
+- Wild Charge
 
 Linoone @ Poison Barb
 Ability: Pickup
@@ -9874,6 +10261,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Bulk Up
 
+Oranguru @ Twisted Spoon
+Ability: Telepathy
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Foul Play
+- Trick Room
+- Instruct
+
 Wyrdeer
 Ability: Intimidate
 Level: 62
@@ -10879,6 +11275,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sucker Punch
 - Ice Punch
 
+Kingdra
+Ability: Swift Swim
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Dragon Pulse
+- Hurricane
+- Ice Beam
+
 Barraskewda @ Mystic Water
 Ability: Swift Swim
 Level: 86
@@ -10924,6 +11329,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Spinner
 - Ice Shard
 - Low Kick
+
+Whimsicott
+Ability: Prankster
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Encore
+- Taunt
+- Moonblast
+- Energy Ball
 
 Meowscarada @ Miracle Seed
 Ability: Overgrow
@@ -12252,6 +12666,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Thunder Wave
 
+Zebstrika @ Magnet
+Ability: Motor Drive
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Wild Charge
+- High Horsepower
+- Flame Charge
+- Double-Edge
+
 Azumarill @ Mystic Water
 Ability: Thick Fat
 Level: 66
@@ -12368,6 +12791,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Ice Beam
 - Thunder Wave
+
+Arcanine @ Charcoal
+Ability: Flash Fire
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
 
 Carracosta @ Mystic Water
 Ability: Solid Rock
@@ -12502,6 +12934,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Leech Life
 - Swords Dance
 
+Dodrio @ Sharp Beak
+Ability: Early Bird
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drill Peck
+- Double-Edge
+- Drill Run
+- Knock Off
+
 Pelipper @ Mystic Water
 Ability: Keen Eye
 Level: 66
@@ -12537,6 +12978,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Ice Beam
 - Thunder Wave
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Double Hit
+- Knock Off
+- Low Kick
 
 Lapras
 Ability: Water Absorb
@@ -13152,6 +13602,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Calm Mind
 
+Oricorio-Sensu @ Spell Tag
+Ability: Dancer
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Revelation Dance
+- Hurricane
+- Teeter Dance
+- Roost
+
 Espathra @ Twisted Spoon
 Ability: Opportunist
 Level: 66
@@ -13242,6 +13701,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Calm Mind
 
+Braviary @ Sharp Beak
+Ability: Defiant
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Crush Claw
+- Superpower
+- Rock Slide
+
 Zoroark @ Black Glasses
 Ability: Illusion
 Level: 64
@@ -13313,6 +13781,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Ice Beam
 - Toxic
+
+Noctowl @ Sharp Beak
+Ability: Tinted Lens
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Air Slash
+- Psychic
+- Heat Wave
+- Hyper Voice
 
 Xatu @ Twisted Spoon
 Ability: Synchronize
@@ -14248,6 +14725,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Take Down
 - Thunder Wave
 
+Politoed @ Damp Rock
+Ability: Drizzle
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Weather Ball
+- Ice Beam
+- Hypnosis
+- Focus Blast
+
 Mightyena
 Ability: Intimidate
 Level: 57
@@ -14656,6 +15142,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Toxic
 
+Milotic @ Mystic Water
+Ability: Marvel Scale
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ice Beam
+- Dragon Pulse
+- Recover
+
 Gastrodon-East
 Ability: Sticky Hold
 Level: 63
@@ -14691,6 +15186,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Energy Ball
 - Pollen Puff
 - Thunder Wave
+
+Bellossom @ Miracle Seed
+Ability: Chlorophyll
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Energy Ball
+- Moonblast
+- Sludge Bomb
+- Quiver Dance
 
 Florges-Red
 Ability: Flower Veil
@@ -14728,6 +15232,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Blast
 - Calm Mind
 
+Whiscash @ Soft Sand
+Ability: Oblivious
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Liquidation
+- Stone Edge
+- Zen Headbutt
+
 Golisopod @ Mystic Water
 Ability: Emergency Exit
 Level: 66
@@ -14763,6 +15276,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Stone Edge
 - Swords Dance
+
+Relicanth @ Hard Stone
+Ability: Rock Head
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Head Smash
+- Liquidation
+- Earthquake
+- Zen Headbutt
 
 Pelipper @ Mystic Water
 Ability: Keen Eye
@@ -14800,6 +15322,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Toxic
 
+Cloyster @ Mystic Water
+Ability: Shell Armor
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Icicle Spear
+- Liquidation
+- Rock Blast
+- Ice Shard
+
 Sandslash-Alola @ Metal Coat
 Ability: Slush Rush
 Level: 66
@@ -14835,6 +15366,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stone Edge
 - Superpower
 - Shell Smash
+
+Mantine @ Wacan Berry
+Ability: Water Absorb
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Air Slash
+- Ice Beam
+- Roost
 
 Lapras @ Mystic Water
 Ability: Water Absorb
@@ -15051,6 +15591,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Draining Kiss
 - Toxic
+
+Alomomola @ Sitrus Berry
+Ability: Regenerator
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Liquidation
+- Body Slam
+- Mirror Coat
+- Icy Wind
 
 Feraligatr @ Mystic Water
 Ability: Torrent
@@ -15583,6 +16132,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dazzling Gleam
 - Calm Mind
 
+Claydol @ Soft Sand
+Ability: Levitate
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Earth Power
+- Ice Beam
+- Rapid Spin
+
 Wobbuffet @ Sitrus Berry
 Ability: Telepathy
 Level: 64
@@ -16032,6 +16590,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Bulk Up
 
+Kingler @ Mystic Water
+Ability: Hyper Cutter
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crabhammer
+- Superpower
+- Rock Slide
+- X-Scissor
+
 Hariyama @ Black Belt
 Ability: Thick Fat
 Level: 66
@@ -16398,6 +16965,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Swords Dance
 
+Scizor @ Occa Berry
+Ability: Technician
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bullet Punch
+- Bug Bite
+- Dual Wingbeat
+- Knock Off
+
 Kecleon @ Black Glasses
 Ability: Protean
 Level: 64
@@ -16434,6 +17010,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Wild Charge
 - Toxic
 
+Pelipper @ Damp Rock
+Ability: Drizzle
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Hurricane
+- Ice Beam
+- U-turn
+
 Mightyena @ Black Glasses
 Ability: Intimidate
 Level: 64
@@ -16469,6 +17054,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Earthquake
 - Bulk Up
+
+Lanturn @ Sitrus Berry
+Ability: Volt Absorb
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Surf
+- Ice Beam
+- Thunder Wave
 
 Manectric @ Magnet
 Ability: Static
@@ -18251,6 +18845,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Swords Dance
 
+Tsareena @ Miracle Seed
+Ability: Queenly Majesty
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Whip
+- High Jump Kick
+- Play Rough
+- Triple Axel
+
 Ludicolo @ Mystic Water
 Ability: Swift Swim
 Level: 58
@@ -18287,6 +18890,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Double Edge
 - Swords Dance
+
+Leafeon @ Miracle Seed
+Ability: Chlorophyll
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Blade
+- Double-Edge
+- X-Scissor
+- Knock Off
 
 Breloom @ Black Belt
 Ability: Effect Spore
@@ -18423,6 +19035,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hyper Voice
 - Toxic
 
+Politoed @ Damp Rock
+Ability: Drizzle
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ice Beam
+- Focus Blast
+- Perish Song
+
 Shiftry @ Miracle Seed
 Ability: Chlorophyll
 Level: 58
@@ -18459,6 +19080,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
 - Uproar
 - Toxic
+
+Vespiquen @ Silver Powder
+Ability: Pressure
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Attack Order
+- Air Slash
+- Power Gem
+- Roost
 
 Skuntank @ Poison Barb
 Ability: Stench
@@ -18586,41 +19216,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Sharpedo
-Ability: Rough Skin
+Toxapex
+Ability: Merciless
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Agility
+- Toxic Spikes
+- Venoshock
 - Liquidation
-- Take Down
+- Recover
 
-Muk
-Ability: Stench
+Cursola @ Spell Tag
+Ability: Weak Armor
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Screech
-- Gunk Shot
-- Acid Armor
+- Shadow Ball
+- Hydro Pump
+- Power Gem
+- Ice Beam
 
-Tentacruel
+Overqwil
+Ability: Intimidate
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gunk Shot
+- Crunch
+- Liquidation
+- Destiny Bond
+
+Tentacruel @ Mystic Water
 Ability: Clear Body
 Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Poison Jab
-- Surf
-- Sludge Wave
 - Hydro Pump
-
-Toxapex @ Mystic Water
-Ability: Merciless
-Level: 73
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Liquidation
-- Acid Spray
-- Poison Jab
-- Toxic
+- Sludge Bomb
+- Ice Beam
+- Giga Drain
 
 === TRAINER_GRUNT_UNUSED ===
 Name: GRUNT
@@ -18649,6 +19279,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shell Smash
 - Stealth Rock
 
+Nidoking @ Soft Sand
+Ability: Sheer Force
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earth Power
+- Sludge Bomb
+- Ice Beam
+- Thunderbolt
+
 Salazzle @ Poison Barb
 Ability: Corrosion
 Level: 74
@@ -18667,32 +19306,41 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Crawdaunt
+Kingler @ Mystic Water
 Ability: Hyper Cutter
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Razor Shell
-- Swords Dance
-- Crunch
 - Crabhammer
+- Rock Slide
+- X-Scissor
+- Superpower
 
-Crobat
-Ability: Inner Focus
+Barbaracle
+Ability: Tough Claws
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Razor Shell
+- Stone Edge
+- Cross Chop
+- Shadow Claw
+
+Sharpedo
+Ability: Speed Boost
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Air Cutter
-- Bite
-- Haze
-- Venoshock
-
-Sharpedo @ Black Glasses
-Ability: Rough Skin
-Level: 61
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Agility
 - Liquidation
-- Take Down
+- Crunch
+- Psychic Fangs
+- Ice Fang
+
+Crawdaunt @ Black Glasses
+Ability: Adaptability
+Level: 61
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Razor Shell
+- Night Slash
+- Aqua Jet
+- X-Scissor
 
 === TRAINER_GRUNT_JAGGED_PASS ===
 Name: GRUNT
@@ -18726,7 +19374,7 @@ Ability: Oblivious
 Level: 38
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Incinerate
-- Amnesia
+- Take Down
 - Lava Plume
 - Earth Power
 
@@ -18954,6 +19602,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Toxic
 
+Drapion @ Black Glasses
+Ability: Battle Armor
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Knock Off
+- Poison Jab
+- Earthquake
+- Aqua Tail
+
 Honchkrow @ Sharp Beak
 Ability: Insomnia
 Level: 66
@@ -18990,6 +19647,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Gunk Shot
 - Play Rough
 - Thunder Wave
+
+Nidoqueen @ Soft Sand
+Ability: Sheer Force
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earth Power
+- Sludge Bomb
+- Ice Beam
+- Flamethrower
 
 Toxtricity-Amped @ Poison Barb
 Ability: Punk Rock
@@ -19364,41 +20030,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Camerupt
-Ability: Magma Armor
+Ferrothorn @ Occa Berry
+Ability: Iron Barbs
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Curse
-- Take Down
-- Yawn
-- Earthquake
+- Gyro Ball
+- Power Whip
+- Knock Off
+- Thunder Wave
 
-Weezing
-Ability: Levitate
+Skuntank
+Ability: Aftermath
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Explosion
-- Haze
 - Sludge Bomb
-- Toxic
+- Dark Pulse
+- Flamethrower
+- Sucker Punch
 
-Golem
-Ability: Rock Head
+Druddigon
+Ability: Rough Skin
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Blast
+- Dragon Claw
+- Gunk Shot
 - Earthquake
-- Double Edge
-- Stone Edge
+- Fire Punch
 
-Salazzle @ Sitrus Berry
-Ability: Corrosion
+Magmortar @ Charcoal
+Ability: Flame Body
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Venoshock
-- Dragon Pulse
 - Flamethrower
-- Toxic
+- Thunderbolt
+- Focus Blast
+- Psychic
 
 === TRAINER_GRUNT_SPACE_CENTER_4 ===
 Name: GRUNT
@@ -19409,41 +20075,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Mightyena
-Ability: Intimidate
+Shiftry
+Ability: Sharpness
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Take Down
+- Leaf Blade
+- Knock Off
+- Rock Slide
+- Fake Out
+
+Honchkrow @ Sharp Beak
+Ability: Super Luck
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Night Slash
+- Drill Peck
+- Superpower
 - Sucker Punch
-- Play Rough
 
-Crobat
-Ability: Inner Focus
+Bisharp @ Chople Berry
+Ability: Defiant
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Haze
-- Venoshock
-- Confuse Ray
-- Air Slash
+- Iron Head
+- Night Slash
+- Low Kick
+- Sucker Punch
 
-Salazzle
-Ability: Corrosion
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Venoshock
-- Dragon Pulse
-- Flamethrower
-- Toxic
-
-Krookodile @ Black Glasses
-Ability: Intimidate
+Houndoom
+Ability: Flash Fire
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
-- Earthquake
-- Thrash
-- Outrage
+- Flamethrower
+- Dark Pulse
+- Sludge Bomb
+- Nasty Plot
 
 === TRAINER_GRUNT_SPACE_CENTER_5 ===
 Name: GRUNT
@@ -19455,40 +20121,40 @@ Double Battle: No
 AI: Check Bad Move
 
 Camerupt
-Ability: Magma Armor
+Ability: Solid Rock
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Curse
-- Take Down
-- Yawn
 - Earthquake
+- Flare Blitz
+- Rock Slide
+- Body Press
 
-Crobat
-Ability: Inner Focus
+Copperajah
+Ability: Sheer Force
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Haze
-- Venoshock
-- Confuse Ray
-- Air Slash
+- Iron Head
+- High Horsepower
+- Play Rough
+- Rock Slide
 
-Magcargo
-Ability: Magma Armor
+Golurk @ Colbur Berry
+Ability: Iron Fist
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
-- Flamethrower
+- Earthquake
+- Shadow Punch
+- Ice Punch
+- Heavy Slam
 
-Golem @ Charcoal
+Aggron @ Hard Stone
 Ability: Rock Head
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Blast
+- Head Smash
+- Heavy Slam
 - Earthquake
-- Double Edge
-- Stone Edge
+- Ice Punch
 
 === TRAINER_GRUNT_SPACE_CENTER_6 ===
 Name: GRUNT
@@ -19499,41 +20165,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Crobat
-Ability: Inner Focus
+Garbodor
+Ability: Aftermath
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Haze
-- Venoshock
-- Confuse Ray
-- Air Slash
+- Gunk Shot
+- Drain Punch
+- Seed Bomb
+- Toxic Spikes
 
-Magcargo
-Ability: Magma Armor
+Crobat
+Ability: Inner Focus
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
-- Flamethrower
+- Cross Poison
+- Dual Wingbeat
+- Zen Headbutt
+- U-turn
 
-Krookodile
-Ability: Intimidate
+Muk-Alola @ Shuca Berry
+Ability: Poison Touch
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
-- Earthquake
-- Thrash
-- Outrage
+- Gunk Shot
+- Knock Off
+- Fire Punch
+- Shadow Sneak
 
-Weezing @ Black Glasses
+Weezing @ Poison Barb
 Ability: Levitate
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge
-- Haze
 - Sludge Bomb
-- Toxic
+- Fire Blast
+- Thunderbolt
+- Destiny Bond
 
 === TRAINER_GRUNT_SPACE_CENTER_7 ===
 Name: GRUNT
@@ -19544,41 +20210,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Krookodile
-Ability: Intimidate
+Fearow
+Ability: Sniper
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
-- Earthquake
-- Thrash
-- Outrage
+- Drill Peck
+- Drill Run
+- Double-Edge
+- U-turn
 
-Houndoom
-Ability: Early Bird
+Lycanroc-Midnight
+Ability: No Guard
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
-- Flamethrower
+- Stone Edge
 - Crunch
-- Inferno
+- Psychic Fangs
+- Close Combat
 
-Crobat
-Ability: Inner Focus
+Drapion @ Scope Lens
+Ability: Sniper
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Haze
-- Venoshock
-- Confuse Ray
-- Air Slash
+- Night Slash
+- Cross Poison
+- Earthquake
+- Aqua Tail
 
-Claydol @ Black Glasses
-Ability: Levitate
+Absol @ Black Glasses
+Ability: Super Luck
 Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earth Power
-- Guard Split
-- Power Split
-- Sandstorm
+- Night Slash
+- Psycho Cut
+- Stone Edge
+- Play Rough
 
 === TRAINER_MACEY ===
 Name: MACEY
@@ -19792,6 +20458,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Toxic
 
+Rapidash @ Charcoal
+Ability: Flash Fire
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Wild Charge
+- High Horsepower
+- Megahorn
+
 Omastar @ Mystic Water
 Ability: Swift Swim
 Level: 66
@@ -19810,32 +20485,32 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Muk
-Ability: Stench
+Swanna
+Ability: Keen Eye
 Level: 50
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Self Destruct
-- Sludge Wave
-- Screech
-- Gunk Shot
+- Air Slash
+- Surf
+- Ice Beam
+- Aqua Jet
 
-Toxicroak
-Ability: Anticipation
+Tentacruel
+Ability: Clear Body
 Level: 51
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swagger
-- Poison Jab
-- Toxic
-- Nasty Plot
+- Surf
+- Sludge Bomb
+- Giga Drain
+- Icy Wind
 
-Sharpedo @ Poison Barb
-Ability: Rough Skin
+Sharpedo @ Black Glasses
+Ability: Speed Boost
 Level: 51
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Screech
-- Swagger
+- Liquidation
 - Crunch
-- Agility
+- Ice Fang
+- Poison Fang
 
 === TRAINER_TABITHA_MT_CHIMNEY ===
 Name: TOMAS
@@ -21314,6 +21989,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hyper Voice
 - Thunder Wave
 
+Audino @ Sitrus Berry
+Ability: Regenerator
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hyper Voice
+- Dazzling Gleam
+- Heal Pulse
+- Thunder Wave
+
 Snorlax @ Dragon Fang
 Ability: Immunity
 Level: 64
@@ -21679,6 +22363,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Facade
 - Swords Dance
 
+Greninja @ Mystic Water
+Ability: Protean
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Shuriken
+- Dark Pulse
+- Ice Beam
+- U-turn
+
 Honchkrow @ Black Glasses
 Ability: Insomnia
 Level: 64
@@ -21714,6 +22407,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Assurance
 - Will O Wisp
+
+Accelgor @ Silver Powder
+Ability: Hydration
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bug Buzz
+- Focus Blast
+- Energy Ball
+- Yawn
 
 Shiftry
 Ability: Chlorophyll
@@ -22439,6 +23141,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Toxic
 
+Qwilfish @ Poison Barb
+Ability: Intimidate
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Poison Jab
+- Liquidation
+- Crunch
+- Toxic Spikes
+
 Sharpedo @ Mystic Water
 Ability: Rough Skin
 Level: 67
@@ -22475,6 +23186,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Toxic
 
+Quagsire @ Rindo Berry
+Ability: Unaware
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Liquidation
+- Earthquake
+- Ice Punch
+- Recover
+
 Zoroark @ Black Glasses
 Ability: Illusion
 Level: 66
@@ -22510,6 +23230,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Outrage
 - Dragon Dance
+
+Milotic @ Mystic Water
+Ability: Competitive
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ice Beam
+- Dragon Pulse
+- Recover
 
 Gyarados @ Sitrus Berry
 Ability: Intimidate
@@ -22648,6 +23377,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - High Horsepower
 - Swords Dance
 
+Hitmontop @ Rocky Helmet
+Ability: Technician
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Triple Axel
+- Sucker Punch
+- Bullet Punch
+
 Passimian @ Black Belt
 Ability: Receiver
 Level: 66
@@ -22737,6 +23475,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Edge
 - Iron Head
 - Swords Dance
+
+Mandibuzz @ Rocky Helmet
+Ability: Overcoat
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Foul Play
+- Air Slash
+- Heat Wave
+- Roost
 
 Kecleon @ Black Glasses
 Ability: Protean
@@ -22899,6 +23646,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earth Power
 - Flash Cannon
 - Will O Wisp
+
+Lilligant @ Miracle Seed
+Ability: Chlorophyll
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Energy Ball
+- Pollen Puff
+- Leech Seed
+- Quiver Dance
 
 Charizard @ Charcoal
 Ability: Blaze
@@ -23197,6 +23953,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 - Close Combat
 - Toxic
+
+Lumineon @ Wacan Berry
+Ability: Storm Drain
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Ice Beam
+- Air Slash
+- U-turn
 
 Barbaracle @ Mystic Water
 Ability: Tough Claws
@@ -24162,41 +24927,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Weezing
-Ability: Levitate
+Electrode
+Ability: Static
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Foul Play
+- Volt Switch
 - Explosion
-- Haze
+
+Weezing
+Ability: Levitate
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
-- Toxic
-
-Golem
-Ability: Rock Head
-Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Blast
-- Earthquake
-- Double Edge
-- Stone Edge
-
-Magcargo
-Ability: Magma Armor
-Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
 - Flamethrower
+- Thunderbolt
+- Explosion
 
-Crobat @ Charcoal
-Ability: Inner Focus
+Gigalith @ Hard Stone
+Ability: Sturdy
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- Earthquake
+- Iron Head
+- Explosion
+
+Golem @ Rindo Berry
+Ability: Sturdy
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Haze
-- Venoshock
-- Confuse Ray
+- Stone Edge
+- Earthquake
+- Sucker Punch
+- Explosion
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_2 ===
 Name: GRUNT
@@ -24207,41 +24972,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Claydol
-Ability: Levitate
+Ninetales @ Heat Rock
+Ability: Drought
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earth Power
-- Guard Split
-- Power Split
-- Sandstorm
-
-Houndoom
-Ability: Early Bird
-Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Comeuppance
-- Foul Play
 - Flamethrower
-- Crunch
+- Solar Beam
+- Extrasensory
+- Dark Pulse
 
-Golem
-Ability: Rock Head
+Shiftry
+Ability: Chlorophyll
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Blade
+- Night Slash
+- Rock Slide
+- Low Kick
+
+Scovillain
+Ability: Chlorophyll
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Blast
-- Earthquake
-- Double Edge
-- Stone Edge
+- Flamethrower
+- Energy Ball
+- Crunch
+- Solar Beam
 
-Magcargo @ Sitrus Berry
-Ability: Magma Armor
+Houndoom @ Sitrus Berry
+Ability: Flash Fire
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
 - Flamethrower
+- Dark Pulse
+- Solar Beam
+- Sludge Bomb
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_3 ===
 Name: GRUNT
@@ -24252,32 +25017,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Salazzle
-Ability: Corrosion
+Mightyena
+Ability: Intimidate
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Incinerate
-- Venoshock
-- Dragon Pulse
-- Flamethrower
+- Crunch
+- Play Rough
+- Fire Fang
+- Sucker Punch
 
-Camerupt
-Ability: Magma Armor
+Cacturne @ Miracle Seed
+Ability: Water Absorb
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Seed Bomb
+- Sucker Punch
+- Drain Punch
+- Poison Jab
+
+Scrafty
+Ability: Shed Skin
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Curse
-- Take Down
-- Yawn
-- Earthquake
+- Drain Punch
+- Crunch
+- Ice Punch
+- Zen Headbutt
 
-Crobat @ Hard Stone
-Ability: Inner Focus
+Honchkrow @ Black Glasses
+Ability: Super Luck
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Haze
-- Venoshock
-- Confuse Ray
+- Night Slash
+- Drill Peck
+- Heat Wave
+- Superpower
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_4 ===
 Name: GRUNT
@@ -24288,32 +25062,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Magcargo
-Ability: Magma Armor
+Cradily
+Ability: Storm Drain
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
-- Flamethrower
+- Giga Drain
+- Rock Slide
+- Earth Power
+- Sludge Bomb
 
-Camerupt
-Ability: Magma Armor
+Bastiodon @ Chople Berry
+Ability: Sturdy
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Curse
-- Take Down
-- Yawn
+- Iron Head
+- Body Press
+- Rock Slide
+- Metal Burst
+
+Armaldo
+Ability: Battle Armor
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- X-Scissor
+- Rock Blast
 - Earthquake
+- Aqua Tail
 
-Claydol @ Hard Stone
-Ability: Levitate
+Aerodactyl @ Hard Stone
+Ability: Rock Head
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earth Power
-- Guard Split
-- Power Split
-- Sandstorm
+- Rock Slide
+- Dual Wingbeat
+- Earthquake
+- Fire Fang
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_5 ===
 Name: GRUNT
@@ -24324,32 +25107,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Houndoom
-Ability: Early Bird
+Chandelure
+Ability: Flash Fire
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Torment
-- Comeuppance
-- Foul Play
+- Will-O-Wisp
+- Hex
 - Flamethrower
+- Energy Ball
 
-Golem
-Ability: Rock Head
+Runerigus
+Ability: Wandering Spirit
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Explosion
 - Earthquake
-- Double Edge
-- Stone Edge
+- Shadow Claw
+- Rock Slide
+- Body Press
 
-Camerupt @ Charcoal
-Ability: Magma Armor
+Spiritomb @ Spell Tag
+Ability: Pressure
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Will-O-Wisp
+- Dark Pulse
+- Shadow Ball
+- Sucker Punch
+
+Marowak-Alola @ Charcoal
+Ability: Cursed Body
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Curse
-- Take Down
-- Yawn
-- Earthquake
+- Flare Blitz
+- Shadow Bone
+- Bonemerang
+- Brick Break
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_6 ===
 Name: GRUNT
@@ -24364,28 +25156,37 @@ Crobat
 Ability: Inner Focus
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Haze
-- Venoshock
-- Confuse Ray
+- Cross Poison
+- Dual Wingbeat
+- Leech Life
+- U-turn
 
-Houndoom
-Ability: Early Bird
+Mandibuzz
+Ability: Overcoat
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Comeuppance
 - Foul Play
-- Flamethrower
-- Crunch
+- Air Slash
+- Heat Wave
+- Roost
 
-Weezing @ Charcoal
-Ability: Levitate
+Gliscor @ Yache Berry
+Ability: Hyper Cutter
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Dual Wingbeat
+- Knock Off
+- Rock Slide
+
+Talonflame @ Charcoal
+Ability: Flame Body
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge
-- Haze
-- Sludge Bomb
-- Toxic
+- Flare Blitz
+- Acrobatics
+- Steel Wing
+- U-turn
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_7 ===
 Name: GRUNT
@@ -24396,32 +25197,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Houndoom
-Ability: Early Bird
+Bouffalant
+Ability: Reckless
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Torment
-- Comeuppance
-- Foul Play
-- Flamethrower
+- Head Charge
+- Megahorn
+- Earthquake
+- Throat Chop
 
-Golem
-Ability: Rock Head
+Emboar @ Charcoal
+Ability: Reckless
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Head Smash
+- Wild Charge
+- Hammer Arm
+
+Rampardos
+Ability: Sheer Force
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Blast
-- Earthquake
-- Double Edge
-- Stone Edge
+- Head Smash
+- Zen Headbutt
+- Fire Punch
+- Crunch
 
-Krookodile @ Sitrus Berry
-Ability: Intimidate
+Tyrantrum @ Sitrus Berry
+Ability: Rock Head
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
+- Head Smash
+- Dragon Claw
+- Crunch
 - Earthquake
-- Thrash
-- Outrage
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_8 ===
 Name: GRUNT
@@ -24432,32 +25242,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Salazzle
-Ability: Corrosion
+Solrock
+Ability: Levitate
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Incinerate
-- Venoshock
-- Dragon Pulse
-- Flamethrower
+- Zen Headbutt
+- Rock Slide
+- Flare Blitz
+- Will-O-Wisp
 
-Magcargo
-Ability: Magma Armor
+Lunatone @ Twisted Spoon
+Ability: Levitate
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Power Gem
+- Ice Beam
+- Moonblast
+
+Claydol
+Ability: Levitate
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
-- Flamethrower
+- Earth Power
+- Psychic
+- Ice Beam
+- Rapid Spin
 
-Claydol @ Black Glasses
-Ability: Levitate
+Golurk @ Colbur Berry
+Ability: Iron Fist
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earth Power
-- Guard Split
-- Power Split
-- Sandstorm
+- Earthquake
+- Shadow Punch
+- Ice Punch
+- Drain Punch
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_9 ===
 Name: GRUNT
@@ -24468,32 +25287,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Magcargo
-Ability: Magma Armor
+Diggersby @ Sitrus Berry
+Ability: Cheek Pouch
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
 - Body Slam
-- Recover
-- Flamethrower
+- Earthquake
+- Fire Punch
+- Quick Attack
 
-Claydol
-Ability: Levitate
+Orthworm
+Ability: Earth Eater
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Iron Head
+- Earthquake
+- Rock Slide
+- Body Press
+
+Steelix
+Ability: Sturdy
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earth Power
-- Guard Split
-- Power Split
-- Sandstorm
+- Gyro Ball
+- Earthquake
+- Crunch
+- Fire Fang
 
-Weezing @ Hard Stone
-Ability: Levitate
+Excadrill @ Metal Coat
+Ability: Mold Breaker
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge
-- Haze
-- Sludge Bomb
-- Toxic
+- Drill Run
+- Iron Head
+- Rock Slide
+- X-Scissor
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_10 ===
 Name: GRUNT
@@ -24504,32 +25332,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Mightyena @ Black Glasses
-Ability: Intimidate
+Hippowdon @ Smooth Rock
+Ability: Sand Stream
 Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Crunch
+- Ice Fang
 - Yawn
-- Take Down
-- Sucker Punch
-- Play Rough
 
-Magcargo @ Charcoal
-Ability: Magma Armor
+Sandslash @ Soft Sand
+Ability: Sand Rush
 Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
-- Flamethrower
+- Earthquake
+- X-Scissor
+- Rock Slide
+- Knock Off
 
-Golem @ Hard Stone
-Ability: Rock Head
+Houndstone @ Spell Tag
+Ability: Sand Rush
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Phantom Force
+- Play Rough
+- Psychic Fangs
+- Body Press
+
+Krookodile @ Black Glasses
+Ability: Moxie
 Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Blast
 - Earthquake
-- Double Edge
-- Stone Edge
+- Crunch
+- Rock Slide
+- Dragon Claw
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_11 ===
 Name: GRUNT
@@ -24540,32 +25377,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Houndoom
-Ability: Early Bird
+Persian-Alola
+Ability: Fur Coat
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Torment
-- Comeuppance
+- Fake Out
 - Foul Play
-- Flamethrower
+- Play Rough
+- U-turn
 
-Krookodile
-Ability: Intimidate
+Zoroark
+Ability: Illusion
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Night Daze
+- Flamethrower
+- Sludge Bomb
+- U-turn
+
+Drapion @ Poison Barb
+Ability: Battle Armor
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sandstorm
-- Foul Play
+- Knock Off
+- Poison Jab
 - Earthquake
-- Thrash
+- X-Scissor
 
-Claydol @ Hard Stone
-Ability: Levitate
+Obstagoon @ Chople Berry
+Ability: Guts
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earth Power
-- Guard Split
-- Power Split
-- Sandstorm
+- Night Slash
+- Double-Edge
+- Cross Chop
+- Gunk Shot
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_12 ===
 Name: GRUNT
@@ -24576,41 +25422,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Salazzle
-Ability: Corrosion
+Hitmonchan
+Ability: Iron Fist
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Incinerate
-- Venoshock
-- Dragon Pulse
-- Flamethrower
+- Drain Punch
+- Ice Punch
+- Thunder Punch
+- Mach Punch
 
-Magcargo
-Ability: Magma Armor
+Electivire @ Magnet
+Ability: Motor Drive
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
-- Flamethrower
+- Thunder Punch
+- Ice Punch
+- Fire Punch
+- Cross Chop
 
-Mightyena
-Ability: Intimidate
+Nidoking
+Ability: Sheer Force
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Take Down
-- Sucker Punch
-- Play Rough
+- Poison Jab
+- Earthquake
+- Ice Punch
+- Thunder Punch
 
-Krookodile @ Sitrus Berry
-Ability: Intimidate
+Magmortar @ Charcoal
+Ability: Flame Body
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
-- Earthquake
-- Thrash
-- Outrage
+- Fire Punch
+- Thunder Punch
+- Cross Chop
+- Mach Punch
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_13 ===
 Name: GRUNT
@@ -24621,32 +25467,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Golem
-Ability: Rock Head
+Heatmor @ Sitrus Berry
+Ability: Gluttony
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Blast
-- Earthquake
-- Double Edge
-- Stone Edge
+- Fire Lash
+- Giga Drain
+- Sucker Punch
+- Night Slash
 
-Claydol
-Ability: Levitate
+Simisear
+Ability: Gluttony
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Grass Knot
+- Focus Blast
+- Crunch
+
+Centiskorch
+Ability: Flash Fire
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earth Power
-- Guard Split
-- Power Split
-- Sandstorm
+- Fire Lash
+- Leech Life
+- Power Whip
+- Knock Off
 
-Krookodile @ Black Glasses
-Ability: Intimidate
+Typhlosion @ Charcoal
+Ability: Blaze
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
-- Earthquake
-- Thrash
-- Outrage
+- Flamethrower
+- Focus Blast
+- Extrasensory
+- Solar Beam
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_14 ===
 Name: GRUNT
@@ -24657,41 +25512,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Camerupt
-Ability: Magma Armor
+Tauros
+Ability: Intimidate
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Curse
-- Take Down
-- Yawn
-- Earthquake
+- Body Slam
+- Zen Headbutt
+- Iron Head
+- High Horsepower
 
-Crobat
-Ability: Inner Focus
+Rapidash @ Charcoal
+Ability: Flash Fire
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Haze
-- Venoshock
-- Confuse Ray
+- Flare Blitz
+- Wild Charge
+- High Horsepower
+- Megahorn
 
-Krookodile
-Ability: Intimidate
+Mudsdale
+Ability: Stamina
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Foul Play
+- High Horsepower
+- Body Press
+- Rock Slide
+- Heavy Slam
+
+Donphan @ Sitrus Berry
+Ability: Sturdy
+Level: 61
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
-- Thrash
-- Outrage
-
-Houndoom @ Sitrus Berry
-Ability: Early Bird
-Level: 61
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Comeuppance
-- Foul Play
-- Flamethrower
-- Crunch
+- Stone Edge
+- Knock Off
+- Ice Shard
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_15 ===
 Name: GRUNT
@@ -24702,32 +25557,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Magcargo
-Ability: Magma Armor
+Arbok
+Ability: Intimidate
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
-- Flamethrower
+- Gunk Shot
+- Crunch
+- Earthquake
+- Toxic Spikes
 
-Salazzle
+Salazzle @ Poison Barb
 Ability: Corrosion
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Incinerate
+- Toxic
 - Venoshock
-- Dragon Pulse
 - Flamethrower
+- Dragon Pulse
 
-Crobat @ Hard Stone
-Ability: Inner Focus
+Seviper
+Ability: Shed Skin
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Poison Jab
+- Earthquake
+- Flamethrower
+- Sucker Punch
+
+Sandaconda @ Soft Sand
+Ability: Shed Skin
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Haze
-- Venoshock
-- Confuse Ray
+- Earthquake
+- Rock Slide
+- Fire Fang
+- Glare
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_16 ===
 Name: GRUNT
@@ -24738,41 +25602,41 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Magcargo
-Ability: Magma Armor
+Torkoal
+Ability: White Smoke
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Amnesia
-- Body Slam
-- Recover
-- Flamethrower
+- Lava Plume
+- Earth Power
+- Body Press
+- Rapid Spin
 
-Houndoom
-Ability: Early Bird
+Magcargo @ Passho Berry
+Ability: Flame Body
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Comeuppance
-- Foul Play
 - Flamethrower
-- Crunch
+- Earth Power
+- Ancient Power
+- Body Slam
 
-Weezing
-Ability: Levitate
+Turtonator
+Ability: Shell Armor
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Explosion
-- Haze
-- Sludge Bomb
-- Toxic
+- Flamethrower
+- Dragon Pulse
+- Body Press
+- Shell Trap
 
-Claydol @ Black Glasses
-Ability: Levitate
+Camerupt @ Soft Sand
+Ability: Solid Rock
 Level: 61
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earth Power
-- Guard Split
-- Power Split
-- Sandstorm
+- Lava Plume
+- Rock Slide
+- Flash Cannon
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
 Name: TOMAS
@@ -25931,6 +26795,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic Fangs
 - Toxic
 
+Pyroar @ Charcoal
+Ability: Rivalry
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Hyper Voice
+- Dark Pulse
+- Will-O-Wisp
+
 Skuntank
 Ability: Stench
 Level: 57
@@ -25967,6 +26840,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Bulk Up
 
+Lucario @ Metal Coat
+Ability: Inner Focus
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+- Bullet Punch
+
 Grafaiai
 Ability: Unburden
 Level: 57
@@ -26002,6 +26884,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Air Slash
 - Energy Ball
 - Quiver Dance
+
+Vivillon @ Sharp Beak
+Ability: Compound Eyes
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hurricane
+- Bug Buzz
+- Energy Ball
+- Sleep Powder
 
 Kecleon
 Ability: Protean
@@ -26165,6 +27056,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Outrage
 - Earthquake
 - Bulk Up
+
+Kangaskhan @ Chople Berry
+Ability: Scrappy
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Earthquake
+- Crunch
+- Fake Out
 
 Vileplume
 Ability: Chlorophyll
@@ -29238,6 +30138,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 - Glare
 
+Scrafty @ Black Glasses
+Ability: Shed Skin
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drain Punch
+- Knock Off
+- Ice Punch
+- Zen Headbutt
+
 Arcanine-Hisui @ Charcoal
 Ability: Intimidate
 Level: 74
@@ -29273,6 +30182,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stealth Rock
 - Yawn
 - Earth Power
+
+Shiftry @ Miracle Seed
+Ability: Chlorophyll
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Blade
+- Knock Off
+- Rock Slide
+- Sucker Punch
 
 Coalossal @ Hard Stone
 Ability: Steam Engine
@@ -29310,6 +30228,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 - Sludge Bomb
 
+Honchkrow @ Sharp Beak
+Ability: Super Luck
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Night Slash
+- Drill Peck
+- Heat Wave
+- Superpower
+
 Rhyperior @ Soft Sand
 Ability: Solid Rock
 Level: 74
@@ -29346,6 +30273,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Focus Blast
 - Will-O-Wisp
 
+Aggron @ Hard Stone
+Ability: Rock Head
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Head Smash
+- Heavy Slam
+- Earthquake
+- Ice Punch
+
 Excadrill @ Soft Sand
 Ability: Mold Breaker
 Level: 74
@@ -29381,6 +30317,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stone Edge
 - Earthquake
 - Protect
+
+Lycanroc-Midday @ Hard Stone
+Ability: Sand Rush
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stone Edge
+- Accelerock
+- Psychic Fangs
+- Close Combat
 
 Armarouge @ Charcoal
 Ability: Flash Fire

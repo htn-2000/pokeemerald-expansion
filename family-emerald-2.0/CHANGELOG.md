@@ -27,6 +27,14 @@ Version 2.0 lives on branch `brothers-playable`. It is edited straight in the so
   instead of Double-Edge, Outrage and Earthquake.
 - Irene's Castform gets the new stats too.
 
+### Trainer teams after Raiie
+- Every trainer after Raiie has at least 4 Pokemon, and every Victory Road trainer at least 5. The added Pokemon fits
+  the trainer's theme or strategy and sits at the team's lowest level. Only QUOC and TOMAS at the Space Center keep 3
+  each, because a 2-on-2 battle holds 3 per trainer.
+- All Team Aqua and Team Magma grunts from the Weather Institute on have a team built around one idea (rain, Explosion,
+  recoil, fossils, priority moves...). No species appears twice among an area's grunts, and nobody opens with Amnesia.
+- The Mt. Chimney and Jagged Pass grunts' Numel lost Amnesia too.
+
 ## v2.0.0 (Tate and Kip playable)
 
 ### Pick a brother
