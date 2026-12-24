@@ -9,6 +9,12 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.6 - 2026-12-24 (opening theme, save-safe)
+
+- New opening theme, "Coming Home", in place of Emerald's intro and title music. It follows the intro's scenes: Heston's
+  tune on a lone piano, Quoc's and Shana's tunes over the bike ride, Tate's and Kip's over the legendary Pokemon, and the
+  full theme when the title screen appears. It stops one note short; the Champion battle music plays the missing note.
+
 ## v1.1.5 - 2026-12-24 (Quoc and Shana as good friends, save-safe)
 
 - Three lines changed so Quoc and Shana come across as good friends: Shana's line at the last dinner, the rumor in the
