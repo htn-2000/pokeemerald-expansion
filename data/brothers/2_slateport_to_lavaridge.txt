@@ -15,9 +15,13 @@ HESTON: …KIP?
 
 Look at you. You're bigger than me now. When did that happen?
 
+I could still take you, though. …Probably. Let's not check.
+
 I know, I know. I haven't called. I've been… busy. I'm fine.
 
 TATE's doing the GYMS too? Both of you. Ha. Of course.
+
+Let me guess. Every time he loses, it was practice.
 
 Come on. Walk with me for a bit. You don't have to say anything.
 
@@ -141,7 +145,7 @@ Battle me. Please. I don't want to stand here and be sad.
 
 = Route110_Text_MayTakeThis
 [tate]
-KIP: …Here. Found this on the way. I don't need it.
+KIP: …Here. Found this on the way. You lose everything, so.
 [kip]
 TATE: …Here. I bought two. I always buy two of things.
 
@@ -165,9 +169,13 @@ HESTON: …TATE?
 
 Look at you. You got tall. When did you get tall?
 
+Still shorter than me, though. Stand up straight. …Okay, stop standing up straight.
+
 I know, I know. I haven't called. I've been… busy. I'm fine.
 
 KIP's doing the GYMS too? The baby of the family? Ha. Of course.
+
+Let me guess. Every time he loses, it doesn't count.
 
 Come on. You love this city. Walk with me for a bit.
 [kip]
@@ -310,6 +318,8 @@ These ones are still young. I won't hold back, though. You'd know.
 = MauvilleCity_Text_WallyIllGoBackToVerdanturf
 [both]
 HESTON: You know, I used to let you win. I didn't have to this time.
+
+…Don't tell your brother. I'd never hear the end of it.
 
 = MauvilleCity_Text_ThankYouNotEnoughToBattle
 [both]

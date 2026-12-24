@@ -324,7 +324,9 @@ Brothers_Tate_Route103_Text_MayLetsBattle:
 	.string "So I'm going after him. And I'm\n"
 	.string "gonna get there first.\p"
 	.string "What, you too? Hah!\p"
-	.string "Then quit floating around up there\n"
+	.string "Okay. Loser does the dishes for a\n"
+	.string "week.\p"
+	.string "So quit floating around up there\n"
 	.string "and show me what you've got!$"
 
 Brothers_Kip_Route103_Text_MayLetsBattle:
@@ -339,8 +341,9 @@ Brothers_Kip_Route103_Text_MayLetsBattle:
 	.string "to the top!\p"
 	.string "…You too? By yourself, I bet. As\n"
 	.string "usual.\p"
-	.string "Okay, MONKEY! Let's see who gets\n"
-	.string "there first!$"
+	.string "First one to the top wins, MONKEY!\n"
+	.string "And whoever loses today does the\l"
+	.string "dishes for a week!$"
 
 Brothers_Tate_Route103_Text_MayDefeated:
 	.string "Tch. Lucky.$"
@@ -351,14 +354,15 @@ Brothers_Kip_Route103_Text_MayDefeated:
 
 Brothers_Tate_Route103_Text_MayTimeToHeadBack:
 	.string "KIP: That one doesn't count. I had\n"
-	.string "grass in my eye.\p"
+	.string "grass in my eye. And I'm not doing\l"
+	.string "your dishes.\p"
 	.string "BIRCH wants us back at the LAB.\n"
 	.string "Come on, CHINESE. Keep up.$"
 
 Brothers_Kip_Route103_Text_MayTimeToHeadBack:
 	.string "TATE: That was a practice round.\n"
 	.string "Everybody knows the first one's\l"
-	.string "practice.\p"
+	.string "practice. No dishes for practice!\p"
 	.string "BIRCH wants us back at the LAB.\n"
 	.string "Let's fly, MONKEY!$"
 
@@ -444,6 +448,8 @@ Brothers_Kip_Route104_Text_MayDefeat:
 Brothers_Tate_Route104_Text_MayPostBattle:
 	.string "KIP: Here. Take the sandwich. You\n"
 	.string "earned it. Don't make it weird.\p"
+	.string "And that one doesn't count,\n"
+	.string "either. I was hungry.\p"
 	.string "BRIAN's across the water in\n"
 	.string "DEWFORD. HESTON's old boss.\l"
 	.string "Remember him?\p"
@@ -456,6 +462,9 @@ Brothers_Tate_Route104_Text_MayPostBattle:
 Brothers_Kip_Route104_Text_MayPostBattle:
 	.string "TATE: Fine! One pork bun. …Okay,\n"
 	.string "two. I know how you eat.\p"
+	.string "That was still practice, by the\n"
+	.string "way. I'll tell you when it stops\l"
+	.string "being practice.\p"
 	.string "BRIAN's across the water in\n"
 	.string "DEWFORD. HESTON's old boss,\l"
 	.string "remember?\p"
@@ -675,10 +684,14 @@ Brothers_Kip_Story_Text_SlateportTour1:
 	.string "HESTON: …KIP?\p"
 	.string "Look at you. You're bigger than me\n"
 	.string "now. When did that happen?\p"
+	.string "I could still take you, though.\n"
+	.string "…Probably. Let's not check.\p"
 	.string "I know, I know. I haven't called.\n"
 	.string "I've been… busy. I'm fine.\p"
 	.string "TATE's doing the GYMS too? Both of\n"
 	.string "you. Ha. Of course.\p"
+	.string "Let me guess. Every time he loses,\n"
+	.string "it was practice.\p"
 	.string "Come on. Walk with me for a bit.\n"
 	.string "You don't have to say anything.$"
 
@@ -821,7 +834,7 @@ Brothers_Kip_Route110_Text_MayDefeated:
 
 Brothers_Tate_Route110_Text_MayTakeThis:
 	.string "KIP: …Here. Found this on the way.\n"
-	.string "I don't need it.$"
+	.string "You lose everything, so.$"
 
 Brothers_Kip_Route110_Text_MayTakeThis:
 	.string "TATE: …Here. I bought two. I\n"
@@ -847,10 +860,15 @@ Brothers_Tate_Story_Text_MauvilleTour1:
 	.string "HESTON: …TATE?\p"
 	.string "Look at you. You got tall. When\n"
 	.string "did you get tall?\p"
+	.string "Still shorter than me, though.\n"
+	.string "Stand up straight. …Okay, stop\l"
+	.string "standing up straight.\p"
 	.string "I know, I know. I haven't called.\n"
 	.string "I've been… busy. I'm fine.\p"
 	.string "KIP's doing the GYMS too? The baby\n"
 	.string "of the family? Ha. Of course.\p"
+	.string "Let me guess. Every time he loses,\n"
+	.string "it doesn't count.\p"
 	.string "Come on. You love this city. Walk\n"
 	.string "with me for a bit.$"
 
@@ -1030,7 +1048,9 @@ Brothers_Both_MauvilleCity_Text_WallyDefeat:
 Brothers_Both_MauvilleCity_Text_WallyIllGoBackToVerdanturf:
 	.string "HESTON: You know, I used to let\n"
 	.string "you win. I didn't have to this\l"
-	.string "time.$"
+	.string "time.\p"
+	.string "…Don't tell your brother. I'd\n"
+	.string "never hear the end of it.$"
 
 Brothers_Both_MauvilleCity_Text_ThankYouNotEnoughToBattle:
 	.string "Go on. Get your BADGE.\p"
@@ -1191,6 +1211,8 @@ Brothers_Kip_Route119_Text_MayDefeat:
 Brothers_Tate_Route119_Text_MayPresentForYou:
 	.string "KIP: … … … …\p"
 	.string "…I shouldn't have yelled.\p"
+	.string "But that one doesn't count. There\n"
+	.string "was rain in my eyes.\p"
 	.string "Here. I found this. I was gonna\n"
 	.string "keep it, but it's more your kind\l"
 	.string "of thing.$"
@@ -1199,6 +1221,8 @@ Brothers_Kip_Route119_Text_MayPresentForYou:
 	.string "TATE: … … … …\p"
 	.string "…Sorry. I don't yell. I'm not even\n"
 	.string "good at it.\p"
+	.string "Can we call that one practice,\n"
+	.string "too?\p"
 	.string "Here. I have a spare. I always get\n"
 	.string "a spare.$"
 
@@ -1351,9 +1375,9 @@ Brothers_Tate_Story_Text_HideoutIntro:
 	.string "flanks.\p"
 	.string "HESTON: …I asked for help.\n"
 	.string "Somebody write down the date.\p"
-	.string "KIP: I'm still a little mad at\n"
-	.string "you, CHINESE. We'll finish it\l"
-	.string "after.\p"
+	.string "KIP: Already did. I'm framing it.\p"
+	.string "And I'm still a little mad at you,\n"
+	.string "CHINESE. We'll finish it after.\p"
 	.string "HESTON: Everybody spread out!\n"
 	.string "TATE, straight up the middle!$"
 
@@ -1484,7 +1508,8 @@ Brothers_Kip_MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
 	.string "Come by my hideout before you go.\n"
 	.string "It's right here on the island.\p"
 	.string "…We're a really good team, MONKEY.\n"
-	.string "We should've tried this years ago.$"
+	.string "I carried you, obviously. But we\l"
+	.string "should've tried this years ago.$"
 
 Brothers_Tate_MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
 	.string "HESTON: Hey, TATE. Sorry. You gave\n"
@@ -1495,8 +1520,9 @@ Brothers_Tate_MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
 	.string "on the wall. You never told me\l"
 	.string "that.\p"
 	.string "KIP says you two stood up to Dad.\n"
-	.string "Together. I would've paid to see\l"
-	.string "it.\p"
+	.string "Together. He also says he did all\l"
+	.string "the work.\p"
+	.string "I would've paid to see it.\p"
 	.string "…You asked me once why Mom and Dad\n"
 	.string "are on opposite teams. I said I'd\l"
 	.string "tell you when you were older.\p"
@@ -1838,8 +1864,10 @@ Brothers_Tate_EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
 	.string "last room. Make sure he eats it.$"
 
 Brothers_Kip_EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
-	.string "TATE: For real, though. I'm proud\n"
-	.string "of you, KIP.\p"
+	.string "TATE: …Okay. That one wasn't\n"
+	.string "practice. You got me.\p"
+	.string "For real, though. I'm proud of\n"
+	.string "you, KIP.\p"
 	.string "There's somebody in the next room.\n"
 	.string "I'm not allowed to say who.\p"
 	.string "…Okay, one hint. She packed me a\n"
@@ -1884,7 +1912,7 @@ Brothers_Kip_EverGrandeCity_DrakesRoom_Text_Defeat:
 	.string "hard?$"
 
 Brothers_Tate_EverGrandeCity_DrakesRoom_Text_PostBattleSpeech:
-	.string "KIP: …Fine. You earned it.\p"
+	.string "KIP: …Fine. That one counts.\p"
 	.string "I looked through that door, you\n"
 	.string "know. Before you got here. I saw\l"
 	.string "who's in there.\p"
@@ -2125,7 +2153,11 @@ Brothers_Tate_Story_Text_Dinner1:
 	.string "NERY: Surf and turf, then! Nobody\n"
 	.string "floods or erupts anything at my\l"
 	.string "table.\p"
-	.string "QUOC: …Hahaha! Fair enough.$"
+	.string "QUOC: …Hahaha! Fair enough.\p"
+	.string "KIP: So who's on dishes? HESTON\n"
+	.string "lost last.\p"
+	.string "HESTON: That one doesn't count. I\n"
+	.string "had grass in my eye.$"
 
 Brothers_Kip_Story_Text_Dinner1:
 	.string "NERY: There you are! Sit, sit.\n"
@@ -2146,7 +2178,11 @@ Brothers_Kip_Story_Text_Dinner1:
 	.string "NERY: Surf and turf, then! Nobody\n"
 	.string "floods or erupts anything at my\l"
 	.string "table.\p"
-	.string "QUOC: …Hahaha! Fair enough.$"
+	.string "QUOC: …Hahaha! Fair enough.\p"
+	.string "TATE: So who's on dishes? HESTON\n"
+	.string "lost last!\p"
+	.string "HESTON: That? That was a practice\n"
+	.string "round.$"
 
 Brothers_Both_Story_Text_Dinner3:
 	.string "-A warm breeze comes in through\n"
@@ -2363,7 +2399,8 @@ Brothers_Kip_MatchCall_Text_MayRayquazaCall:
 
 Brothers_Tate_MatchCall_Text_May1:
 	.string "KIP: Old sailor still goes out\n"
-	.string "every day. Tough guy. I like him.$"
+	.string "every day. Tough guy. I like him.\l"
+	.string "More than you.$"
 
 Brothers_Kip_MatchCall_Text_May1:
 	.string "TATE: MR. BRINEY let me steer the\n"
@@ -2424,7 +2461,8 @@ Brothers_Kip_MatchCall_Text_May6:
 
 Brothers_Tate_MatchCall_Text_May7:
 	.string "KIP: It never stops raining on\n"
-	.string "ROUTE 119. Good. It suits me.$"
+	.string "ROUTE 119. Good. It suits me.\l"
+	.string "You'd melt.$"
 
 Brothers_Kip_MatchCall_Text_May7:
 	.string "TATE: ROUTE 119. It never stops\n"
@@ -2444,7 +2482,8 @@ Brothers_Kip_MatchCall_Text_May8:
 Brothers_Tate_MatchCall_Text_May9:
 	.string "KIP: Guys in red hoods near JAGGED\n"
 	.string "PASS. Lots of them. Don't go\l"
-	.string "alone.$"
+	.string "alone. …I'm not worried. Just call\l"
+	.string "me.$"
 
 Brothers_Kip_MatchCall_Text_May9:
 	.string "TATE: There's a crowd of red hoods\n"
@@ -2497,7 +2536,8 @@ Brothers_Tate_MatchCall_Text_May14:
 
 Brothers_Kip_MatchCall_Text_May14:
 	.string "TATE: SOOTOPOLIS! You're almost\n"
-	.string "there! So am I! Race you!$"
+	.string "there! So am I! Race you! Loser\l"
+	.string "does the dishes!$"
 
 Brothers_Tate_MatchCall_Text_May15:
 	.string "KIP: Everybody keeps asking me if\n"

@@ -184,7 +184,7 @@ Remember it, okay? I've got a feeling about that one!
 
 = MatchCall_Text_May1
 [tate]
-KIP: Old sailor still goes out every day. Tough guy. I like him.
+KIP: Old sailor still goes out every day. Tough guy. I like him. More than you.
 [kip]
 TATE: MR. BRINEY let me steer the boat! …For about four seconds.
 
@@ -220,7 +220,7 @@ TATE: There's a tower in the desert that comes and goes! I waved at it. Just in 
 
 = MatchCall_Text_May7
 [tate]
-KIP: It never stops raining on ROUTE 119. Good. It suits me.
+KIP: It never stops raining on ROUTE 119. Good. It suits me. You'd melt.
 [kip]
 TATE: ROUTE 119. It never stops raining there. My hair, MONKEY. My HAIR.
 
@@ -232,7 +232,7 @@ TATE: I went up MT. PYRE. It's quiet there. I didn't tell one joke. …You'd hav
 
 = MatchCall_Text_May9
 [tate]
-KIP: Guys in red hoods near JAGGED PASS. Lots of them. Don't go alone.
+KIP: Guys in red hoods near JAGGED PASS. Lots of them. Don't go alone. …I'm not worried. Just call me.
 [kip]
 TATE: There's a crowd of red hoods near JAGGED PASS. Do NOT go in there by yourself. I mean it!
 
@@ -264,7 +264,7 @@ TATE: Three ancient POKéMON, and one of them lives in the SKY. That one's obvio
 [tate]
 KIP: You're almost at SOOTOPOLIS? Tch. Me too. Wait for me. …I mean, don't.
 [kip]
-TATE: SOOTOPOLIS! You're almost there! So am I! Race you!
+TATE: SOOTOPOLIS! You're almost there! So am I! Race you! Loser does the dishes!
 
 = MatchCall_Text_May15
 [tate]
