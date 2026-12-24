@@ -218,6 +218,8 @@ gBrothersTextRemaps::
 	.4byte MatchCall_Text_Juan_RematchReady, Brothers_Both_MatchCall_Text_Juan_RematchReady, Brothers_Both_MatchCall_Text_Juan_RematchReady
 	.4byte MatchCall_Text_Juan_PostRematch, Brothers_Both_MatchCall_Text_Juan_PostRematch, Brothers_Both_MatchCall_Text_Juan_PostRematch
 	.4byte MatchCall_Text_Wallace, Brothers_Tate_MatchCall_Text_Wallace, Brothers_Kip_MatchCall_Text_Wallace
+	.4byte LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels, Brothers_Both_LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels, Brothers_Both_LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels
+	.4byte MatchCall_Text_NeryBoth, Brothers_Both_MatchCall_Text_NeryBoth, Brothers_Both_MatchCall_Text_NeryBoth
 	.4byte NULL, NULL, NULL
 
 Brothers_Tate_Story_Text_FamilyPhoto:
@@ -1539,8 +1541,9 @@ Brothers_Tate_MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
 	.string "I ran back and forth between them\n"
 	.string "until I couldn't anymore. You\l"
 	.string "don't have to do that.\p"
-	.string "Just tell them to come home.\n"
-	.string "That's all it ever needed.\p"
+	.string "Just tell them you miss them. Both\n"
+	.string "of them. That's all it ever\l"
+	.string "needed.\p"
 	.string "Here. It's the HIDDEN MACHINE\n"
 	.string "DIVE. It's for when you have to go\l"
 	.string "somewhere deep.$"
@@ -1665,7 +1668,7 @@ Brothers_Both_SootopolisCity_Gym_1F_Text_JuanDefeat:
 VictoryRoad_1F_Text_ParentsBicker::
 	.string "QUOC: …I'm telling you, SHANA, the\n"
 	.string "boy takes after me!\p"
-	.string "SHANA: He has my eyes, dear.\p"
+	.string "SHANA: He has my eyes, QUOC.\p"
 	.string "QUOC: And MY eyebrows!\p"
 	.string "SHANA: …Oh! Hello, sweetie.\p"
 	.string "QUOC: Hrmph. We said we'd be here.\n"
@@ -1691,7 +1694,7 @@ VictoryRoad_1F_Text_ParentsChallenge::
 	.string "his parents.\p"
 	.string "QUOC: From both of us. Side by\n"
 	.string "side. First time in…\p"
-	.string "SHANA: …A long time, dear.\p"
+	.string "SHANA: …A long time.\p"
 	.string "QUOC: Don't you dare go easy on\n"
 	.string "us!\p"
 	.string "SHANA: And eat something after!$"
@@ -1725,13 +1728,19 @@ VictoryRoad_1F_Text_ParentsMakeUp::
 	.string "And they were at home the whole\n"
 	.string "time, waiting for the door to\l"
 	.string "open.\p"
-	.string "QUOC: …We could go home.\p"
-	.string "SHANA: We could go home.\p"
-	.string "QUOC: I'll cook fish.\p"
-	.string "SHANA: You hate fish.\p"
-	.string "QUOC: I know.\p"
-	.string "-SHANA takes QUOC's hand. He holds\n"
-	.string "on.-$"
+	.string "QUOC: …We made a terrible team at\n"
+	.string "the end, you and me.\p"
+	.string "SHANA: We did. We were good\n"
+	.string "friends first, though.\p"
+	.string "QUOC: …I'd like that part back.\p"
+	.string "SHANA: Me too. So come to dinner.\n"
+	.string "The boys will want us both there.\p"
+	.string "QUOC: I'm bringing steak.\p"
+	.string "SHANA: Of course you are, old\n"
+	.string "friend.\p"
+	.string "-QUOC holds out his hand. SHANA\n"
+	.string "shakes it, and they both start\l"
+	.string "laughing.-$"
 
 VictoryRoad_1F_Text_ParentsGoodbye::
 	.string "QUOC: {PLAYER}. We've missed a lot.\n"
@@ -1752,8 +1761,8 @@ VictoryRoad_1F_Text_ParentsGoodbye::
 VictoryRoad_1F_Text_ParentsNeedTwoMons::
 	.string "-Two voices are arguing about a\n"
 	.string "map, somewhere up ahead…-\p"
-	.string "-You know those voices. Those two\n"
-	.string "always do everything as a pair.-\p"
+	.string "-You know those voices. They'll\n"
+	.string "want to battle you two on one.-\p"
 	.string "-Better come back with at least\n"
 	.string "two POKéMON.-$"
 
@@ -2023,8 +2032,7 @@ Brothers_Tate_EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 	.string "later.\p"
 	.string "A father who finally laughed. A\n"
 	.string "mother who let go. I tried to get\l"
-	.string "those two back on the same side\l"
-	.string "for years.\p"
+	.string "those two talking again for years.\p"
 	.string "And every time I looked, you were\n"
 	.string "still there. You didn't fly away.\p"
 	.string "I don't have to go first anymore,\n"
@@ -2046,8 +2054,7 @@ Brothers_Kip_EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 	.string "later.\p"
 	.string "A father who finally laughed. A\n"
 	.string "mother who let go. I tried to get\l"
-	.string "those two back on the same side\l"
-	.string "for years.\p"
+	.string "those two talking again for years.\p"
 	.string "And every time I looked, there\n"
 	.string "were more people standing next to\l"
 	.string "you.\p"
@@ -2149,7 +2156,7 @@ Brothers_Tate_Story_Text_Dinner1:
 	.string "QUOC: The land feeds the family,\n"
 	.string "SHANA.\p"
 	.string "SHANA: The sea feeds the land,\n"
-	.string "dear.\p"
+	.string "QUOC.\p"
 	.string "NERY: Surf and turf, then! Nobody\n"
 	.string "floods or erupts anything at my\l"
 	.string "table.\p"
@@ -2174,7 +2181,7 @@ Brothers_Kip_Story_Text_Dinner1:
 	.string "QUOC: The land feeds the family,\n"
 	.string "SHANA.\p"
 	.string "SHANA: The sea feeds the land,\n"
-	.string "dear.\p"
+	.string "QUOC.\p"
 	.string "NERY: Surf and turf, then! Nobody\n"
 	.string "floods or erupts anything at my\l"
 	.string "table.\p"
@@ -2774,3 +2781,18 @@ Brothers_Kip_MatchCall_Text_Wallace:
 	.string "first. I'm writing that down.\p"
 	.string "Come home for dinner. I'm cooking.\n"
 	.string "And yes, I'm eating, too.$"
+
+Brothers_Both_LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
+	.string "I've heard about those TEAMS that\n"
+	.string "steal POKéMON and METEORITES.\p"
+	.string "Word is the two bosses raised\n"
+	.string "three boys together. TOGETHER!\p"
+	.string "Can you imagine the dinner table?$"
+
+Brothers_Both_MatchCall_Text_NeryBoth:
+	.string "NERY: {PLAYER}… Your mother and\n"
+	.string "father both called.\p"
+	.string "On the same day! First time in\n"
+	.string "years.\p"
+	.string "…And neither one said a bad word\n"
+	.string "about the other, honey.$"

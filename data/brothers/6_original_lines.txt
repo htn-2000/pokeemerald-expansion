@@ -219,3 +219,19 @@ Come home for dinner. I'm cooking. And yes, I'm eating, too.
 HESTON: Hey, KIP. You called first. I'm writing that down.
 
 Come home for dinner. I'm cooking. And yes, I'm eating, too.
+
+= LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels
+[both]
+I've heard about those TEAMS that steal POKéMON and METEORITES.
+
+Word is the two bosses raised three boys together. TOGETHER!
+
+Can you imagine the dinner table?
+
+= MatchCall_Text_NeryBoth
+[both]
+NERY: {PLAYER}… Your mother and father both called.
+
+On the same day! First time in years.
+
+…And neither one said a bad word about the other, honey.
