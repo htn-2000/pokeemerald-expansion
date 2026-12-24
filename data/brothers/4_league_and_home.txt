@@ -200,7 +200,7 @@ A falcon from across the sea. A teacher on the mat.
 
 KIP yelling at you in the rain. KIP right next to you, a week later.
 
-A father who finally laughed. A mother who let go. I tried to get those two back on the same side for years.
+A father who finally laughed. A mother who let go. I tried to get those two talking again for years.
 
 And every time I looked, you were still there. You didn't fly away.
 
@@ -216,7 +216,7 @@ A falcon from across the sea. A teacher on the mat.
 
 TATE yelling at you in the rain. TATE right next to you, a week later.
 
-A father who finally laughed. A mother who let go. I tried to get those two back on the same side for years.
+A father who finally laughed. A mother who let go. I tried to get those two talking again for years.
 
 And every time I looked, there were more people standing next to you.
 
@@ -318,7 +318,7 @@ SHANA: …Of course you did.
 
 QUOC: The land feeds the family, SHANA.
 
-SHANA: The sea feeds the land, dear.
+SHANA: The sea feeds the land, QUOC.
 
 NERY: Surf and turf, then! Nobody floods or erupts anything at my table.
 
@@ -344,7 +344,7 @@ SHANA: …Of course you did.
 
 QUOC: The land feeds the family, SHANA.
 
-SHANA: The sea feeds the land, dear.
+SHANA: The sea feeds the land, QUOC.
 
 NERY: Surf and turf, then! Nobody floods or erupts anything at my table.
 

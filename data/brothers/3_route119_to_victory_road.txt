@@ -326,7 +326,7 @@ They argued about it over dinner for years. Then they each took their side to wo
 
 I ran back and forth between them until I couldn't anymore. You don't have to do that.
 
-Just tell them to come home. That's all it ever needed.
+Just tell them you miss them. Both of them. That's all it ever needed.
 
 Here. It's the HIDDEN MACHINE DIVE. It's for when you have to go somewhere deep.
 [kip]
@@ -447,7 +447,7 @@ I'm glad I got to see it. The RAIN BADGE is yours.
 + VictoryRoad_1F_Text_ParentsBicker
 QUOC: …I'm telling you, SHANA, the boy takes after me!
 
-SHANA: He has my eyes, dear.
+SHANA: He has my eyes, QUOC.
 
 QUOC: And MY eyebrows!
 
@@ -476,7 +476,7 @@ SHANA: Nobody walks into that LEAGUE without one last test from his parents.
 
 QUOC: From both of us. Side by side. First time in…
 
-SHANA: …A long time, dear.
+SHANA: …A long time.
 
 QUOC: Don't you dare go easy on us!
 
@@ -510,17 +510,19 @@ I spent years looking for a better world for our boys.
 
 And they were at home the whole time, waiting for the door to open.
 
-QUOC: …We could go home.
+QUOC: …We made a terrible team at the end, you and me.
 
-SHANA: We could go home.
+SHANA: We did. We were good friends first, though.
 
-QUOC: I'll cook fish.
+QUOC: …I'd like that part back.
 
-SHANA: You hate fish.
+SHANA: Me too. So come to dinner. The boys will want us both there.
 
-QUOC: I know.
+QUOC: I'm bringing steak.
 
--SHANA takes QUOC's hand. He holds on.-
+SHANA: Of course you are, old friend.
+
+-QUOC holds out his hand. SHANA shakes it, and they both start laughing.-
 
 + VictoryRoad_1F_Text_ParentsGoodbye
 QUOC: {PLAYER}. We've missed a lot. We're not missing this one.
@@ -542,7 +544,7 @@ QUOC: It's DUST. It's a CAVE.
 + VictoryRoad_1F_Text_ParentsNeedTwoMons
 -Two voices are arguing about a map, somewhere up ahead…-
 
--You know those voices. Those two always do everything as a pair.-
+-You know those voices. They'll want to battle you two on one.-
 
 -Better come back with at least two POKéMON.-
 
