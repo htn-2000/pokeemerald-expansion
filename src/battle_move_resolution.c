@@ -3395,8 +3395,9 @@ static enum MoveEndResult MoveEndAbsorb(struct BattleCalcValues *cv)
          && !IsAbilityAndRecord(cv->battlerAtk, cv->abilities[cv->battlerAtk], ABILITY_MAGIC_GUARD))
         {
             s32 recoil = (GetNonDynamaxMaxHP(cv->battlerAtk) + 1) / 2; // Half of Max HP Rounded UP
-            SetPassiveDamageAmount(cv->battlerAtk, recoil);
             gSpecialStatuses[cv->battlerAtk].mindBlownRecoil = TRUE;
+            if (!SetSelfDamageAmount(cv->battlerAtk, recoil))
+                break;
             TryUpdateEvolutionTracker(IF_RECOIL_DAMAGE_GE, gBattleStruct->passiveHpUpdate[cv->battlerAtk], MOVE_NONE);
             BattleScriptCall(BattleScript_MaxHp50Recoil);
             result = MOVEEND_RESULT_RUN_SCRIPT;
@@ -4167,7 +4168,8 @@ static enum MoveEndResult MoveEndMoveBlockRecoil(struct BattleCalcValues *cv)
             {
                 recoil = 1;
             }
-            SetPassiveDamageAmount(cv->battlerAtk, recoil);
+            if (!SetSelfDamageAmount(cv->battlerAtk, recoil))
+                break;
             BattleScriptCall(BattleScript_RecoilIfMiss);
             result = MOVEEND_RESULT_RUN_SCRIPT;
         }
@@ -4186,11 +4188,12 @@ static enum MoveEndResult MoveEndMoveBlockRecoil(struct BattleCalcValues *cv)
             if (cv->moveEffect == EFFECT_CHLOROBLAST)
             {
                 s32 recoil = (GetNonDynamaxMaxHP(cv->battlerAtk) + 1) / 2; // Half of Max HP Rounded UP
-                SetPassiveDamageAmount(cv->battlerAtk, recoil);
+                if (!SetSelfDamageAmount(cv->battlerAtk, recoil))
+                    break;
             }
-            else
+            else if (!SetSelfDamageAmount(cv->battlerAtk, gBattleScripting.savedDmg * max(1, GetMoveRecoil(cv->move)) / 100))
             {
-                SetPassiveDamageAmount(cv->battlerAtk, gBattleScripting.savedDmg * max(1, GetMoveRecoil(cv->move)) / 100);
+                break;
             }
             TryUpdateEvolutionTracker(IF_RECOIL_DAMAGE_GE, gBattleStruct->passiveHpUpdate[cv->battlerAtk], MOVE_NONE);
             BattleScriptCall(BattleScript_MoveEffectRecoil);

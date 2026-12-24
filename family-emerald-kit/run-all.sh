@@ -31,5 +31,6 @@ step gift-ivs-metloc.py;       python3 "$D/gift-ivs-metloc.py"   # perfect IVs +
 step casino-claim.py;          python3 "$D/casino-claim.py"      # Mauville Game Corner prize Pokemon claim (v1.0.3)
 step brian-kubfu.py;           python3 "$D/brian-kubfu.py"       # BRIAN's gift Kubfu outside the Magma Hideout (v1.1.2)
 step catching.py;              python3 "$D/catching.py"          # catch rates, False Swipe at level 1, 1,000 Safari steps (v1.1.2)
+step portal-safe.py;           python3 "$D/portal-safe.py"       # portal Pokemon can't knock themselves out (v1.1.2)
 step release-1.0.py;          python3 "$D/release-1.0.py"     # Family Emerald name, SET-only battle style, version tag
 echo "All changes applied. Now build with: make -j\$(nproc)"
