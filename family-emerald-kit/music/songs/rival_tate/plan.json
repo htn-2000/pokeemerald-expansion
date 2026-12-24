@@ -1,0 +1,122 @@
+{
+ "title": "Tate as the rival: New World, light",
+ "source": "rival_tate-source.mid",
+ "tempo_bpm": 168,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 288,
+ "loop_start_beat": 16,
+ "voicegroup": "custom_brothers",
+ "tempo_map": [
+  [
+   176,
+   170
+  ],
+  [
+   272,
+   168
+  ]
+ ],
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    1
+   ],
+   "program": 0,
+   "volume": 114,
+   "pan": 0,
+   "max_poly": 2
+  },
+  {
+   "name": "trumpet",
+   "from": [
+    2
+   ],
+   "program": 56,
+   "volume": 110,
+   "pan": -10,
+   "max_poly": 1
+  },
+  {
+   "name": "lead",
+   "from": [
+    3
+   ],
+   "program": 39,
+   "volume": 92,
+   "pan": 8,
+   "max_poly": 1
+  },
+  {
+   "name": "sax",
+   "from": [
+    4
+   ],
+   "program": 66,
+   "volume": 112,
+   "pan": -4,
+   "max_poly": 1
+  },
+  {
+   "name": "bass",
+   "from": [
+    5
+   ],
+   "program": 38,
+   "volume": 78,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "piano",
+   "from": [
+    6
+   ],
+   "program": 1,
+   "volume": 104,
+   "pan": 14,
+   "max_poly": 2
+  },
+  {
+   "name": "violins",
+   "from": [
+    7
+   ],
+   "program": 41,
+   "volume": 96,
+   "pan": -20,
+   "max_poly": 1
+  },
+  {
+   "name": "guitar",
+   "from": [
+    8
+   ],
+   "program": 30,
+   "volume": 74,
+   "pan": 22,
+   "max_poly": 1
+  },
+  {
+   "name": "chip",
+   "from": [
+    9
+   ],
+   "program": 80,
+   "volume": 104,
+   "pan": 26,
+   "max_poly": 1
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "volume": 70,
+   "pan": 10,
+   "max_poly": 1
+  }
+ ]
+}

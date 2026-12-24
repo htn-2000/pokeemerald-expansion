@@ -689,5 +689,32 @@
     "trainer": [
       "TRAINER_WALLACE"
     ]
+  },
+  {
+    "name": "mus_intro",
+    "replace": "mus_intro",
+    "mid": "opening-theme/mus_intro.mid",
+    "voicegroup": "custom_spar",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1
+  },
+  {
+    "name": "mus_intro_battle",
+    "replace": "mus_intro_battle",
+    "mid": "opening-theme/mus_intro_battle.mid",
+    "voicegroup": "custom_spar",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1
+  },
+  {
+    "name": "mus_title",
+    "replace": "mus_title",
+    "mid": "opening-theme/mus_title.mid",
+    "voicegroup": "custom_spar",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1
   }
 ]

@@ -4,6 +4,14 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.8 - 2026-12-24 (opening theme, lighter songs for Tate and Kip, save-safe)
+
+- New opening theme, "Coming Home", in place of Emerald's intro and title music. It follows the intro's scenes: Heston's
+  tune on a lone piano, Quoc's and Shana's tunes over the bike ride, Tate's and Kip's over the legendary Pokemon, and the
+  full theme when the title screen appears. It stops one note short; the Champion battle music plays the missing note.
+- Tate and Kip have lighter, faster versions of their songs when they are each other's rival (Routes 103, 104 or Rustboro,
+  110 and 119). Their Elite Four fights keep the big versions.
+
 ## v2.0.7 - 2026-12-24 (Quoc and Shana as good friends, save-safe)
 
 - The talk after Quoc and Shana's double battle ends with the two of them as good friends again. A few smaller lines

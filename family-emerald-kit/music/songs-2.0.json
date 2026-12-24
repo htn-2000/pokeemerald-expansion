@@ -35,5 +35,21 @@
     "volume": 100,
     "reverb": 50,
     "priority": 1
+  },
+  {
+    "name": "mus_rival_tate",
+    "mid": "songs/rival_tate/mus_rival_tate.mid",
+    "voicegroup": "custom_brothers",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1
+  },
+  {
+    "name": "mus_rival_kip",
+    "mid": "songs/rival_kip/mus_rival_kip.mid",
+    "voicegroup": "custom_brothers",
+    "volume": 100,
+    "reverb": 50,
+    "priority": 1
   }
 ]

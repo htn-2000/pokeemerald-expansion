@@ -11,12 +11,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FOLDERS = ["world-instruments", "orchestra-instruments", "rival-instruments", "champion-instruments"]
 VOICEGROUPS = ["orchestra-instruments/custom_orch", "orchestra-instruments/custom_orch2", "world-instruments/custom_world",
                "orchestra-instruments/custom_remix", "rival-instruments/custom_rival", "orchestra-instruments/custom_boss",
-               "orchestra-instruments/custom_brothers", "champion-instruments/custom_champ"]
+               "orchestra-instruments/custom_brothers", "champion-instruments/custom_champ", "champion-instruments/custom_spar"]
 KEYSPLITS = ["world-instruments/keysplits_world.inc", "orchestra-instruments/keysplits_orch.inc",
              "orchestra-instruments/keysplits_orch2.inc", "champion-instruments/keysplits_champ.inc"]
 MAX_NOTES = 8
-# Sets only 2.0 uses: install-music.py names them here when it is given songs-2.0.json.
-VOICEGROUPS += sys.argv[1:]
 
 
 def read(path):
