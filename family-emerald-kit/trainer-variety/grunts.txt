@@ -1,0 +1,248 @@
+# Grunt teams, one theme each. "T <trainer> | <theme>" then one line per Pokemon:
+# species | ability | moves | item (optional). Levels come from the old team (see trainer-variety.py).
+
+# ---------------- WEATHER INSTITUTE (still 3 Pokemon, before Raiie) ----------------
+T GRUNT_WEATHER_INST_1 | River gang
+Quagsire | Water Absorb | Waterfall/Earthquake/Ice Punch/Yawn
+Mightyena | Intimidate | Crunch/Play Rough/Fire Fang/Sucker Punch
+Floatzel | Water Veil | Waterfall/Crunch/Ice Fang/Aqua Jet | Mystic Water
+T GRUNT_WEATHER_INST_2 | Bad air
+Lanturn | Volt Absorb | Discharge/Surf/Ice Beam/Thunder Wave
+Toxicroak | Anticipation | Poison Jab/Drain Punch/Sucker Punch/Rock Slide
+Crobat | Inner Focus | Cross Poison/Air Slash/U-turn/Leech Life | Sitrus Berry
+T GRUNT_WEATHER_INST_3 | Sewer rats
+Swalot | Liquid Ooze | Sludge Bomb/Ice Beam/Giga Drain/Yawn
+Raticate-Alola | Hustle | Crunch/Sucker Punch/Double-Edge/U-turn
+Muk | Sticky Hold | Gunk Shot/Fire Punch/Ice Punch/Shadow Sneak | Sitrus Berry
+T GRUNT_WEATHER_INST_4 | Claws and spikes
+Qwilfish | Intimidate | Poison Jab/Liquidation/Crunch/Toxic Spikes
+Kingler | Shell Armor | Crabhammer/Rock Slide/X-Scissor/Knock Off
+Crawdaunt | Shell Armor | Razor Shell/Night Slash/Aqua Jet/Swords Dance | Mystic Water
+T GRUNT_WEATHER_INST_5 | Fast hitters
+Swanna | Keen Eye | Air Slash/Surf/Ice Beam/Aqua Jet
+Tentacruel | Clear Body | Surf/Sludge Bomb/Giga Drain/Icy Wind
+Sharpedo | Speed Boost | Liquidation/Crunch/Ice Fang/Poison Fang | Black Glasses
+
+# ---------------- MT. PYRE (Team Aqua) ----------------
+T GRUNT_MT_PYRE_1 | Toxic tide
+Toxapex | Merciless | Toxic Spikes/Liquidation/Poison Jab/Icy Wind
+Crobat | Inner Focus | Cross Poison/Air Slash/Heat Wave/U-turn
+Dragalge | Poison Point | Dragon Pulse/Sludge Bomb/Surf/Thunderbolt | Poison Barb
+Overqwil | Intimidate | Gunk Shot/Crunch/Liquidation/Self Destruct | Sitrus Berry
+T GRUNT_MT_PYRE_2 | Cold front
+Dewgong | Thick Fat | Surf/Ice Beam/Fake Out/Encore
+Glalie | Inner Focus | Freeze-Dry/Crunch/Earthquake/Explosion
+Cloyster | Shell Armor | Icicle Spear/Liquidation/Rock Blast/Ice Shard | Never-Melt Ice
+Weavile | Pressure | Night Slash/Ice Punch/Low Kick/Fake Out | Black Glasses
+T GRUNT_MT_PYRE_3 | Swamp things
+Swalot | Liquid Ooze | Sludge Bomb/Ice Beam/Earthquake/Yawn
+Quagsire | Water Absorb | Liquidation/Earthquake/Ice Punch/Rock Slide | Rindo Berry
+Muk | Sticky Hold | Gunk Shot/Fire Punch/Ice Punch/Shadow Sneak
+Toxicroak | Dry Skin | Gunk Shot/Drain Punch/Sucker Punch/Ice Punch | Black Belt
+T GRUNT_MT_PYRE_4 | Claws out
+Kingler | Hyper Cutter | Crabhammer/Rock Slide/X-Scissor/Superpower | Mystic Water
+Barbaracle | Tough Claws | Razor Shell/Stone Edge/Cross Chop/Shadow Claw
+Sharpedo | Speed Boost | Liquidation/Crunch/Psychic Fangs/Ice Fang
+Crawdaunt | Adaptability | Razor Shell/Night Slash/Aqua Jet/X-Scissor | Black Glasses
+
+# ---------------- MAGMA HIDEOUT ----------------
+T GRUNT_MAGMA_HIDEOUT_1 | Demolition crew: everyone can explode
+Electrode | Static | Thunderbolt/Foul Play/Volt Switch/Explosion
+Weezing | Levitate | Sludge Bomb/Flamethrower/Thunderbolt/Explosion
+Gigalith | Sturdy | Rock Slide/Earthquake/Iron Head/Explosion | Hard Stone
+Golem | Sturdy | Stone Edge/Earthquake/Sucker Punch/Explosion | Rindo Berry
+T GRUNT_MAGMA_HIDEOUT_2 | Harsh sunlight
+Ninetales | Drought | Flamethrower/Solar Beam/Extrasensory/Dark Pulse | Heat Rock
+Shiftry | Chlorophyll | Leaf Blade/Night Slash/Rock Slide/Low Kick
+Scovillain | Chlorophyll | Flamethrower/Energy Ball/Crunch/Solar Beam
+Houndoom | Flash Fire | Flamethrower/Dark Pulse/Solar Beam/Sludge Bomb | Sitrus Berry
+T GRUNT_MAGMA_HIDEOUT_14 | Stampede
+Tauros | Intimidate | Body Slam/Zen Headbutt/Iron Head/High Horsepower
+Rapidash | Flash Fire | Flare Blitz/Wild Charge/High Horsepower/Megahorn | Charcoal
+Mudsdale | Stamina | High Horsepower/Body Press/Rock Slide/Heavy Slam
+Donphan | Sturdy | Earthquake/Stone Edge/Knock Off/Ice Shard | Sitrus Berry
+T GRUNT_MAGMA_HIDEOUT_3 | Back-alley brawlers
+Mightyena | Intimidate | Crunch/Play Rough/Fire Fang/Sucker Punch
+Cacturne | Water Absorb | Seed Bomb/Sucker Punch/Drain Punch/Poison Jab | Miracle Seed
+Scrafty | Shed Skin | Drain Punch/Crunch/Ice Punch/Zen Headbutt
+Honchkrow | Super Luck | Night Slash/Drill Peck/Heat Wave/Superpower | Black Glasses
+T GRUNT_MAGMA_HIDEOUT_4 | Dug-up fossils
+Cradily | Storm Drain | Giga Drain/Rock Slide/Earth Power/Sludge Bomb
+Bastiodon | Sturdy | Iron Head/Body Press/Rock Slide/Metal Burst | Chople Berry
+Armaldo | Battle Armor | X-Scissor/Rock Blast/Earthquake/Aqua Tail
+Aerodactyl | Rock Head | Rock Slide/Dual Wingbeat/Earthquake/Fire Fang | Hard Stone
+T GRUNT_MAGMA_HIDEOUT_5 | Haunted flames: burn you, then Hex
+Chandelure | Flash Fire | Will-O-Wisp/Hex/Flamethrower/Energy Ball
+Runerigus | Wandering Spirit | Earthquake/Shadow Claw/Rock Slide/Body Press
+Spiritomb | Pressure | Will-O-Wisp/Dark Pulse/Shadow Ball/Sucker Punch | Spell Tag
+Marowak-Alola | Cursed Body | Flare Blitz/Shadow Bone/Bonemerang/Brick Break | Charcoal
+T GRUNT_MAGMA_HIDEOUT_15 | Snake pit
+Arbok | Intimidate | Gunk Shot/Crunch/Earthquake/Toxic Spikes
+Salazzle | Corrosion | Toxic/Venoshock/Flamethrower/Dragon Pulse | Poison Barb
+Seviper | Shed Skin | Poison Jab/Earthquake/Flamethrower/Sucker Punch
+Sandaconda | Shed Skin | Earthquake/Rock Slide/Fire Fang/Glare | Soft Sand
+T GRUNT_MAGMA_HIDEOUT_6 | Air patrol
+Crobat | Inner Focus | Cross Poison/Dual Wingbeat/Leech Life/U-turn
+Mandibuzz | Overcoat | Foul Play/Air Slash/Heat Wave/Roost
+Gliscor | Hyper Cutter | Earthquake/Dual Wingbeat/Knock Off/Rock Slide | Yache Berry
+Talonflame | Flame Body | Flare Blitz/Acrobatics/Steel Wing/U-turn | Charcoal
+T GRUNT_MAGMA_HIDEOUT_7 | Headfirst: big recoil moves
+Bouffalant | Reckless | Head Charge/Megahorn/Earthquake/Throat Chop
+Emboar | Reckless | Flare Blitz/Head Smash/Wild Charge/Hammer Arm | Charcoal
+Rampardos | Sheer Force | Head Smash/Zen Headbutt/Fire Punch/Crunch
+Tyrantrum | Rock Head | Head Smash/Dragon Claw/Crunch/Earthquake | Sitrus Berry
+T GRUNT_MAGMA_HIDEOUT_8 | Living relics
+Solrock | Levitate | Zen Headbutt/Rock Slide/Flare Blitz/Will-O-Wisp
+Lunatone | Levitate | Psychic/Power Gem/Ice Beam/Moonblast | Twisted Spoon
+Claydol | Levitate | Earth Power/Psychic/Ice Beam/Rapid Spin
+Golurk | Iron Fist | Earthquake/Shadow Punch/Ice Punch/Drain Punch | Colbur Berry
+T GRUNT_MAGMA_HIDEOUT_9 | Mining team
+Diggersby | Cheek Pouch | Body Slam/Earthquake/Fire Punch/Quick Attack | Sitrus Berry
+Orthworm | Earth Eater | Iron Head/Earthquake/Rock Slide/Body Press
+Steelix | Sturdy | Gyro Ball/Earthquake/Crunch/Fire Fang
+Excadrill | Mold Breaker | Drill Run/Iron Head/Rock Slide/X-Scissor | Metal Coat
+T GRUNT_MAGMA_HIDEOUT_16 | Inside the volcano
+Torkoal | White Smoke | Lava Plume/Earth Power/Body Press/Rapid Spin
+Magcargo | Flame Body | Flamethrower/Earth Power/Ancient Power/Body Slam | Passho Berry
+Turtonator | Shell Armor | Flamethrower/Dragon Pulse/Body Press/Shell Trap
+Camerupt | Solid Rock | Earth Power/Lava Plume/Rock Slide/Flash Cannon | Soft Sand
+T GRUNT_MAGMA_HIDEOUT_10 | Sandstorm (guards the PP Max)
+Hippowdon | Sand Stream | Earthquake/Crunch/Ice Fang/Yawn | Smooth Rock
+Sandslash | Sand Rush | Earthquake/X-Scissor/Rock Slide/Knock Off | Soft Sand
+Houndstone | Sand Rush | Phantom Force/Play Rough/Psychic Fangs/Body Press | Spell Tag
+Krookodile | Moxie | Earthquake/Crunch/Rock Slide/Dragon Claw | Black Glasses
+T GRUNT_MAGMA_HIDEOUT_11 | Pickpockets
+Persian-Alola | Fur Coat | Fake Out/Foul Play/Play Rough/U-turn
+Zoroark | Illusion | Night Daze/Flamethrower/Sludge Bomb/U-turn
+Drapion | Battle Armor | Knock Off/Poison Jab/Earthquake/X-Scissor | Poison Barb
+Obstagoon | Guts | Night Slash/Double-Edge/Cross Chop/Gunk Shot | Chople Berry
+T GRUNT_MAGMA_HIDEOUT_12 | Boxing club: elemental punches
+Hitmonchan | Iron Fist | Drain Punch/Ice Punch/Thunder Punch/Mach Punch
+Electivire | Motor Drive | Thunder Punch/Ice Punch/Fire Punch/Cross Chop | Magnet
+Nidoking | Sheer Force | Poison Jab/Earthquake/Ice Punch/Thunder Punch
+Magmortar | Flame Body | Fire Punch/Thunder Punch/Cross Chop/Mach Punch | Charcoal
+T GRUNT_MAGMA_HIDEOUT_13 | The furnace: all Fire
+Heatmor | Gluttony | Fire Lash/Giga Drain/Sucker Punch/Night Slash | Sitrus Berry
+Simisear | Gluttony | Flamethrower/Grass Knot/Focus Blast/Crunch
+Centiskorch | Flash Fire | Fire Lash/Leech Life/Power Whip/Knock Off
+Typhlosion | Blaze | Flamethrower/Focus Blast/Extrasensory/Solar Beam | Charcoal
+
+# ---------------- AQUA HIDEOUT ----------------
+T GRUNT_AQUA_HIDEOUT_1 | Rain dance
+Politoed | Drizzle | Weather Ball/Ice Beam/Earth Power/Focus Blast | Damp Rock
+Ludicolo | Swift Swim | Surf/Giga Drain/Ice Punch/Fake Out
+Kabutops | Swift Swim | Liquidation/Stone Edge/Leech Life/Knock Off
+Floatzel | Swift Swim | Liquidation/Crunch/Ice Punch/Brick Break | Mystic Water
+T GRUNT_AQUA_HIDEOUT_2 | Shock the water
+Vaporeon | Water Absorb | Surf/Ice Beam/Shadow Ball/Yawn
+Lanturn | Volt Absorb | Discharge/Surf/Ice Beam/Thunder Wave
+Raichu-Alola | Surge Surfer | Thunderbolt/Psychic/Surf/Grass Knot | Magnet
+Eelektross | Levitate | Discharge/Liquidation/Drain Punch/Crunch | Sitrus Berry
+T GRUNT_AQUA_HIDEOUT_3 | Pirate crew
+Cramorant | Gulp Missile | Surf/Air Slash/Ice Beam/Roost
+Liepard | Limber | Fake Out/Night Slash/Play Rough/U-turn
+Grapploct | Limber | Drain Punch/Liquidation/Ice Punch/Sucker Punch | Black Belt
+Dhelmise | Steelworker | Anchor Shot/Power Whip/Shadow Claw/Earthquake | Occa Berry
+T GRUNT_AQUA_HIDEOUT_5 | Deep-sea lights out
+Relicanth | Rock Head | Head Smash/Liquidation/Earthquake/Zen Headbutt | Rindo Berry
+Octillery | Sniper | Hydro Pump/Ice Beam/Energy Ball/Sludge Bomb
+Gorebyss | Swift Swim | Surf/Psychic/Ice Beam/Shadow Ball
+Huntail | Water Veil | Waterfall/Crunch/Ice Fang/Sucker Punch | Black Glasses
+T GRUNT_AQUA_HIDEOUT_7 | Thick shells
+Blastoise | Torrent | Hydro Pump/Aura Sphere/Dark Pulse/Ice Beam
+Omastar | Shell Armor | Surf/Ancient Power/Earth Power/Shell Smash | White Herb
+Carracosta | Solid Rock | Liquidation/Stone Edge/Crunch/Aqua Jet
+Golisopod | Emergency Exit | First Impression/Liquidation/Leech Life/Aqua Jet | Silver Powder
+T GRUNT_AQUA_HIDEOUT_4 | Ice floes
+Froslass | Cursed Body | Ice Beam/Shadow Ball/Thunderbolt/Destiny Bond
+Sandslash-Alola | Slush Rush | Icicle Crash/Iron Head/Earthquake/Rock Slide
+Lapras | Shell Armor | Surf/Freeze-Dry/Thunderbolt/Ice Shard | Chople Berry
+Walrein | Thick Fat | Surf/Blizzard/Earthquake/Body Slam | Never-Melt Ice
+T GRUNT_AQUA_HIDEOUT_6 | Mind over water
+Slowking | Oblivious | Surf/Psychic/Flamethrower/Ice Beam
+Malamar | Contrary | Superpower/Night Slash/Psycho Cut/Rock Slide | Sitrus Berry
+Starmie | Natural Cure | Surf/Psychic/Thunderbolt/Ice Beam
+Bruxish | Strong Jaw | Psychic Fangs/Liquidation/Crunch/Ice Fang | Twisted Spoon
+T GRUNT_AQUA_HIDEOUT_8 | Big jaws
+Mightyena | Intimidate | Crunch/Play Rough/Thunder Fang/Sucker Punch
+Drednaw | Strong Jaw | Jaw Lock/Liquidation/Rock Slide/Ice Fang
+Feraligatr | Sheer Force | Liquidation/Crunch/Ice Punch/Rock Slide | Sitrus Berry
+Sharpedo | Speed Boost | Liquidation/Crunch/Psychic Fangs/Poison Fang | Black Glasses
+
+# ---------------- SPACE CENTER (Team Magma) ----------------
+T GRUNT_SPACE_CENTER_3 | Do not touch: contact hurts
+Ferrothorn | Iron Barbs | Gyro Ball/Power Whip/Knock Off/Thunder Wave | Occa Berry
+Skuntank | Aftermath | Sludge Bomb/Dark Pulse/Flamethrower/Sucker Punch
+Druddigon | Rough Skin | Dragon Claw/Gunk Shot/Earthquake/Fire Punch
+Magmortar | Flame Body | Flamethrower/Thunderbolt/Focus Blast/Psychic | Charcoal
+T GRUNT_SPACE_CENTER_1 | Four Intimidates in a row
+Arbok | Intimidate | Gunk Shot/Crunch/Earthquake/Coil
+Luxray | Intimidate | Wild Charge/Crunch/Ice Fang/Superpower | Magnet
+Krookodile | Intimidate | Earthquake/Crunch/Stone Edge/Superpower
+Arcanine | Intimidate | Flare Blitz/Extreme Speed/Play Rough/Wild Charge | Charcoal
+T GRUNT_SPACE_CENTER_4 | Night shift
+Shiftry | Sharpness | Leaf Blade/Knock Off/Rock Slide/Fake Out
+Honchkrow | Super Luck | Night Slash/Drill Peck/Superpower/Sucker Punch | Sharp Beak
+Bisharp | Defiant | Iron Head/Night Slash/Low Kick/Sucker Punch | Chople Berry
+Houndoom | Flash Fire | Flamethrower/Dark Pulse/Sludge Bomb/Nasty Plot
+T GRUNT_SPACE_CENTER_2 | Solar flare
+Torkoal | Drought | Lava Plume/Solar Beam/Earth Power/Yawn | Heat Rock
+Exeggutor | Chlorophyll | Solar Beam/Psychic/Sludge Bomb/Leech Seed
+Sawsbuck | Chlorophyll | Horn Leech/Double-Edge/High Horsepower/Megahorn
+Charizard | Solar Power | Flamethrower/Air Slash/Solar Beam/Dragon Pulse | Charcoal
+T GRUNT_SPACE_CENTER_5 | Heavyweights
+Camerupt | Solid Rock | Earthquake/Flare Blitz/Rock Slide/Body Press
+Copperajah | Sheer Force | Iron Head/High Horsepower/Play Rough/Rock Slide
+Golurk | Iron Fist | Earthquake/Shadow Punch/Ice Punch/Heavy Slam | Colbur Berry
+Aggron | Rock Head | Head Smash/Heavy Slam/Earthquake/Ice Punch | Hard Stone
+T GRUNT_SPACE_CENTER_6 | Poison gas
+Garbodor | Aftermath | Gunk Shot/Drain Punch/Seed Bomb/Toxic Spikes
+Crobat | Inner Focus | Cross Poison/Dual Wingbeat/Zen Headbutt/U-turn
+Muk-Alola | Poison Touch | Gunk Shot/Knock Off/Fire Punch/Shadow Sneak | Shuca Berry
+Weezing | Levitate | Sludge Bomb/Fire Blast/Thunderbolt/Destiny Bond | Poison Barb
+T GRUNT_SPACE_CENTER_7 | Critical hits
+Fearow | Sniper | Drill Peck/Drill Run/Double-Edge/U-turn
+Lycanroc-Midnight | No Guard | Stone Edge/Crunch/Psychic Fangs/Close Combat
+Drapion | Sniper | Night Slash/Cross Poison/Earthquake/Aqua Tail | Scope Lens
+Absol | Super Luck | Night Slash/Psycho Cut/Stone Edge/Play Rough | Black Glasses
+
+# ---------------- SEAFLOOR CAVERN (Team Aqua) ----------------
+T GRUNT_SEAFLOOR_CAVERN_1 | Storm birds
+Swanna | Keen Eye | Hurricane/Surf/Ice Beam/Roost
+Mantine | Water Absorb | Surf/Air Slash/Ice Beam/Haze | Wacan Berry
+Gyarados | Intimidate | Waterfall/Ice Fang/Earthquake/Crunch
+Pelipper | Drizzle | Hurricane/Surf/Ice Beam/U-turn | Damp Rock
+T GRUNT_SEAFLOOR_CAVERN_2 | Mudslide
+Whiscash | Oblivious | Earthquake/Liquidation/Stone Edge/Zen Headbutt
+Muk | Sticky Hold | Gunk Shot/Knock Off/Ice Punch/Shadow Sneak
+Seismitoad | Water Absorb | Earthquake/Liquidation/Sludge Bomb/Ice Punch | Rindo Berry
+Gastrodon | Storm Drain | Earth Power/Surf/Ice Beam/Sludge Bomb | Soft Sand
+T GRUNT_SEAFLOOR_CAVERN_5 | Poison reef
+Toxapex | Merciless | Toxic Spikes/Venoshock/Liquidation/Recover
+Cursola | Weak Armor | Shadow Ball/Hydro Pump/Power Gem/Ice Beam | Spell Tag
+Overqwil | Intimidate | Gunk Shot/Crunch/Liquidation/Destiny Bond
+Tentacruel | Clear Body | Hydro Pump/Sludge Bomb/Ice Beam/Giga Drain | Mystic Water
+T GRUNT_SEAFLOOR_CAVERN_3 | Ambush: all priority moves (guards the Ability Capsule)
+Floatzel | Water Veil | Aqua Jet/Liquidation/Crunch/Ice Punch | Mystic Water
+Azumarill | Huge Power | Aqua Jet/Play Rough/Ice Punch/Knock Off | Sitrus Berry
+Weavile | Pressure | Ice Shard/Night Slash/Low Kick/Icicle Crash | Never-Melt Ice
+Crawdaunt | Adaptability | Aqua Jet/Crabhammer/Knock Off/Swords Dance | Black Glasses
+T GRUNT_SEAFLOOR_CAVERN_4 | Giants of the deep (guards the Ability Capsule)
+Avalugg | Sturdy | Avalanche/Body Press/Crunch/Rapid Spin | Never-Melt Ice
+Walrein | Thick Fat | Surf/Ice Beam/Earthquake/Yawn | Chople Berry
+Dondozo | Oblivious | Wave Crash/Heavy Slam/Earthquake/Crunch | Sitrus Berry
+Wailord | Water Veil | Water Spout/Hydro Pump/Ice Beam/Body Slam | Mystic Water
+
+# ---------------- SKY PILLAR: teams stay, one more Pokemon each ("+" = add before the last) ----------------
+T +GRUNT_UNUSED | Scorched earth
+Nidoking | Sheer Force | Earth Power/Sludge Bomb/Ice Beam/Thunderbolt | Soft Sand
+T +GRUNT_SKY_PILLAR_1 | Slow squeeze
+Scrafty | Shed Skin | Drain Punch/Knock Off/Ice Punch/Zen Headbutt | Black Glasses
+T +GRUNT_SKY_PILLAR_2 | Sun and hot rocks
+Shiftry | Chlorophyll | Leaf Blade/Knock Off/Rock Slide/Sucker Punch | Miracle Seed
+T +GRUNT_SKY_PILLAR_3 | Smoke screen of fire
+Honchkrow | Super Luck | Night Slash/Drill Peck/Heat Wave/Superpower | Sharp Beak
+T +GRUNT_SKY_PILLAR_4 | Heavy industry
+Aggron | Rock Head | Head Smash/Heavy Slam/Earthquake/Ice Punch | Hard Stone
+T +GRUNT_SKY_PILLAR_5 | Sandstorm
+Lycanroc-Midday | Sand Rush | Stone Edge/Accelerock/Psychic Fangs/Close Combat | Hard Stone

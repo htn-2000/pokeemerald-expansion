@@ -1,0 +1,91 @@
+# One extra Pokemon per trainer (added before the last one, at the team's lowest level).
+# trainer | species | ability | moves | item | why it fits
+# ---------------- Route 120 ----------------
+ANGELICA | Politoed | Drizzle | Weather Ball/Ice Beam/Hypnosis/Focus Blast | Damp Rock | rain for her Castform
+CALLIE | Lucario | Inner Focus | Close Combat/Meteor Mash/Extreme Speed/Bullet Punch | Metal Coat | fast fighter beside the bulky ones
+COLIN | Braviary | Defiant | Brave Bird/Crush Claw/Superpower/Rock Slide | Sharp Beak | bird that punishes Intimidate
+JEFFREY_1 | Volbeat | Swarm | Bug Buzz/Thunderbolt/Dazzling Gleam/Tail Glow | Silver Powder | breaks up three Masquerain
+JENNA | Politoed | Drizzle | Surf/Ice Beam/Focus Blast/Perish Song | Damp Rock | rain for two Ludicolo
+JENNIFER | Cinccino | Skill Link | Tail Slap/Rock Blast/Bullet Seed/U-turn | Silk Scarf | multi-hit moves
+KEIGO | Greninja | Protean | Water Shuriken/Dark Pulse/Ice Beam/U-turn | Mystic Water | the ninja frog
+LEONEL | Pyroar | Rivalry | Flamethrower/Hyper Voice/Dark Pulse/Will-O-Wisp | Charcoal | pack leader
+LORENZO | Tsareena | Queenly Majesty | Power Whip/High Jump Kick/Play Rough/Triple Axel | Miracle Seed | blocks priority moves
+RILEY | Accelgor | Hydration | Bug Buzz/Focus Blast/Energy Ball/Yawn | Silver Powder | speed ninja
+# ---------------- Mt. Pyre ----------------
+DEZ_AND_LUKE | Audino | Regenerator | Hyper Voice/Dazzling Gleam/Heal Pulse/Thunder Wave | Sitrus Berry | double battle healer
+LEAH | Sigilyph | Magic Guard | Psychic/Air Slash/Heat Wave/Energy Ball | Sharp Beak | more floating oddities
+MARK | Aggron | Rock Head | Head Smash/Iron Head/Earthquake/Ice Punch | Hard Stone | monster collection
+ZANDER | Heracross | Guts | Megahorn/Close Combat/Rock Slide/Night Slash | Silver Powder | answers Psychic types
+KAYLA | Slowbro | Oblivious | Psychic/Surf/Fire Blast/Slack Off | Colbur Berry | bulky link
+WILLIAM | Gallade | Sharpness | Psycho Cut/Sacred Sword/Leaf Blade/Shadow Sneak | Black Belt | the fourth of the Ralts family
+ATSUSHI | Hitmonlee | Reckless | High Jump Kick/Stone Edge/Blaze Kick/Knock Off | Black Belt | glass cannon
+TASHA | Mismagius | Levitate | Shadow Ball/Mystical Fire/Dazzling Gleam/Power Gem | Spell Tag | witch to go with the pumpkin
+CEDRIC | Claydol | Levitate | Psychic/Earth Power/Ice Beam/Rapid Spin | Soft Sand | an attacker between two Wobbuffet
+VALERIE_1 | Froslass | Cursed Body | Shadow Ball/Ice Beam/Thunderbolt/Destiny Bond | Never-Melt Ice | revenge ghost
+# ---------------- Trick House 6 ----------------
+BENNY | Noctowl | Tinted Lens | Air Slash/Psychic/Heat Wave/Hyper Voice | Sharp Beak | resisted hits still hurt
+SEBASTIAN | Leafeon | Chlorophyll | Leaf Blade/Double-Edge/X-Scissor/Knock Off | Miracle Seed | forest ranger
+SOPHIA | Vespiquen | Pressure | Attack Order/Air Slash/Power Gem/Roost | Silver Powder | flowers and bees
+# ---------------- Route 121 ----------------
+CALE | Vivillon | Compound Eyes | Hurricane/Bug Buzz/Energy Ball/Sleep Powder | Sharp Beak | butterfly collection
+CRISTIN_1 | Kangaskhan | Scrappy | Body Slam/Earthquake/Crunch/Fake Out | Chople Berry | Normal hits that reach Ghosts
+JESSICA_1 | Lopunny | Limber | High Jump Kick/Double-Edge/Ice Punch/Fake Out | Silk Scarf | pretty and rude
+KATE_AND_JOY | Oranguru | Telepathy | Psychic/Foul Play/Trick Room/Instruct | Twisted Spoon | Trick Room for slow Slaking
+MARCEL | Rhydon | Lightning Rod | Earthquake/Stone Edge/Megahorn/Fire Punch | Soft Sand | covers the Fire and Flying weakness
+TAMMY | Drifblim | Unburden | Shadow Ball/Acrobatics/Thunderbolt/Destiny Bond | Sitrus Berry | speeds up after its berry
+WALTER_1 | Bouffalant | Sap Sipper | Head Charge/Megahorn/Earthquake/Wild Charge | Silk Scarf | trophy bull
+# ---------------- Route 123 ----------------
+ALBERTO | Noivern | Infiltrator | Air Slash/Dragon Pulse/Flamethrower/U-turn | Dragon Fang | a bat among birds
+CAMERON_1 | Lunatone | Levitate | Psychic/Power Gem/Ice Beam/Earth Power | Hard Stone | moon for his sun
+ED | Kecleon | Protean | Drain Punch/Shadow Claw/Thunder Punch/Sucker Punch | Silk Scarf | a rare find
+FERNANDO_1 | Toxtricity-Low-Key | Punk Rock | Overdrive/Sludge Bomb/Hyper Voice/Boomburst | Poison Barb | bass player
+FREDRICK | Poliwrath | Water Absorb | Liquidation/Close Combat/Ice Punch/Earthquake | Mystic Water | water footing
+JACKI_1 | Reuniclus | Magic Guard | Psychic/Focus Blast/Energy Ball/Recover | Colbur Berry | slow and stubborn
+JONAS | Scizor | Technician | Bullet Punch/Bug Bite/Dual Wingbeat/Knock Off | Occa Berry | steel ninja
+KAYLEY | Pelipper | Drizzle | Surf/Hurricane/Ice Beam/U-turn | Damp Rock | rain for her Castform
+KINDRA | Sableye | Prankster | Foul Play/Will-O-Wisp/Drain Punch/Shadow Sneak | Spell Tag | burns first
+# ---------------- Route 124 ----------------
+CHAD | Octillery | Sniper | Hydro Pump/Ice Beam/Fire Blast/Energy Ball | Mystic Water | coverage gunner
+DECLAN | Drifblim | Unburden | Acrobatics/Shadow Ball/Thunderbolt/Will-O-Wisp | Sitrus Berry | floats overhead
+GRACE | Bellossom | Chlorophyll | Energy Ball/Moonblast/Sludge Bomb/Quiver Dance | Miracle Seed | garden team
+ISABELLA | Rapidash | Flash Fire | Flare Blitz/Wild Charge/High Horsepower/Megahorn | Charcoal | the running leg of the triathlon
+JENNY_1 | Milotic | Marvel Scale | Surf/Ice Beam/Dragon Pulse/Recover | Mystic Water | show swimmer
+LILA_AND_ROY_1 | Lumineon | Storm Drain | Surf/Ice Beam/Air Slash/U-turn | Wacan Berry | draws Water moves for its partners
+ROLAND | Gliscor | Hyper Cutter | Earthquake/Dual Wingbeat/Knock Off/Rock Slide | Yache Berry | off the cliff
+SPENCER | Seviper | Shed Skin | Poison Jab/Aqua Tail/Earthquake/Sucker Punch | Poison Barb | sea snake
+# ---------------- Route 125 ----------------
+AURON | Lanturn | Volt Absorb | Thunderbolt/Surf/Ice Beam/Thunder Wave | Sitrus Berry | lights his way
+ERNEST_1 | Kingler | Hyper Cutter | Crabhammer/Superpower/Rock Slide/X-Scissor | Mystic Water | strong-arm crew
+KIM_AND_IRIS | Lilligant | Chlorophyll | Energy Ball/Pollen Puff/Leech Seed/Quiver Dance | Miracle Seed | grass between the flames
+NOLEN | Dewgong | Thick Fat | Surf/Ice Beam/Drill Run/Fake Out | Never-Melt Ice | ice cave swimmer
+PRESLEY | Oricorio-Sensu | Dancer | Revelation Dance/Hurricane/Teeter Dance/Roost | Spell Tag | dances with the mystics
+SHARON | Relicanth | Rock Head | Head Smash/Liquidation/Earthquake/Zen Headbutt | Hard Stone | ancient sea
+STAN | Seadra | Sniper | Surf/Dragon Pulse/Ice Beam/Focus Energy | Scope Lens | critical-hit sibling
+TANYA | Whiscash | Oblivious | Earthquake/Liquidation/Stone Edge/Zen Headbutt | Soft Sand | mud under the hearts
+# ---------------- Route 126 ----------------
+BARRY | Staraptor | Reckless | Brave Bird/Close Combat/Double-Edge/U-turn | Black Belt | fighting birds
+BRENDA | Mantine | Water Absorb | Surf/Air Slash/Ice Beam/Roost | Wacan Berry | drinks Water moves
+DEAN | Gyarados | Intimidate | Waterfall/Ice Fang/Earthquake/Crunch | Sitrus Berry | third predator
+ISOBEL | Dodrio | Early Bird | Drill Peck/Double-Edge/Drill Run/Knock Off | Sharp Beak | the running leg
+LEONARDO | Drapion | Battle Armor | Knock Off/Poison Jab/Earthquake/Aqua Tail | Black Glasses | rough company
+NIKKI | Cloyster | Shell Armor | Icicle Spear/Liquidation/Rock Blast/Ice Shard | Mystic Water | ice water
+PABLO_1 | Arcanine | Flash Fire | Flare Blitz/Extreme Speed/Close Combat/Wild Charge | Charcoal | the running leg
+SIENNA | Alomomola | Regenerator | Liquidation/Body Slam/Mirror Coat/Icy Wind | Sitrus Berry | the big version of Luvdisc
+# ---------------- Route 127 ----------------
+AIDAN | Mandibuzz | Overcoat | Foul Play/Air Slash/Heat Wave/Roost | Rocky Helmet | bone-picking wall
+ATHENA | Nidoqueen | Sheer Force | Earth Power/Sludge Bomb/Ice Beam/Flamethrower | Soft Sand | special all-rounder
+CAMDEN | Zebstrika | Motor Drive | Wild Charge/High Horsepower/Flame Charge/Double-Edge | Magnet | the running leg
+DONNY | Ambipom | Technician | Fake Out/Double Hit/Knock Off/Low Kick | Silk Scarf | quick hands
+HENRY | Quagsire | Unaware | Liquidation/Earthquake/Ice Punch/Recover | Rindo Berry | ignores stat boosts
+JONAH | Qwilfish | Intimidate | Poison Jab/Liquidation/Crunch/Toxic Spikes | Poison Barb | a spiky catch
+KOJI_1 | Hitmontop | Technician | Close Combat/Triple Axel/Sucker Punch/Bullet Punch | Rocky Helmet | spinning top
+ROGER | Milotic | Competitive | Surf/Ice Beam/Dragon Pulse/Recover | Mystic Water | the other ugly fish, all grown up
+# ---------------- Victory Road (5th Pokemon, same strategy; no item so each team stays at two) ----------------
+EDGAR | Charizard | Solar Power | Heat Wave/Solar Beam/Air Slash/Focus Blast | | Sun
+ALBERT | Hawlucha | Unburden | Acrobatics/Close Combat/Stone Edge/Swords Dance | | Grassy Terrain
+HOPE | Gallade | Sharpness | Sacred Sword/Psycho Cut/Leaf Blade/Night Slash | | Tailwind
+QUINCY | Kingdra | Swift Swim | Hydro Pump/Dragon Pulse/Hurricane/Ice Beam | | Rain
+KATELYNN | Whimsicott | Prankster | Encore/Taunt/Moonblast/Energy Ball | | Encore and Taunt
+SAMUEL | Magnezone | Magnet Pull | Zap Cannon/Flash Cannon/Tri Attack/Thunder Wave | | Gravity: Zap Cannon lands
+SHANNON | Dragonite | Multiscale | Dragon Tail/Dual Wingbeat/Earthquake/Roost | | Hazards and phazing
+MICHELLE | Obstagoon | Guts | Facade/Knock Off/Close Combat/Obstruct | Flame Orb | Status abusers

@@ -21,6 +21,7 @@ step town-grass.py;            python3 "$D/town-grass.py"
 step oldale-old-rod.py;        python3 "$D/oldale-old-rod.py"
 step story-expansion.py;       python3 "$D/story-expansion.py"   # last: needs MUS_NOCTURNE20 and every line script before it
 step sky-pillar.py;            python3 "$D/sky-pillar.py"        # TEAM MAGMA's last stand at Sky Pillar (after story-expansion)
+step trainer-variety.py;       python3 "$D/trainer-variety.py"   # themed grunts, 4+ Pokemon after Raiie, 5+ in Victory Road (v1.1.2)
 step hoa-shop.py;              python3 "$D/hoa-shop.py"          # HOA's black-market shop in Mauville
 step stat-buffs.py;            python3 "$D/stat-buffs.py"       # base stat / ability buffs (v1.0.4)
 step move-changes.py;          python3 "$D/move-changes.py"     # signature moves + accuracy/power sweep (v1.0.10)
