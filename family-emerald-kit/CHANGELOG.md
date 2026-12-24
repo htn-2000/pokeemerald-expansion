@@ -9,6 +9,20 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.4 - 2026-12-24 (faster text and movement, save-safe)
+
+### Movement
+- Walking is as fast as running used to be (twice as fast). That includes walking underwater.
+- Running and surfing are about a third faster. The Acro Bike is half again as fast. The Mach Bike picks up speed sooner,
+  and its top speed is the same.
+- Your following Pokemon, and partners who walk with you, keep up. Your Pokemon also pops out of its ball faster.
+- Not changed: how people walk in story scenes, ice and other forced movement, muddy slopes, rock stairs, ledges.
+
+### Text
+- TEXT SPEED in Options: FAST now prints two letters at a time (twice the old FAST), MID is the old FAST, SLOW is the old MID.
+- New games start on FAST. A save you already have keeps its own setting, so check Options once.
+- Dramatic pauses in dialogue last as long as before.
+
 ## v1.1.3 - 2026-12-24 (new music, save-safe)
 
 ### Battles
