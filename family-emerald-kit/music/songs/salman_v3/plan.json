@@ -1,0 +1,225 @@
+{
+ "title": "Falcon over Dhahran (original theme for Salman, Gym 1), version 3",
+ "source": "salman4-source.mid",
+ "tempo_bpm": 96,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 232.0,
+ "loop_start_beat": 0,
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    10
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 122,
+   "pan": 0
+  },
+  {
+   "name": "hand",
+   "from": [
+    9
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 120,
+   "pan": -20
+  },
+  {
+   "name": "bass",
+   "from": [
+    7
+   ],
+   "program": 38,
+   "max_poly": 1,
+   "volume": 104,
+   "pan": 0
+  },
+  {
+   "name": "oud",
+   "from": [
+    1
+   ],
+   "program": 104,
+   "max_poly": 2,
+   "volume": 118,
+   "pan": -12
+  },
+  {
+   "name": "strings",
+   "from": [
+    2
+   ],
+   "program": 41,
+   "max_poly": 1,
+   "volume": 56,
+   "pan": 10
+  },
+  {
+   "name": "ney",
+   "from": [
+    3
+   ],
+   "program": 77,
+   "max_poly": 1,
+   "volume": 48,
+   "pan": 8
+  },
+  {
+   "name": "lead",
+   "from": [
+    4
+   ],
+   "program": 39,
+   "max_poly": 1,
+   "volume": 80,
+   "pan": 6
+  },
+  {
+   "name": "pad",
+   "from": [
+    6
+   ],
+   "program": 48,
+   "max_poly": 2,
+   "volume": 34,
+   "pan": 20
+  },
+  {
+   "name": "leadc",
+   "from": [
+    5
+   ],
+   "program": 81,
+   "max_poly": 1,
+   "volume": 44,
+   "pan": -6
+  },
+  {
+   "name": "arp",
+   "from": [
+    8
+   ],
+   "program": 80,
+   "max_poly": 1,
+   "volume": 44,
+   "pan": 24
+  }
+ ],
+ "tempo_map": [
+  [
+   16,
+   120
+  ],
+  [
+   112,
+   122
+  ],
+  [
+   114,
+   123.4
+  ],
+  [
+   116,
+   124.8
+  ],
+  [
+   118,
+   126.2
+  ],
+  [
+   120,
+   127.7
+  ],
+  [
+   122,
+   129.1
+  ],
+  [
+   124,
+   130.5
+  ],
+  [
+   126,
+   131.9
+  ],
+  [
+   128,
+   133.3
+  ],
+  [
+   130,
+   134.8
+  ],
+  [
+   132,
+   136.2
+  ],
+  [
+   134,
+   137.6
+  ],
+  [
+   136,
+   139.0
+  ],
+  [
+   138,
+   140.4
+  ],
+  [
+   140,
+   141.8
+  ],
+  [
+   142,
+   143.2
+  ],
+  [
+   144,
+   144.7
+  ],
+  [
+   146,
+   146.1
+  ],
+  [
+   148,
+   147.5
+  ],
+  [
+   150,
+   148.9
+  ],
+  [
+   152,
+   150.3
+  ],
+  [
+   154,
+   151.8
+  ],
+  [
+   156,
+   153.2
+  ],
+  [
+   158,
+   154.6
+  ],
+  [
+   160,
+   156.0
+  ],
+  [
+   224,
+   150
+  ],
+  [
+   228,
+   132
+  ]
+ ]
+}

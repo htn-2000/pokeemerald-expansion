@@ -1,0 +1,111 @@
+{
+ "title": "What the Ice Kept (original theme for Ariz, Elite Four), version 4",
+ "source": "ariz4-source.mid",
+ "tempo_bpm": 84,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 200.0,
+ "loop_start_beat": 8,
+ "tracks": [
+  {
+   "name": "low",
+   "from": [
+    1
+   ],
+   "program": 42,
+   "max_poly": 1,
+   "volume": 120,
+   "pan": -14
+  },
+  {
+   "name": "high",
+   "from": [
+    2
+   ],
+   "program": 40,
+   "max_poly": 1,
+   "volume": 94,
+   "pan": 14
+  },
+  {
+   "name": "taiko",
+   "from": [
+    8
+   ],
+   "program": 116,
+   "max_poly": 1,
+   "volume": 127,
+   "pan": 0
+  },
+  {
+   "name": "harp",
+   "from": [
+    3
+   ],
+   "program": 46,
+   "max_poly": 2,
+   "volume": 112,
+   "pan": -26
+  },
+  {
+   "name": "pad",
+   "from": [
+    5
+   ],
+   "program": 48,
+   "max_poly": 1,
+   "volume": 60,
+   "pan": 22
+  },
+  {
+   "name": "choir",
+   "from": [
+    6
+   ],
+   "program": 52,
+   "max_poly": 1,
+   "volume": 70,
+   "pan": -8
+  },
+  {
+   "name": "bass",
+   "from": [
+    7
+   ],
+   "program": 87,
+   "max_poly": 1,
+   "volume": 74,
+   "pan": 0
+  },
+  {
+   "name": "chip",
+   "from": [
+    4
+   ],
+   "program": 80,
+   "max_poly": 1,
+   "volume": 38,
+   "pan": 26
+  },
+  {
+   "name": "ney",
+   "from": [
+    9
+   ],
+   "program": 77,
+   "max_poly": 1,
+   "volume": 46,
+   "pan": 8
+  },
+  {
+   "name": "kit",
+   "from": [
+    10
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 84,
+   "pan": 18
+  }
+ ]
+}

@@ -9041,3 +9041,459 @@ DirectSoundWaveData_sd90_classical_whistle::
 	.align 2
 DirectSoundWaveData_sd90_enhanced_delay_shaku::
 	.incbin "sound/direct_sound_samples/sd90_enhanced_delay_shaku.bin"
+
+	.align 2
+DirectSoundWaveData_world_conga_hi::
+	.incbin "sound/direct_sound_samples/world_conga_hi.bin"
+
+	.align 2
+DirectSoundWaveData_world_conga_lo::
+	.incbin "sound/direct_sound_samples/world_conga_lo.bin"
+
+	.align 2
+DirectSoundWaveData_world_cowbell::
+	.incbin "sound/direct_sound_samples/world_cowbell.bin"
+
+	.align 2
+DirectSoundWaveData_world_darbuka_doum::
+	.incbin "sound/direct_sound_samples/world_darbuka_doum.bin"
+
+	.align 2
+DirectSoundWaveData_world_darbuka_ka::
+	.incbin "sound/direct_sound_samples/world_darbuka_ka.bin"
+
+	.align 2
+DirectSoundWaveData_world_darbuka_tek::
+	.incbin "sound/direct_sound_samples/world_darbuka_tek.bin"
+
+	.align 2
+DirectSoundWaveData_world_kick::
+	.incbin "sound/direct_sound_samples/world_kick.bin"
+
+	.align 2
+DirectSoundWaveData_world_oud_50::
+	.incbin "sound/direct_sound_samples/world_oud_50.bin"
+
+	.align 2
+DirectSoundWaveData_world_oud_57::
+	.incbin "sound/direct_sound_samples/world_oud_57.bin"
+
+	.align 2
+DirectSoundWaveData_world_oud_64::
+	.incbin "sound/direct_sound_samples/world_oud_64.bin"
+
+	.align 2
+DirectSoundWaveData_world_oud_71::
+	.incbin "sound/direct_sound_samples/world_oud_71.bin"
+
+	.align 2
+DirectSoundWaveData_world_reese_36::
+	.incbin "sound/direct_sound_samples/world_reese_36.bin"
+
+	.align 2
+DirectSoundWaveData_world_snare::
+	.incbin "sound/direct_sound_samples/world_snare.bin"
+
+	.align 2
+DirectSoundWaveData_world_supersaw_60::
+	.incbin "sound/direct_sound_samples/world_supersaw_60.bin"
+
+	.align 2
+DirectSoundWaveData_world_supersaw_72::
+	.incbin "sound/direct_sound_samples/world_supersaw_72.bin"
+
+	.align 2
+DirectSoundWaveData_world_tamb::
+	.incbin "sound/direct_sound_samples/world_tamb.bin"
+
+	.align 2
+DirectSoundWaveData_world_tranh_66::
+	.incbin "sound/direct_sound_samples/world_tranh_66.bin"
+
+	.align 2
+DirectSoundWaveData_world_tranh_71::
+	.incbin "sound/direct_sound_samples/world_tranh_71.bin"
+
+	.align 2
+DirectSoundWaveData_world_tranh_78::
+	.incbin "sound/direct_sound_samples/world_tranh_78.bin"
+
+	.align 2
+DirectSoundWaveData_world_tranh_83::
+	.incbin "sound/direct_sound_samples/world_tranh_83.bin"
+
+	.align 2
+DirectSoundWaveData_bros_anvil::
+	.incbin "sound/direct_sound_samples/bros_anvil.bin"
+
+	.align 2
+DirectSoundWaveData_orch_celli_40::
+	.incbin "sound/direct_sound_samples/orch_celli_40.bin"
+
+	.align 2
+DirectSoundWaveData_orch_celli_47::
+	.incbin "sound/direct_sound_samples/orch_celli_47.bin"
+
+	.align 2
+DirectSoundWaveData_orch_celli_53::
+	.incbin "sound/direct_sound_samples/orch_celli_53.bin"
+
+	.align 2
+DirectSoundWaveData_orch_celli_60::
+	.incbin "sound/direct_sound_samples/orch_celli_60.bin"
+
+	.align 2
+DirectSoundWaveData_orch_clarinet_53::
+	.incbin "sound/direct_sound_samples/orch_clarinet_53.bin"
+
+	.align 2
+DirectSoundWaveData_orch_clarinet_62::
+	.incbin "sound/direct_sound_samples/orch_clarinet_62.bin"
+
+	.align 2
+DirectSoundWaveData_orch_clarinet_70::
+	.incbin "sound/direct_sound_samples/orch_clarinet_70.bin"
+
+	.align 2
+DirectSoundWaveData_orch_clarinet_77::
+	.incbin "sound/direct_sound_samples/orch_clarinet_77.bin"
+
+	.align 2
+DirectSoundWaveData_orch_flute_69::
+	.incbin "sound/direct_sound_samples/orch_flute_69.bin"
+
+	.align 2
+DirectSoundWaveData_orch_flute_76::
+	.incbin "sound/direct_sound_samples/orch_flute_76.bin"
+
+	.align 2
+DirectSoundWaveData_orch_flute_84::
+	.incbin "sound/direct_sound_samples/orch_flute_84.bin"
+
+	.align 2
+DirectSoundWaveData_orch_harp_45::
+	.incbin "sound/direct_sound_samples/orch_harp_45.bin"
+
+	.align 2
+DirectSoundWaveData_orch_harp_52::
+	.incbin "sound/direct_sound_samples/orch_harp_52.bin"
+
+	.align 2
+DirectSoundWaveData_orch_harp_59::
+	.incbin "sound/direct_sound_samples/orch_harp_59.bin"
+
+	.align 2
+DirectSoundWaveData_orch_harp_65::
+	.incbin "sound/direct_sound_samples/orch_harp_65.bin"
+
+	.align 2
+DirectSoundWaveData_orch_harp_72::
+	.incbin "sound/direct_sound_samples/orch_harp_72.bin"
+
+	.align 2
+DirectSoundWaveData_orch_harp_79::
+	.incbin "sound/direct_sound_samples/orch_harp_79.bin"
+
+	.align 2
+DirectSoundWaveData_orch_horn_50::
+	.incbin "sound/direct_sound_samples/orch_horn_50.bin"
+
+	.align 2
+DirectSoundWaveData_orch_horn_57::
+	.incbin "sound/direct_sound_samples/orch_horn_57.bin"
+
+	.align 2
+DirectSoundWaveData_orch_horn_60::
+	.incbin "sound/direct_sound_samples/orch_horn_60.bin"
+
+	.align 2
+DirectSoundWaveData_orch_mutetpt_62::
+	.incbin "sound/direct_sound_samples/orch_mutetpt_62.bin"
+
+	.align 2
+DirectSoundWaveData_orch_mutetpt_70::
+	.incbin "sound/direct_sound_samples/orch_mutetpt_70.bin"
+
+	.align 2
+DirectSoundWaveData_orch_mutetpt_77::
+	.incbin "sound/direct_sound_samples/orch_mutetpt_77.bin"
+
+	.align 2
+DirectSoundWaveData_orch_organ_48::
+	.incbin "sound/direct_sound_samples/orch_organ_48.bin"
+
+	.align 2
+DirectSoundWaveData_orch_organ_57::
+	.incbin "sound/direct_sound_samples/orch_organ_57.bin"
+
+	.align 2
+DirectSoundWaveData_orch_organ_66::
+	.incbin "sound/direct_sound_samples/orch_organ_66.bin"
+
+	.align 2
+DirectSoundWaveData_orch_organ_75::
+	.incbin "sound/direct_sound_samples/orch_organ_75.bin"
+
+	.align 2
+DirectSoundWaveData_orch_organ_84::
+	.incbin "sound/direct_sound_samples/orch_organ_84.bin"
+
+	.align 2
+DirectSoundWaveData_orch_orgpedal_27::
+	.incbin "sound/direct_sound_samples/orch_orgpedal_27.bin"
+
+	.align 2
+DirectSoundWaveData_orch_orgpedal_39::
+	.incbin "sound/direct_sound_samples/orch_orgpedal_39.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_28::
+	.incbin "sound/direct_sound_samples/orch_piano_28.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_34::
+	.incbin "sound/direct_sound_samples/orch_piano_34.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_40::
+	.incbin "sound/direct_sound_samples/orch_piano_40.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_46::
+	.incbin "sound/direct_sound_samples/orch_piano_46.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_52::
+	.incbin "sound/direct_sound_samples/orch_piano_52.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_58::
+	.incbin "sound/direct_sound_samples/orch_piano_58.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_64::
+	.incbin "sound/direct_sound_samples/orch_piano_64.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_70::
+	.incbin "sound/direct_sound_samples/orch_piano_70.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_76::
+	.incbin "sound/direct_sound_samples/orch_piano_76.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_82::
+	.incbin "sound/direct_sound_samples/orch_piano_82.bin"
+
+	.align 2
+DirectSoundWaveData_orch_piano_88::
+	.incbin "sound/direct_sound_samples/orch_piano_88.bin"
+
+	.align 2
+DirectSoundWaveData_orch_pizzvc_43::
+	.incbin "sound/direct_sound_samples/orch_pizzvc_43.bin"
+
+	.align 2
+DirectSoundWaveData_orch_pizzvc_50::
+	.incbin "sound/direct_sound_samples/orch_pizzvc_50.bin"
+
+	.align 2
+DirectSoundWaveData_orch_pizzvln_62::
+	.incbin "sound/direct_sound_samples/orch_pizzvln_62.bin"
+
+	.align 2
+DirectSoundWaveData_orch_solovln_55::
+	.incbin "sound/direct_sound_samples/orch_solovln_55.bin"
+
+	.align 2
+DirectSoundWaveData_orch_solovln_60::
+	.incbin "sound/direct_sound_samples/orch_solovln_60.bin"
+
+	.align 2
+DirectSoundWaveData_orch_solovln_64::
+	.incbin "sound/direct_sound_samples/orch_solovln_64.bin"
+
+	.align 2
+DirectSoundWaveData_orch_solovln_69::
+	.incbin "sound/direct_sound_samples/orch_solovln_69.bin"
+
+	.align 2
+DirectSoundWaveData_orch_solovln_76::
+	.incbin "sound/direct_sound_samples/orch_solovln_76.bin"
+
+	.align 2
+DirectSoundWaveData_orch_solovln_81::
+	.incbin "sound/direct_sound_samples/orch_solovln_81.bin"
+
+	.align 2
+DirectSoundWaveData_orch_tenorsax_58::
+	.incbin "sound/direct_sound_samples/orch_tenorsax_58.bin"
+
+	.align 2
+DirectSoundWaveData_orch_tenorsax_64::
+	.incbin "sound/direct_sound_samples/orch_tenorsax_64.bin"
+
+	.align 2
+DirectSoundWaveData_orch_tenorsax_70::
+	.incbin "sound/direct_sound_samples/orch_tenorsax_70.bin"
+
+	.align 2
+DirectSoundWaveData_orch_tenorsax_76::
+	.incbin "sound/direct_sound_samples/orch_tenorsax_76.bin"
+
+	.align 2
+DirectSoundWaveData_orch_timpani_41::
+	.incbin "sound/direct_sound_samples/orch_timpani_41.bin"
+
+	.align 2
+DirectSoundWaveData_orch_timpani_47::
+	.incbin "sound/direct_sound_samples/orch_timpani_47.bin"
+
+	.align 2
+DirectSoundWaveData_orch_tremolo_57::
+	.incbin "sound/direct_sound_samples/orch_tremolo_57.bin"
+
+	.align 2
+DirectSoundWaveData_orch_tremolo_69::
+	.incbin "sound/direct_sound_samples/orch_tremolo_69.bin"
+
+	.align 2
+DirectSoundWaveData_orch_tremolo_76::
+	.incbin "sound/direct_sound_samples/orch_tremolo_76.bin"
+
+	.align 2
+DirectSoundWaveData_orch_trombone_46::
+	.incbin "sound/direct_sound_samples/orch_trombone_46.bin"
+
+	.align 2
+DirectSoundWaveData_orch_trombone_53::
+	.incbin "sound/direct_sound_samples/orch_trombone_53.bin"
+
+	.align 2
+DirectSoundWaveData_orch_trombone_60::
+	.incbin "sound/direct_sound_samples/orch_trombone_60.bin"
+
+	.align 2
+DirectSoundWaveData_orch_trumpet_57::
+	.incbin "sound/direct_sound_samples/orch_trumpet_57.bin"
+
+	.align 2
+DirectSoundWaveData_orch_trumpet_63::
+	.incbin "sound/direct_sound_samples/orch_trumpet_63.bin"
+
+	.align 2
+DirectSoundWaveData_orch_trumpet_70::
+	.incbin "sound/direct_sound_samples/orch_trumpet_70.bin"
+
+	.align 2
+DirectSoundWaveData_orch_trumpet_77::
+	.incbin "sound/direct_sound_samples/orch_trumpet_77.bin"
+
+	.align 2
+DirectSoundWaveData_orch_violins_55::
+	.incbin "sound/direct_sound_samples/orch_violins_55.bin"
+
+	.align 2
+DirectSoundWaveData_orch_violins_62::
+	.incbin "sound/direct_sound_samples/orch_violins_62.bin"
+
+	.align 2
+DirectSoundWaveData_orch_violins_69::
+	.incbin "sound/direct_sound_samples/orch_violins_69.bin"
+
+	.align 2
+DirectSoundWaveData_orch_violins_76::
+	.incbin "sound/direct_sound_samples/orch_violins_76.bin"
+
+	.align 2
+DirectSoundWaveData_orch_violins_83::
+	.incbin "sound/direct_sound_samples/orch_violins_83.bin"
+
+	.align 2
+DirectSoundWaveData_rival_boom::
+	.incbin "sound/direct_sound_samples/rival_boom.bin"
+
+	.align 2
+DirectSoundWaveData_rival_chug::
+	.incbin "sound/direct_sound_samples/rival_chug.bin"
+
+	.align 2
+DirectSoundWaveData_rival_crunch::
+	.incbin "sound/direct_sound_samples/rival_crunch.bin"
+
+	.align 2
+DirectSoundWaveData_rival_glead::
+	.incbin "sound/direct_sound_samples/rival_glead.bin"
+
+	.align 2
+DirectSoundWaveData_rival_power_40::
+	.incbin "sound/direct_sound_samples/rival_power_40.bin"
+
+	.align 2
+DirectSoundWaveData_rival_power_52::
+	.incbin "sound/direct_sound_samples/rival_power_52.bin"
+
+	.align 2
+DirectSoundWaveData_rival_riser::
+	.incbin "sound/direct_sound_samples/rival_riser.bin"
+
+	.align 2
+DirectSoundWaveData_rival_whale::
+	.incbin "sound/direct_sound_samples/rival_whale.bin"
+
+	.align 2
+DirectSoundWaveData_champ_anvil::
+	.incbin "sound/direct_sound_samples/champ_anvil.bin"
+
+	.align 2
+DirectSoundWaveData_champ_bdrum::
+	.incbin "sound/direct_sound_samples/champ_bdrum.bin"
+
+	.align 2
+DirectSoundWaveData_champ_choir_55::
+	.incbin "sound/direct_sound_samples/champ_choir_55.bin"
+
+	.align 2
+DirectSoundWaveData_champ_choir_62::
+	.incbin "sound/direct_sound_samples/champ_choir_62.bin"
+
+	.align 2
+DirectSoundWaveData_champ_choir_69::
+	.incbin "sound/direct_sound_samples/champ_choir_69.bin"
+
+	.align 2
+DirectSoundWaveData_champ_gong::
+	.incbin "sound/direct_sound_samples/champ_gong.bin"
+
+	.align 2
+DirectSoundWaveData_champ_hibrass_60::
+	.incbin "sound/direct_sound_samples/champ_hibrass_60.bin"
+
+	.align 2
+DirectSoundWaveData_champ_hibrass_67::
+	.incbin "sound/direct_sound_samples/champ_hibrass_67.bin"
+
+	.align 2
+DirectSoundWaveData_champ_hibrass_74::
+	.incbin "sound/direct_sound_samples/champ_hibrass_74.bin"
+
+	.align 2
+DirectSoundWaveData_champ_hibrass_77::
+	.incbin "sound/direct_sound_samples/champ_hibrass_77.bin"
+
+	.align 2
+DirectSoundWaveData_champ_lobrass_41::
+	.incbin "sound/direct_sound_samples/champ_lobrass_41.bin"
+
+	.align 2
+DirectSoundWaveData_champ_lobrass_48::
+	.incbin "sound/direct_sound_samples/champ_lobrass_48.bin"
+
+	.align 2
+DirectSoundWaveData_champ_lobrass_53::
+	.incbin "sound/direct_sound_samples/champ_lobrass_53.bin"
+
+	.align 2
+DirectSoundWaveData_champ_lobrass_60::
+	.incbin "sound/direct_sound_samples/champ_lobrass_60.bin"

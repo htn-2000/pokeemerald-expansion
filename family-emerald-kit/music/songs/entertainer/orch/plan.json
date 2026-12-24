@@ -1,0 +1,83 @@
+{
+ "title": "Joplin, The Entertainer (Mauville City)",
+ "source": "source.mid",
+ "tempo_bpm": 144,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 352,
+ "loop_start_beat": 16,
+ "transpose": 0,
+ "voicegroup": "custom_orch2",
+ "tracks": [
+  {
+   "name": "melody",
+   "from": [
+    1
+   ],
+   "program": 1,
+   "volume": 112,
+   "pan": 8,
+   "max_poly": 1
+  },
+  {
+   "name": "right",
+   "from": [
+    2
+   ],
+   "program": 1,
+   "volume": 104,
+   "pan": 8,
+   "max_poly": 2
+  },
+  {
+   "name": "left",
+   "from": [
+    3
+   ],
+   "program": 1,
+   "volume": 100,
+   "pan": -8,
+   "max_poly": 2
+  },
+  {
+   "name": "pbass",
+   "from": [
+    4
+   ],
+   "program": 1,
+   "volume": 108,
+   "pan": -8,
+   "max_poly": 1
+  },
+  {
+   "name": "clarinet",
+   "from": [
+    5
+   ],
+   "program": 71,
+   "volume": 78,
+   "pan": -16,
+   "max_poly": 1
+  },
+  {
+   "name": "trumpet",
+   "from": [
+    6
+   ],
+   "program": 59,
+   "volume": 70,
+   "pan": 16,
+   "max_poly": 1
+  },
+  {
+   "name": "pizz",
+   "from": [
+    7
+   ],
+   "program": 45,
+   "volume": 124,
+   "pan": 0,
+   "max_poly": 1
+  }
+ ]
+}

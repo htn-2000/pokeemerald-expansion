@@ -1,0 +1,113 @@
+{
+ "title": "Kip: Holst Mars, boss remix",
+ "source": "boss_kip-source.mid",
+ "tempo_bpm": 172,
+ "beats_per_bar": 5,
+ "start_beat": 0,
+ "end_beat": 375,
+ "loop_start_beat": 0,
+ "voicegroup": "custom_brothers",
+ "tempo_map": [],
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    1
+   ],
+   "program": 0,
+   "volume": 120,
+   "pan": 0,
+   "max_poly": 2
+  },
+  {
+   "name": "trumpet",
+   "from": [
+    2
+   ],
+   "program": 56,
+   "volume": 112,
+   "pan": 10,
+   "max_poly": 1
+  },
+  {
+   "name": "guitar",
+   "from": [
+    3
+   ],
+   "program": 30,
+   "volume": 92,
+   "pan": -4,
+   "max_poly": 1
+  },
+  {
+   "name": "horn",
+   "from": [
+    4
+   ],
+   "program": 60,
+   "volume": 108,
+   "pan": -14,
+   "max_poly": 1
+  },
+  {
+   "name": "trombone",
+   "from": [
+    5
+   ],
+   "program": 57,
+   "volume": 98,
+   "pan": 14,
+   "max_poly": 1
+  },
+  {
+   "name": "bass",
+   "from": [
+    6
+   ],
+   "program": 38,
+   "volume": 92,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "chug",
+   "from": [
+    7
+   ],
+   "program": 28,
+   "volume": 96,
+   "pan": 4,
+   "max_poly": 1
+  },
+  {
+   "name": "strings",
+   "from": [
+    8
+   ],
+   "program": 48,
+   "volume": 104,
+   "pan": 16,
+   "max_poly": 1
+  },
+  {
+   "name": "low",
+   "from": [
+    9
+   ],
+   "program": 43,
+   "volume": 96,
+   "pan": -10,
+   "max_poly": 1
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "volume": 84,
+   "pan": -12,
+   "max_poly": 1
+  }
+ ]
+}

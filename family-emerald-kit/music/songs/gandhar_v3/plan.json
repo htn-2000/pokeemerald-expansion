@@ -1,0 +1,111 @@
+{
+ "title": "Open Throttle (original theme for Gandhar, Gym 3), version 3",
+ "source": "gandhar3-source.mid",
+ "tempo_bpm": 130,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 240.0,
+ "loop_start_beat": 8,
+ "tracks": [
+  {
+   "name": "drums",
+   "from": [
+    6
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 120,
+   "pan": 0
+  },
+  {
+   "name": "perc",
+   "from": [
+    7
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 108,
+   "pan": -18
+  },
+  {
+   "name": "bass",
+   "from": [
+    5
+   ],
+   "program": 38,
+   "max_poly": 1,
+   "volume": 112,
+   "pan": 0
+  },
+  {
+   "name": "gtr",
+   "from": [
+    1
+   ],
+   "program": 29,
+   "max_poly": 1,
+   "volume": 48,
+   "pan": 8
+  },
+  {
+   "name": "brass",
+   "from": [
+    2
+   ],
+   "program": 61,
+   "max_poly": 1,
+   "volume": 86,
+   "pan": -6
+  },
+  {
+   "name": "synth",
+   "from": [
+    3
+   ],
+   "program": 39,
+   "max_poly": 1,
+   "volume": 82,
+   "pan": 6
+  },
+  {
+   "name": "chug",
+   "from": [
+    9
+   ],
+   "program": 63,
+   "max_poly": 1,
+   "volume": 56,
+   "pan": -14
+  },
+  {
+   "name": "stab",
+   "from": [
+    8
+   ],
+   "program": 1,
+   "max_poly": 2,
+   "volume": 70,
+   "pan": 20
+  },
+  {
+   "name": "chip",
+   "from": [
+    4
+   ],
+   "program": 81,
+   "max_poly": 1,
+   "volume": 46,
+   "pan": -8
+  },
+  {
+   "name": "hats",
+   "from": [
+    10
+   ],
+   "program": 127,
+   "max_poly": 1,
+   "volume": 64,
+   "pan": 0
+  }
+ ]
+}

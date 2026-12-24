@@ -1,0 +1,101 @@
+{
+ "title": "The Londonderry Air (Danny Boy), traditional Irish (Petrie, 1855)",
+ "source": "source.mid",
+ "tempo_bpm": 56,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 136,
+ "loop_start_beat": 8,
+ "transpose": 0,
+ "tempo_map": [
+  [
+   8,
+   56
+  ],
+  [
+   128,
+   52
+  ],
+  [
+   131,
+   48
+  ],
+  [
+   134,
+   44
+  ]
+ ],
+ "voicegroup": "custom_orch2",
+ "tracks": [
+  {
+   "name": "cello",
+   "from": [
+    1
+   ],
+   "program": 42,
+   "volume": 112,
+   "pan": -4,
+   "max_poly": 1
+  },
+  {
+   "name": "violins",
+   "from": [
+    2
+   ],
+   "program": 41,
+   "volume": 104,
+   "pan": 8,
+   "max_poly": 1
+  },
+  {
+   "name": "clarinet",
+   "from": [
+    3
+   ],
+   "program": 71,
+   "volume": 74,
+   "pan": -16,
+   "max_poly": 1
+  },
+  {
+   "name": "harp",
+   "from": [
+    4
+   ],
+   "program": 46,
+   "volume": 104,
+   "pan": -8,
+   "max_poly": 3
+  },
+  {
+   "name": "strings",
+   "from": [
+    5
+   ],
+   "program": 48,
+   "volume": 58,
+   "pan": 18,
+   "max_poly": 1
+  },
+  {
+   "name": "low",
+   "from": [
+    6
+   ],
+   "program": 43,
+   "volume": 76,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "bass",
+   "from": [
+    7
+   ],
+   "program": 87,
+   "volume": 34,
+   "pan": 0,
+   "max_poly": 1
+  }
+ ]
+}

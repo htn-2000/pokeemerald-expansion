@@ -9,6 +9,28 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.3 - 2026-12-24 (new music, save-safe)
+
+### Battles
+- **Gym Leaders**: all eight have their own original theme: Salman, Brian, Gandhar, Natalyn, Max, Raiie, Myko & Tiff
+  and Meggie. Their rematches use it too.
+- **Elite Four**: new original themes for G. Sandy and Ariz. Tate keeps the New World Symphony and Kip keeps Mars, both
+  in much bigger arrangements.
+- **The "???" rival**: each of the seven emotions has its own theme (adventure, gluttony, sadness, envy, anger,
+  isolation, ambition). The Nocturne still plays in the scenes around the fights.
+- **Champion**: "Yourself", where the seven rival themes finally come together. Nimrod still plays when the family runs in.
+- **Quoc, Shana, Tomas and Tracey**: the same pieces, remixed to be more epic and intense.
+- **Grunts**: a longer Team Magma remix that changes as it goes, and a new, more sinister Team Aqua theme.
+
+### Places
+- **Seafloor Cavern** has an original theme, and the **Magma Hideout** plays an electronic remix of Isle of the Dead.
+- Same songs with new instruments: Mossdeep (and the Hall of Fame), Cave of Origin, the League halls, Victory Road,
+  Sky Pillar, Mt. Pyre, Mauville and Lilycove.
+
+### Under the hood
+- 114 new instrument samples, all CC0 or made for this hack. Every source and license is in `music/sources.md`.
+- The game now plays up to 8 sampled notes at once instead of 5, so the bigger arrangements keep all their parts.
+
 ## v1.1.2 - 2026-12-24 (grunt teams, Kubfu, late-game moves, easier catching; save-safe)
 
 ### Brian's gift (brian-kubfu.py)

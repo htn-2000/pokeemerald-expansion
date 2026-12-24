@@ -1,0 +1,114 @@
+diff --git a/src/battle_util.c b/src/battle_util.c
+index 3165582a..42b062c6 100644
+--- a/src/battle_util.c
++++ b/src/battle_util.c
+@@ -8145,7 +8145,7 @@ s32 GetAdjustedDamage(struct DamageContext *ctx, s32 damage)
+ 
+ s32 CalculateMoveDamage(struct DamageContext *ctx)
+ {
+-    { extern u8 gTestReal; if (!gTestReal) { if (((ctx->battlerAtk & 1) == 0)) return 9999; else return 1; } }
++    { extern u8 gTestReal; if (gTestReal == 2) return 1; if (!gTestReal) { if (((ctx->battlerAtk & 1) == 0)) return 9999; else return 1; } }
+ 
+     s32 damage = 0;
+ 
+diff --git a/src/m4a.c b/src/m4a.c
+index 08f05319..d1167c98 100644
+--- a/src/m4a.c
++++ b/src/m4a.c
+@@ -66,6 +66,7 @@ void MPlayFadeOut(struct MusicPlayerInfo *mplayInfo, u16 speed)
+     }
+ }
+ 
++const volatile u16 gPrevChn[4] = {0xBEE5,0x4321,0xFACE,5};
+ void m4aSoundInit(void)
+ {
+     s32 i;
+@@ -75,7 +76,7 @@ void m4aSoundInit(void)
+     m4aSoundMode(SOUND_MODE_DA_BIT_8
+                | SOUND_MODE_FREQ_13379
+                | (12 << SOUND_MODE_MASVOL_SHIFT)
+-               | (5 << SOUND_MODE_MAXCHN_SHIFT));
++               | (gPrevChn[3] << SOUND_MODE_MAXCHN_SHIFT));
+ 
+     for (i = 0; i < NUM_MUSIC_PLAYERS; i++)
+     {
+diff --git a/src/m4a_1.s b/src/m4a_1.s
+index cc335f0d..1b9edb6e 100644
+--- a/src/m4a_1.s
++++ b/src/m4a_1.s
+@@ -1717,7 +1717,7 @@ _081DDC34:
+ 	bgt _081DDBFA
+ 	mov r4, r8
+ 	cmp r4, 0
+-	beq _081DDCEA
++	beq _testdrop
+ _081DDC40:
+ 	adds r0, r4, 0
+ 	bl ClearChain
+@@ -1814,6 +1814,17 @@ _081DDCEA:
+ 	mov r11, r3
+ 	pop {r0}
+ 	bx r0
++_testdrop:
++	ldr r1, =gTestDropTrack
++	ldr r0, [r1]
++	adds r0, 1
++	str r0, [r1]
++	movs r2, 63
++	ands r0, r2
++	lsls r0, 2
++	adds r1, r0
++	str r5, [r1, 4]
++	b _081DDCEA
+ 	.pool
+ 	thumb_func_end ply_note
+ 
+diff --git a/src/main.c b/src/main.c
+index 7ec4e57b..38e6e372 100644
+--- a/src/main.c
++++ b/src/main.c
+@@ -1,4 +1,7 @@
+ #include "global.h"
++EWRAM_DATA volatile u32 gTestLoops = 0;
++EWRAM_DATA u16 gTestSong = 0;
++EWRAM_DATA u32 gTestDropTrack[65] = {0};
+ #include "crt0.h"
+ #include "malloc.h"
+ #include "link.h"
+@@ -169,6 +172,7 @@ void AgbMainLoop(void)
+ 
+         PlayTimeCounter_Update();
+         MapMusicMain();
++        gTestLoops++;
+         WaitForVBlank();
+     }
+ }
+@@ -349,6 +353,7 @@ void SetSerialCallback(IntrCallback callback)
+     gMain.serialCallback = callback;
+ }
+ 
++EWRAM_DATA volatile u32 gPrevLines[3] = {0};
+ static void VBlankIntr(void)
+ {
+     if (gWirelessCommType != 0)
+@@ -371,7 +376,7 @@ static void VBlankIntr(void)
+ 
+     gPcmDmaCounter = gSoundInfo.pcmDmaCounter;
+ 
+-    m4aSoundMain();
++    { u32 a = REG_VCOUNT, b; m4aSoundMain(); b = REG_VCOUNT; b = (b >= a) ? b - a : b + 228 - a; gPrevLines[0]++; gPrevLines[1] += b; if (b > gPrevLines[2]) gPrevLines[2] = b; }
+     TryReceiveLinkBattleData();
+ 
+     if (!gTestRunnerEnabled && (!gMain.inBattle || !(gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_RECORDED))))
+diff --git a/src/pokemon.c b/src/pokemon.c
+index 41c0a7b9..6a90a0c8 100644
+--- a/src/pokemon.c
++++ b/src/pokemon.c
+@@ -5089,6 +5089,7 @@ bool32 IsSpeciesInHoennDex(enum Species species)
+ 
+ u16 GetBattleBGM(void)
+ {
++    { extern u16 gTestSong; if (gTestSong) return gTestSong; }
+     if (gBattleTypeFlags & BATTLE_TYPE_LEGENDARY)
+     {
+         switch (GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES))

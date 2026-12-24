@@ -1,0 +1,59 @@
+{
+ "title": "Bach, Toccata in D minor BWV 565, bars 1-15 (Sky Pillar)",
+ "source": "source.mid",
+ "tempo_bpm": 44,
+ "beats_per_bar": 4,
+ "tempo_map": [
+  [
+   12,
+   72
+  ]
+ ],
+ "start_beat": 0,
+ "end_beat": 60,
+ "loop_start_beat": 12,
+ "transpose": 0,
+ "voicegroup": "custom_orch",
+ "tracks": [
+  {
+   "name": "right",
+   "from": [
+    1
+   ],
+   "program": 19,
+   "volume": 104,
+   "pan": 10,
+   "max_poly": 2
+  },
+  {
+   "name": "left",
+   "from": [
+    2
+   ],
+   "program": 19,
+   "volume": 96,
+   "pan": -10,
+   "max_poly": 2
+  },
+  {
+   "name": "pedal",
+   "from": [
+    3
+   ],
+   "program": 20,
+   "volume": 110,
+   "pan": 0,
+   "max_poly": 1
+  },
+  {
+   "name": "sub",
+   "from": [
+    4
+   ],
+   "program": 20,
+   "volume": 96,
+   "pan": 0,
+   "max_poly": 1
+  }
+ ]
+}

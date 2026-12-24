@@ -12,6 +12,7 @@ Options:
   --trainer-class TRAINER_CLASS_X   every trainer of that class uses this song (single --trainer songs win)
   --map MapName         that map's background music becomes this song (repeatable; folder name in data/maps)
   --playbgm 'data/maps/X/scripts.inc@@<script line>'   start the song mid-scene, right before that script line
+  --voicegroup custom_gm   the instrument set (the custom_world, custom_orch... sets need instruments.py first)
   --volume 80 --reverb 50 --priority 1   mid2agb settings (defaults match Emerald's battle themes)
 Safe to run again: it updates its own entries instead of adding duplicates.
 """
@@ -28,6 +29,7 @@ ap.add_argument("--playbgm", action="append", default=[],
                 help="FILE@@LINE: in a map script, start this song just before the first line equal to LINE")
 ap.add_argument("--volume", type=int, default=80); ap.add_argument("--reverb", type=int, default=50)
 ap.add_argument("--priority", type=int, default=1); ap.add_argument("--voicegroup", default="custom_gm")
+ap.add_argument("--no-exact-gate", action="store_true", help="leave out mid2agb's -E (note lengths rounded like the previews)")
 a = ap.parse_args()
 
 if not os.path.exists("include/constants/songs.h"):
@@ -48,7 +50,8 @@ if a.voicegroup == "custom_gm":
 
 # 2. the MIDI + its mid2agb settings
 shutil.copy(a.mid, f"sound/songs/midi/{target}.mid"); print(f"  copied -> sound/songs/midi/{target}.mid")
-cfg_line = f"{target}.mid: -E -R{a.reverb} -G_{a.voicegroup} -V{a.volume:03d} -P{a.priority}"
+gate = "" if a.no_exact_gate else "-E "
+cfg_line = f"{target}.mid: {gate}-R{a.reverb} -G_{a.voicegroup} -V{a.volume:03d} -P{a.priority}"
 def cfg(s):
     lines = [l for l in s.split("\n") if not l.startswith(f"{target}.mid:")]
     while lines and lines[-1] == "": lines.pop()

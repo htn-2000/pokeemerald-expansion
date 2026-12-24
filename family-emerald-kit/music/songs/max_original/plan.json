@@ -1,0 +1,111 @@
+{
+ "title": "Before the Road Split (original theme for Max, Gym 5)",
+ "source": "max-source.mid",
+ "tempo_bpm": 72,
+ "beats_per_bar": 4,
+ "start_beat": 0,
+ "end_beat": 152.0,
+ "loop_start_beat": 4,
+ "tracks": [
+  {
+   "name": "mel",
+   "from": [
+    1
+   ],
+   "program": 1,
+   "max_poly": 1,
+   "volume": 122,
+   "pan": 6
+  },
+  {
+   "name": "acc",
+   "from": [
+    2
+   ],
+   "program": 1,
+   "max_poly": 1,
+   "volume": 84,
+   "pan": -14
+  },
+  {
+   "name": "cello",
+   "from": [
+    3
+   ],
+   "program": 42,
+   "max_poly": 1,
+   "volume": 96,
+   "pan": -12
+  },
+  {
+   "name": "vln",
+   "from": [
+    4
+   ],
+   "program": 41,
+   "max_poly": 1,
+   "volume": 78,
+   "pan": 14
+  },
+  {
+   "name": "pad",
+   "from": [
+    5
+   ],
+   "program": 48,
+   "max_poly": 2,
+   "volume": 56,
+   "pan": 20
+  },
+  {
+   "name": "choir",
+   "from": [
+    6
+   ],
+   "program": 52,
+   "max_poly": 1,
+   "volume": 64,
+   "pan": -6
+  },
+  {
+   "name": "bass",
+   "from": [
+    7
+   ],
+   "program": 87,
+   "max_poly": 1,
+   "volume": 76,
+   "pan": 0
+  },
+  {
+   "name": "timp",
+   "from": [
+    8
+   ],
+   "program": 47,
+   "max_poly": 1,
+   "volume": 127,
+   "pan": 0
+  },
+  {
+   "name": "kit",
+   "from": [
+    9
+   ],
+   "program": 0,
+   "max_poly": 1,
+   "volume": 96,
+   "pan": 0
+  },
+  {
+   "name": "chip",
+   "from": [
+    10
+   ],
+   "program": 80,
+   "max_poly": 1,
+   "volume": 34,
+   "pan": 24
+  }
+ ]
+}

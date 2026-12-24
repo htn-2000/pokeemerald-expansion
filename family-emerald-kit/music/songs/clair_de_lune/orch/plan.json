@@ -1,0 +1,83 @@
+{
+ "title": "Debussy, Clair de lune, bars 1-26 (Mossdeep City)",
+ "source": "source.mid",
+ "tempo_bpm": 56,
+ "beats_per_bar": 9,
+ "start_beat": 0,
+ "end_beat": 117,
+ "loop_start_beat": 0,
+ "transpose": 0,
+ "voicegroup": "custom_orch",
+ "tracks": [
+  {
+   "name": "melody",
+   "from": [
+    1
+   ],
+   "program": 1,
+   "volume": 112,
+   "pan": 6,
+   "max_poly": 1
+  },
+  {
+   "name": "inner",
+   "from": [
+    2
+   ],
+   "program": 1,
+   "volume": 100,
+   "pan": 2,
+   "max_poly": 1
+  },
+  {
+   "name": "right",
+   "from": [
+    3
+   ],
+   "program": 1,
+   "volume": 100,
+   "pan": 8,
+   "max_poly": 1
+  },
+  {
+   "name": "left",
+   "from": [
+    4
+   ],
+   "program": 1,
+   "volume": 100,
+   "pan": -8,
+   "max_poly": 2
+  },
+  {
+   "name": "deep",
+   "from": [
+    5
+   ],
+   "program": 1,
+   "volume": 108,
+   "pan": -10,
+   "max_poly": 1
+  },
+  {
+   "name": "celli",
+   "from": [
+    6
+   ],
+   "program": 42,
+   "volume": 66,
+   "pan": -14,
+   "max_poly": 1
+  },
+  {
+   "name": "violins",
+   "from": [
+    7
+   ],
+   "program": 41,
+   "volume": 72,
+   "pan": 16,
+   "max_poly": 1
+  }
+ ]
+}
