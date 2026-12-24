@@ -4,7 +4,7 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
-## Changes since the first v2.0.0 build
+## v2.0.1 - 2026-12-24 (grunt teams, Kubfu, late-game moves, easier catching; save-safe)
 
 ### Brian's gift
 - After you beat the Magma Hideout, BRIAN meets you outside its entrance on Jagged Pass and gives you a KUBFU
