@@ -2168,6 +2168,75 @@
           }
         },
         {
+          "map": "MAP_SCORCHED_SLAB",
+          "base_label": "gScorchedSlab",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_PUPITAR"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_DRAGONAIR"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_ZWEILOUS"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_DRAKLOAK"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_ARCTIBAX"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_GOODRA"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_KOMMO_O"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_SALAMENCE"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_METAGROSS"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_GARCHOMP"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_METAGROSS"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_GARCHOMP"
+              }
+            ]
+          }
+        },
+        {
           "map": "MAP_VICTORY_ROAD_1F",
           "base_label": "gVictoryRoad_1F",
           "land_mons": {
@@ -2231,7 +2300,7 @@
               {
                 "min_level": 79,
                 "max_level": 79,
-                "species": "SPECIES_IRON_CROWN"
+                "species": "SPECIES_OKIDOGI"
               }
             ]
           }
@@ -7395,7 +7464,7 @@
               {
                 "min_level": 81,
                 "max_level": 81,
-                "species": "SPECIES_GREAT_TUSK"
+                "species": "SPECIES_MUNKIDORI"
               }
             ]
           },
@@ -7489,7 +7558,7 @@
               {
                 "min_level": 81,
                 "max_level": 82,
-                "species": "SPECIES_HAXORUS"
+                "species": "SPECIES_FEZANDIPITI"
               },
               {
                 "min_level": 81,

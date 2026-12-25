@@ -4,6 +4,14 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.10 - 2026-12-25 (Okidogi trio, pseudo-legendaries in Scorched Slab, save-safe)
+
+- Victory Road: Okidogi (1F, Lv 79), Munkidori (B1F, Lv 81) and Fezandipiti (B2F, Lv 81-82) appear in the wild, 1% each.
+  Iron Crown (1F) and Great Tusk (B1F) go from 2% to 1% to make room.
+- Scorched Slab: the cave floor past the water has wild pseudo-legendaries, Lv 50-52. Pupitar and Dragonair 20% each;
+  Zweilous, Drakloak, Arctibax and Goodra 10% each; Kommo-o, Salamence, Metagross and Garchomp 5% each. The portal is
+  unchanged.
+
 ## v2.0.9 - 2026-12-25 (new opening scene, save-safe)
 
 - A new opening replaces Emerald's intro, cut to "Coming Home": the moving truck drives into the night with a small light
