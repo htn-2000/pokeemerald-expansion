@@ -9,6 +9,14 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.8 - 2026-12-25 (Okidogi trio, pseudo-legendaries in Scorched Slab, save-safe)
+
+- Victory Road: Okidogi (1F, Lv 79), Munkidori (B1F, Lv 81) and Fezandipiti (B2F, Lv 81-82) appear in the wild, 1% each.
+  Iron Crown (1F) and Great Tusk (B1F) go from 2% to 1% to make room.
+- Scorched Slab: the cave floor past the water has wild pseudo-legendaries at Lv 20. Larvitar and Dratini 20% each;
+  Deino, Dreepy, Frigibax and Goomy 10% each; Jangmo-o, Bagon, Beldum and Gible 5% each.
+  The portal is unchanged.
+
 ## v1.1.7 - 2026-12-25 (new opening scene, save-safe)
 
 - A new opening replaces Emerald's intro, cut to "Coming Home": the moving truck drives into the night with a small light
