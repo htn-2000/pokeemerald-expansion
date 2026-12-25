@@ -33,5 +33,6 @@ step brian-kubfu.py;           python3 "$D/brian-kubfu.py"       # BRIAN's gift 
 step catching.py;              python3 "$D/catching.py"          # catch rates, False Swipe at level 1, 1,000 Safari steps (v1.1.2)
 step portal-safe.py;           python3 "$D/portal-safe.py"       # portal Pokemon can't knock themselves out (v1.1.2)
 step game-speed.py;          python3 "$D/game-speed.py"        # faster walking, running, biking, surfing and text (v1.1.4)
+step install-opening.py;     python3 "$D/install-opening.py"   # the opening scene instead of Emerald's intro (v1.1.7)
 step release-1.0.py;          python3 "$D/release-1.0.py"     # Family Emerald name, SET-only battle style, version tag
 echo "All changes applied. Now build with: make -j\$(nproc)"

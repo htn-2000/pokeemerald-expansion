@@ -9,6 +9,14 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.7 - 2026-12-25 (new opening scene, save-safe)
+
+- A new opening replaces Emerald's intro, cut to "Coming Home": the moving truck drives into the night with a small light
+  following it, Quoc and Shana appear as silhouettes with Groudon and Kyogre, Tate, Kip and Heston each step up with
+  friends and Gym Leaders behind them, then all three with Mega Steelix, Mega Metagross and Mega Alakazam. The rival's
+  seven emotions lead into the title screen.
+- Any button still skips to the title screen.
+
 ## v1.1.6 - 2026-12-24 (opening theme, save-safe)
 
 - New opening theme, "Coming Home", in place of Emerald's intro and title music. It follows the intro's scenes: Heston's
