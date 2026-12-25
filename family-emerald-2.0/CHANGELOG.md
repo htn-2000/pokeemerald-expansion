@@ -4,6 +4,14 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.9 - 2026-12-25 (new opening scene, save-safe)
+
+- A new opening replaces Emerald's intro, cut to "Coming Home": the moving truck drives into the night with a small light
+  following it, Quoc and Shana appear as silhouettes with Groudon and Kyogre, Tate, Kip and Heston each step up with
+  friends and Gym Leaders behind them, then all three with Mega Steelix, Mega Metagross and Mega Alakazam. The rival's
+  seven emotions lead into the title screen.
+- Any button still skips to the title screen.
+
 ## v2.0.8 - 2026-12-24 (opening theme, lighter songs for Tate and Kip, save-safe)
 
 - New opening theme, "Coming Home", in place of Emerald's intro and title music. It follows the intro's scenes: Heston's
