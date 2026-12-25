@@ -4,6 +4,11 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.11 - 2026-12-25 (basic pseudo-legendaries in Scorched Slab, save-safe)
+
+- Scorched Slab: every wild pseudo-legendary is now its first stage at Lv 20. Larvitar and Dratini 20% each;
+  Deino, Dreepy, Frigibax and Goomy 10% each; Jangmo-o, Bagon, Beldum and Gible 5% each.
+
 ## v2.0.10 - 2026-12-25 (Okidogi trio, pseudo-legendaries in Scorched Slab, save-safe)
 
 - Victory Road: Okidogi (1F, Lv 79), Munkidori (B1F, Lv 81) and Fezandipiti (B2F, Lv 81-82) appear in the wild, 1% each.

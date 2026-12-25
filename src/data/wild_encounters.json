@@ -2174,64 +2174,64 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_PUPITAR"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_LARVITAR"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_DRAGONAIR"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_DRATINI"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_ZWEILOUS"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_DEINO"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_DRAKLOAK"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_DREEPY"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_ARCTIBAX"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_FRIGIBAX"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_GOODRA"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_GOOMY"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_KOMMO_O"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_JANGMO_O"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_SALAMENCE"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_BAGON"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_METAGROSS"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_BELDUM"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_GARCHOMP"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_GIBLE"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_METAGROSS"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_BELDUM"
               },
               {
-                "min_level": 50,
-                "max_level": 52,
-                "species": "SPECIES_GARCHOMP"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_GIBLE"
               }
             ]
           }
