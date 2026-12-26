@@ -135,6 +135,7 @@ static void BlinkContestantBox(u8, u8);
 static u8 CreateContestantBoxBlinkSprites(u8);
 static u16 SanitizeMove(enum Move);
 static void SetMoveSpecificAnimData(u8);
+static enum Move GetContestAnimMove(enum Move move);
 static void SetMoveTargetPosition(enum Move move);
 static void ClearMoveAnimData(u8);
 static void StopFlashJudgeAttentionEye(u8);
@@ -1942,7 +1943,7 @@ static void Task_DoAppeals(u8 taskId)
             SetMoveSpecificAnimData(eContest.currentContestant);
             SetMoveAnimAttackerData(eContest.currentContestant);
             SetMoveTargetPosition(move);
-            DoMoveAnim(move);
+            DoMoveAnim(GetContestAnimMove(move));
             gTasks[taskId].tState = APPEALSTATE_WAIT_MOVE_ANIM;
         }
         return;
@@ -5461,12 +5462,29 @@ static void SetBattleTargetSpritePosition(void)
     sprite->invisible = TRUE;
 }
 
+// These battle animations need more memory, or battle data, than a contest has. They crash or never end there, so the
+// contest shows a similar one.
+static enum Move GetContestAnimMove(enum Move move)
+{
+    switch (move)
+    {
+    case MOVE_ALLY_SWITCH:
+        return MOVE_DOUBLE_TEAM;
+    case MOVE_BOLT_STRIKE:
+        return MOVE_VOLT_TACKLE;
+    case MOVE_MYSTICAL_FIRE:
+        return MOVE_FLAMETHROWER;
+    default:
+        return move;
+    }
+}
+
 static void SetMoveTargetPosition(enum Move move)
 {
     switch (GetBattlerMoveTargetType(gBattlerAttacker, move))
     {
     case TARGET_USER:
-        gBattlerTarget = GetBattlerAtPosition(B_POSITION_PLAYER_RIGHT);
+        gBattlerTarget = B_BATTLER_2; // the appealing Pokemon, see gBattlerAttacker in SetupContestGraphics
         break;
     case TARGET_OPPONENT:
     case TARGET_SELECTED:
@@ -5476,7 +5494,7 @@ static void SetMoveTargetPosition(enum Move move)
     case TARGET_FOES_AND_ALLY:
     case TARGET_USER_AND_ALLY:
     default:
-        gBattlerTarget = GetBattlerAtPosition(B_POSITION_OPPONENT_RIGHT);
+        gBattlerTarget = B_BATTLER_3; // the judge's side. Aiming at battler 2 here makes moves like Brave Bird never end
         break;
     }
 }

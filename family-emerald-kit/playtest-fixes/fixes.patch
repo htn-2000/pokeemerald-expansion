@@ -1,0 +1,182 @@
+diff --git a/data/maps/LavaridgeTown_Gym_1F/scripts.inc b/data/maps/LavaridgeTown_Gym_1F/scripts.inc
+index f4046917..5a4b212a 100644
+--- a/data/maps/LavaridgeTown_Gym_1F/scripts.inc
++++ b/data/maps/LavaridgeTown_Gym_1F/scripts.inc
+@@ -100,6 +100,7 @@ LavaridgeTown_Gym_1F_EventScript_FlanneryRematch::
+ 
+ LavaridgeTown_Gym_1F_EventScript_Cole::
+ 	trainerbattle_lavaridge LOCALID_COLE, TRAINER_COLE, LavaridgeTown_Gym_1F_Text_ColeIntro, LavaridgeTown_Gym_1F_Text_ColeDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
++	msgbox LavaridgeTown_Gym_1F_Text_ColePostBattle, MSGBOX_AUTOCLOSE
+ 	end
+ 
+ LavaridgeTown_Gym_EventScript_CheckTrainerScript::
+diff --git a/data/maps/LittlerootTown/scripts.inc b/data/maps/LittlerootTown/scripts.inc
+index deeb3d48..1436eef2 100644
+--- a/data/maps/LittlerootTown/scripts.inc
++++ b/data/maps/LittlerootTown/scripts.inc
+@@ -906,6 +906,33 @@ LittlerootTown_EventScript_GiveRunningShoes::
+ 	delay 30
+ 	return
+ 
++@ Only for a save that is past the scene above without the shoes. Started from field_control_avatar.c.
++LittlerootTown_EventScript_FindMissedRunningShoes::
++	lockall
++	msgbox LittlerootTown_Text_NoteFromNery, MSGBOX_DEFAULT
++	playfanfare MUS_OBTAIN_ITEM
++	message LittlerootTown_Text_SwitchShoesWithRunningShoes
++	waitfanfare
++	msgbox LittlerootTown_Text_HoldBToRun, MSGBOX_DEFAULT
++	closemessage
++	setflag FLAG_RECEIVED_RUNNING_SHOES
++	setflag FLAG_SYS_B_DASH
++	setflag FLAG_HIDE_LITTLEROOT_TOWN_MOM_OUTSIDE
++	setvar VAR_LITTLEROOT_TOWN_STATE, 4
++	releaseall
++	end
++
++LittlerootTown_Text_NoteFromNery:
++	.string "There's a shoebox at the bottom of\n"
++	.string "the BAG, with a note from NERY.\p"
++	.string "“{PLAYER}! You rushed off before\n"
++	.string "I could give you these, honey!\p"
++	.string "“Your parents left these RUNNING SHOES\n"
++	.string "behind for you. Be careful out there!”$"
++
++LittlerootTown_Text_HoldBToRun:
++	.string "Hold the B Button to run!$"
++
+ LittlerootTown_Text_OurNewHomeLetsGoInside:
+ 	.string "NERY: {PLAYER}, we're here,\n"
+ 	.string "honey!\p"
+diff --git a/include/event_scripts.h b/include/event_scripts.h
+index 5258733b..bf64b80c 100644
+--- a/include/event_scripts.h
++++ b/include/event_scripts.h
+@@ -604,6 +604,7 @@ extern const u8 IslandCave_EventScript_OpenRegiEntrance[];
+ extern const u8 MauvilleCity_EventScript_RegisterWallyCall[];
+ extern const u8 Route119_EventScript_ScottWonAtFortreeGymCall[];
+ extern const u8 LittlerootTown_ProfessorBirchsLab_EventScript_ScottAboardSSTidalCall[];
++extern const u8 LittlerootTown_EventScript_FindMissedRunningShoes[];
+ extern const u8 RustboroCity_Gym_EventScript_RegisterRoxanne[];
+ extern const u8 MossdeepCity_SpaceCenter_2F_EventScript_RivalRayquazaCall[];
+ extern const u8 SSTidalCorridor_EventScript_ReachedStepCount[];
+diff --git a/src/contest.c b/src/contest.c
+index 48ca171f..0d7dd363 100644
+--- a/src/contest.c
++++ b/src/contest.c
+@@ -135,6 +135,7 @@ static void BlinkContestantBox(u8, u8);
+ static u8 CreateContestantBoxBlinkSprites(u8);
+ static u16 SanitizeMove(enum Move);
+ static void SetMoveSpecificAnimData(u8);
++static enum Move GetContestAnimMove(enum Move move);
+ static void SetMoveTargetPosition(enum Move move);
+ static void ClearMoveAnimData(u8);
+ static void StopFlashJudgeAttentionEye(u8);
+@@ -1942,7 +1943,7 @@ static void Task_DoAppeals(u8 taskId)
+             SetMoveSpecificAnimData(eContest.currentContestant);
+             SetMoveAnimAttackerData(eContest.currentContestant);
+             SetMoveTargetPosition(move);
+-            DoMoveAnim(move);
++            DoMoveAnim(GetContestAnimMove(move));
+             gTasks[taskId].tState = APPEALSTATE_WAIT_MOVE_ANIM;
+         }
+         return;
+@@ -5461,12 +5462,29 @@ static void SetBattleTargetSpritePosition(void)
+     sprite->invisible = TRUE;
+ }
+ 
++// These battle animations need more memory, or battle data, than a contest has. They crash or never end there, so the
++// contest shows a similar one.
++static enum Move GetContestAnimMove(enum Move move)
++{
++    switch (move)
++    {
++    case MOVE_ALLY_SWITCH:
++        return MOVE_DOUBLE_TEAM;
++    case MOVE_BOLT_STRIKE:
++        return MOVE_VOLT_TACKLE;
++    case MOVE_MYSTICAL_FIRE:
++        return MOVE_FLAMETHROWER;
++    default:
++        return move;
++    }
++}
++
+ static void SetMoveTargetPosition(enum Move move)
+ {
+     switch (GetBattlerMoveTargetType(gBattlerAttacker, move))
+     {
+     case TARGET_USER:
+-        gBattlerTarget = GetBattlerAtPosition(B_POSITION_PLAYER_RIGHT);
++        gBattlerTarget = B_BATTLER_2; // the appealing Pokemon, see gBattlerAttacker in SetupContestGraphics
+         break;
+     case TARGET_OPPONENT:
+     case TARGET_SELECTED:
+@@ -5476,7 +5494,7 @@ static void SetMoveTargetPosition(enum Move move)
+     case TARGET_FOES_AND_ALLY:
+     case TARGET_USER_AND_ALLY:
+     default:
+-        gBattlerTarget = GetBattlerAtPosition(B_POSITION_OPPONENT_RIGHT);
++        gBattlerTarget = B_BATTLER_3; // the judge's side. Aiming at battler 2 here makes moves like Brave Bird never end
+         break;
+     }
+ }
+diff --git a/src/field_control_avatar.c b/src/field_control_avatar.c
+index 0ca29931..e38335a6 100644
+--- a/src/field_control_avatar.c
++++ b/src/field_control_avatar.c
+@@ -743,6 +743,19 @@ static bool8 TryStartMiscWalkingScripts(u16 metatileBehavior)
+     return FALSE;
+ }
+ 
++// NERY hands over the Running Shoes in Littleroot, right after the Pokedex. A save that is past that scene
++// without them would never see it again, so the shoes turn up in the player's Bag instead.
++static bool32 ShouldFindMissedRunningShoes(void)
++{
++    if (!FlagGet(FLAG_ADVENTURE_STARTED) || FlagGet(FLAG_SYS_B_DASH))
++        return FALSE;
++    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_LITTLEROOT_TOWN) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_LITTLEROOT_TOWN))
++        return VarGet(VAR_LITTLEROOT_TOWN_STATE) > 3;
++    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB))
++        return FALSE;
++    return TRUE;
++}
++
+ static bool8 TryStartStepCountScript(u16 metatileBehavior)
+ {
+     if (InUnionRoom() == TRUE)
+@@ -771,6 +784,11 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
+             ScriptContext_SetupScript(EventScript_EggHatch);
+             return TRUE;
+         }
++        if (ShouldFindMissedRunningShoes())
++        {
++            ScriptContext_SetupScript(LittlerootTown_EventScript_FindMissedRunningShoes);
++            return TRUE;
++        }
+         if (AbnormalWeatherHasExpired() == TRUE)
+         {
+             ScriptContext_SetupScript(AbnormalWeather_EventScript_EndEventAndCleanup_1);
+diff --git a/src/sound.c b/src/sound.c
+index 58c3b59a..e3a0a150 100644
+--- a/src/sound.c
++++ b/src/sound.c
+@@ -137,8 +137,17 @@ void StopMapMusic(void)
+ 
+ void FadeOutMapMusic(u8 speed)
+ {
+-    if (IsNotWaitingForBGMStop())
++    // A paused song never moves on with its fade, so IsBGMStopped would stay FALSE and every warp would wait for it
++    // forever. That is the state fadeoutbgm leaves behind when no fadeinbgm follows it. End the song right away instead.
++    if (gMPlayInfo_BGM.status & MUSICPLAYER_STATUS_PAUSE)
++    {
++        m4aMPlayStop(&gMPlayInfo_BGM);
++        gMPlayInfo_BGM.status = MUSICPLAYER_STATUS_PAUSE;
++    }
++    else if (IsNotWaitingForBGMStop())
++    {
+         FadeOutBGM(speed);
++    }
+     sCurrentMapMusic = 0;
+     sNextMapMusic = 0;
+     sMapMusicState = 5;

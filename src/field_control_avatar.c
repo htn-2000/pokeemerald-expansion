@@ -743,6 +743,19 @@ static bool8 TryStartMiscWalkingScripts(u16 metatileBehavior)
     return FALSE;
 }
 
+// NERY hands over the Running Shoes in Littleroot, right after the Pokedex. A save that is past that scene
+// without them would never see it again, so the shoes turn up in the player's Bag instead.
+static bool32 ShouldFindMissedRunningShoes(void)
+{
+    if (!FlagGet(FLAG_ADVENTURE_STARTED) || FlagGet(FLAG_SYS_B_DASH))
+        return FALSE;
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_LITTLEROOT_TOWN) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_LITTLEROOT_TOWN))
+        return VarGet(VAR_LITTLEROOT_TOWN_STATE) > 3;
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB))
+        return FALSE;
+    return TRUE;
+}
+
 static bool8 TryStartStepCountScript(u16 metatileBehavior)
 {
     if (InUnionRoom() == TRUE)
@@ -769,6 +782,11 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
         {
             IncrementGameStat(GAME_STAT_HATCHED_EGGS);
             ScriptContext_SetupScript(EventScript_EggHatch);
+            return TRUE;
+        }
+        if (ShouldFindMissedRunningShoes())
+        {
+            ScriptContext_SetupScript(LittlerootTown_EventScript_FindMissedRunningShoes);
             return TRUE;
         }
         if (AbnormalWeatherHasExpired() == TRUE)

@@ -9,6 +9,16 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.10 - 2026-12-26 (bug fixes only, save-safe)
+
+- Fixed the game staying black after the Lilycove rival scene, and after the scene on Route 128. The next door, or the next map,
+  waited forever for a song to stop.
+- Running Shoes: if a save has no Running Shoes after the start of the adventure, a note from Nery and the shoes turn up on the
+  next step. This also works on saves that are already far along.
+- Contests: Brave Bird, Bolt Strike, Mystical Fire and Ally Switch froze the contest. All 846 moves now finish their appeal.
+- Lavaridge Gym: Cole says his line when you talk to him after his battle.
+- Teams, story and music are the same as in v1.1.9.
+
 ## v1.1.9 - 2026-12-26 (new music for every remaining part of the game, save-safe)
 
 - Every song that still was Emerald's own has a new one: 71 of them. Towns, routes, caves and buildings, the bike, surfing and

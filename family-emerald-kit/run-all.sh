@@ -35,5 +35,6 @@ step portal-safe.py;           python3 "$D/portal-safe.py"       # portal Pokemo
 step game-speed.py;          python3 "$D/game-speed.py"        # faster walking, running, biking, surfing and text (v1.1.4)
 step install-opening.py;     python3 "$D/install-opening.py"   # the opening scene instead of Emerald's intro (v1.1.7)
 step okidogi-scorched-slab.py; python3 "$D/okidogi-scorched-slab.py"   # Okidogi trio, pseudo-legendaries in Scorched Slab (v1.1.8)
+step playtest-fixes.py;      python3 "$D/playtest-fixes.py"   # black screen, contest freezes, missed Running Shoes, Cole (v1.1.10)
 step release-1.0.py;          python3 "$D/release-1.0.py"     # Family Emerald name, SET-only battle style, version tag
 echo "All changes applied. Now build with: make -j\$(nproc)"
