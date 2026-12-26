@@ -4,6 +4,17 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.12 - 2026-12-26 (new music for every remaining part of the game, save-safe)
+
+- Every song that still was Emerald's own has a new one: 71 of them. Towns, routes, caves and buildings, the bike, surfing and
+  boats, wild and trainer battles, Rayquaza and the Regis, all wins, every "a trainer spotted you" tune, contests, evolution,
+  the weather crisis and The End. The Pokemon Center and Poke Mart keep their original songs, and so do the short jingles
+  (item, level up, badge, healing and so on).
+- Each gym has its own version of one shared gym song, "Before the Leader", with one or two of its leader's instruments, and a
+  faster version for battles with that gym's trainers. Leaders keep their own themes.
+- Beating an Elite Four member now plays the gym leader win song; the Champion's win song plays only for the Champion.
+- Jagged Pass plays the Mt. Chimney song, and the Weather Institute plays Team Aqua's song while they hold it.
+
 ## v2.0.11 - 2026-12-25 (basic pseudo-legendaries in Scorched Slab, save-safe)
 
 - Scorched Slab: every wild pseudo-legendary is now its first stage at Lv 20. Larvitar and Dratini 20% each;

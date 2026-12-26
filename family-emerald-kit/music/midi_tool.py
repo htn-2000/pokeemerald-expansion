@@ -163,7 +163,7 @@ def arrange(plan_path, out_path):
     out = mido.MidiFile(type=1, ticks_per_beat=OUT_TPB)
     cond = mido.MidiTrack(); out.tracks.append(cond)
     ev = [(0, mido.MetaMessage("set_tempo", tempo=mido.bpm2tempo(bpm))),
-          (0, mido.MetaMessage("time_signature", numerator=bpb, denominator=4))]
+          (0, mido.MetaMessage("time_signature", numerator=int(bpb if bpb == int(bpb) else bpb*2), denominator=4 if bpb == int(bpb) else 8))]
     for b, t_bpm in plan.get("tempo_map", []):          # [[beat, bpm], ...] tempo changes (ritardando etc.)
         if start < b < end: ev.append((round((b - start) * OUT_TPB), mido.MetaMessage("set_tempo", tempo=mido.bpm2tempo(t_bpm))))
     if plan.get("loop", True):

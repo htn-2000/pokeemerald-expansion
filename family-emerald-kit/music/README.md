@@ -59,7 +59,7 @@ Whole-song extras: `"tempo_map": [[beat, bpm], ...]` for slow-downs, `"dynamics"
 Per part: `from` = source track numbers (from `inspect`), `channel` = only that MIDI channel, `pick` = `top` / `bottom` / `below_top` / `all` notes of each chord, `max_poly` = most notes at once, `note_range`, `min_len` (keep only notes this long, in beats: good for pads), `octave`, `volume` 0-127, `pan` -64..63, `velocity_scale`, `velocity_min`, `staccato` (cut notes to this many beats). Drum patterns: `battle`, `rock`, `halftime`, `march`. A source drum track (MIDI channel 10) works as-is with `"program": 0`.
 
 ## Instruments and the 8-note setting (v1.1.3 / v2.0.3)
-`install-music.py` first runs `instruments.py`, which adds the recorded and synthesized instruments in `world-instruments/`,
+`install-music.py` first runs `instruments.py` (and last `song-places.py`: Elite Four win song, Weather Institute, Jagged Pass, gym reactions), which adds the recorded and synthesized instruments in `world-instruments/`,
 `orchestra-instruments/`, `rival-instruments/` and `champion-instruments/`, and lets the music play 8 sampled notes at once
 instead of 5. In `songs.json`, `voicegroup` picks a song's instrument set (`custom_world`, `custom_orch`, `custom_boss`...).
 Each song was balanced on its own set, so don't move one to another set without listening to it again.

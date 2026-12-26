@@ -617,6 +617,22 @@ gSongTable::
 	song mus_quoc_and_shana_make_up, MUSIC_PLAYER_BGM, 0
 	song mus_rival_tate, MUSIC_PLAYER_BGM, 0
 	song mus_rival_kip, MUSIC_PLAYER_BGM, 0
+	song mus_gym1_salman, MUSIC_PLAYER_BGM, 0
+	song mus_gymfight1_salman, MUSIC_PLAYER_BGM, 0
+	song mus_gym2_brian, MUSIC_PLAYER_BGM, 0
+	song mus_gymfight2_brian, MUSIC_PLAYER_BGM, 0
+	song mus_gym3_gandhar, MUSIC_PLAYER_BGM, 0
+	song mus_gymfight3_gandhar, MUSIC_PLAYER_BGM, 0
+	song mus_gym4_natalyn, MUSIC_PLAYER_BGM, 0
+	song mus_gymfight4_natalyn, MUSIC_PLAYER_BGM, 0
+	song mus_gym5_max, MUSIC_PLAYER_BGM, 0
+	song mus_gymfight5_max, MUSIC_PLAYER_BGM, 0
+	song mus_gym6_raiie, MUSIC_PLAYER_BGM, 0
+	song mus_gymfight6_raiie, MUSIC_PLAYER_BGM, 0
+	song mus_gym7_myko_tiff, MUSIC_PLAYER_BGM, 0
+	song mus_gymfight7_myko_tiff, MUSIC_PLAYER_BGM, 0
+	song mus_gym8_meggie, MUSIC_PLAYER_BGM, 0
+	song mus_gymfight8_meggie, MUSIC_PLAYER_BGM, 0
 	song ph_trap_blend, MUSIC_PLAYER_SE2, 2
 	song ph_trap_held, MUSIC_PLAYER_SE2, 2
 	song ph_trap_solo, MUSIC_PLAYER_SE2, 2

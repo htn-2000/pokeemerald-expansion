@@ -5395,6 +5395,177 @@ u16 GetBattleBGM(void)
          && TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLACE) // add-song.py: TRAINER_WALLACE
             return MUS_RIVAL_CHAMPION;
         if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JOSH) // add-song.py: TRAINER_JOSH
+            return MUS_GYMFIGHT1_SALMAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_TOMMY) // add-song.py: TRAINER_TOMMY
+            return MUS_GYMFIGHT1_SALMAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MARC) // add-song.py: TRAINER_MARC
+            return MUS_GYMFIGHT1_SALMAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_TAKAO) // add-song.py: TRAINER_TAKAO
+            return MUS_GYMFIGHT2_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JOCELYN) // add-song.py: TRAINER_JOCELYN
+            return MUS_GYMFIGHT2_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_LAURA) // add-song.py: TRAINER_LAURA
+            return MUS_GYMFIGHT2_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRENDEN) // add-song.py: TRAINER_BRENDEN
+            return MUS_GYMFIGHT2_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_CRISTIAN) // add-song.py: TRAINER_CRISTIAN
+            return MUS_GYMFIGHT2_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_LILITH) // add-song.py: TRAINER_LILITH
+            return MUS_GYMFIGHT2_BRIAN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_KIRK) // add-song.py: TRAINER_KIRK
+            return MUS_GYMFIGHT3_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_SHAWN) // add-song.py: TRAINER_SHAWN
+            return MUS_GYMFIGHT3_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BEN) // add-song.py: TRAINER_BEN
+            return MUS_GYMFIGHT3_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_VIVIAN) // add-song.py: TRAINER_VIVIAN
+            return MUS_GYMFIGHT3_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ANGELO) // add-song.py: TRAINER_ANGELO
+            return MUS_GYMFIGHT3_GANDHAR;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_COLE) // add-song.py: TRAINER_COLE
+            return MUS_GYMFIGHT4_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_AXLE) // add-song.py: TRAINER_AXLE
+            return MUS_GYMFIGHT4_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_KEEGAN) // add-song.py: TRAINER_KEEGAN
+            return MUS_GYMFIGHT4_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_DANIELLE) // add-song.py: TRAINER_DANIELLE
+            return MUS_GYMFIGHT4_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_GERALD) // add-song.py: TRAINER_GERALD
+            return MUS_GYMFIGHT4_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JACE) // add-song.py: TRAINER_JACE
+            return MUS_GYMFIGHT4_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JEFF) // add-song.py: TRAINER_JEFF
+            return MUS_GYMFIGHT4_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ELI) // add-song.py: TRAINER_ELI
+            return MUS_GYMFIGHT4_NATALYN;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_RANDALL) // add-song.py: TRAINER_RANDALL
+            return MUS_GYMFIGHT5_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_PARKER) // add-song.py: TRAINER_PARKER
+            return MUS_GYMFIGHT5_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_GEORGE) // add-song.py: TRAINER_GEORGE
+            return MUS_GYMFIGHT5_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BERKE) // add-song.py: TRAINER_BERKE
+            return MUS_GYMFIGHT5_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MARY) // add-song.py: TRAINER_MARY
+            return MUS_GYMFIGHT5_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ALEXIA) // add-song.py: TRAINER_ALEXIA
+            return MUS_GYMFIGHT5_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JODY) // add-song.py: TRAINER_JODY
+            return MUS_GYMFIGHT5_MAX;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_JARED) // add-song.py: TRAINER_JARED
+            return MUS_GYMFIGHT6_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_EDWARDO) // add-song.py: TRAINER_EDWARDO
+            return MUS_GYMFIGHT6_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_FLINT) // add-song.py: TRAINER_FLINT
+            return MUS_GYMFIGHT6_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ASHLEY) // add-song.py: TRAINER_ASHLEY
+            return MUS_GYMFIGHT6_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_HUMBERTO) // add-song.py: TRAINER_HUMBERTO
+            return MUS_GYMFIGHT6_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_DARIUS) // add-song.py: TRAINER_DARIUS
+            return MUS_GYMFIGHT6_RAIIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_PRESTON) // add-song.py: TRAINER_PRESTON
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_VIRGIL) // add-song.py: TRAINER_VIRGIL
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BLAKE) // add-song.py: TRAINER_BLAKE
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_HANNAH) // add-song.py: TRAINER_HANNAH
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_SAMANTHA) // add-song.py: TRAINER_SAMANTHA
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MAURA) // add-song.py: TRAINER_MAURA
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_SYLVIA) // add-song.py: TRAINER_SYLVIA
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_NATE) // add-song.py: TRAINER_NATE
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MACEY) // add-song.py: TRAINER_MACEY
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_CLIFFORD) // add-song.py: TRAINER_CLIFFORD
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_NICHOLAS) // add-song.py: TRAINER_NICHOLAS
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_KATHLEEN) // add-song.py: TRAINER_KATHLEEN
+            return MUS_GYMFIGHT7_MYKO_TIFF;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ANDREA) // add-song.py: TRAINER_ANDREA
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_CRISSY) // add-song.py: TRAINER_CRISSY
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRIANNA) // add-song.py: TRAINER_BRIANNA
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_CONNIE) // add-song.py: TRAINER_CONNIE
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRIDGET) // add-song.py: TRAINER_BRIDGET
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_OLIVIA) // add-song.py: TRAINER_OLIVIA
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_TIFFANY) // add-song.py: TRAINER_TIFFANY
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_BETHANY) // add-song.py: TRAINER_BETHANY
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_ANNIKA) // add-song.py: TRAINER_ANNIKA
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
+         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_DAPHNE) // add-song.py: TRAINER_DAPHNE
+            return MUS_GYMFIGHT8_MEGGIE;
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))
          && trainerClass == TRAINER_CLASS_TEAM_MAGMA) // add-song.py class: TRAINER_CLASS_TEAM_MAGMA
             return MUS_VS_MAGMA;
         if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL))

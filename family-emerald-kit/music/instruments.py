@@ -11,7 +11,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FOLDERS = ["world-instruments", "orchestra-instruments", "rival-instruments", "champion-instruments"]
 VOICEGROUPS = ["orchestra-instruments/custom_orch", "orchestra-instruments/custom_orch2", "world-instruments/custom_world",
                "orchestra-instruments/custom_remix", "rival-instruments/custom_rival", "orchestra-instruments/custom_boss",
-               "orchestra-instruments/custom_brothers", "champion-instruments/custom_champ", "champion-instruments/custom_spar"]
+               "orchestra-instruments/custom_brothers", "champion-instruments/custom_champ", "champion-instruments/custom_spar",
+               "vanilla-themes/custom_gym"]
 KEYSPLITS = ["world-instruments/keysplits_world.inc", "orchestra-instruments/keysplits_orch.inc",
              "orchestra-instruments/keysplits_orch2.inc", "champion-instruments/keysplits_champ.inc"]
 MAX_NOTES = 8

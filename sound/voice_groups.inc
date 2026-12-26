@@ -211,3 +211,4 @@
 .include "sound/voicegroups/custom_brothers.inc"
 .include "sound/voicegroups/custom_champ.inc"
 .include "sound/voicegroups/custom_spar.inc"
+.include "sound/voicegroups/custom_gym.inc"

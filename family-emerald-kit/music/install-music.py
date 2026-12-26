@@ -20,3 +20,4 @@ for s in songs.values():
         if k in s: cmd += [f"--{k}", str(s[k])]
     if not s.get("exact_gate", True): cmd.append("--no-exact-gate")
     print("==", s["name"]); subprocess.run(cmd, check=True)
+print("== song-places"); subprocess.run([sys.executable, os.path.join(K, "song-places.py")], check=True)

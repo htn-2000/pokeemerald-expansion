@@ -101,3 +101,8 @@ Besides Emerald's own samples, the songs use these. Everything is CC0 or made fr
 | rival-instruments | distorted guitars, crunch, boom, riser, whale | Synthesized by gen_rival.py | Made for this hack |
 | champion-instruments | low brass, heroic brass, concert bass drum, gong, anvil | VSCO 2 Community Edition, layered by gen_champ.py | **CC0** |
 | champion-instruments/champ_choir | choir | Synthesized by gen_champ.py | Made for this hack |
+
+Drafts, not in any game (vanilla-themes, 2026-12-26): surf ("The Water Remembers") quotes Saturday Night Waltz, museum ("Please Do Not Touch") quotes Handel HWV 432, chimney ("Footsteps on the Mountain") quotes Rachmaninoff Piano Concerto No. 2; sources and credits as in the mus_saturday_waltz, mus_passacaglia and mus_rach2 rows. The other vanilla-themes songs are original (Claude).
+Batch 3 drafts (2026-12-26): sootopolis quotes Saturday Night Waltz; route120 quotes Handel HWV 432 and Rachmaninoff Concerto No. 2; route122 quotes the Londonderry Air (traditional). Sources as in the existing rows.
+Batch 4 drafts (2026-12-26): underwater quotes Handel HWV 432; the others are original (Claude).
+Batch 5 and gym drafts (2026-12-26): birch_lab and spot_family quote Goin' Home (Dvorak Symphony No. 9, Largo); weather quotes Handel HWV 432 and Rachmaninoff Concerto No. 2; win_evil quotes Handel HWV 432. Sources as in the existing rows. All 16 gym songs and the rest are original (Claude).
