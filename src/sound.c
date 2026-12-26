@@ -137,8 +137,17 @@ void StopMapMusic(void)
 
 void FadeOutMapMusic(u8 speed)
 {
-    if (IsNotWaitingForBGMStop())
+    // A paused song never moves on with its fade, so IsBGMStopped would stay FALSE and every warp would wait for it
+    // forever. That is the state fadeoutbgm leaves behind when no fadeinbgm follows it. End the song right away instead.
+    if (gMPlayInfo_BGM.status & MUSICPLAYER_STATUS_PAUSE)
+    {
+        m4aMPlayStop(&gMPlayInfo_BGM);
+        gMPlayInfo_BGM.status = MUSICPLAYER_STATUS_PAUSE;
+    }
+    else if (IsNotWaitingForBGMStop())
+    {
         FadeOutBGM(speed);
+    }
     sCurrentMapMusic = 0;
     sNextMapMusic = 0;
     sMapMusicState = 5;

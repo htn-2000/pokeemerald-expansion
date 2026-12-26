@@ -4,6 +4,15 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.13 - 2026-12-26 (fixes from a full playthrough on all three routes, save-safe)
+
+- Fixed the game staying black after the Lilycove rival scene, and after the scene on Route 128. The new music came back in a way
+  that left the next door, or the next map, waiting forever for a song to stop.
+- Running Shoes: if a save has no Running Shoes after the start of the adventure, a note from Nery and the shoes turn up on the
+  next step. This also works on saves that are already far along.
+- Contests: Brave Bird, Bolt Strike, Mystical Fire and Ally Switch froze the contest. All 846 moves now finish their appeal.
+- Lavaridge Gym: Cole says his line when you talk to him after his battle.
+
 ## v2.0.12 - 2026-12-26 (new music for every remaining part of the game, save-safe)
 
 - Every song that still was Emerald's own has a new one: 71 of them. Towns, routes, caves and buildings, the bike, surfing and

@@ -906,6 +906,33 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	delay 30
 	return
 
+@ Only for a save that is past the scene above without the shoes. Started from field_control_avatar.c.
+LittlerootTown_EventScript_FindMissedRunningShoes::
+	lockall
+	msgbox LittlerootTown_Text_NoteFromNery, MSGBOX_DEFAULT
+	playfanfare MUS_OBTAIN_ITEM
+	message LittlerootTown_Text_SwitchShoesWithRunningShoes
+	waitfanfare
+	msgbox LittlerootTown_Text_HoldBToRun, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_RECEIVED_RUNNING_SHOES
+	setflag FLAG_SYS_B_DASH
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_MOM_OUTSIDE
+	setvar VAR_LITTLEROOT_TOWN_STATE, 4
+	releaseall
+	end
+
+LittlerootTown_Text_NoteFromNery:
+	.string "There's a shoebox at the bottom of\n"
+	.string "the BAG, with a note from NERY.\p"
+	.string "“{PLAYER}! You rushed off before\n"
+	.string "I could give you these, honey!\p"
+	.string "“Your parents left these RUNNING SHOES\n"
+	.string "behind for you. Be careful out there!”$"
+
+LittlerootTown_Text_HoldBToRun:
+	.string "Hold the B Button to run!$"
+
 LittlerootTown_Text_OurNewHomeLetsGoInside:
 	.string "NERY: {PLAYER}, we're here,\n"
 	.string "honey!\p"
