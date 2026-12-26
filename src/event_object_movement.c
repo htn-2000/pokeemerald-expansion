@@ -2563,6 +2563,26 @@ bool32 CheckMsgCondition(const struct MsgCondition *cond, struct Pokemon *mon, e
     }
 }
 
+static bool32 IsGymMusic(u32 song)
+{
+    switch (song)
+    {
+    case MUS_GYM:
+    case MUS_RG_GYM:
+    case MUS_GYM1_SALMAN:
+    case MUS_GYM2_BRIAN:
+    case MUS_GYM3_GANDHAR:
+    case MUS_GYM4_NATALYN:
+    case MUS_GYM5_MAX:
+    case MUS_GYM6_RAIIE:
+    case MUS_GYM7_MYKO_TIFF:
+    case MUS_GYM8_MEGGIE:
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
 // Check if follower info can be displayed in the current situation;
 // i.e, if all its conditions match
 bool32 CheckMsgInfo(const struct FollowerMsgInfoExtended *info, struct Pokemon *mon, enum Species species, struct ObjectEvent *obj)
@@ -2657,7 +2677,7 @@ void GetFollowerAction(struct ScriptContext *ctx) // Essentially a big switch fo
         condEmotes[condCount++] = (struct SpecialEmote) {.emotion = FOLLOWER_EMOTION_SAD, .index = 6};
     }
     // Gym type advantage/disadvantage
-    if (GetCurrentMapMusic() == MUS_GYM || GetCurrentMapMusic() == MUS_RG_GYM)
+    if (IsGymMusic(GetCurrentMapMusic()))
     {
         switch (gMapHeader.regionMapSectionId)
         {

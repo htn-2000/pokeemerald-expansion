@@ -1,720 +1,1622 @@
 [
-  {
-    "name": "mus_nimrod",
-    "mid": "songs/nimrod/mus_nimrod.mid",
-    "volume": 90,
-    "reverb": 50,
-    "priority": 1,
-    "playbgm": [
-      "data/maps/EverGrandeCity_ChampionsRoom/scripts.inc@@addobject LOCALID_CHAMPIONS_ROOM_TATE"
-    ]
-  },
-  {
-    "name": "mus_rach2",
-    "mid": "songs/boss_quoc/mus_boss_quoc.mid",
-    "volume": 100,
-    "trainer": [
-      "TRAINER_MAXIE_MT_CHIMNEY",
-      "TRAINER_MAXIE_MAGMA_HIDEOUT",
-      "TRAINER_MAXIE_MOSSDEEP",
-      "TRAINER_QUOC_SKY_PILLAR"
-    ],
-    "voicegroup": "custom_boss",
-    "reverb": 50,
-    "priority": 1
-  },
-  {
-    "name": "mus_passacaglia",
-    "mid": "songs/boss_shana/mus_boss_shana.mid",
-    "volume": 100,
-    "trainer": [
-      "TRAINER_ARCHIE"
-    ],
-    "voicegroup": "custom_boss",
-    "reverb": 50,
-    "priority": 1
-  },
-  {
-    "name": "mus_nocturne20",
-    "mid": "songs/nocturne20/mus_nocturne20.mid",
-    "volume": 95
-  },
-  {
-    "name": "mus_saturday_waltz",
-    "mid": "songs/saturday_waltz/mus_saturday_waltz.mid",
-    "volume": 120,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "PetalburgCity",
-      "PetalburgCity_House1",
-      "PetalburgCity_House2",
-      "PetalburgCity_WallysHouse"
-    ]
-  },
-  {
-    "name": "mus_isle_of_the_dead",
-    "mid": "songs/isle_remix/mus_isle_remix.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "MagmaHideout_1F",
-      "MagmaHideout_2F_1R",
-      "MagmaHideout_2F_2R",
-      "MagmaHideout_2F_3R",
-      "MagmaHideout_3F_1R",
-      "MagmaHideout_3F_2R",
-      "MagmaHideout_3F_3R",
-      "MagmaHideout_4F"
-    ],
-    "voicegroup": "custom_remix"
-  },
-  {
-    "name": "mus_waves_of_the_danube",
-    "mid": "songs/danube/mus_waves_of_the_danube.mid",
-    "volume": 127,
-    "reverb": 50,
-    "priority": 0
-  },
-  {
-    "name": "mus_oh_susanna",
-    "mid": "songs/susanna/mus_oh_susanna.mid",
-    "volume": 120,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "VerdanturfTown",
-      "VerdanturfTown_FriendshipRatersHouse",
-      "VerdanturfTown_House",
-      "VerdanturfTown_WandasHouse"
-    ]
-  },
-  {
-    "name": "mus_danny_boy",
-    "mid": "songs/danny_boy/orch/danny_boy_orch.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "MtPyre_1F",
-      "MtPyre_2F",
-      "MtPyre_3F",
-      "MtPyre_4F",
-      "MtPyre_5F",
-      "MtPyre_6F",
-      "MtPyre_Exterior",
-      "MtPyre_Summit"
-    ],
-    "voicegroup": "custom_orch2"
-  },
-  {
-    "name": "mus_vs_magma",
-    "mid": "songs/magma_grunts/mus_magma_grunts.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer_class": [
-      "TRAINER_CLASS_TEAM_MAGMA",
-      "TRAINER_CLASS_MAGMA_ADMIN"
-    ],
-    "voicegroup": "custom_world",
-    "exact_gate": false
-  },
-  {
-    "name": "mus_bells_moscow",
-    "replace": "mus_encounter_magma",
-    "mid": "songs/bells_moscow/mus_encounter_magma_new.mid",
-    "volume": 95,
-    "reverb": 50,
-    "priority": 1
-  },
-  {
-    "name": "mus_vs_aqua",
-    "mid": "songs/aqua_grunts/mus_aqua_grunts.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer_class": [
-      "TRAINER_CLASS_TEAM_AQUA",
-      "TRAINER_CLASS_AQUA_ADMIN"
-    ],
-    "voicegroup": "custom_world",
-    "exact_gate": false
-  },
-  {
-    "name": "mus_hebrides",
-    "replace": "mus_encounter_aqua",
-    "mid": "songs/hebrides/mus_encounter_aqua_new.mid",
-    "volume": 110,
-    "reverb": 50,
-    "priority": 1
-  },
-  {
-    "name": "mus_vs_tomas",
-    "mid": "songs/boss_tomas/mus_boss_tomas.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_TABITHA_MT_CHIMNEY",
-      "TRAINER_TABITHA_MAGMA_HIDEOUT",
-      "TRAINER_TABITHA_MOSSDEEP"
-    ],
-    "voicegroup": "custom_boss"
-  },
-  {
-    "name": "mus_vs_tracey",
-    "mid": "songs/boss_tracey/mus_boss_tracey.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_SHELLY_WEATHER_INSTITUTE",
-      "TRAINER_MATT",
-      "TRAINER_SHELLY_SEAFLOOR_CAVERN"
-    ],
-    "voicegroup": "custom_boss"
-  },
-  {
-    "name": "mus_sunken_cathedral",
-    "mid": "songs/sunken_cathedral/mus_aqua_hideout.mid",
-    "volume": 127,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "AquaHideout_1F",
-      "AquaHideout_B1F",
-      "AquaHideout_B2F"
-    ]
-  },
-  {
-    "name": "mus_vs_gsandy",
-    "mid": "songs/gsandy_v3/mus_gsandy_v3.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_SIDNEY"
-    ],
-    "voicegroup": "custom_world",
-    "exact_gate": false
-  },
-  {
-    "name": "mus_vs_ariz",
-    "mid": "songs/ariz_v4/mus_ariz_v4.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_PHOEBE"
-    ],
-    "voicegroup": "custom_world",
-    "exact_gate": false
-  },
-  {
-    "name": "mus_vs_tate",
-    "mid": "songs/boss_tate/mus_boss_tate.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_GLACIA"
-    ],
-    "voicegroup": "custom_brothers"
-  },
-  {
-    "name": "mus_vs_kip",
-    "mid": "songs/boss_kip/mus_boss_kip.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_DRAKE"
-    ],
-    "voicegroup": "custom_brothers"
-  },
-  {
-    "name": "mus_city_rhapsody",
-    "mid": "songs/rhapsody_town/orch/rhapsody_town_orch.mid",
-    "volume": 127,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "LilycoveCity",
-      "LilycoveCity_CoveLilyMotel_1F",
-      "LilycoveCity_CoveLilyMotel_2F",
-      "LilycoveCity_DepartmentStoreElevator",
-      "LilycoveCity_DepartmentStoreRooftop",
-      "LilycoveCity_DepartmentStore_1F",
-      "LilycoveCity_Harbor",
-      "LilycoveCity_House1",
-      "LilycoveCity_House2",
-      "LilycoveCity_House3",
-      "LilycoveCity_House4",
-      "LilycoveCity_MoveDeletersHouse",
-      "LilycoveCity_PokemonTrainerFanClub"
-    ],
-    "voicegroup": "custom_orch2"
-  },
-  {
-    "name": "mus_littleroot_goin_home",
-    "mid": "songs/goin_home/mus_littleroot_goin_home.mid",
-    "volume": 110,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "LittlerootTown",
-      "LittlerootTown_BrendansHouse_1F",
-      "LittlerootTown_BrendansHouse_2F",
-      "LittlerootTown_MaysHouse_1F",
-      "LittlerootTown_MaysHouse_2F"
-    ]
-  },
-  {
-    "name": "mus_mauville_entertainer",
-    "mid": "songs/entertainer/orch/entertainer_orch.mid",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "MauvilleCity",
-      "MauvilleCity_BikeShop",
-      "MauvilleCity_House1",
-      "MauvilleCity_House2"
-    ],
-    "voicegroup": "custom_orch2"
-  },
-  {
-    "name": "mus_fortree_morning",
-    "mid": "songs/morning_mood/mus_fortree_morning.mid",
-    "volume": 105,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "FortreeCity",
-      "FortreeCity_DecorationShop",
-      "FortreeCity_House1",
-      "FortreeCity_House2",
-      "FortreeCity_House3",
-      "FortreeCity_House4",
-      "FortreeCity_House5"
-    ]
-  },
-  {
-    "name": "mus_mossdeep_clair",
-    "mid": "songs/clair_de_lune/orch/clair_de_lune_orch.mid",
-    "volume": 127,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "MossdeepCity",
-      "MossdeepCity_GameCorner_1F",
-      "MossdeepCity_GameCorner_B1F",
-      "MossdeepCity_House1",
-      "MossdeepCity_House2",
-      "MossdeepCity_House3",
-      "MossdeepCity_House4",
-      "MossdeepCity_SpaceCenter_1F",
-      "MossdeepCity_SpaceCenter_2F",
-      "MossdeepCity_StevensHouse",
-      "EverGrandeCity_HallOfFame"
-    ],
-    "voicegroup": "custom_orch"
-  },
-  {
-    "name": "mus_ever_grande_pomp",
-    "mid": "songs/pomp/mus_ever_grande_pomp.mid",
-    "volume": 105,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "EverGrandeCity"
-    ]
-  },
-  {
-    "name": "mus_rach2_adagio",
-    "mid": "songs/rach2_adagio/orch/rach2_adagio_orch.mid",
-    "volume": 115,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "SkyPillar_Entrance",
-      "SkyPillar_Outside",
-      "SkyPillar_1F",
-      "SkyPillar_2F",
-      "SkyPillar_3F",
-      "SkyPillar_4F",
-      "SkyPillar_5F",
-      "SkyPillar_Top"
-    ],
-    "voicegroup": "custom_orch2"
-  },
-  {
-    "name": "mus_cave_of_origin_toccata",
-    "mid": "songs/toccata/orch/toccata_orch.mid",
-    "volume": 115,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "CaveOfOrigin_Entrance",
-      "CaveOfOrigin_1F"
-    ],
-    "voicegroup": "custom_orch"
-  },
-  {
-    "name": "mus_shoal_cave_neptune",
-    "mid": "songs/neptune/mus_shoal_cave_neptune.mid",
-    "volume": 110,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "ShoalCave_HighTideEntranceRoom",
-      "ShoalCave_HighTideInnerRoom",
-      "ShoalCave_LowTideEntranceRoom",
-      "ShoalCave_LowTideIceRoom",
-      "ShoalCave_LowTideInnerRoom",
-      "ShoalCave_LowTideLowerRoom",
-      "ShoalCave_LowTideStairsRoom"
-    ]
-  },
-  {
-    "name": "mus_victory_road_zarathustra",
-    "mid": "songs/zarathustra/orch/zarathustra_orch.mid",
-    "volume": 115,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "VictoryRoad_1F",
-      "VictoryRoad_B1F",
-      "VictoryRoad_B2F"
-    ],
-    "voicegroup": "custom_orch2"
-  },
-  {
-    "name": "mus_league_hungarian5",
-    "mid": "songs/hungarian5/orch/hungarian5_orch.mid",
-    "volume": 112,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "EverGrandeCity_Hall1",
-      "EverGrandeCity_Hall2",
-      "EverGrandeCity_Hall3",
-      "EverGrandeCity_Hall4",
-      "EverGrandeCity_Hall5",
-      "EverGrandeCity_SidneysRoom",
-      "EverGrandeCity_PhoebesRoom",
-      "EverGrandeCity_GlaciasRoom",
-      "EverGrandeCity_DrakesRoom",
-      "EverGrandeCity_ChampionsRoom"
-    ],
-    "voicegroup": "custom_orch"
-  },
-  {
-    "name": "mus_hall_of_fame",
-    "mid": "songs/clair_de_lune/orch/clair_de_lune_orch.mid",
-    "replace": "mus_hall_of_fame",
-    "volume": 127,
-    "reverb": 50,
-    "priority": 0,
-    "voicegroup": "custom_orch"
-  },
-  {
-    "name": "mus_credits",
-    "mid": "songs/goin_home/mus_littleroot_goin_home.mid",
-    "replace": "mus_credits",
-    "volume": 110,
-    "reverb": 50,
-    "priority": 0
-  },
-  {
-    "name": "mus_vs_salman",
-    "mid": "songs/salman_v3/mus_salman_v3.mid",
-    "voicegroup": "custom_world",
-    "exact_gate": false,
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_ROXANNE_1",
-      "TRAINER_ROXANNE_2",
-      "TRAINER_ROXANNE_3",
-      "TRAINER_ROXANNE_4",
-      "TRAINER_ROXANNE_5"
-    ]
-  },
-  {
-    "name": "mus_vs_brian",
-    "mid": "songs/brian_v3/mus_brian_v3.mid",
-    "voicegroup": "custom_world",
-    "exact_gate": false,
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_BRAWLY_1",
-      "TRAINER_BRAWLY_2",
-      "TRAINER_BRAWLY_3",
-      "TRAINER_BRAWLY_4",
-      "TRAINER_BRAWLY_5"
-    ]
-  },
-  {
-    "name": "mus_vs_gandhar",
-    "mid": "songs/gandhar_v3/mus_gandhar_v3.mid",
-    "voicegroup": "custom_world",
-    "exact_gate": false,
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_WATTSON_1",
-      "TRAINER_WATTSON_2",
-      "TRAINER_WATTSON_3",
-      "TRAINER_WATTSON_4",
-      "TRAINER_WATTSON_5"
-    ]
-  },
-  {
-    "name": "mus_vs_natalyn",
-    "mid": "songs/natalyn_original/mus_natalyn_original.mid",
-    "voicegroup": "custom_world",
-    "exact_gate": false,
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_FLANNERY_1",
-      "TRAINER_FLANNERY_2",
-      "TRAINER_FLANNERY_3",
-      "TRAINER_FLANNERY_4",
-      "TRAINER_FLANNERY_5"
-    ]
-  },
-  {
-    "name": "mus_vs_max",
-    "mid": "songs/max_original/mus_max_original.mid",
-    "voicegroup": "custom_world",
-    "exact_gate": false,
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_NORMAN_1",
-      "TRAINER_NORMAN_2",
-      "TRAINER_NORMAN_3",
-      "TRAINER_NORMAN_4",
-      "TRAINER_NORMAN_5"
-    ]
-  },
-  {
-    "name": "mus_vs_raiie",
-    "mid": "songs/raiie_v2/mus_raiie_v2.mid",
-    "voicegroup": "custom_world",
-    "exact_gate": false,
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_WINONA_1",
-      "TRAINER_WINONA_2",
-      "TRAINER_WINONA_3",
-      "TRAINER_WINONA_4",
-      "TRAINER_WINONA_5"
-    ]
-  },
-  {
-    "name": "mus_vs_myko_tiff",
-    "mid": "songs/myko_tiff_original/mus_myko_tiff_original.mid",
-    "voicegroup": "custom_world",
-    "exact_gate": false,
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_TATE_AND_LIZA_1",
-      "TRAINER_TATE_AND_LIZA_2",
-      "TRAINER_TATE_AND_LIZA_3",
-      "TRAINER_TATE_AND_LIZA_4",
-      "TRAINER_TATE_AND_LIZA_5"
-    ]
-  },
-  {
-    "name": "mus_vs_meggie",
-    "mid": "songs/meggie_original/mus_meggie_original.mid",
-    "voicegroup": "custom_world",
-    "exact_gate": false,
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_JUAN_1",
-      "TRAINER_JUAN_2",
-      "TRAINER_JUAN_3",
-      "TRAINER_JUAN_4",
-      "TRAINER_JUAN_5"
-    ]
-  },
-  {
-    "name": "mus_seafloor_cavern_depths",
-    "mid": "songs/cavern_v3/mus_cavern_v3.mid",
-    "voicegroup": "custom_world",
-    "exact_gate": false,
-    "volume": 100,
-    "reverb": 50,
-    "priority": 0,
-    "map": [
-      "SeafloorCavern_Entrance",
-      "SeafloorCavern_Room1",
-      "SeafloorCavern_Room2",
-      "SeafloorCavern_Room3",
-      "SeafloorCavern_Room4",
-      "SeafloorCavern_Room5",
-      "SeafloorCavern_Room6",
-      "SeafloorCavern_Room7",
-      "SeafloorCavern_Room8",
-      "SeafloorCavern_Room9"
-    ]
-  },
-  {
-    "name": "mus_rival_adventure",
-    "mid": "rival-themes/mus_rival_adventure.mid",
-    "voicegroup": "custom_rival",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_BRENDAN_ROUTE_103_MUDKIP",
-      "TRAINER_BRENDAN_ROUTE_103_TORCHIC",
-      "TRAINER_BRENDAN_ROUTE_103_TREECKO",
-      "TRAINER_MAY_ROUTE_103_MUDKIP",
-      "TRAINER_MAY_ROUTE_103_TORCHIC",
-      "TRAINER_MAY_ROUTE_103_TREECKO"
-    ]
-  },
-  {
-    "name": "mus_rival_gluttony",
-    "mid": "rival-themes/mus_rival_gluttony.mid",
-    "voicegroup": "custom_rival",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_BRENDAN_RUSTBORO_MUDKIP",
-      "TRAINER_BRENDAN_RUSTBORO_TORCHIC",
-      "TRAINER_BRENDAN_RUSTBORO_TREECKO",
-      "TRAINER_MAY_RUSTBORO_MUDKIP",
-      "TRAINER_MAY_RUSTBORO_TORCHIC",
-      "TRAINER_MAY_RUSTBORO_TREECKO"
-    ]
-  },
-  {
-    "name": "mus_rival_sadness",
-    "mid": "rival-themes/mus_rival_sadness.mid",
-    "voicegroup": "custom_rival",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_BRENDAN_ROUTE_110_MUDKIP",
-      "TRAINER_BRENDAN_ROUTE_110_TORCHIC",
-      "TRAINER_BRENDAN_ROUTE_110_TREECKO",
-      "TRAINER_MAY_ROUTE_110_MUDKIP",
-      "TRAINER_MAY_ROUTE_110_TORCHIC",
-      "TRAINER_MAY_ROUTE_110_TREECKO"
-    ]
-  },
-  {
-    "name": "mus_rival_envy",
-    "mid": "rival-themes/mus_rival_envy.mid",
-    "voicegroup": "custom_rival",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_WALLY_MAUVILLE"
-    ]
-  },
-  {
-    "name": "mus_rival_anger",
-    "mid": "rival-themes/mus_rival_anger.mid",
-    "voicegroup": "custom_rival",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_BRENDAN_ROUTE_119_MUDKIP",
-      "TRAINER_BRENDAN_ROUTE_119_TORCHIC",
-      "TRAINER_BRENDAN_ROUTE_119_TREECKO",
-      "TRAINER_MAY_ROUTE_119_MUDKIP",
-      "TRAINER_MAY_ROUTE_119_TORCHIC",
-      "TRAINER_MAY_ROUTE_119_TREECKO"
-    ]
-  },
-  {
-    "name": "mus_rival_isolation",
-    "mid": "rival-themes/mus_rival_isolation.mid",
-    "voicegroup": "custom_rival",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_BRENDAN_LILYCOVE_MUDKIP",
-      "TRAINER_BRENDAN_LILYCOVE_TORCHIC",
-      "TRAINER_BRENDAN_LILYCOVE_TREECKO",
-      "TRAINER_MAY_LILYCOVE_MUDKIP",
-      "TRAINER_MAY_LILYCOVE_TORCHIC",
-      "TRAINER_MAY_LILYCOVE_TREECKO"
-    ]
-  },
-  {
-    "name": "mus_rival_ambition",
-    "mid": "rival-themes/mus_rival_ambition.mid",
-    "voicegroup": "custom_rival",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_WALLY_VR_1"
-    ]
-  },
-  {
-    "name": "mus_rival_champion",
-    "mid": "rival-themes/mus_rival_champion.mid",
-    "voicegroup": "custom_champ",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1,
-    "trainer": [
-      "TRAINER_WALLACE"
-    ]
-  },
-  {
-    "name": "mus_intro",
-    "replace": "mus_intro",
-    "mid": "opening-theme/mus_intro.mid",
-    "voicegroup": "custom_spar",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1
-  },
-  {
-    "name": "mus_intro_battle",
-    "replace": "mus_intro_battle",
-    "mid": "opening-theme/mus_intro_battle.mid",
-    "voicegroup": "custom_spar",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1
-  },
-  {
-    "name": "mus_title",
-    "replace": "mus_title",
-    "mid": "opening-theme/mus_title.mid",
-    "voicegroup": "custom_spar",
-    "volume": 100,
-    "reverb": 50,
-    "priority": 1
-  }
+ {
+  "name": "mus_nimrod",
+  "mid": "songs/nimrod/mus_nimrod.mid",
+  "volume": 90,
+  "reverb": 50,
+  "priority": 1,
+  "playbgm": [
+   "data/maps/EverGrandeCity_ChampionsRoom/scripts.inc@@addobject LOCALID_CHAMPIONS_ROOM_TATE"
+  ]
+ },
+ {
+  "name": "mus_rach2",
+  "mid": "songs/boss_quoc/mus_boss_quoc.mid",
+  "volume": 100,
+  "trainer": [
+   "TRAINER_MAXIE_MT_CHIMNEY",
+   "TRAINER_MAXIE_MAGMA_HIDEOUT",
+   "TRAINER_MAXIE_MOSSDEEP",
+   "TRAINER_QUOC_SKY_PILLAR"
+  ],
+  "voicegroup": "custom_boss",
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_passacaglia",
+  "mid": "songs/boss_shana/mus_boss_shana.mid",
+  "volume": 100,
+  "trainer": [
+   "TRAINER_ARCHIE"
+  ],
+  "voicegroup": "custom_boss",
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_nocturne20",
+  "mid": "songs/nocturne20/mus_nocturne20.mid",
+  "volume": 95
+ },
+ {
+  "name": "mus_saturday_waltz",
+  "mid": "songs/saturday_waltz/mus_saturday_waltz.mid",
+  "volume": 120,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "PetalburgCity",
+   "PetalburgCity_House1",
+   "PetalburgCity_House2",
+   "PetalburgCity_WallysHouse"
+  ]
+ },
+ {
+  "name": "mus_isle_of_the_dead",
+  "mid": "songs/isle_remix/mus_isle_remix.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "MagmaHideout_1F",
+   "MagmaHideout_2F_1R",
+   "MagmaHideout_2F_2R",
+   "MagmaHideout_2F_3R",
+   "MagmaHideout_3F_1R",
+   "MagmaHideout_3F_2R",
+   "MagmaHideout_3F_3R",
+   "MagmaHideout_4F"
+  ],
+  "voicegroup": "custom_remix"
+ },
+ {
+  "name": "mus_waves_of_the_danube",
+  "mid": "songs/danube/mus_waves_of_the_danube.mid",
+  "volume": 127,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_oh_susanna",
+  "mid": "songs/susanna/mus_oh_susanna.mid",
+  "volume": 120,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "VerdanturfTown",
+   "VerdanturfTown_FriendshipRatersHouse",
+   "VerdanturfTown_House",
+   "VerdanturfTown_WandasHouse"
+  ]
+ },
+ {
+  "name": "mus_danny_boy",
+  "mid": "songs/danny_boy/orch/danny_boy_orch.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "MtPyre_1F",
+   "MtPyre_2F",
+   "MtPyre_3F",
+   "MtPyre_4F",
+   "MtPyre_5F",
+   "MtPyre_6F",
+   "MtPyre_Exterior",
+   "MtPyre_Summit"
+  ],
+  "voicegroup": "custom_orch2"
+ },
+ {
+  "name": "mus_vs_magma",
+  "mid": "songs/magma_grunts/mus_magma_grunts.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer_class": [
+   "TRAINER_CLASS_TEAM_MAGMA",
+   "TRAINER_CLASS_MAGMA_ADMIN"
+  ],
+  "voicegroup": "custom_world",
+  "exact_gate": false
+ },
+ {
+  "name": "mus_bells_moscow",
+  "replace": "mus_encounter_magma",
+  "mid": "songs/bells_moscow/mus_encounter_magma_new.mid",
+  "volume": 95,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_vs_aqua",
+  "mid": "songs/aqua_grunts/mus_aqua_grunts.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer_class": [
+   "TRAINER_CLASS_TEAM_AQUA",
+   "TRAINER_CLASS_AQUA_ADMIN"
+  ],
+  "voicegroup": "custom_world",
+  "exact_gate": false
+ },
+ {
+  "name": "mus_hebrides",
+  "replace": "mus_encounter_aqua",
+  "mid": "songs/hebrides/mus_encounter_aqua_new.mid",
+  "volume": 110,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_vs_tomas",
+  "mid": "songs/boss_tomas/mus_boss_tomas.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_TABITHA_MT_CHIMNEY",
+   "TRAINER_TABITHA_MAGMA_HIDEOUT",
+   "TRAINER_TABITHA_MOSSDEEP"
+  ],
+  "voicegroup": "custom_boss"
+ },
+ {
+  "name": "mus_vs_tracey",
+  "mid": "songs/boss_tracey/mus_boss_tracey.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_SHELLY_WEATHER_INSTITUTE",
+   "TRAINER_MATT",
+   "TRAINER_SHELLY_SEAFLOOR_CAVERN"
+  ],
+  "voicegroup": "custom_boss"
+ },
+ {
+  "name": "mus_sunken_cathedral",
+  "mid": "songs/sunken_cathedral/mus_aqua_hideout.mid",
+  "volume": 127,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "AquaHideout_1F",
+   "AquaHideout_B1F",
+   "AquaHideout_B2F"
+  ]
+ },
+ {
+  "name": "mus_vs_gsandy",
+  "mid": "songs/gsandy_v3/mus_gsandy_v3.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_SIDNEY"
+  ],
+  "voicegroup": "custom_world",
+  "exact_gate": false
+ },
+ {
+  "name": "mus_vs_ariz",
+  "mid": "songs/ariz_v4/mus_ariz_v4.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_PHOEBE"
+  ],
+  "voicegroup": "custom_world",
+  "exact_gate": false
+ },
+ {
+  "name": "mus_vs_tate",
+  "mid": "songs/boss_tate/mus_boss_tate.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_GLACIA"
+  ],
+  "voicegroup": "custom_brothers"
+ },
+ {
+  "name": "mus_vs_kip",
+  "mid": "songs/boss_kip/mus_boss_kip.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_DRAKE"
+  ],
+  "voicegroup": "custom_brothers"
+ },
+ {
+  "name": "mus_city_rhapsody",
+  "mid": "songs/rhapsody_town/orch/rhapsody_town_orch.mid",
+  "volume": 127,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "LilycoveCity",
+   "LilycoveCity_CoveLilyMotel_1F",
+   "LilycoveCity_CoveLilyMotel_2F",
+   "LilycoveCity_DepartmentStoreElevator",
+   "LilycoveCity_DepartmentStoreRooftop",
+   "LilycoveCity_DepartmentStore_1F",
+   "LilycoveCity_Harbor",
+   "LilycoveCity_House1",
+   "LilycoveCity_House2",
+   "LilycoveCity_House3",
+   "LilycoveCity_House4",
+   "LilycoveCity_MoveDeletersHouse",
+   "LilycoveCity_PokemonTrainerFanClub"
+  ],
+  "voicegroup": "custom_orch2"
+ },
+ {
+  "name": "mus_littleroot_goin_home",
+  "mid": "songs/goin_home/mus_littleroot_goin_home.mid",
+  "volume": 110,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "LittlerootTown",
+   "LittlerootTown_BrendansHouse_1F",
+   "LittlerootTown_BrendansHouse_2F",
+   "LittlerootTown_MaysHouse_1F",
+   "LittlerootTown_MaysHouse_2F"
+  ]
+ },
+ {
+  "name": "mus_mauville_entertainer",
+  "mid": "songs/entertainer/orch/entertainer_orch.mid",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "MauvilleCity",
+   "MauvilleCity_BikeShop",
+   "MauvilleCity_House1",
+   "MauvilleCity_House2"
+  ],
+  "voicegroup": "custom_orch2"
+ },
+ {
+  "name": "mus_fortree_morning",
+  "mid": "songs/morning_mood/mus_fortree_morning.mid",
+  "volume": 105,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "FortreeCity",
+   "FortreeCity_DecorationShop",
+   "FortreeCity_House1",
+   "FortreeCity_House2",
+   "FortreeCity_House3",
+   "FortreeCity_House4",
+   "FortreeCity_House5"
+  ]
+ },
+ {
+  "name": "mus_mossdeep_clair",
+  "mid": "songs/clair_de_lune/orch/clair_de_lune_orch.mid",
+  "volume": 127,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "MossdeepCity",
+   "MossdeepCity_GameCorner_1F",
+   "MossdeepCity_GameCorner_B1F",
+   "MossdeepCity_House1",
+   "MossdeepCity_House2",
+   "MossdeepCity_House3",
+   "MossdeepCity_House4",
+   "MossdeepCity_SpaceCenter_1F",
+   "MossdeepCity_SpaceCenter_2F",
+   "MossdeepCity_StevensHouse",
+   "EverGrandeCity_HallOfFame"
+  ],
+  "voicegroup": "custom_orch"
+ },
+ {
+  "name": "mus_ever_grande_pomp",
+  "mid": "songs/pomp/mus_ever_grande_pomp.mid",
+  "volume": 105,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "EverGrandeCity"
+  ]
+ },
+ {
+  "name": "mus_rach2_adagio",
+  "mid": "songs/rach2_adagio/orch/rach2_adagio_orch.mid",
+  "volume": 115,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "SkyPillar_Entrance",
+   "SkyPillar_Outside",
+   "SkyPillar_1F",
+   "SkyPillar_2F",
+   "SkyPillar_3F",
+   "SkyPillar_4F",
+   "SkyPillar_5F",
+   "SkyPillar_Top"
+  ],
+  "voicegroup": "custom_orch2"
+ },
+ {
+  "name": "mus_cave_of_origin_toccata",
+  "mid": "songs/toccata/orch/toccata_orch.mid",
+  "volume": 115,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "CaveOfOrigin_Entrance",
+   "CaveOfOrigin_1F"
+  ],
+  "voicegroup": "custom_orch"
+ },
+ {
+  "name": "mus_shoal_cave_neptune",
+  "mid": "songs/neptune/mus_shoal_cave_neptune.mid",
+  "volume": 110,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "ShoalCave_HighTideEntranceRoom",
+   "ShoalCave_HighTideInnerRoom",
+   "ShoalCave_LowTideEntranceRoom",
+   "ShoalCave_LowTideIceRoom",
+   "ShoalCave_LowTideInnerRoom",
+   "ShoalCave_LowTideLowerRoom",
+   "ShoalCave_LowTideStairsRoom"
+  ]
+ },
+ {
+  "name": "mus_victory_road_zarathustra",
+  "mid": "songs/zarathustra/orch/zarathustra_orch.mid",
+  "volume": 115,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "VictoryRoad_1F",
+   "VictoryRoad_B1F",
+   "VictoryRoad_B2F"
+  ],
+  "voicegroup": "custom_orch2"
+ },
+ {
+  "name": "mus_league_hungarian5",
+  "mid": "songs/hungarian5/orch/hungarian5_orch.mid",
+  "volume": 112,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "EverGrandeCity_Hall1",
+   "EverGrandeCity_Hall2",
+   "EverGrandeCity_Hall3",
+   "EverGrandeCity_Hall4",
+   "EverGrandeCity_Hall5",
+   "EverGrandeCity_SidneysRoom",
+   "EverGrandeCity_PhoebesRoom",
+   "EverGrandeCity_GlaciasRoom",
+   "EverGrandeCity_DrakesRoom",
+   "EverGrandeCity_ChampionsRoom"
+  ],
+  "voicegroup": "custom_orch"
+ },
+ {
+  "name": "mus_hall_of_fame",
+  "mid": "songs/clair_de_lune/orch/clair_de_lune_orch.mid",
+  "replace": "mus_hall_of_fame",
+  "volume": 127,
+  "reverb": 50,
+  "priority": 0,
+  "voicegroup": "custom_orch"
+ },
+ {
+  "name": "mus_credits",
+  "mid": "songs/goin_home/mus_littleroot_goin_home.mid",
+  "replace": "mus_credits",
+  "volume": 110,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_vs_salman",
+  "mid": "songs/salman_v3/mus_salman_v3.mid",
+  "voicegroup": "custom_world",
+  "exact_gate": false,
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_ROXANNE_1",
+   "TRAINER_ROXANNE_2",
+   "TRAINER_ROXANNE_3",
+   "TRAINER_ROXANNE_4",
+   "TRAINER_ROXANNE_5"
+  ]
+ },
+ {
+  "name": "mus_vs_brian",
+  "mid": "songs/brian_v3/mus_brian_v3.mid",
+  "voicegroup": "custom_world",
+  "exact_gate": false,
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRAWLY_1",
+   "TRAINER_BRAWLY_2",
+   "TRAINER_BRAWLY_3",
+   "TRAINER_BRAWLY_4",
+   "TRAINER_BRAWLY_5"
+  ]
+ },
+ {
+  "name": "mus_vs_gandhar",
+  "mid": "songs/gandhar_v3/mus_gandhar_v3.mid",
+  "voicegroup": "custom_world",
+  "exact_gate": false,
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_WATTSON_1",
+   "TRAINER_WATTSON_2",
+   "TRAINER_WATTSON_3",
+   "TRAINER_WATTSON_4",
+   "TRAINER_WATTSON_5"
+  ]
+ },
+ {
+  "name": "mus_vs_natalyn",
+  "mid": "songs/natalyn_original/mus_natalyn_original.mid",
+  "voicegroup": "custom_world",
+  "exact_gate": false,
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_FLANNERY_1",
+   "TRAINER_FLANNERY_2",
+   "TRAINER_FLANNERY_3",
+   "TRAINER_FLANNERY_4",
+   "TRAINER_FLANNERY_5"
+  ]
+ },
+ {
+  "name": "mus_vs_max",
+  "mid": "songs/max_original/mus_max_original.mid",
+  "voicegroup": "custom_world",
+  "exact_gate": false,
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_NORMAN_1",
+   "TRAINER_NORMAN_2",
+   "TRAINER_NORMAN_3",
+   "TRAINER_NORMAN_4",
+   "TRAINER_NORMAN_5"
+  ]
+ },
+ {
+  "name": "mus_vs_raiie",
+  "mid": "songs/raiie_v2/mus_raiie_v2.mid",
+  "voicegroup": "custom_world",
+  "exact_gate": false,
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_WINONA_1",
+   "TRAINER_WINONA_2",
+   "TRAINER_WINONA_3",
+   "TRAINER_WINONA_4",
+   "TRAINER_WINONA_5"
+  ]
+ },
+ {
+  "name": "mus_vs_myko_tiff",
+  "mid": "songs/myko_tiff_original/mus_myko_tiff_original.mid",
+  "voicegroup": "custom_world",
+  "exact_gate": false,
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_TATE_AND_LIZA_1",
+   "TRAINER_TATE_AND_LIZA_2",
+   "TRAINER_TATE_AND_LIZA_3",
+   "TRAINER_TATE_AND_LIZA_4",
+   "TRAINER_TATE_AND_LIZA_5"
+  ]
+ },
+ {
+  "name": "mus_vs_meggie",
+  "mid": "songs/meggie_original/mus_meggie_original.mid",
+  "voicegroup": "custom_world",
+  "exact_gate": false,
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_JUAN_1",
+   "TRAINER_JUAN_2",
+   "TRAINER_JUAN_3",
+   "TRAINER_JUAN_4",
+   "TRAINER_JUAN_5"
+  ]
+ },
+ {
+  "name": "mus_seafloor_cavern_depths",
+  "mid": "songs/cavern_v3/mus_cavern_v3.mid",
+  "voicegroup": "custom_world",
+  "exact_gate": false,
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0,
+  "map": [
+   "SeafloorCavern_Entrance",
+   "SeafloorCavern_Room1",
+   "SeafloorCavern_Room2",
+   "SeafloorCavern_Room3",
+   "SeafloorCavern_Room4",
+   "SeafloorCavern_Room5",
+   "SeafloorCavern_Room6",
+   "SeafloorCavern_Room7",
+   "SeafloorCavern_Room8",
+   "SeafloorCavern_Room9"
+  ]
+ },
+ {
+  "name": "mus_rival_adventure",
+  "mid": "rival-themes/mus_rival_adventure.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_ROUTE_103_MUDKIP",
+   "TRAINER_BRENDAN_ROUTE_103_TORCHIC",
+   "TRAINER_BRENDAN_ROUTE_103_TREECKO",
+   "TRAINER_MAY_ROUTE_103_MUDKIP",
+   "TRAINER_MAY_ROUTE_103_TORCHIC",
+   "TRAINER_MAY_ROUTE_103_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_gluttony",
+  "mid": "rival-themes/mus_rival_gluttony.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_RUSTBORO_MUDKIP",
+   "TRAINER_BRENDAN_RUSTBORO_TORCHIC",
+   "TRAINER_BRENDAN_RUSTBORO_TREECKO",
+   "TRAINER_MAY_RUSTBORO_MUDKIP",
+   "TRAINER_MAY_RUSTBORO_TORCHIC",
+   "TRAINER_MAY_RUSTBORO_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_sadness",
+  "mid": "rival-themes/mus_rival_sadness.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_ROUTE_110_MUDKIP",
+   "TRAINER_BRENDAN_ROUTE_110_TORCHIC",
+   "TRAINER_BRENDAN_ROUTE_110_TREECKO",
+   "TRAINER_MAY_ROUTE_110_MUDKIP",
+   "TRAINER_MAY_ROUTE_110_TORCHIC",
+   "TRAINER_MAY_ROUTE_110_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_envy",
+  "mid": "rival-themes/mus_rival_envy.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_WALLY_MAUVILLE"
+  ]
+ },
+ {
+  "name": "mus_rival_anger",
+  "mid": "rival-themes/mus_rival_anger.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_ROUTE_119_MUDKIP",
+   "TRAINER_BRENDAN_ROUTE_119_TORCHIC",
+   "TRAINER_BRENDAN_ROUTE_119_TREECKO",
+   "TRAINER_MAY_ROUTE_119_MUDKIP",
+   "TRAINER_MAY_ROUTE_119_TORCHIC",
+   "TRAINER_MAY_ROUTE_119_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_isolation",
+  "mid": "rival-themes/mus_rival_isolation.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_BRENDAN_LILYCOVE_MUDKIP",
+   "TRAINER_BRENDAN_LILYCOVE_TORCHIC",
+   "TRAINER_BRENDAN_LILYCOVE_TREECKO",
+   "TRAINER_MAY_LILYCOVE_MUDKIP",
+   "TRAINER_MAY_LILYCOVE_TORCHIC",
+   "TRAINER_MAY_LILYCOVE_TREECKO"
+  ]
+ },
+ {
+  "name": "mus_rival_ambition",
+  "mid": "rival-themes/mus_rival_ambition.mid",
+  "voicegroup": "custom_rival",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_WALLY_VR_1"
+  ]
+ },
+ {
+  "name": "mus_rival_champion",
+  "mid": "rival-themes/mus_rival_champion.mid",
+  "voicegroup": "custom_champ",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1,
+  "trainer": [
+   "TRAINER_WALLACE"
+  ]
+ },
+ {
+  "name": "mus_intro",
+  "replace": "mus_intro",
+  "mid": "opening-theme/mus_intro.mid",
+  "voicegroup": "custom_spar",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_intro_battle",
+  "replace": "mus_intro_battle",
+  "mid": "opening-theme/mus_intro_battle.mid",
+  "voicegroup": "custom_spar",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_title",
+  "replace": "mus_title",
+  "mid": "opening-theme/mus_title.mid",
+  "voicegroup": "custom_spar",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_route101",
+  "replace": "mus_route101",
+  "mid": "vanilla-themes/mus_route101.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_oldale",
+  "replace": "mus_oldale",
+  "mid": "vanilla-themes/mus_oldale.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_petalburg_woods",
+  "replace": "mus_petalburg_woods",
+  "mid": "vanilla-themes/mus_woods.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_route104",
+  "replace": "mus_route104",
+  "mid": "vanilla-themes/mus_route104.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_rustboro",
+  "replace": "mus_rustboro",
+  "mid": "vanilla-themes/mus_rustboro.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_vs_wild",
+  "replace": "mus_vs_wild",
+  "mid": "vanilla-themes/mus_vs_wild.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_vs_trainer",
+  "replace": "mus_vs_trainer",
+  "mid": "vanilla-themes/mus_vs_trainer.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_surf",
+  "replace": "mus_surf",
+  "mid": "vanilla-themes/mus_surf.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_route110",
+  "replace": "mus_route110",
+  "mid": "vanilla-themes/mus_route110.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_slateport",
+  "replace": "mus_slateport",
+  "mid": "vanilla-themes/mus_slateport.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_oceanic_museum",
+  "replace": "mus_oceanic_museum",
+  "mid": "vanilla-themes/mus_museum.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_mt_chimney",
+  "replace": "mus_mt_chimney",
+  "mid": "vanilla-themes/mus_chimney.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_dewford",
+  "replace": "mus_dewford",
+  "mid": "vanilla-themes/mus_dewford.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_fallarbor",
+  "replace": "mus_fallarbor",
+  "mid": "vanilla-themes/mus_fallarbor.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_sootopolis",
+  "replace": "mus_sootopolis",
+  "mid": "vanilla-themes/mus_sootopolis.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_lilycove",
+  "replace": "mus_lilycove",
+  "mid": "vanilla-themes/mus_pacifidlog.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_route111",
+  "replace": "mus_route111",
+  "mid": "vanilla-themes/mus_desert.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_route113",
+  "replace": "mus_route113",
+  "mid": "vanilla-themes/mus_route113.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_route119",
+  "replace": "mus_route119",
+  "mid": "vanilla-themes/mus_route119.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_route120",
+  "replace": "mus_route120",
+  "mid": "vanilla-themes/mus_route120.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_route122",
+  "replace": "mus_route122",
+  "mid": "vanilla-themes/mus_route122.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_abandoned_ship",
+  "replace": "mus_abandoned_ship",
+  "mid": "vanilla-themes/mus_ship.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_sealed_chamber",
+  "replace": "mus_sealed_chamber",
+  "mid": "vanilla-themes/mus_tomb.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_underwater",
+  "replace": "mus_underwater",
+  "mid": "vanilla-themes/mus_underwater.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_safari_zone",
+  "replace": "mus_safari_zone",
+  "mid": "vanilla-themes/mus_safari.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_cycling",
+  "replace": "mus_cycling",
+  "mid": "vanilla-themes/mus_bike.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_vs_rayquaza",
+  "replace": "mus_vs_rayquaza",
+  "mid": "vanilla-themes/mus_vs_rayquaza.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_vs_regi",
+  "replace": "mus_vs_regi",
+  "mid": "vanilla-themes/mus_vs_regi.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_cave_of_origin",
+  "replace": "mus_cave_of_origin",
+  "mid": "vanilla-themes/mus_meteor.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_mt_pyre",
+  "replace": "mus_mt_pyre",
+  "mid": "vanilla-themes/mus_newmauville.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_birch_lab",
+  "replace": "mus_birch_lab",
+  "mid": "vanilla-themes/mus_birch_lab.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_school",
+  "replace": "mus_school",
+  "mid": "vanilla-themes/mus_school.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_lilycove_museum",
+  "replace": "mus_lilycove_museum",
+  "mid": "vanilla-themes/mus_lily_museum.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_game_corner",
+  "replace": "mus_game_corner",
+  "mid": "vanilla-themes/mus_game_corner.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_trick_house",
+  "replace": "mus_trick_house",
+  "mid": "vanilla-themes/mus_trick_house.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_contest_lobby",
+  "replace": "mus_contest_lobby",
+  "mid": "vanilla-themes/mus_contest_lobby.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_contest",
+  "replace": "mus_contest",
+  "mid": "vanilla-themes/mus_contest.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_link_contest_p1",
+  "replace": "mus_link_contest_p1",
+  "mid": "vanilla-themes/mus_contest.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_link_contest_p2",
+  "replace": "mus_link_contest_p2",
+  "mid": "vanilla-themes/mus_contest.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_link_contest_p3",
+  "replace": "mus_link_contest_p3",
+  "mid": "vanilla-themes/mus_contest.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_link_contest_p4",
+  "replace": "mus_link_contest_p4",
+  "mid": "vanilla-themes/mus_contest.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_contest_results",
+  "replace": "mus_contest_results",
+  "mid": "vanilla-themes/mus_contest_results.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_contest_winner",
+  "replace": "mus_contest_winner",
+  "mid": "vanilla-themes/mus_contest_winner.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_b_tower_rs",
+  "replace": "mus_b_tower_rs",
+  "mid": "vanilla-themes/mus_tents.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_cable_car",
+  "replace": "mus_cable_car",
+  "mid": "vanilla-themes/mus_cable_car.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_sailing",
+  "replace": "mus_sailing",
+  "mid": "vanilla-themes/mus_sailing.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_victory_wild",
+  "replace": "mus_victory_wild",
+  "mid": "vanilla-themes/mus_win_wild.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_caught",
+  "replace": "mus_caught",
+  "mid": "vanilla-themes/mus_caught.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_victory_trainer",
+  "replace": "mus_victory_trainer",
+  "mid": "vanilla-themes/mus_win_trainer.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_victory_gym_leader",
+  "replace": "mus_victory_gym_leader",
+  "mid": "vanilla-themes/mus_win_leader.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_victory_aqua_magma",
+  "replace": "mus_victory_aqua_magma",
+  "mid": "vanilla-themes/mus_win_evil.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_victory_league",
+  "replace": "mus_victory_league",
+  "mid": "vanilla-themes/mus_win_champion.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_follow_me",
+  "replace": "mus_follow_me",
+  "mid": "vanilla-themes/mus_follow_me.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_help",
+  "replace": "mus_help",
+  "mid": "vanilla-themes/mus_help.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_abnormal_weather",
+  "replace": "mus_abnormal_weather",
+  "mid": "vanilla-themes/mus_weather.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_rayquaza_appears",
+  "replace": "mus_rayquaza_appears",
+  "mid": "vanilla-themes/mus_rayquaza_arrives.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_evolution",
+  "replace": "mus_evolution",
+  "mid": "vanilla-themes/mus_evolution.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_roulette",
+  "replace": "mus_roulette",
+  "mid": "vanilla-themes/mus_roulette.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_end",
+  "replace": "mus_end",
+  "mid": "vanilla-themes/mus_the_end.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_male",
+  "replace": "mus_encounter_male",
+  "mid": "vanilla-themes/mus_spot_boy.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_girl",
+  "replace": "mus_encounter_girl",
+  "mid": "vanilla-themes/mus_spot_girl.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_female",
+  "replace": "mus_encounter_female",
+  "mid": "vanilla-themes/mus_spot_woman.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_intense",
+  "replace": "mus_encounter_intense",
+  "mid": "vanilla-themes/mus_spot_tough.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_cool",
+  "replace": "mus_encounter_cool",
+  "mid": "vanilla-themes/mus_spot_cool.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_swimmer",
+  "replace": "mus_encounter_swimmer",
+  "mid": "vanilla-themes/mus_spot_swimmer.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_hiker",
+  "replace": "mus_encounter_hiker",
+  "mid": "vanilla-themes/mus_spot_hiker.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_twins",
+  "replace": "mus_encounter_twins",
+  "mid": "vanilla-themes/mus_spot_twins.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_rich",
+  "replace": "mus_encounter_rich",
+  "mid": "vanilla-themes/mus_spot_rich.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_suspicious",
+  "replace": "mus_encounter_suspicious",
+  "mid": "vanilla-themes/mus_spot_suspicious.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_interviewer",
+  "replace": "mus_encounter_interviewer",
+  "mid": "vanilla-themes/mus_spot_reporter.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_elite_four",
+  "replace": "mus_encounter_elite_four",
+  "mid": "vanilla-themes/mus_spot_elite_four.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_may",
+  "replace": "mus_encounter_may",
+  "mid": "vanilla-themes/mus_spot_family.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_encounter_brendan",
+  "replace": "mus_encounter_brendan",
+  "mid": "vanilla-themes/mus_spot_family.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_fortree",
+  "replace": "mus_fortree",
+  "mid": "vanilla-themes/mus_hideout.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_petalburg",
+  "replace": "mus_petalburg",
+  "mid": "vanilla-themes/mus_kindness.mid",
+  "voicegroup": "custom_brothers",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_gym1_salman",
+  "mid": "vanilla-themes/mus_gym1_salman.mid",
+  "map": [
+   "RustboroCity_Gym"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_gymfight1_salman",
+  "mid": "vanilla-themes/mus_gymfight1_salman.mid",
+  "trainer": [
+   "TRAINER_JOSH",
+   "TRAINER_TOMMY",
+   "TRAINER_MARC"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_gym2_brian",
+  "mid": "vanilla-themes/mus_gym2_brian.mid",
+  "map": [
+   "DewfordTown_Gym"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_gymfight2_brian",
+  "mid": "vanilla-themes/mus_gymfight2_brian.mid",
+  "trainer": [
+   "TRAINER_TAKAO",
+   "TRAINER_JOCELYN",
+   "TRAINER_LAURA",
+   "TRAINER_BRENDEN",
+   "TRAINER_CRISTIAN",
+   "TRAINER_LILITH"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_gym3_gandhar",
+  "mid": "vanilla-themes/mus_gym3_gandhar.mid",
+  "map": [
+   "MauvilleCity_Gym"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_gymfight3_gandhar",
+  "mid": "vanilla-themes/mus_gymfight3_gandhar.mid",
+  "trainer": [
+   "TRAINER_KIRK",
+   "TRAINER_SHAWN",
+   "TRAINER_BEN",
+   "TRAINER_VIVIAN",
+   "TRAINER_ANGELO"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_gym4_natalyn",
+  "mid": "vanilla-themes/mus_gym4_natalyn.mid",
+  "map": [
+   "LavaridgeTown_Gym_1F",
+   "LavaridgeTown_Gym_B1F"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_gymfight4_natalyn",
+  "mid": "vanilla-themes/mus_gymfight4_natalyn.mid",
+  "trainer": [
+   "TRAINER_COLE",
+   "TRAINER_AXLE",
+   "TRAINER_KEEGAN",
+   "TRAINER_DANIELLE",
+   "TRAINER_GERALD",
+   "TRAINER_JACE",
+   "TRAINER_JEFF",
+   "TRAINER_ELI"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_gym5_max",
+  "mid": "vanilla-themes/mus_gym5_max.mid",
+  "map": [
+   "PetalburgCity_Gym"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_gymfight5_max",
+  "mid": "vanilla-themes/mus_gymfight5_max.mid",
+  "trainer": [
+   "TRAINER_RANDALL",
+   "TRAINER_PARKER",
+   "TRAINER_GEORGE",
+   "TRAINER_BERKE",
+   "TRAINER_MARY",
+   "TRAINER_ALEXIA",
+   "TRAINER_JODY"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_gym6_raiie",
+  "mid": "vanilla-themes/mus_gym6_raiie.mid",
+  "map": [
+   "FortreeCity_Gym"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_gymfight6_raiie",
+  "mid": "vanilla-themes/mus_gymfight6_raiie.mid",
+  "trainer": [
+   "TRAINER_JARED",
+   "TRAINER_EDWARDO",
+   "TRAINER_FLINT",
+   "TRAINER_ASHLEY",
+   "TRAINER_HUMBERTO",
+   "TRAINER_DARIUS"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_gym7_myko_tiff",
+  "mid": "vanilla-themes/mus_gym7_myko_tiff.mid",
+  "map": [
+   "MossdeepCity_Gym"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_gymfight7_myko_tiff",
+  "mid": "vanilla-themes/mus_gymfight7_myko_tiff.mid",
+  "trainer": [
+   "TRAINER_PRESTON",
+   "TRAINER_VIRGIL",
+   "TRAINER_BLAKE",
+   "TRAINER_HANNAH",
+   "TRAINER_SAMANTHA",
+   "TRAINER_MAURA",
+   "TRAINER_SYLVIA",
+   "TRAINER_NATE",
+   "TRAINER_MACEY",
+   "TRAINER_CLIFFORD",
+   "TRAINER_NICHOLAS",
+   "TRAINER_KATHLEEN"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ },
+ {
+  "name": "mus_gym8_meggie",
+  "mid": "vanilla-themes/mus_gym8_meggie.mid",
+  "map": [
+   "SootopolisCity_Gym_1F",
+   "SootopolisCity_Gym_B1F"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 0
+ },
+ {
+  "name": "mus_gymfight8_meggie",
+  "mid": "vanilla-themes/mus_gymfight8_meggie.mid",
+  "trainer": [
+   "TRAINER_ANDREA",
+   "TRAINER_CRISSY",
+   "TRAINER_BRIANNA",
+   "TRAINER_CONNIE",
+   "TRAINER_BRIDGET",
+   "TRAINER_OLIVIA",
+   "TRAINER_TIFFANY",
+   "TRAINER_BETHANY",
+   "TRAINER_ANNIKA",
+   "TRAINER_DAPHNE"
+  ],
+  "voicegroup": "custom_gym",
+  "volume": 100,
+  "reverb": 50,
+  "priority": 1
+ }
 ]

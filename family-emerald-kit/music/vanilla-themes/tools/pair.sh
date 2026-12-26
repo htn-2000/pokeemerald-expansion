@@ -1,0 +1,2 @@
+P=/mnt/project-files/emerald-setup/music/previews/vanilla/gyms_v2; mkdir -p $P pair2
+for a in "$@"; do ( ffmpeg -y -loglevel error -i mp3/gym$a.mp3 -i mp3/gymfight$a.mp3 -filter_complex "[0:a]apad=pad_dur=1[a];[a][1:a]concat=n=2:v=0:a=1" -b:a 160k pair2/gym_$a.mp3; cp pair2/gym_$a.mp3 $P/; echo "$a fight at $(ffprobe -v error -show_entries format=duration -of csv=p=0 mp3/gym$a.mp3) total $(ffprobe -v error -show_entries format=duration -of csv=p=0 pair2/gym_$a.mp3)" ) & done; wait
