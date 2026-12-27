@@ -9,6 +9,17 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.12 - 2026-12-27 (Level Cap Candy, save-safe)
+
+- New Key Item: the LEVEL CAP CANDY, a red and gold lollipop. Use it once and a Pokemon goes all the way to your current level cap.
+  It never runs out, and like any Key Item it can be put on SELECT.
+- Moves on the skipped levels are all offered. The Pokemon stops to evolve at the level where it evolves, then carries on to the cap
+  by itself. If you stop an evolution, it goes to the cap without asking again; use the candy once more to evolve it.
+- A note from NERY hands it over on your first step outside BIRCH's lab after getting your starter. Saves that are further along
+  get it on their next step.
+- The endless Rare Candy is unchanged: still in Items, still one level at a time.
+- Everything else is the same as in v1.1.11.
+
 ## v1.1.11 - 2026-12-27 (Pokemon always obey, stronger Raticate, save-safe)
 
 - Your Pokemon always do what you tell them. The badge check that made high-level Pokemon nap, loaf around, use another move or

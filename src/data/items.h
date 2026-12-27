@@ -13791,6 +13791,23 @@ const struct ItemInfo gItemsInfo[] =
 
 // Form-changing Key Items
 
+    [ITEM_LEVEL_CAP_CANDY] =
+    {
+        .name = ITEM_NAME("Level Cap Candy"),
+        .price = 0,
+        .importance = 1,
+        .description = COMPOUND_STRING(
+            "Raises a Pokémon\n"
+            "to the level cap.\n"
+            "Never runs out."),
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_RareCandy,
+        .effect = gItemEffect_RareCandy,
+        .iconPic = gItemIcon_LevelCapCandy,
+        .iconPalette = gItemIconPalette_LevelCapCandy,
+    },
+
     [ITEM_ROTOM_CATALOG] =
     {
         .name = ITEM_NAME("Rotom Catalog"),

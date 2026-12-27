@@ -922,6 +922,28 @@ LittlerootTown_EventScript_FindMissedRunningShoes::
 	releaseall
 	end
 
+LittlerootTown_EventScript_FindLevelCapCandy::
+	lockall
+	msgbox LittlerootTown_Text_CandyFromNery, MSGBOX_DEFAULT
+	giveitem ITEM_LEVEL_CAP_CANDY
+	setflag FLAG_RECEIVED_LEVEL_CAP_CANDY
+	msgbox LittlerootTown_Text_HowLevelCapCandyWorks, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+LittlerootTown_Text_CandyFromNery:
+	.string "There's a big lollipop in the BAG,\n"
+	.string "with a note from NERY.\p"
+	.string "“{PLAYER}! Share this one with your\n"
+	.string "POKéMON, honey. It never runs out!”$"
+
+LittlerootTown_Text_HowLevelCapCandyWorks:
+	.string "One lick takes a POKéMON all the way\n"
+	.string "to your current level cap.\p"
+	.string "Your RARE CANDY still raises it\n"
+	.string "by just one level.$"
+
 LittlerootTown_Text_NoteFromNery:
 	.string "There's a shoebox at the bottom of\n"
 	.string "the BAG, with a note from NERY.\p"

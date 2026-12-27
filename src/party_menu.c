@@ -222,6 +222,8 @@ static EWRAM_DATA enum Item sPartyMenuItemId = 0;
 EWRAM_DATA u8 gBattlePartyCurrentOrder[PARTY_SIZE / 2] = {0}; // bits 0-3 are the current pos of Slot 1, 4-7 are Slot 2, and so on
 static EWRAM_DATA u8 sInitialLevel = 0;
 static EWRAM_DATA u8 sFinalLevel = 0;
+static EWRAM_DATA enum Species sLevelCapCandySpecies = SPECIES_NONE; // what it was before its evolution scene
+static EWRAM_DATA bool8 sLevelCapCandyEvoStopped = FALSE; // the player stopped the evolution, so don't offer it again on the way to the cap
 
 // IWRAM common
 COMMON_DATA void (*gItemUseCB)(u8, TaskFunc) = NULL;
@@ -413,6 +415,7 @@ static void Task_DisplayLevelUpStatsPg2(u8);
 static void DisplayLevelUpStatsPg2(u8);
 static void Task_TryLearnNewMoves(u8);
 static void PartyMenuTryEvolution(u8);
+static void CB2_ContinueLevelCapCandy(void);
 static void DisplayMonNeedsToReplaceMove(u8);
 static void DisplayMonLearnedMove(u8, u16);
 static void UseSacredAsh(u8);
@@ -5816,6 +5819,24 @@ static void UNUSED DisplayExpPoints(u8 taskId, TaskFunc task, u8 holdEffectParam
     gTasks[taskId].func = task;
 }
 
+// Raises the Pokémon one level at a time, like a Rare Candy, until it reaches the level cap or can evolve.
+static bool32 UseLevelCapCandy(struct Pokemon *mon)
+{
+    bool32 canStopEvo = TRUE;
+    bool32 cannotUseEffect = TRUE;
+    u32 levelCap = GetCurrentLevelCap();
+
+    while (GetMonData(mon, MON_DATA_LEVEL) < levelCap)
+    {
+        if (ExecuteTableBasedItemEffect(mon, gSpecialVar_ItemId, gPartyMenu.slotId, 0))
+            break;
+        cannotUseEffect = FALSE;
+        if (!sLevelCapCandyEvoStopped && GetEvolutionTargetSpecies(mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, &canStopEvo, CHECK_EVO) != SPECIES_NONE)
+            break;
+    }
+    return cannotUseEffect;
+}
+
 void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gPartyMenu.slotId];
@@ -5829,7 +5850,10 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
     if (!(B_RARE_CANDY_CAP && sInitialLevel >= GetCurrentLevelCap()))
     {
         BufferMonStatsToTaskData(mon, arrayPtr);
-        cannotUseEffect = ExecuteTableBasedItemEffect(mon, *itemPtr, gPartyMenu.slotId, 0);
+        if (*itemPtr == ITEM_LEVEL_CAP_CANDY)
+            cannotUseEffect = UseLevelCapCandy(mon);
+        else
+            cannotUseEffect = ExecuteTableBasedItemEffect(mon, *itemPtr, gPartyMenu.slotId, 0);
         BufferMonStatsToTaskData(mon, &ptr->data[NUM_STATS]);
     }
     else
@@ -5854,9 +5878,10 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
         if (targetSpecies != SPECIES_NONE)
         {
             GetEvolutionTargetSpecies(mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, &canStopEvo, DO_EVO);
-            if (gSpecialVar_ItemId != ITEM_RARE_CANDY) RemoveBagItem(gSpecialVar_ItemId, 1);
+            if (gSpecialVar_ItemId != ITEM_RARE_CANDY && gSpecialVar_ItemId != ITEM_LEVEL_CAP_CANDY) RemoveBagItem(gSpecialVar_ItemId, 1);
             FreePartyPointers();
-            gCB2_AfterEvolution = gPartyMenu.exitCallback;
+            sLevelCapCandySpecies = GetMonData(mon, MON_DATA_SPECIES);
+            gCB2_AfterEvolution = (gSpecialVar_ItemId == ITEM_LEVEL_CAP_CANDY) ? CB2_ContinueLevelCapCandy : gPartyMenu.exitCallback;
             BeginEvolutionScene(mon, targetSpecies, canStopEvo, gPartyMenu.slotId);
             DestroyTask(taskId);
         }
@@ -5876,7 +5901,7 @@ void ItemUseCB_RareCandy(u8 taskId, TaskFunc task)
         sFinalLevel = GetMonData(mon, MON_DATA_LEVEL);
         gPartyMenuUseExitCallback = TRUE;
         UpdateMonDisplayInfoAfterRareCandy(gPartyMenu.slotId, mon);
-        if (gSpecialVar_ItemId != ITEM_RARE_CANDY) RemoveBagItem(gSpecialVar_ItemId, 1);
+        if (gSpecialVar_ItemId != ITEM_RARE_CANDY && gSpecialVar_ItemId != ITEM_LEVEL_CAP_CANDY) RemoveBagItem(gSpecialVar_ItemId, 1);
         GetMonNickname(mon, gStringVar1);
         if (sFinalLevel > sInitialLevel)
         {
@@ -6033,6 +6058,35 @@ static void CB2_ReturnToPartyMenuUsingRareCandy(void)
     SetMainCallback2(CB2_ShowPartyMenuForItemUse);
 }
 
+// After an evolution, the Level Cap Candy carries on with the same Pokémon until it is at the level cap.
+static void Task_ContinueLevelCapCandy(u8 taskId)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gPartyMenu.slotId];
+    bool32 canStopEvo = TRUE;
+
+    if (gPaletteFade.active)
+        return;
+
+    if (GetMonData(mon, MON_DATA_LEVEL) < GetCurrentLevelCap()
+     || (!sLevelCapCandyEvoStopped && GetEvolutionTargetSpecies(mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, &canStopEvo, CHECK_EVO) != SPECIES_NONE))
+    {
+        ItemUseCB_RareCandy(taskId, Task_ClosePartyMenuAfterText);
+    }
+    else
+    {
+        sLevelCapCandyEvoStopped = FALSE;
+        DisplayPartyMenuStdMessage(PARTY_MSG_USE_ON_WHICH_MON);
+        gTasks[taskId].func = Task_HandleChooseMonInput;
+    }
+}
+
+static void CB2_ContinueLevelCapCandy(void)
+{
+    sLevelCapCandyEvoStopped = (GetMonData(&gParties[B_TRAINER_PLAYER][gPartyMenu.slotId], MON_DATA_SPECIES) == sLevelCapCandySpecies);
+    gItemUseCB = ItemUseCB_RareCandy;
+    InitPartyMenu(PARTY_MENU_TYPE_FIELD, PARTY_LAYOUT_SINGLE, PARTY_ACTION_USE_ITEM, TRUE, PARTY_MSG_NONE, Task_ContinueLevelCapCandy, gPartyMenu.exitCallback);
+}
+
 static void PartyMenuTryEvolution(u8 taskId)
 {
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gPartyMenu.slotId];
@@ -6043,13 +6097,18 @@ static void PartyMenuTryEvolution(u8 taskId)
     sInitialLevel = 0;
     sFinalLevel = 0;
 
-    targetSpecies = GetEvolutionTargetSpecies(mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, &canStopEvo, CHECK_EVO);
+    if (!sLevelCapCandyEvoStopped)
+        targetSpecies = GetEvolutionTargetSpecies(mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, &canStopEvo, CHECK_EVO);
+    sLevelCapCandyEvoStopped = FALSE;
 
     if (targetSpecies != SPECIES_NONE)
     {
         GetEvolutionTargetSpecies(mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, &canStopEvo, DO_EVO);
         FreePartyPointers();
-        if (GetItemFieldFunc(gSpecialVar_ItemId) == ItemUseOutOfBattle_RareCandy && gPartyMenu.menuType == PARTY_MENU_TYPE_FIELD && CheckBagHasItem(gSpecialVar_ItemId, 1))
+        sLevelCapCandySpecies = GetMonData(mon, MON_DATA_SPECIES);
+        if (gSpecialVar_ItemId == ITEM_LEVEL_CAP_CANDY)
+            gCB2_AfterEvolution = CB2_ContinueLevelCapCandy;
+        else if (GetItemFieldFunc(gSpecialVar_ItemId) == ItemUseOutOfBattle_RareCandy && gPartyMenu.menuType == PARTY_MENU_TYPE_FIELD && CheckBagHasItem(gSpecialVar_ItemId, 1))
             gCB2_AfterEvolution = CB2_ReturnToPartyMenuUsingRareCandy;
         else
             gCB2_AfterEvolution = gPartyMenu.exitCallback;

@@ -1,5 +1,7 @@
 #include "global.h"
 #include "battle_setup.h"
+#include "battle_pyramid.h"
+#include "item.h"
 #include "bike.h"
 #include "coord_event_weather.h"
 #include "daycare.h"
@@ -756,6 +758,18 @@ static bool32 ShouldFindMissedRunningShoes(void)
     return TRUE;
 }
 
+// NERY's gift: the Level Cap Candy turns up in the Bag on the first step after getting the starter.
+static bool32 ShouldFindLevelCapCandy(void)
+{
+    if (!FlagGet(FLAG_SYS_POKEMON_GET) || FlagGet(FLAG_RECEIVED_LEVEL_CAP_CANDY))
+        return FALSE;
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB))
+        return FALSE;
+    if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
+        return FALSE;
+    return CheckBagHasSpace(ITEM_LEVEL_CAP_CANDY, 1);
+}
+
 static bool8 TryStartStepCountScript(u16 metatileBehavior)
 {
     if (InUnionRoom() == TRUE)
@@ -787,6 +801,11 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
         if (ShouldFindMissedRunningShoes())
         {
             ScriptContext_SetupScript(LittlerootTown_EventScript_FindMissedRunningShoes);
+            return TRUE;
+        }
+        if (ShouldFindLevelCapCandy())
+        {
+            ScriptContext_SetupScript(LittlerootTown_EventScript_FindLevelCapCandy);
             return TRUE;
         }
         if (AbnormalWeatherHasExpired() == TRUE)
