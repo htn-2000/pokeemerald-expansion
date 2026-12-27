@@ -4,6 +4,14 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.14 - 2026-12-27 (Pokemon always obey, stronger Raticate, save-safe)
+
+- Your Pokemon always do what you tell them. The badge check that made high-level Pokemon nap, loaf around, use another move or
+  hurt themselves is gone, for caught, gifted and traded Pokemon alike. Level caps work as before.
+- Rustboro City: the line about traded Pokemon not obeying without badges now says that they listen to you.
+- Rattata evolves into Raticate at level 18 (was 20), in both the regular and Alolan forms. Raticate has 101 Attack (was 81) and
+  107 Speed (was 97) and learns Hyper Fang at level 16. Alolan Raticate has 91 Attack (was 71) and 87 Speed (was 77).
+
 ## v2.0.13 - 2026-12-26 (fixes from a full playthrough on all three routes, save-safe)
 
 - Fixed the game staying black after the Lilycove rival scene, and after the scene on Route 128. The new music came back in a way
