@@ -9,6 +9,15 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.11 - 2026-12-27 (Pokemon always obey, stronger Raticate, save-safe)
+
+- Your Pokemon always do what you tell them. The badge check that made high-level Pokemon nap, loaf around, use another move or
+  hurt themselves is gone, for caught, gifted and traded Pokemon alike. Level caps work as before.
+- Rustboro City: the line about traded Pokemon not obeying without badges now says that they listen to you.
+- Rattata evolves into Raticate at level 18 (was 20), in both the regular and Alolan forms. Raticate has 101 Attack (was 81) and
+  107 Speed (was 97) and learns Hyper Fang at level 16. Alolan Raticate has 91 Attack (was 71) and 87 Speed (was 77).
+- Everything else is the same as in v1.1.10.
+
 ## v1.1.10 - 2026-12-26 (bug fixes only, save-safe)
 
 - Fixed the game staying black after the Lilycove rival scene, and after the scene on Route 128. The next door, or the next map,
