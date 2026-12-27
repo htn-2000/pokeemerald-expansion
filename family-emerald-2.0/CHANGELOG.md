@@ -4,6 +4,16 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.15 - 2026-12-27 (Level Cap Candy, save-safe)
+
+- New Key Item: the LEVEL CAP CANDY, a red and gold lollipop. Use it once and a Pokemon goes all the way to your current level cap.
+  It never runs out, and like any Key Item it can be put on SELECT.
+- Moves on the skipped levels are all offered. The Pokemon stops to evolve at the level where it evolves, then carries on to the cap
+  by itself. If you stop an evolution, it goes to the cap without asking again; use the candy once more to evolve it.
+- A note from NERY hands it over on your first step outside BIRCH's lab after getting your starter. Saves that are further along
+  get it on their next step.
+- The endless Rare Candy is unchanged: still in Items, still one level at a time.
+
 ## v2.0.14 - 2026-12-27 (Pokemon always obey, stronger Raticate, save-safe)
 
 - Your Pokemon always do what you tell them. The badge check that made high-level Pokemon nap, loaf around, use another move or
