@@ -1649,7 +1649,7 @@
 #line 643
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
 #line 644
-        .aiFlags = AI_FLAG_BASIC_TRAINER,
+        .aiFlags = AI_FLAG_BASIC_TRAINER | AI_FLAG_SMART_MON_CHOICES,
 #line 645
         .mugshotColor = MUGSHOT_COLOR_BLUE,
 #line 0
@@ -1659,71 +1659,71 @@
         {
             {
 #line 647
-            .species = SPECIES_MELMETAL,
+            .species = SPECIES_METAGROSS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 647
-            .heldItem = ITEM_SITRUS_BERRY,
+            .heldItem = ITEM_SHUCA_BERRY,
 #line 650
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 648
-            .ability = ABILITY_IRON_FIST,
+            .ability = ABILITY_CLEAR_BODY,
 #line 649
-            .lvl = 94,
+            .lvl = 95,
             .ball = POKEBALL_COUNT,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 651
-                MOVE_DOUBLE_IRON_BASH,
-                MOVE_THUNDER_PUNCH,
-                MOVE_ICE_PUNCH,
-                MOVE_ACID_ARMOR,
+                MOVE_STEALTH_ROCK,
+                MOVE_METEOR_MASH,
+                MOVE_EARTHQUAKE,
+                MOVE_BULLET_PUNCH,
             },
             },
             {
 #line 656
-            .species = SPECIES_LUCARIO,
+            .species = SPECIES_MELMETAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 656
-            .heldItem = ITEM_METAL_COAT,
+            .heldItem = ITEM_SITRUS_BERRY,
 #line 659
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 657
-            .ability = ABILITY_INNER_FOCUS,
+            .ability = ABILITY_IRON_FIST,
 #line 658
-            .lvl = 94,
+            .lvl = 95,
             .ball = POKEBALL_COUNT,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 660
-                MOVE_CLOSE_COMBAT,
-                MOVE_METEOR_MASH,
-                MOVE_EXTREME_SPEED,
-                MOVE_SWORDS_DANCE,
+                MOVE_DOUBLE_IRON_BASH,
+                MOVE_THUNDER_PUNCH,
+                MOVE_ICE_PUNCH,
+                MOVE_EARTHQUAKE,
             },
             },
             {
 #line 665
-            .species = SPECIES_FALINKS,
+            .species = SPECIES_LUCARIO,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 665
             .heldItem = ITEM_BLACK_BELT,
 #line 668
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 666
-            .ability = ABILITY_DEFIANT,
+            .ability = ABILITY_INNER_FOCUS,
 #line 667
-            .lvl = 94,
+            .lvl = 95,
             .ball = POKEBALL_COUNT,
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 669
-                MOVE_NO_RETREAT,
                 MOVE_CLOSE_COMBAT,
-                MOVE_IRON_HEAD,
-                MOVE_ROCK_SLIDE,
+                MOVE_BULLET_PUNCH,
+                MOVE_EXTREME_SPEED,
+                MOVE_SWORDS_DANCE,
             },
             },
             {
@@ -1731,7 +1731,7 @@
             .species = SPECIES_SCIZOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 674
-            .heldItem = ITEM_SILVER_POWDER,
+            .heldItem = ITEM_OCCA_BERRY,
 #line 677
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 675
@@ -1774,14 +1774,14 @@
             },
             {
 #line 692
-            .species = SPECIES_METAGROSS,
+            .species = SPECIES_FALINKS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 692
-            .heldItem = ITEM_METAGROSSITE,
+            .heldItem = ITEM_FALINKSITE,
 #line 695
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 693
-            .ability = ABILITY_CLEAR_BODY,
+            .ability = ABILITY_DEFIANT,
 #line 694
             .lvl = 96,
             .ball = POKEBALL_COUNT,
@@ -1789,10 +1789,10 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 696
-                MOVE_METEOR_MASH,
-                MOVE_ZEN_HEADBUTT,
-                MOVE_EARTHQUAKE,
-                MOVE_BULLET_PUNCH,
+                MOVE_NO_RETREAT,
+                MOVE_CLOSE_COMBAT,
+                MOVE_IRON_HEAD,
+                MOVE_ROCK_SLIDE,
             },
             },
         },

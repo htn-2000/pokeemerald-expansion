@@ -4,6 +4,15 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.16 - 2026-12-29 (Elite Four KIP uses Mega Falinks, save-safe)
+
+- KIP's Mega in the Elite Four is now Mega Falinks (Lv 96, Falinksite, last slot) instead of Mega Metagross.
+- To make up for losing Mega Metagross, his team is tougher elsewhere. Metagross stays without its Mega and opens with
+  Stealth Rock, holding a Shuca Berry. Melmetal knows Thunder Wave instead of Acid Armor, and Scizor holds a Metal Coat.
+- TATE's route: the same Mega Falinks and Stealth Rock Metagross, but here Melmetal has Earthquake, Lucario has a Black Belt and Bullet Punch,
+  Scizor an Occa Berry, the rest of the team is Lv 95, and KIP picks his next Pokemon more cleverly.
+- KIP's partner team at the Space Center is unchanged and keeps Mega Metagross.
+
 ## v2.0.15 - 2026-12-27 (Level Cap Candy, save-safe)
 
 - New Key Item: the LEVEL CAP CANDY, a red and gold lollipop. Use it once and a Pokemon goes all the way to your current level cap.

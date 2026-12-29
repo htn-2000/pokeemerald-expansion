@@ -641,37 +641,37 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Basic Trainer / Smart Mon Choices
 Mugshot: Blue
+
+Metagross @ Shuca Berry
+Ability: Clear Body
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stealth Rock
+- Meteor Mash
+- Earthquake
+- Bullet Punch
 
 Melmetal @ Sitrus Berry
 Ability: Iron Fist
-Level: 94
+Level: 95
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Iron Bash
 - Thunder Punch
 - Ice Punch
-- Acid Armor
+- Earthquake
 
-Lucario @ Metal Coat
+Lucario @ Black Belt
 Ability: Inner Focus
-Level: 94
+Level: 95
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
-- Meteor Mash
+- Bullet Punch
 - Extreme Speed
 - Swords Dance
 
-Falinks @ Black Belt
-Ability: Defiant
-Level: 94
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- No Retreat
-- Close Combat
-- Iron Head
-- Rock Slide
-
-Scizor @ Silver Powder
+Scizor @ Occa Berry
 Ability: Technician
 Level: 95
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -689,14 +689,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sucker Punch
 - Swords Dance
 
-Metagross @ Metagrossite
-Ability: Clear Body
+Falinks @ Falinksite
+Ability: Defiant
 Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Meteor Mash
-- Zen Headbutt
-- Earthquake
-- Bullet Punch
+- No Retreat
+- Close Combat
+- Iron Head
+- Rock Slide
 
 === BROTHERS_TRAINER_PARTNER_TATE ===
 Name: TATE
