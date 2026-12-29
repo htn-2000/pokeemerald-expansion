@@ -9411,6 +9411,15 @@ Double Battle: No
 AI: Basic Trainer
 Mugshot: Blue
 
+Metagross @ Shuca Berry
+Ability: Clear Body
+Level: 95
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stealth Rock
+- Meteor Mash
+- Earthquake
+- Bullet Punch
+
 Melmetal @ Sitrus Berry
 Ability: Iron Fist
 Level: 94
@@ -9418,7 +9427,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Iron Bash
 - Thunder Punch
 - Ice Punch
-- Acid Armor
+- Thunder Wave
 
 Magnezone @ Magnet
 Ability: Sturdy
@@ -9429,16 +9438,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Volt Switch
 - Thunder Wave
 
-Falinks @ Black Belt
-Ability: Defiant
-Level: 94
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- No Retreat
-- Close Combat
-- Iron Head
-- Rock Slide
-
-Scizor @ Silver Powder
+Scizor @ Metal Coat
 Ability: Technician
 Level: 95
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -9456,14 +9456,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sucker Punch
 - Swords Dance
 
-Metagross @ Metagrossite
-Ability: Clear Body
+Falinks @ Falinksite
+Ability: Defiant
 Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Meteor Mash
-- Zen Headbutt
-- Earthquake
-- Bullet Punch
+- No Retreat
+- Close Combat
+- Iron Head
+- Rock Slide
 
 === TRAINER_ROXANNE_1 ===
 Name: SALMAN

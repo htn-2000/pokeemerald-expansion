@@ -9,6 +9,14 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.13 - 2026-12-29 (Elite Four KIP uses Mega Falinks, save-safe)
+
+- KIP's Mega in the Elite Four is now Mega Falinks (Lv 96, Falinksite, last slot) instead of Mega Metagross.
+- To make up for losing Mega Metagross, his team is tougher elsewhere. Metagross stays without its Mega and opens with
+  Stealth Rock, holding a Shuca Berry. Melmetal knows Thunder Wave instead of Acid Armor, and Scizor holds a Metal Coat.
+- KIP's partner team at the Space Center is unchanged and keeps Mega Metagross.
+- Everything else is the same as in v1.1.12.
+
 ## v1.1.12 - 2026-12-27 (Level Cap Candy, save-safe)
 
 - New Key Item: the LEVEL CAP CANDY, a red and gold lollipop. Use it once and a Pokemon goes all the way to your current level cap.
