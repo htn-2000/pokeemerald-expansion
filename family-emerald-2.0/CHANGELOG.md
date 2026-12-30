@@ -4,6 +4,12 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.17 - 2026-12-30 (KIP's Space Center team uses Mega Falinks, save-safe)
+
+- KIP, your partner against QUOC and TOMAS at the Space Center, now Mega Evolves Falinks (Lv 73, sent out second)
+  instead of Metagross. Metagross stays on his team at Lv 72, with a Metal Coat and no Mega.
+- This is the partner on HESTON's and TATE's routes. TATE's team as the partner on KIP's route is unchanged.
+
 ## v2.0.16 - 2026-12-29 (Elite Four KIP uses Mega Falinks, save-safe)
 
 - KIP's Mega in the Elite Four is now Mega Falinks (Lv 96, Falinksite, last slot) instead of Mega Metagross.
