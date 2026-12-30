@@ -9,6 +9,12 @@ The current version lives in `VERSION`. To release: add a section here, bump `VE
 rebuild the scripts zip, and run `push-updated-build.sh` (it tags the commit `v<VERSION>` and
 names the ROM `pokemon-family-emerald-v<VERSION>.gba`).
 
+## v1.1.14 - 2026-12-30 (KIP's Space Center team uses Mega Falinks, save-safe)
+
+- KIP, your partner against QUOC and TOMAS at the Space Center, now Mega Evolves Falinks (Lv 73, sent out second)
+  instead of Metagross. Metagross stays on his team at Lv 72, with a Metal Coat and no Mega.
+- Everything else is the same as in v1.1.13.
+
 ## v1.1.13 - 2026-12-29 (Elite Four KIP uses Mega Falinks, save-safe)
 
 - KIP's Mega in the Elite Four is now Mega Falinks (Lv 96, Falinksite, last slot) instead of Mega Metagross.

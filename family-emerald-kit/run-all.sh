@@ -40,5 +40,6 @@ step rattata-raticate.py;    python3 "$D/rattata-raticate.py"   # both Rattata f
 step obedience-off.py;       python3 "$D/obedience-off.py"    # Pokemon always obey, whatever their level (v1.1.11)
 step level-cap-candy.py;     python3 "$D/level-cap-candy.py"  # Level Cap Candy: straight to the level cap (v1.1.12)
 step kip-mega-falinks.py;    python3 "$D/kip-mega-falinks.py"  # Elite Four KIP: Mega Falinks, Stealth Rock Metagross (v1.1.13)
+step kip-partner-mega-falinks.py; python3 "$D/kip-partner-mega-falinks.py"  # partner KIP: Mega Falinks (v1.1.14)
 step release-1.0.py;          python3 "$D/release-1.0.py"     # Family Emerald name, SET-only battle style, version tag
 echo "All changes applied. Now build with: make -j\$(nproc)"
