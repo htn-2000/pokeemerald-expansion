@@ -4,6 +4,12 @@ Version 1.1.0 (branch `full-build`, tag `v1.1.0`) is the final version of the He
 Version 2.0 lives on branch `brothers-playable`. It is edited straight in the source: the scripts in
 `family-emerald-kit/` build 1.1.0 only, so don't run them on this branch.
 
+## v2.0.18 - 2026-12-31 (fairer first fight on Kip's route, save-safe)
+
+- Route 103, Kip's route: TATE's Lv 5 Sandile no longer knows Hone Claws (it keeps Power Trip and Leer). One Hone Claws made Power Trip
+  strong enough that none of Kip's three starters could win alone at Lv 5 to 7. In test battles they now win about 31% at Lv 5, 65% at
+  Lv 6 and 87% at Lv 7. Heston's and Tate's routes are unchanged.
+
 ## v2.0.17 - 2026-12-30 (KIP's Space Center team uses Mega Falinks, save-safe)
 
 - KIP, your partner against QUOC and TOMAS at the Space Center, now Mega Evolves Falinks (Lv 73, sent out second)
